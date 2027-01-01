@@ -1183,6 +1183,13 @@
       "url": "https://docs.cloud.google.com/docs/security/genai-security-bps",
       "author": "Google Cloud",
       "level": 2
+    },
+    {
+      "title": "Rook",
+      "type": "Repo",
+      "url": "https://github.com/LambdaTest/rook",
+      "author": "TestMu AI",
+      "level": 2
     }
   ]
 }

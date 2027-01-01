@@ -7,5 +7,5 @@ Choose a skill, then select your level.
 - [Vibecoding Foundations & First App](vc-101.md) · 465 resources
 - [AI Coding Assistants (Claude Code, Cursor)](vc-201.md) · 4,157 resources
 - [Frontend, Full-Stack & APIs](vc-301.md) · 460 resources
-- [DevOps, Debugging & Automated QA](vc-401.md) · 1,298 resources
+- [DevOps, Debugging & Automated QA](vc-401.md) · 1,300 resources
 - [AI SaaS, Startups & Indie Hacking](vc-501.md) · 656 resources

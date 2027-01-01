@@ -4248,6 +4248,13 @@
       "url": "https://docs.n8n.io/build/integrate-ai/test-and-improve-ai-workflows/run-quick-evaluations",
       "author": "n8n",
       "level": 3
+    },
+    {
+      "title": "TestMu Embody",
+      "type": "Repo",
+      "url": "https://github.com/LambdaTest/embody",
+      "author": "TestMu AI",
+      "level": 2
     }
   ]
 }
