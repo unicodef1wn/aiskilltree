@@ -27110,6 +27110,20 @@
       "url": "https://awesome-copilot.github.com/learning-hub/agentic-workflows/",
       "author": "GitHub",
       "level": 2
+    },
+    {
+      "title": "LayerFS: Ephemeral Workspaces, Durable Shared History",
+      "type": "Repo",
+      "url": "https://github.com/Ephemeral-AI-Lab/layerfs",
+      "author": "Ephemeral AI Lab",
+      "level": 3
+    },
+    {
+      "title": "OAR (Open Agent Runtime): Programming Interface for All Agent Harnesses",
+      "type": "Repo",
+      "url": "https://github.com/oarstack/oar",
+      "author": "oarstack",
+      "level": 3
     }
   ]
 }

@@ -2357,6 +2357,13 @@
       "url": "https://platform.claude.com/cookbook/claude-agent-sdk-08-dynamic-workflows",
       "author": "Anthropic",
       "level": 3
+    },
+    {
+      "title": "nanoMuse: an open-source personal agent for every device you own",
+      "type": "Repo",
+      "url": "https://github.com/nano-muse/nanoMuse",
+      "author": "nano-muse",
+      "level": 2
     }
   ]
 }
