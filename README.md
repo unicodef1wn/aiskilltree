@@ -4,7 +4,7 @@
 
 AI Skill Tree is a free learning roadmap for AI. Browse tutorials, courses, research papers and GitHub projects by skill, from prompt engineering and local LLMs to AI agents and video generation.
 
-**17 topics · 76 skills · 53,584 resources**
+**17 topics · 76 skills · 53,586 resources**
 
 [Start here](#start-here) · [Pick a project](#pick-a-project) · [All topics](#browse-topics) · [Suggest a link](CONTRIBUTING.md#suggest-a-link) · [Report a problem](CONTRIBUTING.md#fix-a-listing)
 

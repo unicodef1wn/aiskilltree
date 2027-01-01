@@ -27110,6 +27110,20 @@
       "url": "https://awesome-copilot.github.com/learning-hub/agentic-workflows/",
       "author": "GitHub",
       "level": 2
+    },
+    {
+      "title": "TestMu AI Agent Skills",
+      "type": "Repo",
+      "url": "https://github.com/LambdaTest/agent-skills",
+      "author": "TestMu AI",
+      "level": 2
+    },
+    {
+      "title": "Build AI Agent Browser Automation with TestMu AI Browser Cloud",
+      "type": "Repo",
+      "url": "https://github.com/LambdaTest/browser-cloud-skills",
+      "author": "TestMu AI",
+      "level": 2
     }
   ]
 }
