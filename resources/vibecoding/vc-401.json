@@ -8000,6 +8000,20 @@
       "url": "https://docs.github.com/en/actions/tutorials/build-and-test-code/rust",
       "author": "GitHub",
       "level": 2
+    },
+    {
+      "title": "evidence-cli",
+      "type": "Repo",
+      "url": "https://github.com/LambdaTest/evidence-cli",
+      "author": "TestMu AI",
+      "level": 2
+    },
+    {
+      "title": "Kane CLI Run",
+      "type": "Repo",
+      "url": "https://github.com/LambdaTest/kane-cli-run",
+      "author": "TestMu AI",
+      "level": 2
     }
   ]
 }
