@@ -4248,6 +4248,20 @@
       "url": "https://docs.n8n.io/build/integrate-ai/test-and-improve-ai-workflows/run-quick-evaluations",
       "author": "n8n",
       "level": 3
+    },
+    {
+      "title": "TestMu AI MCP Server",
+      "type": "Repo",
+      "url": "https://github.com/LambdaTest/mcp-server-guide",
+      "author": "TestMu AI",
+      "level": 2
+    },
+    {
+      "title": "n8n-nodes-testmuai",
+      "type": "Repo",
+      "url": "https://github.com/LambdaTest/n8n-nodes-testmuai",
+      "author": "TestMu AI",
+      "level": 2
     }
   ]
 }
