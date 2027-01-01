@@ -9490,13 +9490,6 @@
       "level": 2
     },
     {
-      "title": "SimpleTuner/documentation/quickstart/FLUX.md at main · bghira/SimpleTuner",
-      "type": "Course",
-      "url": "https://github.com/bghira/SimpleTuner/blob/main/documentation/quickstart/FLUX.md",
-      "author": "SimpleTuner",
-      "level": 4
-    },
-    {
       "title": "Stable Diffusion XL · Hugging Face",
       "type": "Course",
       "url": "https://huggingface.co/docs/diffusers/training/sdxl",
@@ -9651,13 +9644,6 @@
       "level": 4
     },
     {
-      "title": "SimpleTuner/documentation/quickstart/SD3.md at main · bghira/SimpleTuner",
-      "type": "Course",
-      "url": "https://github.com/bghira/SimpleTuner/blob/main/documentation/quickstart/SD3.md",
-      "author": "SimpleTuner",
-      "level": 4
-    },
-    {
       "title": "Fine-tune FLUX.2 [klein] with a LoRA under 60 minutes",
       "type": "Course",
       "url": "https://huggingface.co/blog/black-forest-labs/flux-2-klein-lora",
@@ -9700,13 +9686,6 @@
       "level": 3
     },
     {
-      "title": "OneTrainer/docs/QuickStartGuide.md at master · ferminliz/OneTrainer · GitHub",
-      "type": "Course",
-      "url": "https://github.com/ferminliz/OneTrainer/blob/master/docs/QuickStartGuide.md",
-      "author": "OneTrainer",
-      "level": 3
-    },
-    {
       "title": "LoRA training scripts of the world, unite!",
       "type": "Course",
       "url": "https://huggingface.co/blog/sdxl_lora_advanced_script",
@@ -9733,13 +9712,6 @@
       "url": "https://github.com/huggingface/diffusers/blob/main/examples/textual_inversion/README.md",
       "author": "Hugging Face",
       "level": 2
-    },
-    {
-      "title": "SimpleTuner/documentation/quickstart/SDXL.md at main · bghira/SimpleTuner · GitHub",
-      "type": "Course",
-      "url": "https://github.com/bghira/SimpleTuner/blob/main/documentation/quickstart/SDXL.md",
-      "author": "SimpleTuner",
-      "level": 4
     },
     {
       "title": "Fine-tune FLUX.1 to create images of yourself – Replicate blog",
@@ -9782,13 +9754,6 @@
       "url": "https://docs.bfl.ai/flux_2/flux2_klein_training",
       "author": "Black Forest Labs",
       "level": 3
-    },
-    {
-      "title": "SimpleTuner/documentation/quickstart/FLUX2.md at main · bghira/SimpleTuner · GitHub",
-      "type": "Course",
-      "url": "https://github.com/bghira/SimpleTuner/blob/main/documentation/quickstart/FLUX2.md",
-      "author": "SimpleTuner",
-      "level": 4
     },
     {
       "title": "sd-scripts/docs/lora_post_hoc_ema.md at main · kohya-ss/sd-scripts · GitHub",

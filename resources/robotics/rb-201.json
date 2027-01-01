@@ -3436,13 +3436,6 @@
       "author": "docs.silabs.com"
     },
     {
-      "title": "connectedhomeip/examples/bridge-app/esp32/README.md at master · project-chip/connectedhomeip · GitHub",
-      "type": "Course",
-      "url": "https://github.com/project-chip/connectedhomeip/blob/master/examples/bridge-app/esp32/README.md",
-      "level": 3,
-      "author": "github.com"
-    },
-    {
       "title": "Simulating a Thread network using OpenThread in Docker",
       "type": "Course",
       "url": "https://openthread.io/codelabs/openthread-simulation",

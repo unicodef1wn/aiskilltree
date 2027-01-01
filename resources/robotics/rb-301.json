@@ -1290,13 +1290,6 @@
       "author": "Angelo Moroncelli"
     },
     {
-      "title": "RoboMP^2: A Robotic Multimodal Perception-Planning Framework with Multimodal Large Language Models",
-      "type": "Paper",
-      "url": "https://arxiv.org/abs/2404.04929",
-      "level": 4,
-      "author": "Qi Lv"
-    },
-    {
       "title": "Imperative Learning: A Self-supervised Neural-Symbolic Learning Framework for Robot Autonomy",
       "type": "Paper",
       "url": "https://arxiv.org/abs/2406.16087",
@@ -1316,13 +1309,6 @@
       "url": "https://arxiv.org/abs/2509.07216",
       "level": 4,
       "author": "Hassen Nigatu"
-    },
-    {
-      "title": "LLARVA: Vision-Action Instruction Tuning Enhances Robot Learning",
-      "type": "Paper",
-      "url": "https://arxiv.org/abs/2406.11815",
-      "level": 4,
-      "author": "Dantong Niu"
     },
     {
       "title": "Theia: Distilling Diverse Vision Foundation Models for Robot Learning",
@@ -1428,13 +1414,6 @@
       "url": "https://arxiv.org/abs/2404.12599",
       "level": 4,
       "author": "Nikhil P Ghanathe"
-    },
-    {
-      "title": "Steering Your Generalists: Improving Robotic Foundation Models via Value Guidance",
-      "type": "Paper",
-      "url": "https://arxiv.org/abs/2410.13816",
-      "level": 4,
-      "author": "Mitsuhiko Nakamoto"
     },
     {
       "title": "Video Prediction Policy: A Generalist Robot Policy with Predictive Visual Representations",
@@ -8293,13 +8272,6 @@
       "url": "https://atsushisakai.github.io/PythonRobotics/modules/2_localization/extended_kalman_filter_localization_files/extended_kalman_filter_localization.html",
       "level": 3,
       "author": "PythonRobotics contributors"
-    },
-    {
-      "title": "Saving rendered images and 3D re-projection",
-      "type": "Course",
-      "url": "https://isaac-sim.github.io/IsaacLab/v2.1.0/source/how-to/save_camera_output.html",
-      "level": 3,
-      "author": "NVIDIA"
     },
     {
       "title": "GPS/IMU Fusion Localization with Bias Estimation",

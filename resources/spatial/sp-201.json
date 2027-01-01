@@ -698,12 +698,6 @@
       "author": "Blender"
     },
     {
-      "title": "Blender Render · Material",
-      "type": "Docs",
-      "url": "https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/modifiers/thickness/material.html",
-      "author": "Blender"
-    },
-    {
       "title": "Blender Render · Menu Node",
       "type": "Docs",
       "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/input/constant/menu.html",
@@ -743,12 +737,6 @@
       "title": "Blender Render · Volumes",
       "type": "Docs",
       "url": "https://docs.blender.org/manual/en/latest/render/materials/components/volume.html",
-      "author": "Blender"
-    },
-    {
-      "title": "Blender Render · Noise",
-      "type": "Docs",
-      "url": "https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/modifiers/thickness/noise.html",
       "author": "Blender"
     },
     {
@@ -914,12 +902,6 @@
       "author": "Blender"
     },
     {
-      "title": "Blender Render · Material",
-      "type": "Docs",
-      "url": "https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/modifiers/alpha/material.html",
-      "author": "Blender"
-    },
-    {
       "title": "Blender Render · Passes",
       "type": "Docs",
       "url": "https://docs.blender.org/manual/en/latest/render/layers/passes.html",
@@ -935,12 +917,6 @@
       "title": "Blender Render · Film",
       "type": "Docs",
       "url": "https://docs.blender.org/manual/en/latest/render/eevee/render_settings/film.html",
-      "author": "Blender"
-    },
-    {
-      "title": "Blender Render · Curvature 3D",
-      "type": "Docs",
-      "url": "https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/modifiers/thickness/curvature_3d.html",
       "author": "Blender"
     },
     {
@@ -1142,12 +1118,6 @@
       "author": "Blender"
     },
     {
-      "title": "Blender Render · Noise",
-      "type": "Docs",
-      "url": "https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/modifiers/alpha/noise.html",
-      "author": "Blender"
-    },
-    {
       "title": "Blender Render · Integer Node",
       "type": "Docs",
       "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/input/constant/integer.html",
@@ -1157,12 +1127,6 @@
       "title": "Blender Render · Combine Color Node",
       "type": "Docs",
       "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/color/combine_color.html",
-      "author": "Blender"
-    },
-    {
-      "title": "Blender Render · Grease Pencil",
-      "type": "Docs",
-      "url": "https://docs.blender.org/manual/en/latest/render/cycles/render_settings/grease_pencil.html",
       "author": "Blender"
     },
     {
@@ -1217,12 +1181,6 @@
       "title": "Blender Render · Materials",
       "type": "Docs",
       "url": "https://docs.blender.org/manual/en/latest/render/eevee/material_settings.html",
-      "author": "Blender"
-    },
-    {
-      "title": "Blender Render · Curvature 3D",
-      "type": "Docs",
-      "url": "https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/modifiers/alpha/curvature_3d.html",
       "author": "Blender"
     },
     {
@@ -1289,12 +1247,6 @@
       "title": "Blender Render · OpenColorIO",
       "type": "Docs",
       "url": "https://docs.blender.org/manual/en/latest/render/color_management/opencolorio.html",
-      "author": "Blender"
-    },
-    {
-      "title": "Blender Render · Distance from Object",
-      "type": "Docs",
-      "url": "https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/modifiers/thickness/distance_from_object.html",
       "author": "Blender"
     },
     {
@@ -1433,12 +1385,6 @@
       "title": "Blender Render · Wireframe Node",
       "type": "Docs",
       "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/input/wireframe.html",
-      "author": "Blender"
-    },
-    {
-      "title": "Blender Render · Distance from Object",
-      "type": "Docs",
-      "url": "https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/modifiers/alpha/distance_from_object.html",
       "author": "Blender"
     },
     {
@@ -1703,12 +1649,6 @@
       "title": "Blender Render · Principled BSDF",
       "type": "Docs",
       "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/shader/principled.html",
-      "author": "Blender"
-    },
-    {
-      "title": "Blender Render · Distance from Camera",
-      "type": "Docs",
-      "url": "https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/modifiers/alpha/distance_from_camera.html",
       "author": "Blender"
     },
     {
@@ -2186,12 +2126,6 @@
       "author": "Blender"
     },
     {
-      "title": "Blender Render · Grease Pencil",
-      "type": "Docs",
-      "url": "https://docs.blender.org/manual/en/latest/render/eevee/render_settings/grease_pencil.html",
-      "author": "Blender"
-    },
-    {
       "title": "Blender Render · Tangent",
       "type": "Docs",
       "url": "https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/modifiers/color/tangent.html",
@@ -2285,12 +2219,6 @@
       "title": "Blender Render · Diffuse BSDF",
       "type": "Docs",
       "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/shader/diffuse.html",
-      "author": "Blender"
-    },
-    {
-      "title": "Blender Render · Distance from Camera",
-      "type": "Docs",
-      "url": "https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/modifiers/thickness/distance_from_camera.html",
       "author": "Blender"
     },
     {

@@ -722,12 +722,6 @@
       "level": 1
     },
     {
-      "title": "Reasoning guide",
-      "type": "Docs",
-      "url": "https://platform.openai.com/docs/guides/reasoning?api-mode=responses",
-      "level": 1
-    },
-    {
       "title": "Topcoat Tutorial: Full-Stack Rust Web Apps for Beginners",
       "type": "Video",
       "url": "https://www.youtube.com/watch?v=VCgUmW6WzsI",

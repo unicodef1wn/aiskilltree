@@ -107,13 +107,6 @@
       "author": "U.S. Census Bureau"
     },
     {
-      "title": "Spatial Joins #",
-      "type": "Docs",
-      "url": "https://docs.geopandas.org/en/latest/gallery/spatial_joins.html",
-      "level": 2,
-      "author": "GeoPandas"
-    },
-    {
       "title": "Working Paper 18-03: Appraisal Accuracy and Automated Valuation Models in Rural Areas",
       "type": "Docs",
       "url": "https://www.fhfa.gov/research/papers/wp1803",
@@ -2030,13 +2023,6 @@
       "title": "8.1. Lesson: Raster to Vector Conversion ",
       "type": "Course",
       "url": "https://docs.qgis.org/3.40/en/docs/training_manual/complete_analysis/raster_to_vector.html",
-      "author": "QGIS",
-      "level": 2
-    },
-    {
-      "title": "8.2. Lesson: Combining the Analyses ",
-      "type": "Course",
-      "url": "https://docs.qgis.org/3.40/en/docs/training_manual/complete_analysis/analysis_combination.html",
       "author": "QGIS",
       "level": 2
     },

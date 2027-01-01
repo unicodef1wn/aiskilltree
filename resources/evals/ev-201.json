@@ -1659,25 +1659,11 @@
       "level": 3
     },
     {
-      "title": "Evaluate a simple RAG system",
-      "type": "Course",
-      "url": "https://docs.ragas.io/en/v0.3.8/tutorials/rag/",
-      "author": "Ragas",
-      "level": 3
-    },
-    {
       "title": "A quick tour · Hugging Face",
       "type": "Docs",
       "url": "https://huggingface.co/docs/evaluate/a_quick_tour",
       "author": "Hugging Face",
       "level": 2
-    },
-    {
-      "title": "Evaluate a prompt",
-      "type": "Course",
-      "url": "https://docs.ragas.io/en/latest/tutorials/prompt/",
-      "author": "Ragas",
-      "level": 3
     },
     {
       "title": "Case Study: Putting Evals Into Production",

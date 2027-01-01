@@ -1173,20 +1173,6 @@
       "author": "Unity Technologies"
     },
     {
-      "title": "ml-agents/com.unity.ml-agents/Documentation~/Training-ML-Agents.md at develop · Unity-Technologies/ml-agents · GitHub",
-      "type": "Course",
-      "url": "https://github.com/Unity-Technologies/ml-agents/blob/develop/com.unity.ml-agents/Documentation~/Training-ML-Agents.md",
-      "level": 2,
-      "author": "Unity Technologies"
-    },
-    {
-      "title": "ml-agents/com.unity.ml-agents/Documentation~/Learning-Environment-Design-Agents.md at develop · Unity-Technologies/ml-agents · GitHub",
-      "type": "Course",
-      "url": "https://github.com/Unity-Technologies/ml-agents/blob/develop/com.unity.ml-agents/Documentation~/Learning-Environment-Design-Agents.md",
-      "level": 2,
-      "author": "Unity Technologies"
-    },
-    {
       "title": "ml-agents/com.unity.ml-agents/Documentation~/Python-Gym-API.md at develop · Unity-Technologies/ml-agents · GitHub",
       "type": "Course",
       "url": "https://github.com/Unity-Technologies/ml-agents/blob/develop/com.unity.ml-agents/Documentation~/Python-Gym-API.md",
@@ -1225,13 +1211,6 @@
       "title": "Unity NavMesh - Unity Learn",
       "type": "Course",
       "url": "https://learn.unity.com/course/navigation/tutorial/unity-navmesh",
-      "level": 2,
-      "author": "Unity Technologies"
-    },
-    {
-      "title": "ml-agents/docs/Learning-Environment-Create-New.md at main · Unity-Technologies/ml-agents · GitHub",
-      "type": "Course",
-      "url": "https://github.com/Unity-Technologies/ml-agents/blob/main/docs/Learning-Environment-Create-New.md",
       "level": 2,
       "author": "Unity Technologies"
     },

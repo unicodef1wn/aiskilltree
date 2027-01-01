@@ -4683,12 +4683,6 @@
       "author": "Blender"
     },
     {
-      "title": "Blender Modeling · Bevel",
-      "type": "Docs",
-      "url": "https://docs.blender.org/manual/en/latest/modeling/meshes/editing/vertex/bevel_vertices.html",
-      "author": "Blender"
-    },
-    {
       "title": "Blender Modeling · Curve Modifier",
       "type": "Docs",
       "url": "https://docs.blender.org/manual/en/latest/modeling/modifiers/deform/curve.html",

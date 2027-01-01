@@ -7637,34 +7637,6 @@
       "author": "Hugging Face"
     },
     {
-      "title": "End-to-End Workflow with torchtune — torchtune 0.5 documentation",
-      "type": "Course",
-      "url": "https://meta-pytorch.org/torchtune/0.5/tutorials/e2e_flow.html",
-      "level": 3,
-      "author": "PyTorch"
-    },
-    {
-      "title": "Fine-Tuning Llama2 with LoRA — torchtune 0.5 documentation",
-      "type": "Course",
-      "url": "https://meta-pytorch.org/torchtune/0.5/tutorials/lora_finetune.html",
-      "level": 3,
-      "author": "PyTorch"
-    },
-    {
-      "title": "Fine-Tuning Llama2 with QLoRA — torchtune 0.5 documentation",
-      "type": "Course",
-      "url": "https://meta-pytorch.org/torchtune/0.5/tutorials/qlora_finetune.html",
-      "level": 3,
-      "author": "PyTorch"
-    },
-    {
-      "title": "Meta Llama3 in torchtune — torchtune 0.5 documentation",
-      "type": "Course",
-      "url": "https://meta-pytorch.org/torchtune/0.5/tutorials/llama3.html",
-      "level": 3,
-      "author": "PyTorch"
-    },
-    {
       "title": "Teach LLM Something New 💡 LoRA Fine Tuning on Custom Data",
       "type": "Video",
       "url": "https://www.youtube.com/watch?v=uikZs6y0qgI",

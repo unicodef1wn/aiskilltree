@@ -2,12 +2,6 @@
   "skill": "Agent Fundamentals & Tool Calling",
   "resources": [
     {
-      "title": "Anthropic Prompt Engineering Guide",
-      "type": "Docs",
-      "url": "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview",
-      "level": 1
-    },
-    {
       "title": "Welcome to the Training Agents course · Hugging Face",
       "type": "Course",
       "url": "https://huggingface.co/learn/training-agents-course",

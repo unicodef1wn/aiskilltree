@@ -1372,13 +1372,6 @@
       "author": "Shuanghao Bai"
     },
     {
-      "title": "RoboCerebra: A Large-scale Benchmark for Long-horizon Robotic Manipulation Evaluation",
-      "type": "Paper",
-      "url": "https://arxiv.org/abs/2506.06677",
-      "level": 4,
-      "author": "Songhao Han"
-    },
-    {
       "title": "TartanGround: A Large-Scale Dataset for Ground Robot Perception and Navigation",
       "type": "Paper",
       "url": "https://arxiv.org/abs/2505.10696",
@@ -2028,13 +2021,6 @@
       "url": "https://arxiv.org/abs/2403.16535",
       "level": 4,
       "author": "Zifan Wang"
-    },
-    {
-      "title": "VIRT: Vision Instructed Transformer for Robotic Manipulation",
-      "type": "Paper",
-      "url": "https://arxiv.org/abs/2410.07169",
-      "level": 4,
-      "author": "Zhuoling Li"
     },
     {
       "title": "stack-chan",
@@ -2806,13 +2792,6 @@
       "url": "https://arxiv.org/abs/2112.03227",
       "level": 4,
       "author": "Oier Mees"
-    },
-    {
-      "title": "Mastering Robot Manipulation with Multimodal Prompts through Pretraining and Multi-task Fine-tuning",
-      "type": "Paper",
-      "url": "https://arxiv.org/abs/2310.09676",
-      "level": 4,
-      "author": "Jiachen Li"
     },
     {
       "title": "TartanAir: A Dataset to Push the Limits of Visual SLAM",

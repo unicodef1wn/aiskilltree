@@ -16489,13 +16489,6 @@
       "author": "Phrase"
     },
     {
-      "title": "Implementing App Store Localization for Higher Downloads",
-      "type": "Article",
-      "url": "https://phrase.com/blog/posts/app-localization-the-ultimate-guide-to-app-store-optimization/",
-      "level": 4,
-      "author": "Phrase"
-    },
-    {
       "title": "Localization workflow automation: 10 ways modern teams scale global content",
       "type": "Article",
       "url": "https://phrase.com/blog/posts/localization-workflow-automations/",
@@ -17101,13 +17094,6 @@
       "url": "https://github.com/translate/translate",
       "author": "Translate Toolkit",
       "level": 3
-    },
-    {
-      "title": "Working with language in HTML (tutorial)",
-      "type": "Docs",
-      "url": "https://www.w3.org/International/tutorials/language-decl/index.var",
-      "author": "W3C Internationalization",
-      "level": 2
     },
     {
       "title": "ymoslem/Adaptive-MT-LLM-Fine-tuning: Fine-tuning Open-Source LLMs for Adaptive Machine Translation",

@@ -574,12 +574,6 @@
       "level": 1
     },
     {
-      "title": "LangChain: Chat with Your Data",
-      "type": "Course",
-      "url": "https://deeplearning.ai/short-courses/langchain-chat-with-your-data",
-      "level": 1
-    },
-    {
       "title": "Building and Evaluating Advanced RAG Applications",
       "type": "Course",
       "url": "https://deeplearning.ai/short-courses/building-evaluating-advanced-rag",
@@ -2936,12 +2930,6 @@
       "title": "Embeddings",
       "type": "Docs",
       "url": "https://platform.claude.com/docs/en/build-with-claude/embeddings",
-      "level": 1
-    },
-    {
-      "title": "Learning from Data",
-      "type": "Course",
-      "url": "https://home.work.caltech.edu/telecourse.html",
       "level": 1
     },
     {

@@ -7616,13 +7616,6 @@
       "author": "anthropics"
     },
     {
-      "title": "Codex prompting guide",
-      "type": "Docs",
-      "url": "https://github.com/openai/openai-cookbook/blob/HEAD/examples/codex/prompting/README.md",
-      "level": 2,
-      "author": "openai"
-    },
-    {
       "title": "Manage context and memory",
       "type": "Docs",
       "url": "https://github.com/google-gemini/gemini-cli/blob/HEAD/docs/cli/tutorials/memory-management.md",
@@ -10288,13 +10281,6 @@
       "author": "openai"
     },
     {
-      "title": "Build a data analyst with the Agents API",
-      "type": "Docs",
-      "url": "https://github.com/openai/openai-cookbook/blob/HEAD/examples/agents_api/apps/data_analyst/README.md",
-      "level": 3,
-      "author": "openai"
-    },
-    {
       "title": "Bulk invoice and contract review",
       "type": "Docs",
       "url": "https://github.com/openai/openai-cookbook/blob/HEAD/examples/agents_api/apps/document_review/README.md",
@@ -10414,13 +10400,6 @@
       "author": "openai"
     },
     {
-      "title": "Build a Slack bot with the Agents API",
-      "type": "Docs",
-      "url": "https://github.com/openai/openai-cookbook/blob/HEAD/examples/agents_api/apps/slack_bot/README.md",
-      "level": 3,
-      "author": "openai"
-    },
-    {
       "title": "DigitalOcean webhook-managed sandbox",
       "type": "Docs",
       "url": "https://github.com/openai/openai-cookbook/blob/HEAD/examples/agents_api/sandboxes/digitalocean/webhook_managed/README.md",
@@ -10512,13 +10491,6 @@
       "author": "openai"
     },
     {
-      "title": "Build an Agent Improvement Loop with Traces, Evals, and Codex",
-      "type": "Docs",
-      "url": "https://github.com/openai/openai-cookbook/blob/HEAD/examples/agents_sdk/agent_improvement/guides/agent_improvement_loop/README.md",
-      "level": 3,
-      "author": "openai"
-    },
-    {
       "title": "Turn agent feedback into regression tests for Codex",
       "type": "Docs",
       "url": "https://github.com/openai/openai-cookbook/blob/HEAD/examples/agents_sdk/agent_improvement/guides/agent_prompt_comparison/README.md",
@@ -10543,13 +10515,6 @@
       "title": "Computer Use Agents in Daytona Sandboxes",
       "type": "Docs",
       "url": "https://github.com/openai/openai-cookbook/blob/HEAD/examples/agents_sdk/computer_use_with_daytona/README.md",
-      "level": 3,
-      "author": "openai"
-    },
-    {
-      "title": "Recover from timeouts and empty searches in an Agents SDK tool",
-      "type": "Docs",
-      "url": "https://github.com/openai/openai-cookbook/blob/HEAD/examples/agents_sdk/tool_recovery/README.md",
       "level": 3,
       "author": "openai"
     },
@@ -10613,13 +10578,6 @@
       "title": "Trigger a Workspace Agent from the API",
       "type": "Docs",
       "url": "https://github.com/openai/openai-cookbook/blob/HEAD/examples/chatgpt/workspace_agents/README.md",
-      "level": 3,
-      "author": "openai"
-    },
-    {
-      "title": "Manage short-term memory with the Agents SDK",
-      "type": "Docs",
-      "url": "https://github.com/openai/openai-cookbook/blob/HEAD/examples/agents_sdk/session_memory/README.md",
       "level": 3,
       "author": "openai"
     },
@@ -12087,12 +12045,6 @@
       "title": "codex-action/README.md at main · openai/codex-action",
       "type": "Repo",
       "url": "https://github.com/openai/codex-action/blob/main/README.md",
-      "level": 3
-    },
-    {
-      "title": "codex-cli-docs-offline/learn.chatgpt.com/docs/github-action.md at main · ThomasRizzo/codex-cli-docs-offline",
-      "type": "Repo",
-      "url": "https://github.com/ThomasRizzo/codex-cli-docs-offline/blob/main/learn.chatgpt.com/docs/github-action.md",
       "level": 3
     },
     {
@@ -14091,13 +14043,6 @@
       "url": "https://arxiv.org/abs/2408.02509",
       "level": 4,
       "author": "Slobodan Jenko"
-    },
-    {
-      "title": "Repoformer: Selective Retrieval for Repository-Level Code Completion",
-      "type": "Paper",
-      "url": "https://arxiv.org/abs/2403.10059",
-      "level": 4,
-      "author": "Di Wu"
     },
     {
       "title": "VersiCode: Towards Version-controllable Code Generation",
