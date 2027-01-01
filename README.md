@@ -1,4 +1,4 @@
-<a name="top"></a>![AI Skill Tree | AI learning resources by skill and difficulty](assets/library-2.png)
+<a name="top"></a>![AI Skill Tree | AI learning resources by skill and difficulty](assets/library-76767-2.png)
 
 **[Explore the interactive skill tree at aiskilltree.xyz](https://aiskilltree.xyz)**
 
