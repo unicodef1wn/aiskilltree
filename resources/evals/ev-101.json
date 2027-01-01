@@ -1183,6 +1183,13 @@
       "url": "https://docs.cloud.google.com/docs/security/genai-security-bps",
       "author": "Google Cloud",
       "level": 2
+    },
+    {
+      "title": "Scan an AI Agent Project for Security Problems With Rook CLI",
+      "type": "Docs",
+      "url": "https://www.testmuai.com/support/docs/rook-scan/",
+      "author": "TestMu AI",
+      "level": 2
     }
   ]
 }
