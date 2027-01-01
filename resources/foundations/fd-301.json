@@ -9,13 +9,6 @@
       "author": "anthropics"
     },
     {
-      "title": "Deep Learning Papers Reading Roadmap",
-      "type": "Repo",
-      "url": "https://github.com/floodsung/Deep-Learning-Papers-Reading-Roadmap/blob/master/README.md",
-      "level": 1,
-      "author": "floodsung"
-    },
-    {
       "title": "RL Course by David Silver - Lecture 2: Markov Decision Process",
       "type": "Video",
       "url": "https://youtube.com/watch?v=lfHX2hHRMVQ",
@@ -143,12 +136,6 @@
       "title": "OpenAI Cookbook",
       "type": "Docs",
       "url": "https://developers.openai.com/cookbook",
-      "level": 1
-    },
-    {
-      "title": "Computer Vision",
-      "type": "Course",
-      "url": "https://kaggle.com/learn/computer-vision",
       "level": 1
     },
     {
@@ -498,12 +485,6 @@
       "level": 1
     },
     {
-      "title": "Machine Learning Stanford Full Course on YouTube",
-      "type": "Video",
-      "url": "https://youtube.com/watch?v=PPLop4L2eGk",
-      "level": 1
-    },
-    {
       "title": "Machine Learning From Scratch - Playlist on YouTube (Python Engineer)",
       "type": "Video",
       "url": "https://youtube.com/watch?v=ngLyX54e1LU",
@@ -685,12 +666,6 @@
       "url": "https://youtube.com/watch?v=CPfU5XSIzmc",
       "level": 2,
       "author": "Teaching English with Oxford"
-    },
-    {
-      "title": "PyTorch Tutorials",
-      "type": "Docs",
-      "url": "https://docs.pytorch.org/tutorials",
-      "level": 2
     },
     {
       "title": "OpenAI Academy courses",
@@ -1668,12 +1643,6 @@
       "level": 1
     },
     {
-      "title": "edX course | Klein & Abbeel",
-      "type": "Course",
-      "url": "https://courses.edx.org/courses/BerkeleyX/CS188x_1/1T2013/info",
-      "level": 1
-    },
-    {
       "title": "Should all Machine Learning be Bayesian?",
       "type": "Course",
       "url": "https://videolectures.net/bark08_ghahramani_samlbb",
@@ -2498,6 +2467,216 @@
       "url": "https://blog.duolingo.com/chatbot-language-practice/",
       "author": "Duolingo",
       "level": 2
+    },
+    {
+      "title": "Learning English with ChatGPT - UCT English Language Centre",
+      "type": "Article",
+      "url": "https://uctlanguagecentre.com/blog/improve-speaking/chatgpt-and-learning-english",
+      "level": 2,
+      "author": "UCT English Language Centre"
+    },
+    {
+      "title": "Creating high quality AI outputs · AI Fluency for pK–12 educators · Claude Academy",
+      "type": "Course",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-k-12-educators/creating-high-quality-ai-outputs-in-your-teaching-practice",
+      "level": 2,
+      "author": "Anthropic"
+    },
+    {
+      "title": "Tying it all together · AI Fluency for pK–12 educators · Claude Academy",
+      "type": "Course",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-k-12-educators/tying-it-all-together",
+      "level": 2,
+      "author": "Anthropic"
+    },
+    {
+      "title": "The 4D Framework · AI Fluency for pK–12 educators · Claude Academy",
+      "type": "Course",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-k-12-educators/the-4d-framework",
+      "level": 2,
+      "author": "Anthropic"
+    },
+    {
+      "title": "Closure and enrichment · AI Fluency for pK–12 educators · Claude Academy",
+      "type": "Course",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-k-12-educators/closure-and-enrichment",
+      "level": 2,
+      "author": "Anthropic"
+    },
+    {
+      "title": "AI capabilities and limitations · AI Fluency for pK–12 educators · Claude Academy",
+      "type": "Course",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-k-12-educators/ai-capabilities-and-limitations",
+      "level": 2,
+      "author": "Anthropic"
+    },
+    {
+      "title": "Applying AI Fluency to learning materials and assignments · AI Fluency for educators · Claude Academy",
+      "type": "Course",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-educators/applying-ai-fluency-to-learning-materials-and-assignments",
+      "level": 2,
+      "author": "Anthropic"
+    },
+    {
+      "title": "Applying AI Fluency to course design and learning outcomes · AI Fluency for educators · Claude Academy",
+      "type": "Course",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-educators/applying-ai-fluency-to-course-design-and-learning-outcomes",
+      "level": 2,
+      "author": "Anthropic"
+    },
+    {
+      "title": "AI as a learning partner · AI Fluency for students · Claude Academy",
+      "type": "Course",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-students/ai-as-a-learning-partner",
+      "level": 2,
+      "author": "Anthropic"
+    },
+    {
+      "title": "AI in career planning · AI Fluency for students · Claude Academy",
+      "type": "Course",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-students/ai-in-career-planning",
+      "level": 2,
+      "author": "Anthropic"
+    },
+    {
+      "title": "Applying discipline expertise to AI Fluency · Teaching AI Fluency · Claude Academy",
+      "type": "Course",
+      "url": "https://academy.claude.com/courses/teaching-ai-fluency/applying-discipline-expertise-to-ai-fluency",
+      "level": 2,
+      "author": "Anthropic"
+    },
+    {
+      "title": "Being the human in the loop · AI Fluency for students · Claude Academy",
+      "type": "Course",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-students/being-the-human-in-the-loop",
+      "level": 2,
+      "author": "Anthropic"
+    },
+    {
+      "title": "How do we assess the 4Ds? · Teaching AI Fluency · Claude Academy",
+      "type": "Course",
+      "url": "https://academy.claude.com/courses/teaching-ai-fluency/how-do-we-assess-the-4ds",
+      "level": 2,
+      "author": "Anthropic"
+    },
+    {
+      "title": "The Description-Discernment loop · Teaching AI Fluency · Claude Academy",
+      "type": "Course",
+      "url": "https://academy.claude.com/courses/teaching-ai-fluency/the-description-discernment-loop",
+      "level": 2,
+      "author": "Anthropic"
+    },
+    {
+      "title": "Designing assignments for AI Fluency · Teaching AI Fluency · Claude Academy",
+      "type": "Course",
+      "url": "https://academy.claude.com/courses/teaching-ai-fluency/designing-assignments-for-ai-fluency",
+      "level": 2,
+      "author": "Anthropic"
+    },
+    {
+      "title": "MagicSchool for English Learners | Edutopia",
+      "type": "Article",
+      "url": "https://www.edutopia.org/article/using-magicschool-support-english-language-learners",
+      "level": 2,
+      "author": "Edutopia"
+    },
+    {
+      "title": "6 Ways ChatGPT Can Save Teachers Time | Edutopia",
+      "type": "Article",
+      "url": "https://www.edutopia.org/article/6-ways-chatgpt-save-teachers-time",
+      "level": 2,
+      "author": "Edutopia"
+    },
+    {
+      "title": "Using AI to make teaching easier & more impactful",
+      "type": "Article",
+      "url": "https://www.oneusefulthing.org/p/using-ai-to-make-teaching-easier",
+      "level": 2,
+      "author": "Ethan Mollick"
+    },
+    {
+      "title": "Assigning AI: Seven Ways of Using AI in Class",
+      "type": "Article",
+      "url": "https://www.oneusefulthing.org/p/assigning-ai-seven-ways-of-using",
+      "level": 2,
+      "author": "Ethan Mollick"
+    },
+    {
+      "title": "The practical guide to using AI to do stuff",
+      "type": "Article",
+      "url": "https://www.oneusefulthing.org/p/the-practical-guide-to-using-ai-to",
+      "level": 1,
+      "author": "Ethan Mollick"
+    },
+    {
+      "title": "How to... use AI to teach some of the hardest skills",
+      "type": "Article",
+      "url": "https://www.oneusefulthing.org/p/how-to-use-ai-to-teach-some-of-the",
+      "level": 2,
+      "author": "Ethan Mollick"
+    },
+    {
+      "title": "My class required AI. Here's what I've learned so far.",
+      "type": "Article",
+      "url": "https://www.oneusefulthing.org/p/my-class-required-ai-heres-what-ive",
+      "level": 2,
+      "author": "Ethan Mollick"
+    },
+    {
+      "title": "Projects in ChatGPT | OpenAI Help Center",
+      "type": "Article",
+      "url": "https://help.openai.com/en/articles/10169521-projects-in-chatgpt",
+      "level": 2,
+      "author": "OpenAI"
+    },
+    {
+      "title": "Building a GPT to Read Philosophy More Deeply",
+      "type": "Article",
+      "url": "https://edunewsletter.openai.com/p/building-a-gpt-to-read-philosophy",
+      "level": 2,
+      "author": "OpenAI"
+    },
+    {
+      "title": "When the AI Tutor Handles the Lecture",
+      "type": "Article",
+      "url": "https://edunewsletter.openai.com/p/when-the-ai-tutor-handles-the-lecture",
+      "level": 2,
+      "author": "OpenAI"
+    },
+    {
+      "title": "Preserving Thinking in the Age of AI",
+      "type": "Article",
+      "url": "https://edunewsletter.openai.com/p/teaching-students-to-verify-not-just",
+      "level": 2,
+      "author": "OpenAI"
+    },
+    {
+      "title": "English Language Learning with ChatGPT",
+      "type": "Article",
+      "url": "https://edunewsletter.openai.com/p/transforming-language-learning-with",
+      "level": 2,
+      "author": "OpenAI"
+    },
+    {
+      "title": "Using ChatGPT to Foster Engagement - ChatGPT for Education",
+      "type": "Article",
+      "url": "https://edunewsletter.openai.com/p/how-chatgpt-became-a-collaborative",
+      "level": 2,
+      "author": "OpenAI"
+    },
+    {
+      "title": "Your first steps with ChatGPT for Teachers - Blog | OpenAI Academy",
+      "type": "Article",
+      "url": "https://academy.openai.com/public/clubs/k-12-education-aacga/blogs/your-first-steps-with-chatgpt-for-teachers",
+      "level": 2,
+      "author": "OpenAI"
+    },
+    {
+      "title": "Write Better Prompts - Teachers - Blog | OpenAI Academy",
+      "type": "Article",
+      "url": "https://academy.openai.com/public/clubs/k-12-education-aacga/blogs/write-better-prompts-teachers-2026-05-28",
+      "level": 1,
+      "author": "OpenAI"
     }
   ]
 }

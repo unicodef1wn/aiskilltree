@@ -878,12 +878,6 @@
       "level": 1
     },
     {
-      "title": "TOP 5 Upwork Proposal Tips from an $847,243 Freelancer",
-      "type": "Video",
-      "url": "https://www.youtube.com/watch?v=BBYNBO6IDn4",
-      "level": 1
-    },
-    {
       "title": "Get Your First Freelance Client in 7 Days (2027) *THIS WORKS*",
       "type": "Video",
       "url": "https://www.youtube.com/watch?v=YVIlN7Tzk5s",
@@ -2200,6 +2194,1987 @@
       "url": "https://www.intercom.com/help/en/articles/11793789-how-to-auto-reassign-conversations-from-unresponsive-teammates",
       "author": "Intercom",
       "level": 2
+    },
+    {
+      "title": "Setting up automatic ticket assignment through Load balanced ticket assignment : Freshdesk Support",
+      "type": "Docs",
+      "url": "https://support.freshdesk.com/support/solutions/articles/221919-configure-load-balanced-ticket-assignment",
+      "level": 2,
+      "author": "freshdesk"
+    },
+    {
+      "title": "Triage customer support emails with Groq AI, ClickUp and Google Sheets",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/13289-triage-customer-support-emails-with-groq-ai-clickup-and-google-sheets/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Route WhatsApp support requests with Claude, Supabase, HubSpot and Slack",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/17006-route-whatsapp-support-requests-with-claude-supabase-hubspot-and-slack/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Optimize Call Routing with Omni-Channel Flows for Voice",
+      "type": "Course",
+      "url": "https://trailhead.salesforce.com/content/learn/modules/ai-integration-for-agentforce-contact-center/manage-inbound-call-routing",
+      "level": 2,
+      "author": "Salesforce"
+    },
+    {
+      "title": "Optimize Inbound Call Management with Omni-Channel Flows",
+      "type": "Course",
+      "url": "https://trailhead.salesforce.com/content/learn/modules/agentforce-voice-quick-look/manage-inbound-call-routing-agenforce-voice",
+      "level": 2,
+      "author": "Salesforce"
+    },
+    {
+      "title": "Boost Support Team Efficiency with Case Queues",
+      "type": "Course",
+      "url": "https://trailhead.salesforce.com/content/learn/projects/set-up-case-escalation-entitlements/create-case-queues-assignment-rule",
+      "level": 2,
+      "author": "Salesforce"
+    },
+    {
+      "title": "Create Case Escalation Rules for Efficient Support",
+      "type": "Course",
+      "url": "https://trailhead.salesforce.com/content/learn/projects/set-up-case-escalation-entitlements/create-case-escalation-rule",
+      "level": 2,
+      "author": "Salesforce"
+    },
+    {
+      "title": "Automate Ticket Assignment to Groups in Jira Cloud",
+      "type": "Docs",
+      "url": "https://support.atlassian.com/jira/kb/automate-ticket-assignment-to-groups-in-jira-cloud/",
+      "level": 2,
+      "author": "support"
+    },
+    {
+      "title": "Auto-assign and auto-unassign tickets",
+      "type": "Docs",
+      "url": "https://docs.gorgias.com/en-US/manage-automatic-ticket-assignment-in-gorgias-81838",
+      "level": 2,
+      "author": "docs"
+    },
+    {
+      "title": "Escalate or internally assign a ticket to a non licensed agent in JSM Cloud",
+      "type": "Docs",
+      "url": "https://support.atlassian.com/jira/kb/how-to-escalate-or-internally-assign-a-jira-service-management-ticket-to-a-non-agent-licensed-user-in-jira-service-management/",
+      "level": 2,
+      "author": "support"
+    },
+    {
+      "title": "Configure work classification rulesets",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/dynamics365/customer-service/administer/configure-work-classification",
+      "level": 2,
+      "author": "learn"
+    },
+    {
+      "title": "Use best practices to set up unified routing in Customer Service",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/dynamics365/customer-service/unified-routing-best-practices",
+      "level": 2,
+      "author": "learn"
+    },
+    {
+      "title": "Create and manage workstreams",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/dynamics365/customer-service/administer/create-workstreams",
+      "level": 2,
+      "author": "learn"
+    },
+    {
+      "title": "Automatic Ticket Assignment in Freshdesk Using Omniroute : Freshdesk Support",
+      "type": "Docs",
+      "url": "https://support.freshdesk.com/support/solutions/articles/196581-understanding-automatic-ticket-assignment",
+      "level": 2,
+      "author": "freshdesk"
+    },
+    {
+      "title": "Set up routing rules in the conversations inbox",
+      "type": "Docs",
+      "url": "https://knowledge.hubspot.com/inbox/set-your-conversations-routing-rules",
+      "level": 2,
+      "author": "hubspot"
+    },
+    {
+      "title": "Configure Freshdesk Omniroute™ : Freshdesk Support",
+      "type": "Docs",
+      "url": "https://support.freshdesk.com/support/solutions/articles/238979-configure-omniroute-settings",
+      "level": 2,
+      "author": "freshdesk"
+    },
+    {
+      "title": "Assign Conversations - Help Scout Support",
+      "type": "Docs",
+      "url": "https://docs.helpscout.com/article/842-assign-conversations",
+      "level": 2,
+      "author": "helpscout"
+    },
+    {
+      "title": "Skill based ticket assignment for agents : Freshdesk Support",
+      "type": "Docs",
+      "url": "https://support.freshdesk.com/support/solutions/articles/222692-setting-up-skill-based-ticket-assignment-matching-tickets-to-agents-with-expertise-",
+      "level": 2,
+      "author": "freshdesk"
+    },
+    {
+      "title": "Set up Freddy's Auto Triage to auto classify new tickets : Freshdesk Support",
+      "type": "Docs",
+      "url": "https://support.freshdesk.com/support/solutions/articles/50000002117-setting-up-auto-triage",
+      "level": 2,
+      "author": "freshdesk"
+    },
+    {
+      "title": "Setting up automatic ticket routing through Round-robin : Freshdesk Support",
+      "type": "Docs",
+      "url": "https://support.freshdesk.com/support/solutions/articles/221904-round-robin-ticket-assignment-circular-assignment-of-tickets-",
+      "level": 2,
+      "author": "freshdesk"
+    },
+    {
+      "title": "How to send escalation emails to unresponsive agents? : Freshdesk Support",
+      "type": "Docs",
+      "url": "https://support.freshdesk.com/support/solutions/articles/228175-how-to-send-escalation-emails-to-unresponsive-agents-",
+      "level": 2,
+      "author": "freshdesk"
+    },
+    {
+      "title": "Assignment methods for queues",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/dynamics365/customer-service/administer/assignment-methods",
+      "level": 2,
+      "author": "Microsoft"
+    },
+    {
+      "title": "Balanced assignment deep dive",
+      "type": "Docs",
+      "url": "https://www.intercom.com/help/en/articles/6553774-balanced-assignment-deep-dive",
+      "level": 2,
+      "author": "Intercom"
+    },
+    {
+      "title": "Creating custom roles and assigning agents – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/4408882153882-Creating-custom-roles-and-assigning-agents",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Route tickets in help desk",
+      "type": "Docs",
+      "url": "https://knowledge.hubspot.com/help-desk/route-tickets-in-help-desk",
+      "level": 2,
+      "author": "HubSpot"
+    },
+    {
+      "title": "How availability-based assignment works in chat and voice",
+      "type": "Docs",
+      "url": "https://support.atlassian.com/customer-service-management/docs/how-availability-based-assignment-works-in-chat-and-voice/",
+      "level": 2,
+      "author": "Atlassian"
+    },
+    {
+      "title": "Migrate configurations for record routing using solutions",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/dynamics365/customer-service/administer/migrate-record-routing-config-using-solutions",
+      "level": 2,
+      "author": "Microsoft"
+    },
+    {
+      "title": "Triage video bug support tickets using WayinVideo and GPT-4o-mini to Google Sheets",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/14553-triage-video-bug-support-tickets-using-wayinvideo-and-gpt-4o-mini-to-google-sheets/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "About omnichannel routing – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/4409149119514-About-omnichannel-routing",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Route tickets in help desk based on agent skills",
+      "type": "Docs",
+      "url": "https://knowledge.hubspot.com/help-desk/route-tickets-in-help-desk-based-on-agent-skills-in-your-account",
+      "level": 2,
+      "author": "HubSpot"
+    },
+    {
+      "title": "Assign conversations to teammates and teams",
+      "type": "Docs",
+      "url": "https://www.intercom.com/help/en/articles/6561699-assign-conversations-to-teammates-and-teams",
+      "level": 2,
+      "author": "Intercom"
+    },
+    {
+      "title": "Triage and route support tickets with Gemini, Jira, Slack, and Gmail",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/18904-triage-and-route-support-tickets-with-gemini-jira-slack-and-gmail/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Managing your omnichannel routing configuration – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/4828787357210-Managing-your-omnichannel-routing-configuration",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "About queues",
+      "type": "Docs",
+      "url": "https://support.atlassian.com/customer-service-management/docs/about-queues/",
+      "level": 2,
+      "author": "Atlassian"
+    },
+    {
+      "title": "View diagnostics for unified routing (Dynamics 365 Customer Service)",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/dynamics365/customer-service/administer/unified-routing-diagnostics#manage-routing-diagnostics",
+      "level": 2,
+      "author": "Microsoft"
+    },
+    {
+      "title": "Set ticket capacity limits for users in help desk",
+      "type": "Docs",
+      "url": "https://knowledge.hubspot.com/help-desk/set-ticket-capacity-limits-for-users-in-help-desk",
+      "level": 2,
+      "author": "HubSpot"
+    },
+    {
+      "title": "Support call analysis & routing with Gemini AI, ElevenLabs & Telegram alerts",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/8151-support-call-analysis-and-routing-with-gemini-ai-elevenlabs-and-telegram-alerts/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Understanding how omnichannel routing uses queues to route work to agents – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/6712096584090-Understanding-how-omnichannel-routing-uses-queues-to-route-work-to-agents",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Inbox Assignment Limits",
+      "type": "Docs",
+      "url": "https://www.intercom.com/help/en/articles/12960865-inbox-assignment-limits",
+      "level": 2,
+      "author": "Intercom"
+    },
+    {
+      "title": "What are queues?",
+      "type": "Docs",
+      "url": "https://support.atlassian.com/jira-service-management-cloud/docs/what-are-queues/",
+      "level": 2,
+      "author": "Atlassian"
+    },
+    {
+      "title": "Create and manage queues for unified routing",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/dynamics365/customer-service/administer/queues-omnichannel",
+      "level": 2,
+      "author": "Microsoft"
+    },
+    {
+      "title": "Manage user availability for help desk",
+      "type": "Docs",
+      "url": "https://knowledge.hubspot.com/help-desk/manage-user-availability-for-help-desk",
+      "level": 2,
+      "author": "HubSpot"
+    },
+    {
+      "title": "Skill-based routing",
+      "type": "Docs",
+      "url": "https://www.intercom.com/help/en/articles/15858833-skill-based-routing",
+      "level": 2,
+      "author": "Intercom"
+    },
+    {
+      "title": "Prioritize your queues using groups",
+      "type": "Docs",
+      "url": "https://support.atlassian.com/jira-service-management-cloud/docs/prioritize-your-queues-by-using-groups/",
+      "level": 2,
+      "author": "Atlassian"
+    },
+    {
+      "title": "Automate customer support triage with GPT, Gmail, Slack & analytics dashboard",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/10283-automate-customer-support-triage-with-gpt-gmail-slack-and-analytics-dashboard/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Workflow recipe: Using an AI agent to collect customer info and immediately escalate to a human agent – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/10412442245914-Workflow-recipe-Using-an-AI-agent-to-collect-customer-info-and-immediately-escalate-to-a-human-agent",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "FAQ about unified routing in Customer Service, Dynamics 365 Contact Center",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/dynamics365/customer-service/administer/unified-routing-faqs",
+      "level": 2,
+      "author": "Microsoft"
+    },
+    {
+      "title": "Getting started with Operator: routines, artifacts, and customization",
+      "type": "Docs",
+      "url": "https://www.intercom.com/help/en/articles/16942252-getting-started-with-operator-routines-artifacts-and-customization",
+      "level": 2,
+      "author": "Intercom"
+    },
+    {
+      "title": "Assign, unassign, or move request types from a work category",
+      "type": "Docs",
+      "url": "https://support.atlassian.com/jira-service-management-cloud/docs/assign-request-types-to-an-it-service-management-category/",
+      "level": 2,
+      "author": "Atlassian"
+    },
+    {
+      "title": "Facebook Messenger chatbot with GPT-4.1 & human escalation support",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/10321-facebook-messenger-chatbot-with-gpt-41-and-human-escalation-support/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Troubleshooting omnichannel routing issues – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/11015774880154-Troubleshooting-omnichannel-routing-issues",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Configure route-to-queue rules",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/dynamics365/customer-service/administer/configure-route-to-queue-rules",
+      "level": 2,
+      "author": "Microsoft"
+    },
+    {
+      "title": "How to use Routines in Operator",
+      "type": "Docs",
+      "url": "https://www.intercom.com/help/en/articles/16944317-how-to-use-routines-in-operator",
+      "level": 2,
+      "author": "Intercom"
+    },
+    {
+      "title": "Best practices for managing escalations",
+      "type": "Docs",
+      "url": "https://support.atlassian.com/jira-service-management-cloud/docs/best-practices-for-managing-escalations/",
+      "level": 2,
+      "author": "Atlassian"
+    },
+    {
+      "title": "Route Gmail support emails to Zendesk with spam filtering and duplicate checks",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/13280-route-gmail-support-emails-to-zendesk-with-spam-filtering-and-duplicate-checks/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Routing and automation options for incoming tickets – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/4408831658650-Routing-and-automation-options-for-incoming-tickets",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Assign roles and enable users in Dynamics 365 Contact Center",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/dynamics365/customer-service/implement/add-users-assign-roles",
+      "level": 2,
+      "author": "Microsoft"
+    },
+    {
+      "title": "Assign an owner to your leads and users",
+      "type": "Docs",
+      "url": "https://www.intercom.com/help/en/articles/1917394-assign-an-owner-to-your-leads-and-users",
+      "level": 2,
+      "author": "Intercom"
+    },
+    {
+      "title": "Integrate with Amazon Route 53 Health Check",
+      "type": "Docs",
+      "url": "https://support.atlassian.com/jira-service-management-cloud/docs/integrate-with-amazon-route-53-health-check/",
+      "level": 2,
+      "author": "Atlassian"
+    },
+    {
+      "title": "Triage and reply to multilingual support tickets with Anthropic Claude",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/13940-triage-and-reply-to-multilingual-support-tickets-with-anthropic-claude/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Intelligent triage use cases and workflows – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/5222280338202-Intelligent-triage-use-cases-and-workflows",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Understand how unified routing affects queue items and live work items for routed records",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/dynamics365/customer-service/develop/unified-routing-impact-on-apis",
+      "level": 2,
+      "author": "Microsoft"
+    },
+    {
+      "title": "What are escalation policies?",
+      "type": "Docs",
+      "url": "https://support.atlassian.com/jira-service-management-cloud/docs/what-are-escalation-policies/",
+      "level": 2,
+      "author": "Atlassian"
+    },
+    {
+      "title": "Escalate VIP Zendesk tickets with GPT-4, Slack alerts and email summaries",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/14530-escalate-vip-zendesk-tickets-with-gpt-4-slack-alerts-and-email-summaries/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Configuring missed assignment, idle timeout, and disconnection settings for unified agent statuses – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/5286614817562-Configuring-missed-assignment-idle-timeout-and-disconnection-settings-for-unified-agent-statuses",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Ticket Assignment Limit",
+      "type": "Docs",
+      "url": "https://www.intercom.com/help/en/articles/11955550-ticket-assignment-limit",
+      "level": 2,
+      "author": "Intercom"
+    },
+    {
+      "title": "Create, edit, delete an escalation policy",
+      "type": "Docs",
+      "url": "https://support.atlassian.com/jira-service-management-cloud/docs/create-edit-delete-an-escalation-policy/",
+      "level": 2,
+      "author": "Atlassian"
+    },
+    {
+      "title": "Set up unified routing for records",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/dynamics365/customer-service/administer/set-up-record-routing",
+      "level": 2,
+      "author": "Microsoft"
+    },
+    {
+      "title": "Triage customer support emails and draft Gmail replies with IONOS AI Model Hub",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/14966-triage-customer-support-emails-and-draft-gmail-replies-with-ionos-ai-model-hub/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Creating custom omnichannel routing queues – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/6716530152858-Creating-custom-omnichannel-routing-queues",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Assign teammate roles automatically with SCIM groups",
+      "type": "Docs",
+      "url": "https://www.intercom.com/help/en/articles/12457965-assign-teammate-roles-automatically-with-scim-groups",
+      "level": 2,
+      "author": "Intercom"
+    },
+    {
+      "title": "What is incoming call routing?",
+      "type": "Docs",
+      "url": "https://support.atlassian.com/jira-service-management-cloud/docs/what-is-incoming-call-routing/",
+      "level": 2,
+      "author": "Atlassian"
+    },
+    {
+      "title": "How to set up unified routing",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/dynamics365/customer-service/administer/set-up-routing-process",
+      "level": 2,
+      "author": "Microsoft"
+    },
+    {
+      "title": "Intelligent Support Triage & Auto-Response Engine with Jotform, Airtable, Gemini",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/15377-intelligent-support-triage-and-auto-response-engine-with-jotform-airtable-gemini/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Analyzing your intelligent triage activity – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/7934147095066-Analyzing-your-intelligent-triage-activity",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Show customers their queue position in the Messenger",
+      "type": "Docs",
+      "url": "https://www.intercom.com/help/en/articles/15431584-show-customers-their-queue-position-in-the-messenger",
+      "level": 2,
+      "author": "Intercom"
+    },
+    {
+      "title": "Add a new call routing",
+      "type": "Docs",
+      "url": "https://support.atlassian.com/jira-service-management-cloud/docs/add-a-new-call-routing/",
+      "level": 2,
+      "author": "Atlassian"
+    },
+    {
+      "title": "Overview of unified routing",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/dynamics365/customer-service/administer/overview-unified-routing",
+      "level": 2,
+      "author": "Microsoft"
+    },
+    {
+      "title": "Handle e-commerce WhatsApp support with Whapi, WooCommerce, RAG and Gmail escalation",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/15617-handle-e-commerce-whatsapp-support-with-whapi-woocommerce-rag-and-gmail-escalation/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Set up Fin Voice escalation and handover",
+      "type": "Docs",
+      "url": "https://www.intercom.com/help/en/articles/18526016-set-up-fin-voice-escalation-and-handover",
+      "level": 2,
+      "author": "Intercom"
+    },
+    {
+      "title": "(Forethought) Viewing model performance in Triage Insights – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/10702394918682--Forethought-Viewing-model-performance-in-Triage-Insights",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Blocking a phone number in a call routing",
+      "type": "Docs",
+      "url": "https://support.atlassian.com/jira-service-management-cloud/docs/blocking-a-phone-number-in-a-call-routing/",
+      "level": 2,
+      "author": "Atlassian"
+    },
+    {
+      "title": "Route records automatically using custom flow",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/dynamics365/customer-service/administer/routing-trigger-automatic",
+      "level": 2,
+      "author": "Microsoft"
+    },
+    {
+      "title": "Triage maintenance tickets and assign vendors with Airtable, Twilio and Gmail",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/15780-triage-maintenance-tickets-and-assign-vendors-with-airtable-twilio-and-gmail/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Route customer conversations to the right team",
+      "type": "Docs",
+      "url": "https://www.intercom.com/help/en/articles/9630589-route-customer-conversations-to-the-right-team",
+      "level": 2,
+      "author": "Intercom"
+    },
+    {
+      "title": "Setting up reviewer QA assignments – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/10980810861978-Setting-up-reviewer-QA-assignments",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Route RAG customer support across WhatsApp and Outlook with Pinecone and OpenRouter",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/16545-route-rag-customer-support-across-whatsapp-and-outlook-with-pinecone-and-openrouter/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Edit queues",
+      "type": "Docs",
+      "url": "https://support.atlassian.com/jira-service-management-cloud/docs/edit-queues/",
+      "level": 2,
+      "author": "Atlassian"
+    },
+    {
+      "title": "Enable tables for queues",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/dynamics365/customer-service/administer/enable-entities-for-queues",
+      "level": 2,
+      "author": "Microsoft"
+    },
+    {
+      "title": "Migrating from Chat routing to omnichannel routing – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/11033444269850-Migrating-from-Chat-routing-to-omnichannel-routing",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Automating notes, tags, or AI summaries when a conversation is assigned to a team",
+      "type": "Docs",
+      "url": "https://www.intercom.com/help/en/articles/11798983-automating-notes-tags-or-ai-summaries-when-a-conversation-is-assigned-to-a-team",
+      "level": 2,
+      "author": "Intercom"
+    },
+    {
+      "title": "Handle WhatsApp support chats with OpenRouter, Pinecone, and Gemini",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/17046-handle-whatsapp-support-chats-with-openrouter-pinecone-and-gemini/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create a new queue",
+      "type": "Docs",
+      "url": "https://support.atlassian.com/customer-service-management/docs/create-a-new-queue/",
+      "level": 2,
+      "author": "Atlassian"
+    },
+    {
+      "title": "Manage case queues and route cases",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/dynamics365/customer-service/use/customer-service-hub-user-guide-case-queues-and-routing#save-and-route-a-case",
+      "level": 2,
+      "author": "Microsoft"
+    },
+    {
+      "title": "Understanding the intelligent triage ticket field migration – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/11276419828250-Understanding-the-intelligent-triage-ticket-field-migration",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Handle omni-channel customer support with OpenRouter and ElevenLabs",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/18771-handle-omni-channel-customer-support-with-openrouter-and-elevenlabs/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Use priority groups to organize your queues",
+      "type": "Docs",
+      "url": "https://support.atlassian.com/customer-service-management/docs/use-priority-groups-to-organize-your-queues/",
+      "level": 2,
+      "author": "Atlassian"
+    },
+    {
+      "title": "Workflow recipe: Configuring asynchronous ticket escalations for messaging AI agents – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/11285019603098-Workflow-recipe-Configuring-asynchronous-ticket-escalations-for-messaging-AI-agents",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Triage and answer ecommerce support tickets with DeepSeek, Gmail, Sheets and Slack",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/22194-triage-and-answer-ecommerce-support-tickets-with-deepseek-gmail-sheets-and-slack/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Add team members to spaces and assign roles",
+      "type": "Docs",
+      "url": "https://support.atlassian.com/customer-service-management/docs/add-team-members-to-projects-and-assign-roles/",
+      "level": 2,
+      "author": "Atlassian"
+    },
+    {
+      "title": "Manage unified routing in Customer Service",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/dynamics365/customer-service/administer/provision-unified-routing",
+      "level": 2,
+      "author": "Microsoft"
+    },
+    {
+      "title": "Routing messaging tickets and notifying agents – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/4408829019162-Routing-messaging-tickets-and-notifying-agents",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Route Gmail support emails with Google Gemini, OpenAI and Supabase",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/22477-route-gmail-support-emails-with-google-gemini-openai-and-supabase/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Creating agent skills to use for routing – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/4408838892826-Creating-agent-skills-to-use-for-routing",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Ticket triage for Jira Service Management with Gemini AI audit and guidance",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/8713-ticket-triage-for-jira-service-management-with-gemini-ai-audit-and-guidance/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Make queues for your team",
+      "type": "Docs",
+      "url": "https://support.atlassian.com/jira-service-management-cloud/docs/make-queues-for-your-team/",
+      "level": 2,
+      "author": "Atlassian"
+    },
+    {
+      "title": "Using standalone skills-based routing – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/4408883700122-Using-standalone-skills-based-routing",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "How we measure SLA adherence at Fin",
+      "type": "Docs",
+      "url": "https://www.intercom.com/help/en/articles/11878305-how-we-measure-sla-adherence-at-fin",
+      "level": 2,
+      "author": "Intercom"
+    },
+    {
+      "title": "AI-powered WhatsApp customer support for Shopify brands with LLM agents",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/8323-ai-powered-whatsapp-customer-support-for-shopify-brands-with-llm-agents/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Routing incoming calls with IVR – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/4408885628698-Routing-incoming-calls-with-IVR",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Trigger a Workflow before or when an SLA breaches",
+      "type": "Docs",
+      "url": "https://www.intercom.com/help/en/articles/15362781-trigger-a-workflow-before-or-when-an-sla-breaches",
+      "level": 2,
+      "author": "Intercom"
+    },
+    {
+      "title": "Automate airlines customer support with GPT-4 and question classification",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/10382-automate-airlines-customer-support-with-gpt-4-and-question-classification/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Use queues to triage requests for your agents",
+      "type": "Docs",
+      "url": "https://support.atlassian.com/jira-service-management-cloud/docs/triage-customer-requests-for-your-agents-with-queues/",
+      "level": 2,
+      "author": "Atlassian"
+    },
+    {
+      "title": "Turning on and setting up omnichannel routing – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/5866925319962-Turning-on-and-setting-up-omnichannel-routing",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Conversation priority levels",
+      "type": "Docs",
+      "url": "https://www.intercom.com/help/en/articles/15517604-conversation-priority-levels",
+      "level": 2,
+      "author": "Intercom"
+    },
+    {
+      "title": "Triage and escalate HubSpot tickets to Jira with Slack SLA alerts",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/12940-triage-and-escalate-hubspot-tickets-to-jira-with-slack-sla-alerts/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Configuring escalation strategies and flows for AI agents – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/8357756604186-Configuring-escalation-strategies-and-flows-for-AI-agents",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Prioritize your most important conversations",
+      "type": "Docs",
+      "url": "https://www.intercom.com/help/en/articles/6545655-prioritize-your-most-important-conversations",
+      "level": 2,
+      "author": "Intercom"
+    },
+    {
+      "title": "(Forethought) Adding Zendesk Sunshine Handoff – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/10702488570138--Forethought-Adding-Zendesk-Sunshine-Handoff",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Prioritize conversations waiting for a teammate reply",
+      "type": "Docs",
+      "url": "https://www.intercom.com/help/en/articles/9636510-prioritize-conversations-waiting-for-a-teammate-reply",
+      "level": 2,
+      "author": "Intercom"
+    },
+    {
+      "title": "Assign work to the right agents with Workforce management",
+      "type": "Docs",
+      "url": "https://support.atlassian.com/jira-service-management-cloud/docs/assign-work-to-the-right-agents-with-workforce-management/",
+      "level": 2,
+      "author": "Atlassian"
+    },
+    {
+      "title": "Triage support tickets by GPT-4o sentiment and route them to Slack",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/15304-triage-support-tickets-by-gpt-4o-sentiment-and-route-them-to-slack/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Assigning or reassigning articles with Team Publishing – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/4408822348186-Assigning-or-reassigning-articles-with-Team-Publishing",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Route work to the right agent in Workforce Management",
+      "type": "Docs",
+      "url": "https://support.atlassian.com/jira-service-management-cloud/docs/route-work-to-the-right-agent-in-workforce-management/",
+      "level": 2,
+      "author": "Atlassian"
+    },
+    {
+      "title": "Managing overflow calls and after-hours call routing – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/4408832017690-Managing-overflow-calls-and-after-hours-call-routing",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Routing chats based on agent skills – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/4408836348058-Routing-chats-based-on-agent-skills",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Escalate an incident to Opsgenie",
+      "type": "Docs",
+      "url": "https://support.atlassian.com/jira-service-management-cloud/docs/escalate-an-incident/",
+      "level": 2,
+      "author": "Atlassian"
+    },
+    {
+      "title": "Setting up notification routing for live chat – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/4408836490138-Setting-up-notification-routing-for-live-chat",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Create queues based on customer or organization details",
+      "type": "Docs",
+      "url": "https://support.atlassian.com/jira-service-management-cloud/docs/create-queues-based-on-customer-details/",
+      "level": 2,
+      "author": "Atlassian"
+    },
+    {
+      "title": "Triage support emails with EmailConnect, Notion KB, and OpenRouter",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/16235-triage-support-emails-with-emailconnect-notion-kb-and-openrouter/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Manually assigning a ticket – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/4408887127450-Manually-assigning-a-ticket",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Creating custom Chat roles and assigning users – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/4408893917338-Creating-custom-Chat-roles-and-assigning-users",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "What are routing rules?",
+      "type": "Docs",
+      "url": "https://support.atlassian.com/jira-service-management-cloud/docs/what-are-routing-rules/",
+      "level": 2,
+      "author": "Atlassian"
+    },
+    {
+      "title": "Review Jira ticket quality with OpenRouter GPT and coaching comments",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/16693-review-jira-ticket-quality-with-openrouter-gpt-and-coaching-comments/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Automatically classifying tickets with intelligent triage – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/4550640560538-Automatically-classifying-tickets-with-intelligent-triage",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Escalate an alert",
+      "type": "Docs",
+      "url": "https://support.atlassian.com/jira-service-management-cloud/docs/escalate-an-alert/",
+      "level": 2,
+      "author": "Atlassian"
+    },
+    {
+      "title": "Triage support tickets with Claude Sonnet, Infini Analytics, and Slack",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/16929-triage-support-tickets-with-claude-sonnet-infini-analytics-and-slack/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Creating views for automatically triaged tickets – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/4662504732954-Creating-views-for-automatically-triaged-tickets",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Assign values to fields on work items in a journey type",
+      "type": "Docs",
+      "url": "https://support.atlassian.com/jira-service-management-cloud/docs/assign-values-to-fields-on-work-items-in-a-journey/",
+      "level": 2,
+      "author": "Atlassian"
+    },
+    {
+      "title": "Route WhatsApp support requests with Groq, Google Sheets, Gmail, Telegram and AiSensy",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/16989-route-whatsapp-support-requests-with-groq-google-sheets-gmail-telegram-and-aisensy/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Viewing intelligent triage classifications in tickets – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/4685355428250-Viewing-intelligent-triage-classifications-in-tickets",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Routing automatically triaged tickets using omnichannel routing – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/4766535251610-Routing-automatically-triaged-tickets-using-omnichannel-routing",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Triage Telegram voice and text support with Groq LLMs and Google Sheets",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/17522-triage-telegram-voice-and-text-support-with-groq-llms-and-google-sheets/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Setting up notification routing for messaging – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/5020833543450-Setting-up-notification-routing-for-messaging",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Route omnichannel customer support with Ollama and Postgres pgvector",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/17661-route-omnichannel-customer-support-with-ollama-and-postgres-pgvector/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Why are phone calls in Voice not routing to agents? – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/5176192218522-Why-are-phone-calls-in-Voice-not-routing-to-agents",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Triage Telegram voice and text support with Groq and Google Sheets",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/17685-triage-telegram-voice-and-text-support-with-groq-and-google-sheets/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Analyzing intelligent triage classifications – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/5201262314266-Analyzing-intelligent-triage-classifications",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Assignment Agreement – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/5532152192794-Assignment-Agreement",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Connect and manage on-call schedules in Slack",
+      "type": "Docs",
+      "url": "https://support.atlassian.com/jira-service-management-cloud/docs/connect-and-manage-on-call-schedules-in-slack/",
+      "level": 2,
+      "author": "Atlassian"
+    },
+    {
+      "title": "Triage and answer support emails with Gmail, Gemini, and Google Sheets",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/17903-triage-and-answer-support-emails-with-gmail-gemini-and-google-sheets/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Reviewing and assigning topics for common questions without AI agent answers (Legacy) – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/5537827011994-Reviewing-and-assigning-topics-for-common-questions-without-AI-agent-answers-Legacy",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Integrate Jira Cloud and Slack",
+      "type": "Docs",
+      "url": "https://support.atlassian.com/jira-service-management-cloud/docs/use-jira-cloud-for-slack/",
+      "level": 2,
+      "author": "Atlassian"
+    },
+    {
+      "title": "About using skills to route tickets – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/5833468891674-About-using-skills-to-route-tickets",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Integrate with Slack",
+      "type": "Docs",
+      "url": "https://support.atlassian.com/jira-service-management-cloud/docs/integrate-with-slack/",
+      "level": 2,
+      "author": "Atlassian"
+    },
+    {
+      "title": "Triage support tickets and draft safe replies with OpenAI, Gmail, and Data Tables",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/17988-triage-support-tickets-and-draft-safe-replies-with-openai-gmail-and-data-tables/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Workflow: Using skills to route calls to specific agents – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/5897949816730-Workflow-Using-skills-to-route-calls-to-specific-agents",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Create SLAs",
+      "type": "Docs",
+      "url": "https://support.atlassian.com/customer-service-management/docs/create-slas/",
+      "level": 2,
+      "author": "Atlassian"
+    },
+    {
+      "title": "Omnichannel routing ticket queuing and assignment scenarios – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/6083625616666-Omnichannel-routing-ticket-queuing-and-assignment-scenarios",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Work on work items in Slack",
+      "type": "Docs",
+      "url": "https://support.atlassian.com/jira-service-management-cloud/docs/work-on-issues-in-slack/",
+      "level": 2,
+      "author": "Atlassian"
+    },
+    {
+      "title": "Using intelligent triage to identify and act on ticket escalations – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/6353620565530-Using-intelligent-triage-to-identify-and-act-on-ticket-escalations",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Answer WhatsApp support chats with OpenRouter, Pinecone, Gemini and Gmail",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/18701-answer-whatsapp-support-chats-with-openrouter-pinecone-gemini-and-gmail/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create and edit an SLA",
+      "type": "Docs",
+      "url": "https://support.atlassian.com/jira-service-management-cloud/docs/create-an-sla/",
+      "level": 2,
+      "author": "Atlassian"
+    },
+    {
+      "title": "Viewing and managing assignments in Zendesk QA – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/7317000589466-Viewing-and-managing-assignments-in-Zendesk-QA",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Triage and escalate support tickets with OpenAI, Google Sheets, and Gmail",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/18739-triage-and-escalate-support-tickets-with-openai-google-sheets-and-gmail/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Use priority to group SLA goals",
+      "type": "Docs",
+      "url": "https://support.atlassian.com/jira-service-management-cloud/docs/use-priority-to-group-sla-goals/",
+      "level": 2,
+      "author": "Atlassian"
+    },
+    {
+      "title": "Setting reassignment options for groups' solved tickets – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/7431999772954-Setting-reassignment-options-for-groups-solved-tickets",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Triage support tickets with OpenAI, HubSpot, Slack, Linear, and Google Sheets",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/19097-triage-support-tickets-with-openai-hubspot-slack-linear-and-google-sheets/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Write JQL queries for SLAs",
+      "type": "Docs",
+      "url": "https://support.atlassian.com/jira-service-management-cloud/docs/write-jql-queries-for-slas/",
+      "level": 2,
+      "author": "Atlassian"
+    },
+    {
+      "title": "Workflow: Using omnichannel routing queues to handle active and inactive messages differently – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/7640406656410-Workflow-Using-omnichannel-routing-queues-to-handle-active-and-inactive-messages-differently",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Classify support tickets and build a human review queue with Apixly OpenAI API",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/19246-classify-support-tickets-and-build-a-human-review-queue-with-apixly-openai-api/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create a new SLA calendar in team-managed service spaces",
+      "type": "Docs",
+      "url": "https://support.atlassian.com/jira-service-management-cloud/docs/create-a-new-sla-calendar-in-team-managed-service-projects/",
+      "level": 2,
+      "author": "Atlassian"
+    },
+    {
+      "title": "Using round robin routing for email, messaging conversations, and call tickets – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/7990049158554-Using-round-robin-routing-for-email-messaging-conversations-and-call-tickets",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Create incident timeline in Slack",
+      "type": "Docs",
+      "url": "https://support.atlassian.com/jira-service-management-cloud/docs/create-incident-timeline-in-slack/",
+      "level": 2,
+      "author": "Atlassian"
+    },
+    {
+      "title": "Editing and updating workspace assignment status in Zendesk QA – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/8533419670298-Editing-and-updating-workspace-assignment-status-in-Zendesk-QA",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Triage and route AI-powered support tickets with Google Gemini, Trello, and Gmail",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/19465-triage-and-route-ai-powered-support-tickets-with-google-gemini-trello-and-gmail/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Summarize incident in Slack",
+      "type": "Docs",
+      "url": "https://support.atlassian.com/jira-service-management-cloud/docs/summarize-incident-in-slack/",
+      "level": 2,
+      "author": "Atlassian"
+    },
+    {
+      "title": "Personalizing intelligent triage by creating custom topics – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/8718789695002-Personalizing-intelligent-triage-by-creating-custom-topics",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Route secure SaaS helpdesk chats with SoterAI, Groq, Pinecone and Cohere",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/19702-route-secure-saas-helpdesk-chats-with-soterai-groq-pinecone-and-cohere/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Creating and managing unassigned shifts (EAP) – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/8847380904346-Creating-and-managing-unassigned-shifts-EAP",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Classify and route support tickets via webhooks using RapidAPI",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/19746-classify-and-route-support-tickets-via-webhooks-using-rapidapi/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Configuring number assignments and voicemail for direct agent routing (app) – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/10255377209498-Configuring-number-assignments-and-voicemail-for-direct-agent-routing-app",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "(Forethought) Getting started with triage – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/10702411945882--Forethought-Getting-started-with-triage",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Triage support emails and draft AI replies with Gmail, Airtable and OpenRouter",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/19935-triage-support-emails-and-draft-ai-replies-with-gmail-airtable-and-openrouter/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Set up SLA format display",
+      "type": "Docs",
+      "url": "https://support.atlassian.com/jira-service-management-cloud/docs/set-up-sla-format-display/",
+      "level": 2,
+      "author": "Atlassian"
+    },
+    {
+      "title": "(Forethought) Setting up Salesforce Messaging one-chat handoff – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/10702435734554--Forethought-Setting-up-Salesforce-Messaging-one-chat-handoff",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Route secure AI customer support chats with OpenAI and SoterAI",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/20480-route-secure-ai-customer-support-chats-with-openai-and-soterai/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "(Forethought) Improving your Triage model performance – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/10702437165722--Forethought-Improving-your-Triage-model-performance",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Extract and route support tickets with Clocked Extract and Decide",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/21184-extract-and-route-support-tickets-with-clocked-extract-and-decide/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create and edit SLAs in team-managed service projects",
+      "type": "Docs",
+      "url": "https://support.atlassian.com/jira-service-management-cloud/docs/create-and-edit-slas-in-team-managed-service-projects/",
+      "level": 2,
+      "author": "Atlassian"
+    },
+    {
+      "title": "(Forethought) Configuring Salesforce for Forethought triage – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/10702488648730--Forethought-Configuring-Salesforce-for-Forethought-triage",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Answer support questions from your docs with Telegram, OpenRouter and pgvector",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/21398-answer-support-questions-from-your-docs-with-telegram-openrouter-and-pgvector/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create SLA goals based on customer details",
+      "type": "Docs",
+      "url": "https://support.atlassian.com/jira-service-management-cloud/docs/create-sla-goals-based-on-customer-details/",
+      "level": 2,
+      "author": "Atlassian"
+    },
+    {
+      "title": "(Forethought) Improving ticket classification with contextual triage – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/10702490193946--Forethought-Improving-ticket-classification-with-contextual-triage",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "About service level agreements (SLAs)",
+      "type": "Docs",
+      "url": "https://support.atlassian.com/jira-service-management-cloud/docs/what-are-slas-and-how-do-i-view-them-in-my-service-project/",
+      "level": 2,
+      "author": "Atlassian"
+    },
+    {
+      "title": "(Forethought) Setting up fields for routing in Triage – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/10702490242842--Forethought-Setting-up-fields-for-routing-in-Triage",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Triage and reply to support emails with Gmail, Gemini and Shopify",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/22910-triage-and-reply-to-support-emails-with-gmail-gemini-and-shopify/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Announcing Copilot intelligent triage for Professional plans and above – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/10745493624730-Announcing-Copilot-intelligent-triage-for-Professional-plans-and-above",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Triage support tickets and manage SLA escalations with rule-based routing",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/24131-triage-support-tickets-and-manage-sla-escalations-with-rule-based-routing/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Turning on suggested assignees – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/10865588389146-Turning-on-suggested-assignees",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Triage building maintenance tickets from WhatsApp with Claude and Google Sheets",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/26786-triage-building-maintenance-tickets-from-whatsapp-with-claude-and-google-sheets/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Mapping Amazon Connect queues and phone numbers to Zendesk brands – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/10878483585562-Mapping-Amazon-Connect-queues-and-phone-numbers-to-Zendesk-brands",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Auto-assign support tickets with JIRA, Supabase and AI",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/3395-auto-assign-support-tickets-with-jira-supabase-and-ai/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "I can't reassign a ticket – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/11006908630298-I-can-t-reassign-a-ticket",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Recipe: Replicating pre-chat groups routing for messaging – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/11072737869850-Recipe-Replicating-pre-chat-groups-routing-for-messaging",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Automated email support triage with GPT-4, Gmail & Trello",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/6552-automated-email-support-triage-with-gpt-4-gmail-and-trello/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Announcing the ability to assign multiple approval requests in parallel – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/11288448016026-Announcing-the-ability-to-assign-multiple-approval-requests-in-parallel",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Using suggested assignees to reassign tickets – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/11365206536218-Using-suggested-assignees-to-reassign-tickets",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Automate support ticket classification & routing from HubSpot to Jira with GPT",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/7981-automate-support-ticket-classification-and-routing-from-hubspot-to-jira-with-gpt/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Creating outgoing greetings and assigning greetings to numbers – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/4408821594650-Creating-outgoing-greetings-and-assigning-greetings-to-numbers",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Assigning distribution pools (round robin) in Sell – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/4408823875354-Assigning-distribution-pools-round-robin-in-Sell",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Zendesk ticket escalation to ClickUp with Telegram alerts",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/8817-zendesk-ticket-escalation-to-clickup-with-telegram-alerts/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Managing conversation handoff and handback – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/4408824482586-Managing-conversation-handoff-and-handback",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "AI-powered Gmail customer support with OpenRouter & Pinecone knowledge base",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/9414-ai-powered-gmail-customer-support-with-openrouter-and-pinecone-knowledge-base/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Why do tickets auto-assign to one group? – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/4408827587738-Why-do-tickets-auto-assign-to-one-group",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Workflow recipe: Allowing restricted agents to assign tickets to agents outside of their groups – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/4408829288858-Workflow-recipe-Allowing-restricted-agents-to-assign-tickets-to-agents-outside-of-their-groups",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Automate customer support with Mintlify documentation & Zendesk AI agent",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/5046-automate-customer-support-with-mintlify-documentation-and-zendesk-ai-agent/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Department routing is not working correctly in live chat – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/4408830703258-Department-routing-is-not-working-correctly-in-live-chat",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Automated customer support with GPT-4 knowledge base agent for Gmail",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/9161-automated-customer-support-with-gpt-4-knowledge-base-agent-for-gmail/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Explore recipe: Tracking ticket assigns across groups – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/4408835929882-Explore-recipe-Tracking-ticket-assigns-across-groups",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Explore recipe: Finding the first assignee for a ticket – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/4408845631258-Explore-recipe-Finding-the-first-assignee-for-a-ticket",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Can I route calls to all agents, or to specific individual agents? – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/4408881889562-Can-I-route-calls-to-all-agents-or-to-specific-individual-agents",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Routing incoming calls to agents – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/4408885952922-Routing-incoming-calls-to-agents",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "How do I set up call routing in Zendesk voice? – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/4803312464538-How-do-I-set-up-call-routing-in-Zendesk-voice",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Prioritize Zendesk tickets with GPT-4 analysis and Slack alerts",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/7516-prioritize-zendesk-tickets-with-gpt-4-analysis-and-slack-alerts/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Getting started with Zendesk Suite - Part 6: Routing incoming support requests – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/4944922385050-Getting-started-with-Zendesk-Suite-Part-6-Routing-incoming-support-requests",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Workflow: Using omnichannel routing to manage calls – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/4954060248858-Workflow-Using-omnichannel-routing-to-manage-calls",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "About intelligent triage – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/4964463770650-About-intelligent-triage",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Planning your ticket routing and automated workflows – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/5866820143770-Planning-your-ticket-routing-and-automated-workflows",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Route multichannel support tickets with OpenAI, HubSpot, Jira, and Slack",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/18187-route-multichannel-support-tickets-with-openai-hubspot-jira-and-slack/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Routing automatically triaged tickets using standalone skills-based routing – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/6191493148186-Routing-automatically-triaged-tickets-using-standalone-skills-based-routing",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Route and respond to support tickets with Google Sheets, Slack, and Gemini",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/18499-route-and-respond-to-support-tickets-with-google-sheets-slack-and-gemini/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Using omnichannel routing while migrating from chat to messaging – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/6249962577690-Using-omnichannel-routing-while-migrating-from-chat-to-messaging",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Route Telegram support with Groq, Pinecone, Supabase, and Slack",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/19501-route-telegram-support-with-groq-pinecone-supabase-and-slack/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Configuring how agents can see and update intelligent triage fields – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/6298065502874-Configuring-how-agents-can-see-and-update-intelligent-triage-fields",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Build a store support MCP copilot with OpenRouter and Slack feedback",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/20998-build-a-store-support-mcp-copilot-with-openrouter-and-slack-feedback/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Creating custom WFM roles and assigning users – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/6443314455834-Creating-custom-WFM-roles-and-assigning-users",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Workflow: Using queues in omnichannel routing to overflow calls to other groups – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/6831121209498-Workflow-Using-queues-in-omnichannel-routing-to-overflow-calls-to-other-groups",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Setting up intelligent triage topics – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/8903424797722-Setting-up-intelligent-triage-topics",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Metrics and attributes for omnichannel routing queues – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/9046662025498-Metrics-and-attributes-for-omnichannel-routing-queues",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Analyzing omnichannel routing queues – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/9046706751002-Analyzing-omnichannel-routing-queues",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Workflow recipe: Assign a ticket to the last agent that served the requester – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/9304552109722-Workflow-recipe-Assign-a-ticket-to-the-last-agent-that-served-the-requester",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Workflow: Replacing the Out of Office app with omnichannel routing – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/9333239893658-Workflow-Replacing-the-Out-of-Office-app-with-omnichannel-routing",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Recipe: Managing a surge in messaging traffic (messaging routing configuration) – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/9339278067482-Recipe-Managing-a-surge-in-messaging-traffic-messaging-routing-configuration",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Recipe: Managing a surge in messaging traffic (omnichannel routing configuration) – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/9339297143834-Recipe-Managing-a-surge-in-messaging-traffic-omnichannel-routing-configuration",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Accessing and viewing intelligent triage topics – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/9488234915610-Accessing-and-viewing-intelligent-triage-topics",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Managing routing profiles in Contact Center (app) – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/9791029507738-Managing-routing-profiles-in-Contact-Center-app",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Recipe: Escalating Zendesk tickets by creating incident reports in Confluence – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/9836432286490-Recipe-Escalating-Zendesk-tickets-by-creating-incident-reports-in-Confluence",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Recipe: Notifying agents in Microsoft Teams of newly assigned tickets – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/9841034139674-Recipe-Notifying-agents-in-Microsoft-Teams-of-newly-assigned-tickets",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Recipe: Automatically creating a handover meeting in Microsoft Calendar when a ticket is reassigned – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/9849724302234-Recipe-Automatically-creating-a-handover-meeting-in-Microsoft-Calendar-when-a-ticket-is-reassigned",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Can I configure my AI agent to prevent conversation handoff to agents? – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/9865922621082-Can-I-configure-my-AI-agent-to-prevent-conversation-handoff-to-agents",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Announcing intelligent triage that's simpler to start, scale, and manage – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/10879634516762-Announcing-intelligent-triage-that-s-simpler-to-start-scale-and-manage",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "A conversation displays an automated resolution but it was escalated to an agent – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/11148708255770-A-conversation-displays-an-automated-resolution-but-it-was-escalated-to-an-agent",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Configuring outbound queue selection in Contact Center – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/11304607715994-Configuring-outbound-queue-selection-in-Contact-Center",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Announcing the intelligent triage ticket field migration – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/11344795519898-Announcing-the-intelligent-triage-ticket-field-migration",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Announcing suggested assignees for the Copilot add-on – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/11365238123290-Announcing-suggested-assignees-for-the-Copilot-add-on",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Announcing automatic agent status changes after missed assignments – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/11391029676058-Announcing-automatic-agent-status-changes-after-missed-assignments",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Announcing bulk topic updates in intelligent triage – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/11637215546010-Announcing-bulk-topic-updates-in-intelligent-triage",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Assigning a Sell user to a role – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/4408824231066-Assigning-a-Sell-user-to-a-role",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Turning on and off auto-assign for agents on ticket solve – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/4408832762650-Turning-on-and-off-auto-assign-for-agents-on-ticket-solve",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Explore recipe: Determine ticket assignee when satisfaction rating is given – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/4408843401370-Explore-recipe-Determine-ticket-assignee-when-satisfaction-rating-is-given",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "How are calls routed to my agents in Voice (formerly Talk)? – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/4408881816858-How-are-calls-routed-to-my-agents-in-Voice-formerly-Talk",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Automatically route chats to departments – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/4408881953434-Automatically-route-chats-to-departments",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Can I route inbound calls to one Zendesk voice line evenly among multiple groups of agents? – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/4411089374362-Can-I-route-inbound-calls-to-one-Zendesk-voice-line-evenly-among-multiple-groups-of-agents",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Can I route tickets based on the WhatsApp number? – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/5043123319962-Can-I-route-tickets-based-on-the-WhatsApp-number",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "My agent automatically gets assigned more tickets than their capacity allows – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/5308501814042-My-agent-automatically-gets-assigned-more-tickets-than-their-capacity-allows",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Why didn’t intelligent triage add predictions to a ticket? – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/5798063767066-Why-didn-t-intelligent-triage-add-predictions-to-a-ticket",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Editing and managing custom omnichannel routing queues – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/6716541571994-Editing-and-managing-custom-omnichannel-routing-queues",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Including original group and assignee on follow-up tickets – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/6937092811162-Including-original-group-and-assignee-on-follow-up-tickets",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "How can I prevent omnichannel routing from routing chat and messaging tickets? – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/7850942275866-How-can-I-prevent-omnichannel-routing-from-routing-chat-and-messaging-tickets",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Routing tickets to groups with advanced AI agents and  Zendesk Chat (Legacy) – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/8357765404058-Routing-tickets-to-groups-with-advanced-AI-agents-and-Zendesk-Chat-Legacy",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Defining SLA policies – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/4408829459866-Defining-SLA-policies",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Troubleshooting common SLA issues – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/11006936409882-Troubleshooting-common-SLA-issues",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "About SLA policies and how they work – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/5600997516058-About-SLA-policies-and-how-they-work",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Viewing and understanding SLA targets – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/4408832852122-Viewing-and-understanding-SLA-targets",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Workflow recipe: Manage outages using SLA policies – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/4408834732954-Workflow-recipe-Manage-outages-using-SLA-policies",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Using SLA policies – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/5604663490458-Using-SLA-policies",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Using real-time SLA notifications for email tickets – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/11474433084186-Using-real-time-SLA-notifications-for-email-tickets",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Workflow: How to alert your team to tickets nearing an SLA breach – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/4408820131994-Workflow-How-to-alert-your-team-to-tickets-nearing-an-SLA-breach",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Zendesk Suite trial: Creating ticket views to improve team priorities and workflows – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/9954751708826-Zendesk-Suite-trial-Creating-ticket-views-to-improve-team-priorities-and-workflows",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Announcing real-time, in-product SLA notifications for email tickets – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/11499864991130-Announcing-real-time-in-product-SLA-notifications-for-email-tickets",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Defining group SLA policies for internal teams – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/5322445643802-Defining-group-SLA-policies-for-internal-teams",
+      "level": 2,
+      "author": "Zendesk"
+    },
+    {
+      "title": "Managing SLA policies – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/5610005959962-Managing-SLA-policies",
+      "level": 2,
+      "author": "Zendesk"
     }
   ]
 }

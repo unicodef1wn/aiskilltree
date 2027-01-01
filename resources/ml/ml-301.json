@@ -646,12 +646,6 @@
       "level": 1
     },
     {
-      "title": "Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 1: Overview, Tokenization",
-      "type": "Video",
-      "url": "https://youtube.com/watch?v=JuoVZkPBiKk",
-      "level": 1
-    },
-    {
       "title": "openai-cookbook",
       "type": "Repo",
       "url": "https://github.com/openai/openai-cookbook",
@@ -835,12 +829,6 @@
       "title": "Stanford CS336 Language Modeling from Scratch | Spring 2026 | Lecture 14: Data",
       "type": "Video",
       "url": "https://youtube.com/watch?v=5sxHosTLPF8",
-      "level": 1
-    },
-    {
-      "title": "5. : Transformer Reinforcement Learning",
-      "type": "Docs",
-      "url": "https://huggingface.co/docs/trl/index",
       "level": 1
     },
     {
@@ -1219,12 +1207,6 @@
       "title": "A 2020 Vision of Linear Algebra (G. Strang)",
       "type": "Course",
       "url": "https://ocw.mit.edu/courses/res-18-010-a-2020-vision-of-linear-algebra-spring-2020",
-      "level": 1
-    },
-    {
-      "title": "awesome-Machine Learning & Deep Learning Tutorials",
-      "type": "Repo",
-      "url": "https://github.com/ujjwalkarn/Machine-Learning-Tutorials/blob/master/README.md",
       "level": 1
     },
     {
@@ -2942,12 +2924,6 @@
       "title": "GPT-4.1 Prompting Guide",
       "type": "Docs",
       "url": "https://cookbook.openai.com/examples/gpt4-1_prompting_guide",
-      "level": 1
-    },
-    {
-      "title": "OpenAI GPT-4.1 Prompting Guide",
-      "type": "Docs",
-      "url": "https://cookbook.openai.com/articles/gpt-4-1-prompting-guide",
       "level": 1
     },
     {
@@ -13708,6 +13684,552 @@
       "url": "https://www.tensorflow.org/text/tutorials/uncertainty_quantification_with_sngp_bert",
       "author": "TensorFlow",
       "level": 2
+    },
+    {
+      "title": "Creating your own dataset",
+      "type": "Course",
+      "url": "https://huggingface.co/learn/llm-course/chapter5/5",
+      "level": 3,
+      "author": "Hugging Face"
+    },
+    {
+      "title": "Sharing pretrained models",
+      "type": "Course",
+      "url": "https://huggingface.co/learn/llm-course/chapter4/3",
+      "level": 3,
+      "author": "Hugging Face"
+    },
+    {
+      "title": "What to do when you get an error",
+      "type": "Course",
+      "url": "https://huggingface.co/learn/llm-course/en/chapter8/2",
+      "level": 3,
+      "author": "Hugging Face"
+    },
+    {
+      "title": "Debugging the training pipeline",
+      "type": "Course",
+      "url": "https://huggingface.co/learn/llm-course/en/chapter8/4",
+      "level": 3,
+      "author": "Hugging Face"
+    },
+    {
+      "title": "Big data? 🤗 Datasets to the rescue!",
+      "type": "Course",
+      "url": "https://huggingface.co/learn/llm-course/chapter5/4",
+      "level": 3,
+      "author": "Hugging Face"
+    },
+    {
+      "title": "Sharing demos with others",
+      "type": "Course",
+      "url": "https://huggingface.co/learn/llm-course/en/chapter9/4",
+      "level": 3,
+      "author": "Hugging Face"
+    },
+    {
+      "title": "Understanding the Interface class",
+      "type": "Course",
+      "url": "https://huggingface.co/learn/llm-course/en/chapter9/3",
+      "level": 3,
+      "author": "Hugging Face"
+    },
+    {
+      "title": "Advanced Interface features",
+      "type": "Course",
+      "url": "https://huggingface.co/learn/llm-course/en/chapter9/6",
+      "level": 3,
+      "author": "Hugging Face"
+    },
+    {
+      "title": "What if my dataset isn’t on the Hub?",
+      "type": "Course",
+      "url": "https://huggingface.co/learn/llm-course/chapter5/2",
+      "level": 3,
+      "author": "Hugging Face"
+    },
+    {
+      "title": "Integrations with the Hugging Face Hub",
+      "type": "Course",
+      "url": "https://huggingface.co/learn/llm-course/en/chapter9/5",
+      "level": 3,
+      "author": "Hugging Face"
+    },
+    {
+      "title": "Putting it all together",
+      "type": "Course",
+      "url": "https://huggingface.co/learn/llm-course/chapter2/6",
+      "level": 3,
+      "author": "Hugging Face"
+    },
+    {
+      "title": "PyTorch Training Speed Techniques",
+      "type": "Article",
+      "url": "https://sebastianraschka.com/blog/2023/pytorch-faster.html",
+      "level": 3,
+      "author": "Sebastian Raschka"
+    },
+    {
+      "title": "Visualizing A Neural Machine Translation Model (Mechanics of Seq2seq Models With Attention) – Jay Alammar – Visualizing machine learning one concept at a time.",
+      "type": "Article",
+      "url": "https://jalammar.github.io/visualizing-neural-machine-translation-mechanics-of-seq2seq-models-with-attention/",
+      "level": 3,
+      "author": "Jay Alammar"
+    },
+    {
+      "title": "BPE Tokenizer From Scratch",
+      "type": "Article",
+      "url": "https://sebastianraschka.com/blog/2025/bpe-from-scratch.html",
+      "level": 3,
+      "author": "Sebastian Raschka"
+    },
+    {
+      "title": "Attention? Attention! | Lil'Log",
+      "type": "Article",
+      "url": "https://lilianweng.github.io/posts/2018-06-24-attention/",
+      "level": 3,
+      "author": "Lilian Weng"
+    },
+    {
+      "title": "All the Transformer Math You Need to Know",
+      "type": "Article",
+      "url": "https://jax-ml.github.io/scaling-book/transformers",
+      "level": 3,
+      "author": "JAX"
+    },
+    {
+      "title": "The Illustrated GPT-2 (Visualizing Transformer Language Models) – Jay Alammar – Visualizing machine learning one concept at a time.",
+      "type": "Article",
+      "url": "https://jalammar.github.io/illustrated-gpt2/",
+      "level": 3,
+      "author": "Jay Alammar"
+    },
+    {
+      "title": "Distilling Llama3.1 8B into Llama3.2 1B using Knowledge Distillation",
+      "type": "Article",
+      "url": "https://meta-pytorch.org/torchtune/stable/tutorials/llama_kd_tutorial.html",
+      "level": 3,
+      "author": "PyTorch"
+    },
+    {
+      "title": "LLMs From a Dataset Perspective",
+      "type": "Article",
+      "url": "https://sebastianraschka.com/blog/2023/optimizing-LLMs-dataset-perspective.html",
+      "level": 3,
+      "author": "Sebastian Raschka"
+    },
+    {
+      "title": "Serving LLaMA 3-70B on TPUs",
+      "type": "Article",
+      "url": "https://jax-ml.github.io/scaling-book/applied-inference",
+      "level": 3,
+      "author": "JAX"
+    },
+    {
+      "title": "Interfaces for Explaining Transformer Language Models – Jay Alammar – Visualizing machine learning one concept at a time.",
+      "type": "Article",
+      "url": "https://jalammar.github.io/explaining-transformers/",
+      "level": 3,
+      "author": "Jay Alammar"
+    },
+    {
+      "title": "Falcon LLM Finetuning with LoRA",
+      "type": "Article",
+      "url": "https://sebastianraschka.com/blog/2023/falcon-finetuning.html",
+      "level": 3,
+      "author": "Sebastian Raschka"
+    },
+    {
+      "title": "How to Parallelize a Transformer for Training",
+      "type": "Article",
+      "url": "https://jax-ml.github.io/scaling-book/training",
+      "level": 3,
+      "author": "JAX"
+    },
+    {
+      "title": "Fine-Tune Your First LLM",
+      "type": "Article",
+      "url": "https://meta-pytorch.org/torchtune/stable/tutorials/first_finetune_tutorial.html",
+      "level": 3,
+      "author": "PyTorch"
+    },
+    {
+      "title": "Mixed-Precision Techniques for LLMs",
+      "type": "Article",
+      "url": "https://sebastianraschka.com/blog/2023/llm-mixed-precision-copy.html",
+      "level": 3,
+      "author": "Sebastian Raschka"
+    },
+    {
+      "title": "All About Transformer Inference",
+      "type": "Article",
+      "url": "https://jax-ml.github.io/scaling-book/inference",
+      "level": 3,
+      "author": "JAX"
+    },
+    {
+      "title": "Multi-node finetuning",
+      "type": "Article",
+      "url": "https://meta-pytorch.org/torchtune/stable/tutorials/multinode.html",
+      "level": 3,
+      "author": "PyTorch"
+    },
+    {
+      "title": "LLM Finetuning with LoRA",
+      "type": "Article",
+      "url": "https://sebastianraschka.com/blog/2023/llm-finetuning-lora.html",
+      "level": 3,
+      "author": "Sebastian Raschka"
+    },
+    {
+      "title": "The Illustrated Retrieval Transformer – Jay Alammar – Visualizing machine learning one concept at a time.",
+      "type": "Article",
+      "url": "https://jalammar.github.io/illustrated-retrieval-transformer/",
+      "level": 3,
+      "author": "Jay Alammar"
+    },
+    {
+      "title": "Training LLaMA 3 on TPUs",
+      "type": "Article",
+      "url": "https://jax-ml.github.io/scaling-book/applied-training",
+      "level": 3,
+      "author": "JAX"
+    },
+    {
+      "title": "Parameter-Efficient LLM Finetuning",
+      "type": "Article",
+      "url": "https://sebastianraschka.com/blog/2023/llm-finetuning-llama-adapter.html",
+      "level": 3,
+      "author": "Sebastian Raschka"
+    },
+    {
+      "title": "How GPT3 Works - Visualizations and Animations – Jay Alammar – Visualizing machine learning one concept at a time.",
+      "type": "Article",
+      "url": "https://jalammar.github.io/how-gpt3-works-visualizations-animations/",
+      "level": 3,
+      "author": "Jay Alammar"
+    },
+    {
+      "title": "LLM Finetuning with Gradient Accumulation",
+      "type": "Article",
+      "url": "https://sebastianraschka.com/blog/2023/llm-grad-accumulation.html",
+      "level": 3,
+      "author": "Sebastian Raschka"
+    },
+    {
+      "title": "Coding Self-Attention From Scratch",
+      "type": "Article",
+      "url": "https://sebastianraschka.com/blog/2023/self-attention-from-scratch.html",
+      "level": 3,
+      "author": "Sebastian Raschka"
+    },
+    {
+      "title": "PyTorch LLM Memory Optimization",
+      "type": "Article",
+      "url": "https://sebastianraschka.com/blog/2023/pytorch-memory-optimization.html",
+      "level": 3,
+      "author": "Sebastian Raschka"
+    },
+    {
+      "title": "Understanding the DeepSeek R1 Paper",
+      "type": "Course",
+      "url": "https://huggingface.co/learn/llm-course/en/chapter12/3",
+      "level": 3,
+      "author": "Hugging Face"
+    },
+    {
+      "title": "Practical Exercise: GRPO with Unsloth",
+      "type": "Course",
+      "url": "https://huggingface.co/learn/llm-course/en/chapter12/6",
+      "level": 3,
+      "author": "Hugging Face"
+    },
+    {
+      "title": "Practical Exercise: Fine-tune a model with GRPO",
+      "type": "Course",
+      "url": "https://huggingface.co/learn/llm-course/en/chapter12/5",
+      "level": 3,
+      "author": "Hugging Face"
+    },
+    {
+      "title": "Implementing GRPO in TRL",
+      "type": "Course",
+      "url": "https://huggingface.co/learn/llm-course/en/chapter12/4",
+      "level": 3,
+      "author": "Hugging Face"
+    },
+    {
+      "title": "Hands-On Exercises: Fine-Tuning SmolVLM2-2.2B-Instruct",
+      "type": "Course",
+      "url": "https://huggingface.co/learn/smol-course/en/unit3/4",
+      "level": 3,
+      "author": "Hugging Face"
+    },
+    {
+      "title": "Using Pretrained VLMs",
+      "type": "Course",
+      "url": "https://huggingface.co/learn/smol-course/en/unit3/2",
+      "level": 3,
+      "author": "Hugging Face"
+    },
+    {
+      "title": "Using pretrained models",
+      "type": "Course",
+      "url": "https://huggingface.co/learn/llm-course/chapter4/2",
+      "level": 3,
+      "author": "Hugging Face"
+    },
+    {
+      "title": "Unigram tokenization",
+      "type": "Course",
+      "url": "https://huggingface.co/learn/llm-course/chapter6/7",
+      "level": 3,
+      "author": "Hugging Face"
+    },
+    {
+      "title": "WordPiece tokenization",
+      "type": "Course",
+      "url": "https://huggingface.co/learn/llm-course/chapter6/6",
+      "level": 3,
+      "author": "Hugging Face"
+    },
+    {
+      "title": "Prompt Optimization for Language Models with DSPy GEPA · Hugging Face",
+      "type": "Course",
+      "url": "https://huggingface.co/learn/cookbook/dspy_gepa",
+      "level": 2,
+      "author": "Hugging Face"
+    },
+    {
+      "title": "Efficient Online Training with GRPO and vLLM in TRL · Hugging Face",
+      "type": "Course",
+      "url": "https://huggingface.co/learn/cookbook/grpo_vllm_online_training",
+      "level": 2,
+      "author": "Hugging Face"
+    },
+    {
+      "title": "Hyperparameter Optimization with Optuna and Transformers · Hugging Face",
+      "type": "Course",
+      "url": "https://huggingface.co/learn/cookbook/optuna_hpo_with_transformers",
+      "level": 2,
+      "author": "Hugging Face"
+    },
+    {
+      "title": "Scaling Test-Time Compute for Longer Thinking in LLMs · Hugging Face",
+      "type": "Course",
+      "url": "https://huggingface.co/learn/cookbook/search_and_learn",
+      "level": 2,
+      "author": "Hugging Face"
+    },
+    {
+      "title": "Mastering LLMs",
+      "type": "Course",
+      "url": "https://huggingface.co/learn/llm-course/en/chapter7/8",
+      "level": 3,
+      "author": "Hugging Face"
+    },
+    {
+      "title": "Supervised Fine-Tuning with SmolLM3",
+      "type": "Course",
+      "url": "https://huggingface.co/learn/smol-course/en/unit1/3",
+      "level": 3,
+      "author": "Hugging Face"
+    },
+    {
+      "title": "Float8 training and inference with a simple Transformer model",
+      "type": "Course",
+      "url": "https://keras.io/examples/keras_recipes/float8_training_and_inference_with_transformer/",
+      "level": 2,
+      "author": "Keras"
+    },
+    {
+      "title": "Advanced RAG on Hugging Face documentation using LangChain · Hugging Face",
+      "type": "Course",
+      "url": "https://huggingface.co/learn/cookbook/advanced_rag",
+      "level": 2,
+      "author": "Hugging Face"
+    },
+    {
+      "title": "RAG Evaluation · Hugging Face",
+      "type": "Course",
+      "url": "https://huggingface.co/learn/cookbook/rag_evaluation",
+      "level": 2,
+      "author": "Hugging Face"
+    },
+    {
+      "title": "Evaluating AI Search Engines with judges - the open-source library for LLM-as-a-judge evaluators ⚖️ · Hugging Face",
+      "type": "Course",
+      "url": "https://huggingface.co/learn/cookbook/llm_judge_evaluating_ai_search_engines_with_judges_library",
+      "level": 2,
+      "author": "Hugging Face"
+    },
+    {
+      "title": "Building A RAG System with Gemma, Elasticsearch and Hugging Face Models · Hugging Face",
+      "type": "Course",
+      "url": "https://huggingface.co/learn/cookbook/rag_with_hugging_face_gemma_elasticsearch",
+      "level": 2,
+      "author": "Hugging Face"
+    },
+    {
+      "title": "Building A RAG System with Gemma, MongoDB and Open Source Models · Hugging Face",
+      "type": "Course",
+      "url": "https://huggingface.co/learn/cookbook/rag_with_hugging_face_gemma_mongodb",
+      "level": 2,
+      "author": "Hugging Face"
+    },
+    {
+      "title": "Implementing semantic cache to improve a RAG system with FAISS. · Hugging Face",
+      "type": "Course",
+      "url": "https://huggingface.co/learn/cookbook/semantic_cache_chroma_vector_database",
+      "level": 2,
+      "author": "Hugging Face"
+    },
+    {
+      "title": "🔖 GitHub Tag Generator with T5 + PEFT (LoRA) · Hugging Face",
+      "type": "Course",
+      "url": "https://huggingface.co/learn/cookbook/finetune_t5_for_search_tag_generation",
+      "level": 2,
+      "author": "Hugging Face"
+    },
+    {
+      "title": "Generate a Preference Dataset with distilabel · Hugging Face",
+      "type": "Course",
+      "url": "https://huggingface.co/learn/cookbook/generate_preference_dataset_distilabel",
+      "level": 2,
+      "author": "Hugging Face"
+    },
+    {
+      "title": "Prompt Tuning With PEFT. · Hugging Face",
+      "type": "Course",
+      "url": "https://huggingface.co/learn/cookbook/prompt_tuning_peft",
+      "level": 2,
+      "author": "Hugging Face"
+    },
+    {
+      "title": "Building RAG with Custom Unstructured Data · Hugging Face",
+      "type": "Course",
+      "url": "https://huggingface.co/learn/cookbook/rag_with_unstructured_data",
+      "level": 2,
+      "author": "Hugging Face"
+    },
+    {
+      "title": "Code Search with Vector Embeddings and Qdrant · Hugging Face",
+      "type": "Course",
+      "url": "https://huggingface.co/learn/cookbook/code_search",
+      "level": 2,
+      "author": "Hugging Face"
+    },
+    {
+      "title": "RAG backed by SQL and Jina Reranker v2 · Hugging Face",
+      "type": "Course",
+      "url": "https://huggingface.co/learn/cookbook/rag_with_sql_reranker",
+      "level": 2,
+      "author": "Hugging Face"
+    },
+    {
+      "title": "Migrating from OpenAI to Open LLMs Using TGI’s Messages API · Hugging Face",
+      "type": "Course",
+      "url": "https://huggingface.co/learn/cookbook/tgi_messages_api_demo",
+      "level": 2,
+      "author": "Hugging Face"
+    },
+    {
+      "title": "Build RAG with Hugging Face and Milvus · Hugging Face",
+      "type": "Course",
+      "url": "https://huggingface.co/learn/cookbook/rag_with_hf_and_milvus",
+      "level": 2,
+      "author": "Hugging Face"
+    },
+    {
+      "title": "Using LLM-as-a-judge 🧑‍⚖️ for an automated and versatile evaluation · Hugging Face",
+      "type": "Course",
+      "url": "https://huggingface.co/learn/cookbook/llm_judge",
+      "level": 2,
+      "author": "Hugging Face"
+    },
+    {
+      "title": "RAG with source highlighting using Structured generation · Hugging Face",
+      "type": "Course",
+      "url": "https://huggingface.co/learn/cookbook/structured_generation",
+      "level": 2,
+      "author": "Hugging Face"
+    },
+    {
+      "title": "LLM Gateway for PII Detection · Hugging Face",
+      "type": "Course",
+      "url": "https://huggingface.co/learn/cookbook/llm_gateway_pii_detection",
+      "level": 2,
+      "author": "Hugging Face"
+    },
+    {
+      "title": "Enhancing RAG Reasoning with Knowledge Graphs · Hugging Face",
+      "type": "Course",
+      "url": "https://huggingface.co/learn/cookbook/rag_with_knowledge_graphs_neo4j",
+      "level": 2,
+      "author": "Hugging Face"
+    },
+    {
+      "title": "Training with Hugging Face Jobs",
+      "type": "Course",
+      "url": "https://huggingface.co/learn/smol-course/en/unit1/5",
+      "level": 3,
+      "author": "Hugging Face"
+    },
+    {
+      "title": "Simple RAG for GitHub issues using Hugging Face Zephyr and LangChain · Hugging Face",
+      "type": "Course",
+      "url": "https://huggingface.co/learn/cookbook/rag_zephyr_langchain",
+      "level": 2,
+      "author": "Hugging Face"
+    },
+    {
+      "title": "Building A RAG Ebook “Librarian” Using LlamaIndex · Hugging Face",
+      "type": "Course",
+      "url": "https://huggingface.co/learn/cookbook/rag_llamaindex_librarian",
+      "level": 2,
+      "author": "Hugging Face"
+    },
+    {
+      "title": "Clean an Existing Preference Dataset with LLMs as Judges · Hugging Face",
+      "type": "Course",
+      "url": "https://huggingface.co/learn/cookbook/clean_dataset_judges_distilabel",
+      "level": 2,
+      "author": "Hugging Face"
+    },
+    {
+      "title": "Large Scale Transformer model training with Tensor Parallel (TP)",
+      "type": "Course",
+      "url": "https://docs.pytorch.org/tutorials/intermediate/TP_tutorial.html",
+      "level": 2,
+      "author": "PyTorch"
+    },
+    {
+      "title": "Distributed training at scale with PyTorch and Ray Train",
+      "type": "Course",
+      "url": "https://docs.pytorch.org/tutorials/beginner/distributed_training_with_ray_tutorial.html",
+      "level": 2,
+      "author": "PyTorch"
+    },
+    {
+      "title": "NLP From Scratch: Translation with a Sequence to Sequence Network and Attention",
+      "type": "Course",
+      "url": "https://docs.pytorch.org/tutorials/intermediate/seq2seq_translation_tutorial.html",
+      "level": 2,
+      "author": "PyTorch"
+    },
+    {
+      "title": "Accelerating PyTorch Transformers by replacing nn.Transformer with Nested Tensors and torch.compile()",
+      "type": "Course",
+      "url": "https://docs.pytorch.org/tutorials/intermediate/transformer_building_blocks.html",
+      "level": 2,
+      "author": "PyTorch"
+    },
+    {
+      "title": "Spatial Transformer Networks Tutorial",
+      "type": "Course",
+      "url": "https://docs.pytorch.org/tutorials/intermediate/spatial_transformer_tutorial.html",
+      "level": 2,
+      "author": "PyTorch"
     }
   ]
 }

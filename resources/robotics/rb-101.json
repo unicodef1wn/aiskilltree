@@ -5250,12 +5250,6 @@
       "author": "Daniel Barczak"
     },
     {
-      "title": "Home Assistant Automation Tutorial - Komplett & verständlich erklärt 🦸‍♂️",
-      "type": "Video",
-      "url": "https://www.youtube.com/watch?v=SGlkzKvJ96s",
-      "author": "simon42"
-    },
-    {
       "title": "Easy Smart Home Automations For Home Assistant That Anyone Can Master!",
       "type": "Video",
       "url": "https://www.youtube.com/watch?v=lVOOoND5Fbw",
@@ -5956,6 +5950,531 @@
       "url": "https://esphome.io/cookbook/mitsubishi_cn105_remote_temp/",
       "author": "ESPHome",
       "level": 2
+    },
+    {
+      "title": "DIY Capacitive Soil Moisture Sensor with ESPHome | SmartHomeScene",
+      "type": "Course",
+      "url": "https://smarthomescene.com/diy/diy-capacitive-soil-moisture-sensor-v1-2-with-esphome/",
+      "level": 2,
+      "author": "SmartHomeScene"
+    },
+    {
+      "title": "Nextion Display with ESP8266 UI Node-RED | Random Nerd Tutorials",
+      "type": "Course",
+      "url": "https://randomnerdtutorials.com/nextion-display-with-esp8266-touchscreen-user-interface-for-node-red/",
+      "level": 2,
+      "author": "Random Nerd Tutorials"
+    },
+    {
+      "title": "M5Stack Dial Kitchen Timer with ESPHome - Rotary Encoder, LVGL Arc, Idle Clock and a Buzzer Alarm",
+      "type": "Course",
+      "url": "https://www.espboards.dev/blog/m5stack-dial-esphome-kitchen-timer/",
+      "level": 2,
+      "author": "ESPboards"
+    },
+    {
+      "title": "SwitchBot Outdoor Meter ESPHome BLE Integration | SmartHomeScene",
+      "type": "Course",
+      "url": "https://smarthomescene.com/guides/how-to-integrate-switchbot-outdoor-thermo-hygrometer-in-esphome/",
+      "level": 2,
+      "author": "Авторы урока"
+    },
+    {
+      "title": "DIY 25m Presence Sensor with DFRobot C4001 and ESPHome",
+      "type": "Course",
+      "url": "https://smarthomescene.com/diy/diy-presence-sensor-with-25m-detection-range-using-dfrobot-c4001-and-esp32/",
+      "level": 2,
+      "author": "SmartHomeScene"
+    },
+    {
+      "title": "How to connect just about any Xiaomi BLE device to ESPHome",
+      "type": "Course",
+      "url": "https://home-assistant-guide.com/guide/how-to-connect-just-about-any-xiaomi-ble-device-to-esphome-using-custom-components/",
+      "level": 2,
+      "author": "Home Assistant Guide"
+    },
+    {
+      "title": "DIY Thermostat Using a Sonoff Basic Switch | SmartHomeScene",
+      "type": "Course",
+      "url": "https://smarthomescene.com/diy/diy-thermostat-using-sonoff-basic-and-temperature-sensor/",
+      "level": 2,
+      "author": "SmartHomeScene"
+    },
+    {
+      "title": "Integrating Midea Group AC in Home Assistant | SmartHomeScene",
+      "type": "Course",
+      "url": "https://smarthomescene.com/guides/how-to-integrate-midea-group-air-conditioners-in-home-assistant/",
+      "level": 2,
+      "author": "Авторы урока"
+    },
+    {
+      "title": "Waveshare E-Paper information display powered by ESPHome",
+      "type": "Course",
+      "url": "https://home-assistant-guide.com/guide/the-easy-to-build-e-paper-information-display-powered-by-esphome/",
+      "level": 2,
+      "author": "Home Assistant Guide"
+    },
+    {
+      "title": "DIY Matter Wi-Fi LED Strip with ESP ZeroCode | SmartHomeScene",
+      "type": "Course",
+      "url": "https://smarthomescene.com/guides/diy-matter-over-wi-fi-device-with-esp32-c6-and-esp-zerocode/",
+      "level": 2,
+      "author": "SmartHomeScene"
+    },
+    {
+      "title": "Monitor the air quality with the WAQI in Home Assistant",
+      "type": "Course",
+      "url": "https://home-assistant-guide.com/guide/monitor-the-outdoor-air-quality-using-the-waqi-integration-with-home-assistant/",
+      "level": 2,
+      "author": "Home Assistant Guide"
+    },
+    {
+      "title": "DIY Presence Sensor with HLK-LD1125H and ESPHome | SmartHomeScene",
+      "type": "Course",
+      "url": "https://smarthomescene.com/diy/diy-presence-sensor-with-hi-link-ld1125h-and-esp32-for-home-assistant/",
+      "level": 2,
+      "author": "SmartHomeScene"
+    },
+    {
+      "title": "DIY Presence Sensor with HLK-LD2410 and ESPHome | SmartHomeScene",
+      "type": "Course",
+      "url": "https://smarthomescene.com/diy/diy-presence-sensor-with-hi-link-ld2410-and-esp32-for-home-assistant/",
+      "level": 2,
+      "author": "SmartHomeScene"
+    },
+    {
+      "title": "DIY: Waterproof Double Probe Temperature Sensor | SmartHomeScene",
+      "type": "Course",
+      "url": "https://smarthomescene.com/diy/diy-waterproof-double-probe-temperature-sensor-with-an-esp32/",
+      "level": 2,
+      "author": "SmartHomeScene"
+    },
+    {
+      "title": "Control Sonoff Basic Switch with ESP Easy Firmware and Node-RED",
+      "type": "Course",
+      "url": "https://randomnerdtutorials.com/sonoff-basic-switch-esp-easy-firmware-node-red/",
+      "level": 2,
+      "author": "Random Nerd Tutorials"
+    },
+    {
+      "title": "IKEA Air Quality Sensor in Home Assistant: How to Make IKEA Vindriktning Smart",
+      "type": "Course",
+      "url": "https://peyanski.com/vintriktning-ikea-air-quality-sensor-in-home-assistant/",
+      "level": 2,
+      "author": "Kiril Peyanski"
+    },
+    {
+      "title": "Voice Control Home Assistant from iPhone, MacBook, and Apple Watch",
+      "type": "Course",
+      "url": "https://peyanski.com/voice-control-home-assistant-iphone-macbook-apple-watch/",
+      "level": 2,
+      "author": "Kiril Peyanski"
+    },
+    {
+      "title": "How To Optimize Home Assistant Location Tracking",
+      "type": "Course",
+      "url": "https://smarthomescene.com/guides/how-to-optimize-home-assistant-location-tracking/",
+      "level": 2,
+      "author": "Авторы урока"
+    },
+    {
+      "title": "How To Build a Stable and Robust Zigbee Network",
+      "type": "Course",
+      "url": "https://smarthomescene.com/guides/how-to-build-a-stable-and-robust-zigbee-network/",
+      "level": 2,
+      "author": "Авторы урока"
+    },
+    {
+      "title": "How to integrate your 3D printer with Home Assistant using OctoPrint",
+      "type": "Course",
+      "url": "https://home-assistant-guide.com/guide/how-to-integrate-your-3d-printer-with-home-assistant-using-octoprint/",
+      "level": 2,
+      "author": "Home Assistant Guide"
+    },
+    {
+      "title": "How to Separate Zigbee2MQTT from Home Assistant in Proxmox",
+      "type": "Course",
+      "url": "https://smarthomescene.com/guides/how-to-separate-zigbee2mqtt-from-home-assistant-in-proxmox/",
+      "level": 2,
+      "author": "Авторы урока"
+    },
+    {
+      "title": "How to Add Matter Devices To Home Assistant Without a Phone",
+      "type": "Course",
+      "url": "https://smarthomescene.com/guides/add-matter-devices-home-assistant-without-phone/",
+      "level": 2,
+      "author": "Авторы урока"
+    },
+    {
+      "title": "How To Control Your Phone with Home Assistant",
+      "type": "Course",
+      "url": "https://smarthomescene.com/guides/how-to-control-your-phone-with-home-assistant/",
+      "level": 2,
+      "author": "Авторы урока"
+    },
+    {
+      "title": "Create your OWN Template Sensor with Home Assistant Coding Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=lQqfxunEbow",
+      "level": 3,
+      "author": "Smart Home Makers"
+    },
+    {
+      "title": "How To Setup Browser Mod 2.0 in Home Assistant",
+      "type": "Course",
+      "url": "https://smarthomescene.com/guides/how-to-setup-browser-mod-2-0-in-home-assistant/",
+      "level": 2,
+      "author": "Авторы урока"
+    },
+    {
+      "title": "Starter Kit: The Complete Beginner's Guide to ESPHome",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=GtS7ckL5oDc",
+      "level": 3,
+      "author": "ResinChem Tech"
+    },
+    {
+      "title": "Mushroom Cards Home Assistant: Build a Clean UI | SmartHomeScene",
+      "type": "Course",
+      "url": "https://smarthomescene.com/guides/mushroom-cards-complete-guide-to-a-clean-minimalistic-home-assistant-ui/",
+      "level": 2,
+      "author": "Авторы урока"
+    },
+    {
+      "title": "Build Your Own Local Controlled Smart Home Alarm!",
+      "type": "Course",
+      "url": "https://everythingsmarthome.co.uk/building-a-local-smart-home-alarm-home-assistant/",
+      "level": 2,
+      "author": "Авторы урока"
+    },
+    {
+      "title": "How To Bridge ZigBee With Home Assistant",
+      "type": "Course",
+      "url": "https://smarthomescene.com/blog/how-to-bridge-zigbee-with-home-assistant/",
+      "level": 2,
+      "author": "Авторы урока"
+    },
+    {
+      "title": "How To Set Aqara FP1 Regions in Home Assistant",
+      "type": "Course",
+      "url": "https://smarthomescene.com/blog/how-to-set-aqara-fp1-regions-in-home-assistant/",
+      "level": 2,
+      "author": "Авторы урока"
+    },
+    {
+      "title": "Automate Reminders For Your Bin Collection with Home Assistant",
+      "type": "Course",
+      "url": "https://everythingsmarthome.co.uk/automate-reminders-for-your-bin-collection-with-home-assistant/",
+      "level": 2,
+      "author": "Авторы урока"
+    },
+    {
+      "title": "Home Automation 101 (Home Assistant and ESPHome), your very first project. #homeassistant #esphome",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Q248KEye_k0",
+      "level": 3,
+      "author": "Make, Test, Repeat (Gubutek)"
+    },
+    {
+      "title": "Home Assistant Helpers Explained: What Each Does & How to Use It",
+      "type": "Course",
+      "url": "https://smarthomescene.com/guides/home-assistant-helpers-explained-what-each-does-how-to-use-it/",
+      "level": 2,
+      "author": "Авторы урока"
+    },
+    {
+      "title": "ESPHome Basics: The Ultimate Beginner’s Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=XMpNJgozF-c",
+      "level": 3,
+      "author": "Lazy Tech Geek"
+    },
+    {
+      "title": "How I Built a 10-Inch Smart Home Dashboard with ESPHome & Home Assistant | Step By Step Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1WrbyPul6Z0",
+      "level": 3,
+      "author": "Smart Home Circle"
+    },
+    {
+      "title": "Install and Setup Zigbee on Home Assistant",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=znILPoYK-Gs",
+      "level": 3,
+      "author": "Christopher Lum"
+    },
+    {
+      "title": "How To Create Thread Devices with ESPHome",
+      "type": "Course",
+      "url": "https://smarthomescene.com/guides/how-to-create-thread-devices-with-esphome/",
+      "level": 2,
+      "author": "Авторы урока"
+    },
+    {
+      "title": "How To Create Schedules in Home Assistant",
+      "type": "Course",
+      "url": "https://smarthomescene.com/guides/how-to-create-schedules-in-home-assistant/",
+      "level": 2,
+      "author": "Авторы урока"
+    },
+    {
+      "title": "SwitchBot Meter Pro CO2 ESPHome BLE Integration | SmartHomeScene",
+      "type": "Course",
+      "url": "https://smarthomescene.com/guides/how-to-integrate-switchbot-meter-pro-and-meter-pro-co2-in-esphome/",
+      "level": 2,
+      "author": "Авторы урока"
+    },
+    {
+      "title": "How To Bind Zigbee Devices in Zigbee2MQTT | SmartHomeScene",
+      "type": "Course",
+      "url": "https://smarthomescene.com/guides/how-to-bind-zigbee-devices-directly-in-zigbee2mqtt/",
+      "level": 2,
+      "author": "Авторы урока"
+    },
+    {
+      "title": "How To Integrate INKBIRD IAM-T1 Air Quality Monitor in Home Assistant",
+      "type": "Course",
+      "url": "https://smarthomescene.com/guides/how-to-integrate-inkbird-iam-t1-air-quality-monitor-in-home-assistant/",
+      "level": 2,
+      "author": "Авторы урока"
+    },
+    {
+      "title": "Build Your Own IoT Sensor in Minutes! ESPHome + Home Assistant Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=h-fIi3eJvDY",
+      "level": 3,
+      "author": "Learn Embedded Systems"
+    },
+    {
+      "title": "Getting Started with ESPHome and Home Assistant",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7R30c-H8Rro",
+      "level": 3,
+      "author": "Everything Smart Home"
+    },
+    {
+      "title": "Master Home Assistant: Step-by-Step Blueprint Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ZxxxZ9Vci3I",
+      "level": 3,
+      "author": "Smart Home Junkie"
+    },
+    {
+      "title": "Beginner's Guide to Blueprints - Home Assistant",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=oFcRe91LH1E",
+      "level": 3,
+      "author": "Zack Barett"
+    },
+    {
+      "title": "Home Assistant 101: Creating Your First Automations",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=YN2Gpn1l4nU",
+      "level": 3,
+      "author": "ResinChem Tech"
+    },
+    {
+      "title": "How to detect human presence with LD2410B sensor and Home Assistant",
+      "type": "Course",
+      "url": "https://peyanski.com/detect-human-presence-with-ld2410b-and-home-assistant/",
+      "level": 2,
+      "author": "Kiril Peyanski"
+    },
+    {
+      "title": "Automate Air Purification with Xiaomi Air Purifier and Home Assistant",
+      "type": "Course",
+      "url": "https://peyanski.com/automate-xiaomi-air-purifier-with-home-assistant/",
+      "level": 2,
+      "author": "Kiril Peyanski"
+    },
+    {
+      "title": "How to make an IKEA IDASEN Standing desk Smart using Home Assistant",
+      "type": "Course",
+      "url": "https://peyanski.com/smart-ikea-idasen-standing-desk-using-home-assistant/",
+      "level": 2,
+      "author": "Kiril Peyanski"
+    },
+    {
+      "title": "How to turn an ESP32 board into a Bluetooth proxy for Home Assistant | ESPHome Bluetooth Proxies",
+      "type": "Course",
+      "url": "https://peyanski.com/how-to-turn-an-esp32-board-into-a-bluetooth-proxy-for-home-assistant-esphome-bluetooth-proxies/",
+      "level": 2,
+      "author": "Kiril Peyanski"
+    },
+    {
+      "title": "Home Assistant and Shelly TRV: Intelligent Temperature Control",
+      "type": "Course",
+      "url": "https://peyanski.com/home-assistant-and-shelly-trv/",
+      "level": 2,
+      "author": "Kiril Peyanski"
+    },
+    {
+      "title": "Build Your Own Smart Waterproof Ultrasonic Distance Sensor For Home Assistant",
+      "type": "Course",
+      "url": "https://peyanski.com/waterproof-ultrasonic-distance-sensor-home-assistant/",
+      "level": 2,
+      "author": "Kiril Peyanski"
+    },
+    {
+      "title": "How to Build VOC Air Quality Smart Sensor for Home Assistant for Less Than $5",
+      "type": "Course",
+      "url": "https://peyanski.com/diy-voc-air-quality-smart-sensor-for-home-assistant/",
+      "level": 2,
+      "author": "Kiril Peyanski"
+    },
+    {
+      "title": "How to Make a Smart Inertial Sensor for Home Assistant Under $5",
+      "type": "Course",
+      "url": "https://peyanski.com/smart-inertial-sensor-for-home-assistant-under-5/",
+      "level": 2,
+      "author": "Kiril Peyanski"
+    },
+    {
+      "title": "How to make IKEA Motion Sensor to work with Home Assistant very easily",
+      "type": "Course",
+      "url": "https://peyanski.com/ikea-motion-sensor-with-home-assistant-integration/",
+      "level": 2,
+      "author": "Kiril Peyanski"
+    },
+    {
+      "title": "How to Use Folder Watcher in Home Assistant",
+      "type": "Course",
+      "url": "https://peyanski.com/how-to-use-folder-watcher-in-home-assistant/",
+      "level": 2,
+      "author": "Kiril Peyanski"
+    },
+    {
+      "title": "How to use WLED to control NeoPixels with an ESP8266/ESP32",
+      "type": "Course",
+      "url": "https://home-assistant-guide.com/guide/how-to-use-wled-to-control-neopixels-or-dotstars-with-an-esp8266-or-esp32/",
+      "level": 2,
+      "author": "Home Assistant Guide"
+    },
+    {
+      "title": "Unlocking the power of ChatGPT in Home Assistant: A step-by-step guide",
+      "type": "Course",
+      "url": "https://home-assistant-guide.com/guide/unlocking-the-power-of-chatgpt-in-home-assistant-a-step-by-step-guide/",
+      "level": 2,
+      "author": "Home Assistant Guide"
+    },
+    {
+      "title": "Integrating unsupported services with Home Assistant using webhooks",
+      "type": "Course",
+      "url": "https://home-assistant-guide.com/guide/how-to-integrate-unsupported-services-with-home-assistant-using-webhooks/",
+      "level": 2,
+      "author": "Home Assistant Guide"
+    },
+    {
+      "title": "The simplest ESPHome volume knob featuring an OLED",
+      "type": "Course",
+      "url": "https://home-assistant-guide.com/guide/the-simplest-esphome-volume-knob-featuring-an-oled-screen/",
+      "level": 2,
+      "author": "Home Assistant Guide"
+    },
+    {
+      "title": "Integrate Airthings Wave Plus with Home Assistant using ESPHome",
+      "type": "Course",
+      "url": "https://home-assistant-guide.com/guide/integrating-airthings-wave-plus-with-home-assistant-using-esphome/",
+      "level": 2,
+      "author": "Home Assistant Guide"
+    },
+    {
+      "title": "A Home Assistant card for 3D printers using OctoPrint",
+      "type": "Course",
+      "url": "https://home-assistant-guide.com/guide/a-home-assistant-card-for-3d-printers-using-octoprint/",
+      "level": 2,
+      "author": "Home Assistant Guide"
+    },
+    {
+      "title": "The ESPHome seven segment clock with WS2812B LEDs",
+      "type": "Course",
+      "url": "https://home-assistant-guide.com/guide/the-esphome-seven-segment-clock-with-ws2812b-leds/",
+      "level": 2,
+      "author": "Home Assistant Guide"
+    },
+    {
+      "title": "Setting up an Aqara Cube in Home Assistant using a Blueprint",
+      "type": "Course",
+      "url": "https://home-assistant-guide.com/guide/setting-up-an-aqara-cube-in-home-assistant-using-a-blueprint/",
+      "level": 2,
+      "author": "Home Assistant Guide"
+    },
+    {
+      "title": "How to build the easiest Zigbee chair occupancy sensor",
+      "type": "Course",
+      "url": "https://home-assistant-guide.com/guide/how-to-build-the-easiest-zigbee-chair-occupancy-sensor/",
+      "level": 2,
+      "author": "Home Assistant Guide"
+    },
+    {
+      "title": "How to build a battery-powered DIY chair occupancy sensor",
+      "type": "Course",
+      "url": "https://home-assistant-guide.com/guide/how-to-build-a-battery-powered-diy-chair-occupancy-sensor/",
+      "level": 2,
+      "author": "Home Assistant Guide"
+    },
+    {
+      "title": "Turn an Aqara Water Leak Sensor into an instant rain meter",
+      "type": "Course",
+      "url": "https://home-assistant-guide.com/guide/turn-an-aqara-water-leak-sensor-into-an-instant-rain-meter/",
+      "level": 2,
+      "author": "Home Assistant Guide"
+    },
+    {
+      "title": "How to invert a binary sensor in Zigbee2MQTT",
+      "type": "Course",
+      "url": "https://home-assistant-guide.com/guide/how-to-invert-a-binary-sensor-in-zigbee2mqtt/",
+      "level": 2,
+      "author": "Home Assistant Guide"
+    },
+    {
+      "title": "DIY Zigbee mmWave Presence Sensor with ESP32-C6 and LD2410",
+      "type": "Course",
+      "url": "https://smarthomescene.com/guides/diy-zigbee-mmwave-presence-sensor-with-esp32-c6-and-ld2410/",
+      "level": 2,
+      "author": "SmartHomeScene"
+    },
+    {
+      "title": "esphome-blinds",
+      "type": "Repo",
+      "url": "https://github.com/tronikos/esphome-blinds/",
+      "level": 2,
+      "author": "tronikos"
+    },
+    {
+      "title": "DIY Home Assistant Standing Desk with ESPHome",
+      "type": "Course",
+      "url": "https://smarthomescene.com/diy/diy-home-assistant-standing-desk-with-esphome/",
+      "level": 2,
+      "author": "SmartHomeScene"
+    },
+    {
+      "title": "DIY The Smallest Bluetooth Proxy with ESP32-C3 SuperMini",
+      "type": "Course",
+      "url": "https://smarthomescene.com/diy/diy-the-smallest-bluetooth-proxy-with-esp32-c3-supermini/",
+      "level": 2,
+      "author": "SmartHomeScene"
+    },
+    {
+      "title": "DIY Info Display with LILYGO T-Display-S3 in ESPHome",
+      "type": "Course",
+      "url": "https://smarthomescene.com/diy/diy-info-display-with-lilygo-t-display-s3-in-esphome/",
+      "level": 2,
+      "author": "SmartHomeScene"
+    },
+    {
+      "title": "DIY: Cheap ZigBee Pressure Sensor",
+      "type": "Course",
+      "url": "https://smarthomescene.com/diy/diy-cheap-zigbee-pressure-sensor/",
+      "level": 2,
+      "author": "SmartHomeScene"
+    },
+    {
+      "title": "DIY Pellet Level Monitor with ESPHome and Home Assistant",
+      "type": "Course",
+      "url": "https://smarthomescene.com/diy/diy-pellet-level-monitor-esphome/",
+      "level": 2,
+      "author": "SmartHomeScene"
     }
   ]
 }

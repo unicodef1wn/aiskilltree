@@ -941,12 +941,6 @@
       "level": 2
     },
     {
-      "title": "wrench Agent Builder",
-      "type": "Docs",
-      "url": "https://learn.microsoft.com/microsoft-365/copilot/extensibility/agent-builder",
-      "level": 2
-    },
-    {
       "title": "Work IQ",
       "type": "Docs",
       "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/work-iq",
@@ -2495,6 +2489,482 @@
       "url": "https://learn.microsoft.com/en-us/training/modules/delegate-work-copilot-cowork/",
       "author": "Microsoft",
       "level": 1
+    },
+    {
+      "title": "Generate presentations with Gemini in Google Slides - Google Docs Editors Help",
+      "type": "Docs",
+      "url": "https://support.google.com/docs/answer/17111393?hl=en",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Project planning and Delegation · AI Fluency: Framework and foundations · Claude Academy",
+      "type": "Course",
+      "url": "https://academy.claude.com/courses/ai-fluency-framework-foundations/project-planning-and-delegation",
+      "level": 2,
+      "author": "Anthropic"
+    },
+    {
+      "title": "A closer look at Delegation · AI Fluency: Framework and foundations · Claude Academy",
+      "type": "Course",
+      "url": "https://academy.claude.com/courses/ai-fluency-framework-foundations/a-closer-look-at-delegation",
+      "level": 2,
+      "author": "Anthropic"
+    },
+    {
+      "title": "The Description-Discernment loop · AI Fluency: Framework and foundations · Claude Academy",
+      "type": "Course",
+      "url": "https://academy.claude.com/courses/ai-fluency-framework-foundations/the-description-discernment-loop",
+      "level": 2,
+      "author": "Anthropic"
+    },
+    {
+      "title": "A closer look at Description · AI Fluency: Framework and foundations · Claude Academy",
+      "type": "Course",
+      "url": "https://academy.claude.com/courses/ai-fluency-framework-foundations/a-closer-look-at-description",
+      "level": 2,
+      "author": "Anthropic"
+    },
+    {
+      "title": "Effective prompting techniques · AI Fluency: Framework and foundations · Claude Academy",
+      "type": "Course",
+      "url": "https://academy.claude.com/courses/ai-fluency-framework-foundations/effective-prompting-techniques",
+      "level": 2,
+      "author": "Anthropic"
+    },
+    {
+      "title": "Setting up Claude Cowork · Introduction to Claude Cowork · Claude Academy",
+      "type": "Course",
+      "url": "https://academy.claude.com/courses/introduction-to-claude-cowork/getting-set-up",
+      "level": 2,
+      "author": "Anthropic"
+    },
+    {
+      "title": "What Claude Cowork can do for you · Introduction to Claude Cowork · Claude Academy",
+      "type": "Course",
+      "url": "https://academy.claude.com/courses/introduction-to-claude-cowork/scheduled-tasks",
+      "level": 2,
+      "author": "Anthropic"
+    },
+    {
+      "title": "Hand Claude Cowork your first task · Introduction to Claude Cowork · Claude Academy",
+      "type": "Course",
+      "url": "https://academy.claude.com/courses/introduction-to-claude-cowork/the-task-loop",
+      "level": 2,
+      "author": "Anthropic"
+    },
+    {
+      "title": "Standing context: Global instructions and projects · Introduction to Claude Cowork · Claude Academy",
+      "type": "Course",
+      "url": "https://academy.claude.com/courses/introduction-to-claude-cowork/giving-cowork-context",
+      "level": 2,
+      "author": "Anthropic"
+    },
+    {
+      "title": "Skills: Teach Claude Cowork your way · Introduction to Claude Cowork · Claude Academy",
+      "type": "Course",
+      "url": "https://academy.claude.com/courses/introduction-to-claude-cowork/file-document-tasks",
+      "level": 2,
+      "author": "Anthropic"
+    },
+    {
+      "title": "Plugins: Encode your team's expertise · Introduction to Claude Cowork · Claude Academy",
+      "type": "Course",
+      "url": "https://academy.claude.com/courses/introduction-to-claude-cowork/plugins-cowork-as-a-specialist",
+      "level": 2,
+      "author": "Anthropic"
+    },
+    {
+      "title": "Claude for Microsoft 365 · Introduction to Claude Cowork · Claude Academy",
+      "type": "Course",
+      "url": "https://academy.claude.com/courses/introduction-to-claude-cowork/claude-for-microsoft-365",
+      "level": 2,
+      "author": "Anthropic"
+    },
+    {
+      "title": "Validating skills for plugins · Introduction to Claude Cowork · Claude Academy",
+      "type": "Course",
+      "url": "https://academy.claude.com/courses/introduction-to-claude-cowork/validating-skills-for-plugins",
+      "level": 2,
+      "author": "Anthropic"
+    },
+    {
+      "title": "Share what you build with your team · Introduction to Claude Cowork · Claude Academy",
+      "type": "Course",
+      "url": "https://academy.claude.com/courses/introduction-to-claude-cowork/share-what-you-build-with-your-team",
+      "level": 2,
+      "author": "Anthropic"
+    },
+    {
+      "title": "Best practices for working safely · Introduction to Claude Cowork · Claude Academy",
+      "type": "Course",
+      "url": "https://academy.claude.com/courses/introduction-to-claude-cowork/permissions-usage-choosing-your-model",
+      "level": 2,
+      "author": "Anthropic"
+    },
+    {
+      "title": "Let Claude interview you · AI Fluency for Scientists (beta) · Claude Academy",
+      "type": "Course",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-scientists/let-claude-interview-you",
+      "level": 2,
+      "author": "Anthropic"
+    },
+    {
+      "title": "Write with AI, and stay accountable for what you send · AI Fluency for Scientists (beta) · Claude Academy",
+      "type": "Course",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-scientists/write-with-ai",
+      "level": 2,
+      "author": "Anthropic"
+    },
+    {
+      "title": "Treat the first output as a draft · AI Fluency for Scientists (beta) · Claude Academy",
+      "type": "Course",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-scientists/treat-the-first-output-as-a-draft",
+      "level": 2,
+      "author": "Anthropic"
+    },
+    {
+      "title": "Change how you ask questions to get answers you can validate · AI Fluency for Scientists (beta) · Claude Academy",
+      "type": "Course",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-scientists/ask-for-answers-you-can-validate",
+      "level": 2,
+      "author": "Anthropic"
+    },
+    {
+      "title": "Give Claude persistent context · AI Fluency for Scientists (beta) · Claude Academy",
+      "type": "Course",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-scientists/give-claude-persistent-context",
+      "level": 2,
+      "author": "Anthropic"
+    },
+    {
+      "title": "Give Claude a space to work · AI Fluency for Scientists (beta) · Claude Academy",
+      "type": "Course",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-scientists/give-claude-a-space-to-work",
+      "level": 2,
+      "author": "Anthropic"
+    },
+    {
+      "title": "Break a workflow down into steps · AI Fluency for Scientists (beta) · Claude Academy",
+      "type": "Course",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-scientists/break-a-workflow-into-steps",
+      "level": 2,
+      "author": "Anthropic"
+    },
+    {
+      "title": "Decide roles for you and the AI · AI Fluency for Scientists (beta) · Claude Academy",
+      "type": "Course",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-scientists/decide-roles-for-you-and-the-ai",
+      "level": 2,
+      "author": "Anthropic"
+    },
+    {
+      "title": "Do the work, then ask for the skill · AI Fluency for Scientists (beta) · Claude Academy",
+      "type": "Course",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-scientists/do-the-work-then-ask-for-the-skill",
+      "level": 2,
+      "author": "Anthropic"
+    },
+    {
+      "title": "Scope a skill for your own work · AI Fluency for Scientists (beta) · Claude Academy",
+      "type": "Course",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-scientists/scope-a-skill",
+      "level": 2,
+      "author": "Anthropic"
+    },
+    {
+      "title": "Write an eval for your skill · AI Fluency for Scientists (beta) · Claude Academy",
+      "type": "Course",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-scientists/write-an-eval-for-your-skill",
+      "level": 2,
+      "author": "Anthropic"
+    },
+    {
+      "title": "Build a small benchmark from your own work · AI Fluency for Scientists (beta) · Claude Academy",
+      "type": "Course",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-scientists/build-a-small-benchmark",
+      "level": 2,
+      "author": "Anthropic"
+    },
+    {
+      "title": "Refining with AI · AI Fluency for small businesses · Claude Academy",
+      "type": "Course",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-small-businesses/researching-with-ai",
+      "level": 2,
+      "author": "Anthropic"
+    },
+    {
+      "title": "Transparent AI use · AI Fluency for small businesses · Claude Academy",
+      "type": "Course",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-small-businesses/using-data-with-ai",
+      "level": 2,
+      "author": "Anthropic"
+    },
+    {
+      "title": "Human in the loop · AI Fluency for small businesses · Claude Academy",
+      "type": "Course",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-small-businesses/human-in-the-loop",
+      "level": 2,
+      "author": "Anthropic"
+    },
+    {
+      "title": "Give the AI the right context · AI Fluency for Scientists (beta) · Claude Academy",
+      "type": "Course",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-scientists/give-the-right-context",
+      "level": 2,
+      "author": "Anthropic"
+    },
+    {
+      "title": "Set a clear goal for you and for the AI · AI Fluency for Scientists (beta) · Claude Academy",
+      "type": "Course",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-scientists/set-a-clear-goal",
+      "level": 2,
+      "author": "Anthropic"
+    },
+    {
+      "title": "Learn how Claude’s memory works · AI Fluency for Scientists (beta) · Claude Academy",
+      "type": "Course",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-scientists/learn-how-memory-works",
+      "level": 2,
+      "author": "Anthropic"
+    },
+    {
+      "title": "Use AI to model decisions, not to decide · AI Fluency for Scientists (beta) · Claude Academy",
+      "type": "Course",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-scientists/use-ai-to-model-decisions",
+      "level": 2,
+      "author": "Anthropic"
+    },
+    {
+      "title": "Push the visualization capabilities: ask what it can show you · AI Fluency for Scientists (beta) · Claude Academy",
+      "type": "Course",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-scientists/push-visualization",
+      "level": 2,
+      "author": "Anthropic"
+    },
+    {
+      "title": "Push the data capabilities: bring your data together · AI Fluency for Scientists (beta) · Claude Academy",
+      "type": "Course",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-scientists/push-data",
+      "level": 2,
+      "author": "Anthropic"
+    },
+    {
+      "title": "How can I create and manage projects? | Claude Help Center",
+      "type": "Article",
+      "url": "https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects",
+      "level": 2,
+      "author": "Anthropic"
+    },
+    {
+      "title": "Use research on Claude | Claude Help Center",
+      "type": "Article",
+      "url": "https://support.claude.com/en/articles/11088861-use-research-on-claude",
+      "level": 2,
+      "author": "Anthropic"
+    },
+    {
+      "title": "How to create Skills for Claude: steps and examples | Claude by Anthropic",
+      "type": "Article",
+      "url": "https://claude.com/resources/articles/how-to-create-skills-key-steps-limitations-and-examples",
+      "level": 2,
+      "author": "Anthropic"
+    },
+    {
+      "title": "Skills explained: How Skills compares to prompts, Projects, MCP, and subagents | Claude by Anthropic",
+      "type": "Article",
+      "url": "https://claude.com/resources/articles/skills-explained",
+      "level": 2,
+      "author": "Anthropic"
+    },
+    {
+      "title": "Now is the time for grimoires - by Ethan Mollick",
+      "type": "Article",
+      "url": "https://www.oneusefulthing.org/p/now-is-the-time-for-grimoires",
+      "level": 2,
+      "author": "Ethan Mollick"
+    },
+    {
+      "title": "Collaborate with Gemini in Gmail - Computer - Gmail Help",
+      "type": "Docs",
+      "url": "https://support.google.com/mail/answer/14355636",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "\"Take notes for me\" in Google Meet - Computer - Google Meet Help",
+      "type": "Docs",
+      "url": "https://support.google.com/meet/answer/14754931?hl=En",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Build or edit entire spreadsheets with Gemini in Sheets - Google Docs Editors Help",
+      "type": "Docs",
+      "url": "https://support.google.com/docs/answer/16959434?hl=en-10",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Collaborate with Gemini in Google Docs - Computer - Google Docs Editors Help",
+      "type": "Docs",
+      "url": "https://support.google.com/docs/answer/14206696?referral=cargas",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Get started with Gemini in Google Drive - Android phone & tablet - Google Drive Help",
+      "type": "Docs",
+      "url": "https://support.google.com/drive/answer/16686008",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Suggest times to meet with Gemini in Gmail - Google Calendar Help",
+      "type": "Docs",
+      "url": "https://support.google.com/calendar/answer/16865189?hl=en-7",
+      "level": 1,
+      "author": "Google"
+    },
+    {
+      "title": "ChatGPT for sales - Resource | OpenAI Academy",
+      "type": "Article",
+      "url": "https://academy.openai.com/public/clubs/work-users-ynjqu/resources/use-cases-sales",
+      "level": 2,
+      "author": "OpenAI"
+    },
+    {
+      "title": "How marketing teams use Codex: Webinar resource guide - Resource | OpenAI Academy",
+      "type": "Article",
+      "url": "https://academy.openai.com/public/clubs/work-users-ynjqu/resources/how-marketing-teams-use-codex-webinar-resource-guide-2026-06-22",
+      "level": 2,
+      "author": "OpenAI"
+    },
+    {
+      "title": "How sales teams use Codex: Webinar resource guide - Resource | OpenAI Academy",
+      "type": "Article",
+      "url": "https://academy.openai.com/public/clubs/work-users-ynjqu/resources/how-sales-teams-use-codex-webinar-resource-guide-2026-06-10",
+      "level": 2,
+      "author": "OpenAI"
+    },
+    {
+      "title": "Responsible deployment in K12.  - ChatGPT for Education",
+      "type": "Article",
+      "url": "https://edunewsletter.openai.com/p/ai-in-k12-lynwood-d211",
+      "level": 2,
+      "author": "OpenAI"
+    },
+    {
+      "title": "ChatGPT for sales teams: Webinar Resource Guide - Resource | OpenAI Academy",
+      "type": "Article",
+      "url": "https://academy.openai.com/public/clubs/work-users-ynjqu/resources/chatgpt-work-for-sales-teams-webinar-resource-guide-2026-08-05",
+      "level": 2,
+      "author": "OpenAI"
+    },
+    {
+      "title": "ChatGPT for any role - Resource | OpenAI Academy",
+      "type": "Article",
+      "url": "https://academy.openai.com/public/clubs/work-users-ynjqu/resources/chatgpt-for-any-role",
+      "level": 2,
+      "author": "OpenAI"
+    },
+    {
+      "title": "Codex for everyday work: Webinar resource guide - Resource | OpenAI Academy",
+      "type": "Article",
+      "url": "https://academy.openai.com/public/clubs/work-users-ynjqu/resources/codex-for-everyday-work-webinar-resource-guide-2026-05-05",
+      "level": 2,
+      "author": "OpenAI"
+    },
+    {
+      "title": "How finance teams use Codex: Webinar resource guide - Resource | OpenAI Academy",
+      "type": "Article",
+      "url": "https://academy.openai.com/public/clubs/work-users-ynjqu/resources/how-finance-teams-use-codex-webinar-resource-guide-2026-05-19",
+      "level": 2,
+      "author": "OpenAI"
+    },
+    {
+      "title": "ChatGPT for business operations teams: Webinar Resource Guide - Resource | OpenAI Academy",
+      "type": "Course",
+      "url": "https://academy.openai.com/public/clubs/work-users-ynjqu/resources/chatgpt-work-for-business-operations-teams-webinar-resource-guide-2026-08-26",
+      "level": 2,
+      "author": "OpenAI"
+    },
+    {
+      "title": "ChatGPT for marketing teams: Webinar Resource Guide - Resource | OpenAI Academy",
+      "type": "Article",
+      "url": "https://academy.openai.com/public/clubs/work-users-ynjqu/resources/chatgpt-work-for-marketing-teams-webinar-resource-guide-2026-08-26",
+      "level": 2,
+      "author": "OpenAI"
+    },
+    {
+      "title": "How to develop the right mindset when it comes to prompting with generative AI | Google Workspace Blog",
+      "type": "Article",
+      "url": "https://workspace.google.com/blog/ai-and-machine-learning/beyond-prompt-part-3-rethinking-prompt-engineering",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "ChatGPT for finance teams: Webinar Resource Guide - Resource | OpenAI Academy",
+      "type": "Article",
+      "url": "https://academy.openai.com/public/clubs/work-users-ynjqu/resources/chatgpt-work-for-finance-teams-webinar-resource-guide-2026-08-13",
+      "level": 2,
+      "author": "OpenAI"
+    },
+    {
+      "title": "The sixth post in our series to help you get the most out of Gemini for Google Workspace | Google Workspace Blog",
+      "type": "Article",
+      "url": "https://workspace.google.com/blog/ai-and-machine-learning/beyond-prompt-part-6-personalize-customer-service-responses",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Post 8 in our series to help you get the most out of Gemini for Google Workspace | Google Workspace Blog",
+      "type": "Article",
+      "url": "https://workspace.google.com/blog/ai-and-machine-learning/beyond-prompt-part-8-how-entrepreneurs-can-run-competitive-analysis-gemini-workspace",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "How business operations teams use Codex: Webinar resource guide - Resource | OpenAI Academy",
+      "type": "Article",
+      "url": "https://academy.openai.com/public/clubs/work-users-ynjqu/resources/how-business-operations-teams-use-codex-webinar-resource-guide-2026-06-17",
+      "level": 2,
+      "author": "OpenAI"
+    },
+    {
+      "title": "ChatGPT for data teams: Webinar Resource Guide - Resource | OpenAI Academy",
+      "type": "Article",
+      "url": "https://academy.openai.com/public/clubs/work-users-ynjqu/resources/chatgpt-work-for-data-teams-webinar-resource-guide-2026-08-19",
+      "level": 2,
+      "author": "OpenAI"
+    },
+    {
+      "title": "The fifth post in our series to help you get the most out of Gemini for Google Workspace | Google Workspace Blog",
+      "type": "Article",
+      "url": "https://workspace.google.com/blog/ai-and-machine-learning/beyond-prompt-part-5-marketers-conquer-blank-page",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "ChatGPT fundamentals - Resource | OpenAI Academy",
+      "type": "Article",
+      "url": "https://academy.openai.com/public/clubs/work-users-ynjqu/resources/chatgpt-basics",
+      "level": 1,
+      "author": "OpenAI"
+    },
+    {
+      "title": "Prompting  - Resource | OpenAI Academy",
+      "type": "Article",
+      "url": "https://academy.openai.com/public/clubs/work-users-ynjqu/resources/prompting",
+      "level": 2,
+      "author": "OpenAI"
+    },
+    {
+      "title": "ChatGPT for marketing",
+      "type": "Article",
+      "url": "https://academy.openai.com/public/clubs/work-users-ynjqu/resources/use-cases-marketing",
+      "level": 2,
+      "author": "OpenAI"
     }
   ]
 }

@@ -450,13 +450,6 @@
       "author": "Stanford Online"
     },
     {
-      "title": "Some-Many-Books",
-      "type": "Repo",
-      "url": "https://github.com/Dujltqzv/Some-Many-Books",
-      "level": 2,
-      "author": "Dujltqzv"
-    },
-    {
       "title": "How I’m Using ChatGPT for IRONMAN Training!",
       "type": "Video",
       "url": "https://youtube.com/watch?v=UHiNksrk7xI",
@@ -490,13 +483,6 @@
       "url": "https://youtube.com/watch?v=80CLoQsigTY",
       "level": 2,
       "author": "American Academy of Pediatrics"
-    },
-    {
-      "title": "LLaVA-Med: Training a Large Language-and-Vision Assistant for Biomedicine in One Day",
-      "type": "Repo",
-      "url": "https://github.com/microsoft/LLaVA-Med",
-      "level": 2,
-      "author": "microsoft"
     },
     {
       "title": "AI in Healthcare Series: AI, Longevity, and the Future of Healthcare, with Dr. Eric Topol",
@@ -604,25 +590,11 @@
       "author": "Mario Rios"
     },
     {
-      "title": "Awesome mental health",
-      "type": "Repo",
-      "url": "https://github.com/dreamingechoes/awesome-mental-health",
-      "level": 2,
-      "author": "dreamingechoes"
-    },
-    {
       "title": "We Let ChatGPT Choose Our Workout",
       "type": "Video",
       "url": "https://youtube.com/watch?v=IJTHsu-RPQg",
       "level": 2,
       "author": "Luke Elsman"
-    },
-    {
-      "title": "lotti",
-      "type": "Repo",
-      "url": "https://github.com/matthiasn/lotti",
-      "level": 2,
-      "author": "matthiasn"
     },
     {
       "title": "How to create a workout plan with Chat GPT | DIY",
@@ -674,39 +646,11 @@
       "author": "Jon Klipstein"
     },
     {
-      "title": "CascAid",
-      "type": "Repo",
-      "url": "https://github.com/stevejwhite/cascaid",
-      "level": 2,
-      "author": "stevejwhite"
-    },
-    {
       "title": "I Let ChatGPT Design My Workout Plan",
       "type": "Video",
       "url": "https://youtube.com/watch?v=Cb2u0OpRfVk",
       "level": 2,
       "author": "Jayden Jones"
-    },
-    {
-      "title": "Advanced-Bioinformatics",
-      "type": "Repo",
-      "url": "https://github.com/talharaziq/Advanced-Bioinformatics",
-      "level": 2,
-      "author": "talharaziq"
-    },
-    {
-      "title": "ParkinSUM",
-      "type": "Repo",
-      "url": "https://github.com/albertzhzhou-droid/ParkinSUM",
-      "level": 2,
-      "author": "albertzhzhou-droid"
-    },
-    {
-      "title": "bfx-workshop",
-      "type": "Repo",
-      "url": "https://github.com/genome/bfx-workshop",
-      "level": 2,
-      "author": "genome"
     },
     {
       "title": "We asked ChatGPT/AI To Create A Workout Plan! (According To ChatGPT/AI)",
@@ -716,272 +660,11 @@
       "author": "AccordingAI"
     },
     {
-      "title": "github",
-      "type": "Repo",
-      "url": "https://github.com/gege-circle/.github",
-      "level": 2,
-      "author": "gege-circle"
-    },
-    {
       "title": "Why Your AI Workout Plan Isn't Working",
       "type": "Video",
       "url": "https://youtube.com/watch?v=zeOceSmsosI",
       "level": 2,
       "author": "Get Sculpted"
-    },
-    {
-      "title": "gatk",
-      "type": "Repo",
-      "url": "https://github.com/broadinstitute/gatk",
-      "level": 2,
-      "author": "broadinstitute"
-    },
-    {
-      "title": "Acara Plate",
-      "type": "Repo",
-      "url": "https://github.com/acara-app/plate",
-      "level": 2,
-      "author": "acara-app"
-    },
-    {
-      "title": "galaxy",
-      "type": "Repo",
-      "url": "https://github.com/galaxyproject/galaxy",
-      "level": 2,
-      "author": "galaxyproject"
-    },
-    {
-      "title": "Awesome Healthcare",
-      "type": "Repo",
-      "url": "https://github.com/kakoni/awesome-healthcare",
-      "level": 2,
-      "author": "kakoni"
-    },
-    {
-      "title": "HIS (ZainZhao)",
-      "type": "Repo",
-      "url": "https://github.com/ZainZhao/HIS",
-      "level": 2,
-      "author": "ZainZhao"
-    },
-    {
-      "title": "Prior-Authorization-Multi-Agent-Solution-Accelerator",
-      "type": "Repo",
-      "url": "https://github.com/microsoft/Prior-Authorization-Multi-Agent-Solution-Accelerator",
-      "level": 2,
-      "author": "microsoft"
-    },
-    {
-      "title": "omicverse",
-      "type": "Repo",
-      "url": "https://github.com/omicverse/omicverse",
-      "level": 2,
-      "author": "omicverse"
-    },
-    {
-      "title": "Open Wearables",
-      "type": "Repo",
-      "url": "https://github.com/the-momentum/open-wearables",
-      "level": 2,
-      "author": "the-momentum"
-    },
-    {
-      "title": "graphein",
-      "type": "Repo",
-      "url": "https://github.com/a-r-j/graphein",
-      "level": 2,
-      "author": "a-r-j"
-    },
-    {
-      "title": "mirobody",
-      "type": "Repo",
-      "url": "https://github.com/thetahealth/mirobody",
-      "level": 2,
-      "author": "thetahealth"
-    },
-    {
-      "title": "biopandas",
-      "type": "Repo",
-      "url": "https://github.com/BioPandas/biopandas",
-      "level": 2,
-      "author": "BioPandas"
-    },
-    {
-      "title": "HIS (TANGKUO)",
-      "type": "Repo",
-      "url": "https://github.com/TANGKUO/HIS",
-      "level": 2,
-      "author": "TANGKUO"
-    },
-    {
-      "title": "craftgrn",
-      "type": "Repo",
-      "url": "https://github.com/oncologylab/craftgrn",
-      "level": 2,
-      "author": "oncologylab"
-    },
-    {
-      "title": "fp-tools",
-      "type": "Repo",
-      "url": "https://github.com/oncologylab/fp-tools",
-      "level": 2,
-      "author": "oncologylab"
-    },
-    {
-      "title": "Cloud Medical System",
-      "type": "Repo",
-      "url": "https://github.com/Rain-Ricky/cloud",
-      "level": 2,
-      "author": "Rain-Ricky"
-    },
-    {
-      "title": "scikit-bio",
-      "type": "Repo",
-      "url": "https://github.com/scikit-bio/scikit-bio",
-      "level": 2,
-      "author": "scikit-bio"
-    },
-    {
-      "title": "MedTrinity",
-      "type": "Paper",
-      "url": "https://huggingface.co/datasets/UCSC-VLAA/MedTrinity-25M",
-      "level": 2
-    },
-    {
-      "title": "ChiMed-VL",
-      "type": "Paper",
-      "url": "https://huggingface.co/datasets/williamliu/ChiMed-VL",
-      "level": 2
-    },
-    {
-      "title": "Open-PMC-18M",
-      "type": "Paper",
-      "url": "https://huggingface.co/datasets/vector-institute/open-pmc-18m",
-      "level": 2
-    },
-    {
-      "title": "GMAI-VL-5.5M",
-      "type": "Paper",
-      "url": "https://huggingface.co/datasets/General-Medical-AI/GMAI-VL-5.5M",
-      "level": 2
-    },
-    {
-      "title": "OpenMedReason",
-      "type": "Paper",
-      "url": "https://huggingface.co/datasets/neginb/OpenMedReason",
-      "level": 2
-    },
-    {
-      "title": "SoDiaoEditor",
-      "type": "Repo",
-      "url": "https://github.com/tlzzu/SoDiaoEditor",
-      "level": 2,
-      "author": "tlzzu"
-    },
-    {
-      "title": "PyChem-Pro",
-      "type": "Repo",
-      "url": "https://github.com/vijaymasand/PyChem-Pro",
-      "level": 2,
-      "author": "vijaymasand"
-    },
-    {
-      "title": "china-dictatroship-7",
-      "type": "Repo",
-      "url": "https://github.com/cirosantilli/china-dictatroship-7",
-      "level": 2,
-      "author": "cirosantilli"
-    },
-    {
-      "title": "Clinical Quality Language",
-      "type": "Repo",
-      "url": "https://github.com/cqframework/clinical_quality_language",
-      "level": 2,
-      "author": "cqframework"
-    },
-    {
-      "title": "mirobody-env",
-      "type": "Repo",
-      "url": "https://github.com/thetahealth/mirobody-env",
-      "level": 2,
-      "author": "thetahealth"
-    },
-    {
-      "title": "Health-Agent-Environment",
-      "type": "Repo",
-      "url": "https://github.com/thetahealth/Health-Agent-Environment",
-      "level": 2,
-      "author": "thetahealth"
-    },
-    {
-      "title": "SnapATAC2",
-      "type": "Repo",
-      "url": "https://github.com/scverse/SnapATAC2",
-      "level": 2,
-      "author": "scverse"
-    },
-    {
-      "title": "canvasXpress",
-      "type": "Repo",
-      "url": "https://github.com/neuhausi/canvasXpress",
-      "level": 2,
-      "author": "neuhausi"
-    },
-    {
-      "title": "jbrowse-components",
-      "type": "Repo",
-      "url": "https://github.com/GMOD/jbrowse-components",
-      "level": 2,
-      "author": "GMOD"
-    },
-    {
-      "title": "rosalind",
-      "type": "Repo",
-      "url": "https://github.com/logannye/rosalind",
-      "level": 2,
-      "author": "logannye"
-    },
-    {
-      "title": "MMedAgent",
-      "type": "Repo",
-      "url": "https://github.com/Wangyixinxin/MMedAgent",
-      "level": 2,
-      "author": "Wangyixinxin"
-    },
-    {
-      "title": "seismometer",
-      "type": "Repo",
-      "url": "https://github.com/epic-open-source/seismometer",
-      "level": 2,
-      "author": "epic-open-source"
-    },
-    {
-      "title": "cihna-dictattorshrip-8",
-      "type": "Repo",
-      "url": "https://github.com/mRFWq7LwNPZjaVv5v6eo/cihna-dictattorshrip-8",
-      "level": 2,
-      "author": "mRFWq7LwNPZjaVv5v6eo"
-    },
-    {
-      "title": "openoncology",
-      "type": "Repo",
-      "url": "https://github.com/immortal71/openoncology",
-      "level": 2,
-      "author": "immortal71"
-    },
-    {
-      "title": "viral-ngs",
-      "type": "Repo",
-      "url": "https://github.com/broadinstitute/viral-ngs",
-      "level": 2,
-      "author": "broadinstitute"
-    },
-    {
-      "title": "medmodellearning",
-      "type": "Repo",
-      "url": "https://github.com/Chacha-Bing/med_model_learning",
-      "level": 2,
-      "author": "Chacha-Bing"
     },
     {
       "title": "Elicit AI Can Now Do Your Entire Systematic Review (In Minutes)",
@@ -991,771 +674,11 @@
       "author": "Andy Stapleton"
     },
     {
-      "title": "Medical Data for Machine Learning",
-      "type": "Repo",
-      "url": "https://github.com/beamandrew/medical-data",
-      "level": 3,
-      "author": "beamandrew"
-    },
-    {
-      "title": "ChatDoctor",
-      "type": "Repo",
-      "url": "https://github.com/Kent0n-Li/ChatDoctor",
-      "level": 3,
-      "author": "Kent0n-Li"
-    },
-    {
-      "title": "MMLU (medical subsets)",
-      "type": "Repo",
-      "url": "https://github.com/hendrycks/test",
-      "level": 3,
-      "author": "hendrycks"
-    },
-    {
       "title": "Is This the End of Manual Systematic Reviews? AI Tested",
       "type": "Video",
       "url": "https://youtube.com/watch?v=CRIYKjTOJA8",
       "level": 3,
       "author": "Andy Stapleton"
-    },
-    {
-      "title": "BlueBERT benchmark suite",
-      "type": "Repo",
-      "url": "https://github.com/ncbi-nlp/BlueBERT",
-      "level": 3,
-      "author": "ncbi-nlp"
-    },
-    {
-      "title": "BigBio",
-      "type": "Repo",
-      "url": "https://github.com/bigscience-workshop/biomedical",
-      "level": 3,
-      "author": "bigscience-workshop"
-    },
-    {
-      "title": "Can Large Language Models Match the Conclusions of Systematic Reviews?",
-      "type": "Paper",
-      "url": "https://arxiv.org/abs/2505.22787",
-      "level": 3,
-      "author": "Christopher Polzak, Alejandro Lozano, Min Woo Sun"
-    },
-    {
-      "title": "AMEGA-LLM",
-      "type": "Repo",
-      "url": "https://github.com/DATEXIS/AMEGA-benchmark",
-      "level": 3,
-      "author": "DATEXIS"
-    },
-    {
-      "title": "LLM for Healthcare (Ilm-healthcare) (thedatasense)",
-      "type": "Repo",
-      "url": "https://github.com/thedatasense/llm-healthcare",
-      "level": 3,
-      "author": "thedatasense"
-    },
-    {
-      "title": "BioAgent",
-      "type": "Repo",
-      "url": "https://github.com/Nigmat-future/bioagent",
-      "level": 3,
-      "author": "Nigmat-future"
-    },
-    {
-      "title": "PubMedQA",
-      "type": "Repo",
-      "url": "https://github.com/pubmedqa/pubmedqa",
-      "level": 3,
-      "author": "pubmedqa"
-    },
-    {
-      "title": "MedQA (USMLE)",
-      "type": "Repo",
-      "url": "https://github.com/jind11/MedQA",
-      "level": 3,
-      "author": "jind11"
-    },
-    {
-      "title": "Awesome-Medical-Healthcare-Dataset-For-LLM",
-      "type": "Repo",
-      "url": "https://github.com/onejune2018/Awesome-Medical-Healthcare-Dataset-For-LLM",
-      "level": 3,
-      "author": "onejune2018"
-    },
-    {
-      "title": "ChemProt",
-      "type": "Repo",
-      "url": "https://github.com/ncbi-nlp/BLUE_Benchmark",
-      "level": 3,
-      "author": "ncbi-nlp"
-    },
-    {
-      "title": "MedXpertQA",
-      "type": "Repo",
-      "url": "https://github.com/TsinghuaC3I/MedXpertQA",
-      "level": 3,
-      "author": "TsinghuaC3I"
-    },
-    {
-      "title": "vdjdb-db",
-      "type": "Repo",
-      "url": "https://github.com/antigenomics/vdjdb-db",
-      "level": 3,
-      "author": "antigenomics"
-    },
-    {
-      "title": "GEOquery",
-      "type": "Repo",
-      "url": "https://github.com/seandavi/GEOquery",
-      "level": 3,
-      "author": "seandavi"
-    },
-    {
-      "title": "MedChatZH",
-      "type": "Repo",
-      "url": "https://github.com/tyang816/MedChatZH",
-      "level": 3,
-      "author": "tyang816"
-    },
-    {
-      "title": "AIAgents4Pharma",
-      "type": "Repo",
-      "url": "https://github.com/VirtualPatientEngine/AIAgents4Pharma",
-      "level": 3,
-      "author": "VirtualPatientEngine"
-    },
-    {
-      "title": "MedAgentBoard",
-      "type": "Repo",
-      "url": "https://github.com/yhzhu99/MedAgentBoard",
-      "level": 3,
-      "author": "yhzhu99"
-    },
-    {
-      "title": "HealthFlow",
-      "type": "Repo",
-      "url": "https://github.com/yhzhu99/HealthFlow",
-      "level": 3,
-      "author": "yhzhu99"
-    },
-    {
-      "title": "bmlibrarian",
-      "type": "Repo",
-      "url": "https://github.com/hherb/bmlibrarian",
-      "level": 3,
-      "author": "hherb"
-    },
-    {
-      "title": "clin-evidence",
-      "type": "Repo",
-      "url": "https://github.com/Hilary-Henshaw/clin-evidence",
-      "level": 3,
-      "author": "Hilary-Henshaw"
-    },
-    {
-      "title": "MedSigLIP",
-      "type": "Docs",
-      "url": "https://developers.google.com/health-ai-developer-foundations/medsiglip",
-      "level": 4
-    },
-    {
-      "title": "TxGemma",
-      "type": "Docs",
-      "url": "https://developers.google.com/health-ai-developer-foundations/txgemma/model-card",
-      "level": 4
-    },
-    {
-      "title": "MedRAX (ICML 2025)",
-      "type": "Repo",
-      "url": "https://github.com/bowang-lab/MedRAX",
-      "level": 4,
-      "author": "bowang-lab"
-    },
-    {
-      "title": "funNLP",
-      "type": "Repo",
-      "url": "https://github.com/fighting41love/funNLP",
-      "level": 4,
-      "author": "fighting41love"
-    },
-    {
-      "title": "OpenMed (2025-2026)",
-      "type": "Repo",
-      "url": "https://github.com/maziyarpanahi/openmed",
-      "level": 4,
-      "author": "maziyarpanahi"
-    },
-    {
-      "title": "LLaVA-Med: Data",
-      "type": "Repo",
-      "url": "https://github.com/microsoft/LLaVA-Med/tree/main/data",
-      "level": 4,
-      "author": "microsoft"
-    },
-    {
-      "title": "DeepLearning.AI Drug Discovery",
-      "type": "Article",
-      "url": "https://deeplearning.ai",
-      "level": 4
-    },
-    {
-      "title": "AlphaGenome",
-      "type": "Repo",
-      "url": "https://github.com/google-deepmind/alphagenome_research",
-      "level": 4,
-      "author": "google-deepmind"
-    },
-    {
-      "title": "MedLLMsPracticalGuide",
-      "type": "Repo",
-      "url": "https://github.com/AI-in-Health/MedLLMsPracticalGuide",
-      "level": 4,
-      "author": "AI-in-Health"
-    },
-    {
-      "title": "MediPhi",
-      "type": "Repo",
-      "url": "https://huggingface.co/collections/microsoft/mediphi",
-      "level": 4
-    },
-    {
-      "title": "dicom-server",
-      "type": "Repo",
-      "url": "https://github.com/microsoft/dicom-server",
-      "level": 4,
-      "author": "microsoft"
-    },
-    {
-      "title": "MedVLThinker",
-      "type": "Repo",
-      "url": "https://huggingface.co/collections/UCSC-VLAA/medvlthinker",
-      "level": 4
-    },
-    {
-      "title": "Viewers",
-      "type": "Repo",
-      "url": "https://github.com/OHIF/Viewers",
-      "level": 4,
-      "author": "OHIF"
-    },
-    {
-      "title": "OpenHealth",
-      "type": "Repo",
-      "url": "https://github.com/OpenHealthForAll/open-health",
-      "level": 4,
-      "author": "OpenHealthForAll"
-    },
-    {
-      "title": "Doctor Dignity",
-      "type": "Repo",
-      "url": "https://github.com/llSourcell/Doctor-Dignity",
-      "level": 4,
-      "author": "llSourcell"
-    },
-    {
-      "title": "ZJU-AI-course",
-      "type": "Course",
-      "url": "https://github.com/sakurarain1213/ZJU-AI-course",
-      "level": 4,
-      "author": "sakurarain1213"
-    },
-    {
-      "title": "china-dictatorship",
-      "type": "Repo",
-      "url": "https://github.com/cirosantilli/china-dictatorship",
-      "level": 4,
-      "author": "cirosantilli"
-    },
-    {
-      "title": "MedPsy",
-      "type": "Article",
-      "url": "https://huggingface.co/blog/qvac/medpsy",
-      "level": 4
-    },
-    {
-      "title": "backup",
-      "type": "Repo",
-      "url": "https://github.com/FreedomIntelligence/Medical_NLP/tree/master/backup",
-      "level": 4,
-      "author": "FreedomIntelligence"
-    },
-    {
-      "title": "TorchIO",
-      "type": "Repo",
-      "url": "https://github.com/TorchIO-project/torchio",
-      "level": 4,
-      "author": "TorchIO-project"
-    },
-    {
-      "title": "RoseTTAFold",
-      "type": "Repo",
-      "url": "https://github.com/RosettaCommons/RoseTTAFold",
-      "level": 4,
-      "author": "RosettaCommons"
-    },
-    {
-      "title": "MediTron",
-      "type": "Repo",
-      "url": "https://github.com/epfLLM/meditron",
-      "level": 4,
-      "author": "epfLLM"
-    },
-    {
-      "title": "MediX-R1: Open Ended Medical Reinforcement Learning",
-      "type": "Paper",
-      "url": "https://arxiv.org/abs/2602.23363",
-      "level": 4,
-      "author": "Sahal Shaji Mullappilly, Mohammed Irfan Kurpath, Jaseel Muhammad"
-    },
-    {
-      "title": "MedGemma",
-      "type": "Repo",
-      "url": "https://github.com/Google-Health/medgemma",
-      "level": 4,
-      "author": "Google-Health"
-    },
-    {
-      "title": "HealthGPT",
-      "type": "Repo",
-      "url": "https://github.com/DCDmllm/HealthGPT",
-      "level": 4,
-      "author": "DCDmllm"
-    },
-    {
-      "title": "HuatuoGPT-o1",
-      "type": "Repo",
-      "url": "https://github.com/FreedomIntelligence/HuatuoGPT-o1",
-      "level": 4,
-      "author": "FreedomIntelligence"
-    },
-    {
-      "title": "MedReason: Eliciting Factual Medical Reasoning Steps in LLMs via Knowledge Graphs",
-      "type": "Paper",
-      "url": "https://arxiv.org/abs/2504.00993",
-      "level": 4,
-      "author": "Juncheng Wu, Wenlong Deng, Xingxuan Li"
-    },
-    {
-      "title": "MING",
-      "type": "Repo",
-      "url": "https://github.com/MediaBrain-SJTU/MING",
-      "level": 4,
-      "author": "MediaBrain-SJTU"
-    },
-    {
-      "title": "PMC-LLaMA",
-      "type": "Repo",
-      "url": "https://github.com/allenai/s2orc",
-      "level": 4,
-      "author": "allenai"
-    },
-    {
-      "title": "Hulu-Med",
-      "type": "Repo",
-      "url": "https://github.com/ZJUI-AI4H/Hulu-Med",
-      "level": 4,
-      "author": "ZJUI-AI4H"
-    },
-    {
-      "title": "MONAI Label",
-      "type": "Repo",
-      "url": "https://github.com/Project-MONAI/MONAILabel",
-      "level": 4,
-      "author": "Project-MONAI"
-    },
-    {
-      "title": "MITK",
-      "type": "Repo",
-      "url": "https://github.com/MITK/MITK",
-      "level": 4,
-      "author": "MITK"
-    },
-    {
-      "title": "invesalius3",
-      "type": "Repo",
-      "url": "https://github.com/invesalius/invesalius3",
-      "level": 4,
-      "author": "invesalius"
-    },
-    {
-      "title": "PyHealth",
-      "type": "Repo",
-      "url": "https://github.com/sunlabuiuc/PyHealth",
-      "level": 4,
-      "author": "sunlabuiuc"
-    },
-    {
-      "title": "MedSpaCy",
-      "type": "Repo",
-      "url": "https://github.com/medspacy/medspacy",
-      "level": 4,
-      "author": "medspacy"
-    },
-    {
-      "title": "brainchop",
-      "type": "Repo",
-      "url": "https://github.com/neuroneural/brainchop",
-      "level": 4,
-      "author": "neuroneural"
-    },
-    {
-      "title": "ai-research-publications",
-      "type": "Repo",
-      "url": "https://github.com/aaryansamanta/ai-research-publications",
-      "level": 4,
-      "author": "aaryansamanta"
-    },
-    {
-      "title": "TIA Toolbox",
-      "type": "Repo",
-      "url": "https://github.com/TissueImageAnalytics/tiatoolbox",
-      "level": 4,
-      "author": "TissueImageAnalytics"
-    },
-    {
-      "title": "MedAlpaca",
-      "type": "Repo",
-      "url": "https://github.com/kbressem/medAlpaca",
-      "level": 4,
-      "author": "kbressem"
-    },
-    {
-      "title": "cyber-doctor",
-      "type": "Repo",
-      "url": "https://github.com/ZeroTang05/cyber-doctor",
-      "level": 4,
-      "author": "ZeroTang05"
-    },
-    {
-      "title": "cornerstone3D",
-      "type": "Repo",
-      "url": "https://github.com/cornerstonejs/cornerstone3D",
-      "level": 4,
-      "author": "cornerstonejs"
-    },
-    {
-      "title": "Multi-Agent-Medical-Assistant",
-      "type": "Repo",
-      "url": "https://github.com/souvikmajumder26/Multi-Agent-Medical-Assistant",
-      "level": 4,
-      "author": "souvikmajumder26"
-    },
-    {
-      "title": "A set of common support code for medical imaging, surgical navigation, and related purposes",
-      "type": "Repo",
-      "url": "https://github.com/commontk/CTK",
-      "level": 4,
-      "author": "commontk"
-    },
-    {
-      "title": "HuatuoGPT-II",
-      "type": "Paper",
-      "url": "https://huggingface.co/datasets/FreedomIntelligence/HuatuoGPT2-SFT-GPT4-140K",
-      "level": 4
-    },
-    {
-      "title": "MedReason",
-      "type": "Paper",
-      "url": "https://huggingface.co/datasets/UCSC-VLAA/MedReason",
-      "level": 4
-    },
-    {
-      "title": "ReasonMed",
-      "type": "Paper",
-      "url": "https://huggingface.co/datasets/YuSun-AI/ReasonMed",
-      "level": 4
-    },
-    {
-      "title": "AI Medical Dataset",
-      "type": "Paper",
-      "url": "https://huggingface.co/datasets/ruslanmv/ai-medical-dataset",
-      "level": 4
-    },
-    {
-      "title": "ChestAgentBench",
-      "type": "Paper",
-      "url": "https://huggingface.co/datasets/wanglab/chest-agent-bench",
-      "level": 4
-    },
-    {
-      "title": "BiomedGPT",
-      "type": "Repo",
-      "url": "https://github.com/taokz/BiomedGPT",
-      "level": 4,
-      "author": "taokz"
-    },
-    {
-      "title": "CMLM-ZhongJing",
-      "type": "Repo",
-      "url": "https://github.com/pariskang/CMLM-ZhongJing",
-      "level": 4,
-      "author": "pariskang"
-    },
-    {
-      "title": "HuatuoGPT",
-      "type": "Repo",
-      "url": "https://github.com/FreedomIntelligence/HuatuoGPT",
-      "level": 4,
-      "author": "FreedomIntelligence"
-    },
-    {
-      "title": "Project-Imaging-X: Project imaging x dataset survey",
-      "type": "Repo",
-      "url": "https://github.com/uni-medical/Project-Imaging-X/blob/main/project-imaging-x_dataset-survey.pdf",
-      "level": 4,
-      "author": "uni-medical"
-    },
-    {
-      "title": "Proteina-Complexa",
-      "type": "Repo",
-      "url": "https://github.com/NVIDIA-BioNeMo/Proteina-Complexa",
-      "level": 4,
-      "author": "NVIDIA-BioNeMo"
-    },
-    {
-      "title": "Med-Flamingo: a Multimodal Medical Few-shot Learner",
-      "type": "Repo",
-      "url": "https://github.com/snap-stanford/med-flamingo",
-      "level": 4,
-      "author": "snap-stanford"
-    },
-    {
-      "title": "HuatuoGPT-II",
-      "type": "Repo",
-      "url": "https://github.com/FreedomIntelligence/HuatuoGPT-II",
-      "level": 4,
-      "author": "FreedomIntelligence"
-    },
-    {
-      "title": "HuatuoGPT-Vision",
-      "type": "Repo",
-      "url": "https://github.com/FreedomIntelligence/HuatuoGPT-Vision",
-      "level": 4,
-      "author": "FreedomIntelligence"
-    },
-    {
-      "title": "Awesome-Medical-Large-Language-Models",
-      "type": "Repo",
-      "url": "https://github.com/burglarhobbit/Awesome-Medical-Large-Language-Models",
-      "level": 4,
-      "author": "burglarhobbit"
-    },
-    {
-      "title": "cirosantilli",
-      "type": "Repo",
-      "url": "https://github.com/cirosantilli/cirosantilli",
-      "level": 4,
-      "author": "cirosantilli"
-    },
-    {
-      "title": "Chemformer",
-      "type": "Repo",
-      "url": "https://github.com/MolecularAI/Chemformer",
-      "level": 4,
-      "author": "MolecularAI"
-    },
-    {
-      "title": "MedReason",
-      "type": "Repo",
-      "url": "https://github.com/UCSC-VLAA/MedReason",
-      "level": 4,
-      "author": "UCSC-VLAA"
-    },
-    {
-      "title": "MMedLM 2",
-      "type": "Repo",
-      "url": "https://github.com/MAGIC-AI4Med/MMedLM",
-      "level": 4,
-      "author": "MAGIC-AI4Med"
-    },
-    {
-      "title": "dicomviewer",
-      "type": "Repo",
-      "url": "https://github.com/ayselafsar/dicomviewer",
-      "level": 4,
-      "author": "ayselafsar"
-    },
-    {
-      "title": "Awesome-AI4DigitalPathology",
-      "type": "Repo",
-      "url": "https://github.com/lingxitong/Awesome-AI4DigitalPathology",
-      "level": 4,
-      "author": "lingxitong"
-    },
-    {
-      "title": "DicomVisionClient",
-      "type": "Repo",
-      "url": "https://github.com/l5769389/DicomVisionClient",
-      "level": 4,
-      "author": "l5769389"
-    },
-    {
-      "title": "Awesome Machine Learning in Biomedical Healthcare Imaging",
-      "type": "Repo",
-      "url": "https://github.com/XindiWu/Awesome-Machine-Learning-in-Biomedical-Healthcare-Imaging",
-      "level": 4,
-      "author": "XindiWu"
-    },
-    {
-      "title": "Stanford Medicine",
-      "type": "Article",
-      "url": "https://stanford.cloud-cme.com/default.aspx",
-      "level": 2
-    },
-    {
-      "title": "Youper",
-      "type": "Article",
-      "url": "https://youper.ai",
-      "level": 2
-    },
-    {
-      "title": "EmoBay",
-      "type": "Article",
-      "url": "https://emobay.org",
-      "level": 2
-    },
-    {
-      "title": "Wysa",
-      "type": "Article",
-      "url": "https://wysa.io",
-      "level": 2
-    },
-    {
-      "title": "HL7 FHIR",
-      "type": "Article",
-      "url": "https://hl7.org/fhir",
-      "level": 2
-    },
-    {
-      "title": "OMOP CDM",
-      "type": "Article",
-      "url": "https://ohdsi.github.io/CommonDataModel",
-      "level": 2
-    },
-    {
-      "title": "Eeg (paperswithcode.com)",
-      "type": "Article",
-      "url": "https://paperswithcode.com/area/medical/eeg",
-      "level": 2
-    },
-    {
-      "title": "Medical Image Generation",
-      "type": "Article",
-      "url": "https://paperswithcode.com/area/medical/medical-image-generation",
-      "level": 2
-    },
-    {
-      "title": "Electromyography (EMG)",
-      "type": "Article",
-      "url": "https://paperswithcode.com/task/electromyography-emg",
-      "level": 2
-    },
-    {
-      "title": "Computational Phenotyping",
-      "type": "Article",
-      "url": "https://paperswithcode.com/task/computational-phenotyping",
-      "level": 2
-    },
-    {
-      "title": "Seizure prediction",
-      "type": "Article",
-      "url": "https://paperswithcode.com/task/seizure-prediction",
-      "level": 2
-    },
-    {
-      "title": "Surgical Gesture Recognition",
-      "type": "Article",
-      "url": "https://paperswithcode.com/task/surgical-gesture-recognition",
-      "level": 2
-    },
-    {
-      "title": "Systematic Review Toolbox",
-      "type": "Article",
-      "url": "https://systematicreviewtools.com",
-      "level": 3
-    },
-    {
-      "title": "MedAgentBench",
-      "type": "Paper",
-      "url": "https://stanfordmlgroup.github.io/projects/medagentbench",
-      "level": 3
-    },
-    {
-      "title": "Stanford BMDS 215",
-      "type": "Course",
-      "url": "https://bulletin.stanford.edu/courses/2122201",
-      "level": 4
-    },
-    {
-      "title": "MedGemma-1.5",
-      "type": "Article",
-      "url": "https://research.google/blog/next-generation-medical-image-interpretation-with-medgemma-15-and-medical-speech-to-text-with-medasr",
-      "level": 4
-    },
-    {
-      "title": "MedReason Challenge 2026",
-      "type": "Article",
-      "url": "https://medreason26.github.io",
-      "level": 4
-    },
-    {
-      "title": "Boltz-2: Passaro et al. (2025). Boltz-2: Towards Accurate and Efficient Binding Affinity Prediction",
-      "type": "Article",
-      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12262699",
-      "level": 4
-    },
-    {
-      "title": "ClinicalTrials.gov",
-      "type": "Article",
-      "url": "https://clinicaltrials.gov",
-      "level": 4
-    },
-    {
-      "title": "Stanford MedHELM⁠",
-      "type": "Article",
-      "url": "https://crfm.stanford.edu/helm/medhelm/latest",
-      "level": 4
-    },
-    {
-      "title": "TAC ADR Extraction",
-      "type": "Article",
-      "url": "https://tac.nist.gov",
-      "level": 4
-    },
-    {
-      "title": "ICD-10/11",
-      "type": "Article",
-      "url": "https://icd.who.int",
-      "level": 4
-    },
-    {
-      "title": "RxNorm",
-      "type": "Article",
-      "url": "https://nlm.nih.gov/research/umls/rxnorm",
-      "level": 4
-    },
-    {
-      "title": "UMLS",
-      "type": "Article",
-      "url": "https://nlm.nih.gov/research/umls",
-      "level": 4
-    },
-    {
-      "title": "Text-only：",
-      "type": "Article",
-      "url": "https://medbench.opencompass.org.cn/home",
-      "level": 4
-    },
-    {
-      "title": "BioASQ Challenge",
-      "type": "Article",
-      "url": "https://bioasq.org/participate/challenges",
-      "level": 4
-    },
-    {
-      "title": "SNOMED CT",
-      "type": "Article",
-      "url": "https://snomed.org",
-      "level": 4
     },
     {
       "title": "How To Build & Deploy Full Stack AI Fitness App Using React JS & Strapi (Step-by-Step Tutorial)",
@@ -1882,46 +805,1572 @@
       "level": 1
     },
     {
-      "title": "Section 2 Involve Your Audience in the Design Process - Health Literacy Online | odphp.health.gov",
-      "type": "Article",
-      "url": "https://odphp.health.gov/healthliteracyonline/involve-your-audience-design-process",
-      "author": "Office of Disease Prevention and Health Promotion",
-      "level": 2
+      "title": "Fitness Metrics",
+      "type": "Course",
+      "url": "https://support.coros.com/hc/en-us/articles/25082295795604-Fitness-Metrics",
+      "level": 2,
+      "author": "COROS"
     },
     {
-      "title": "Section 4.3 Write in plain language - Health Literacy Online | odphp.health.gov",
-      "type": "Article",
-      "url": "https://odphp.health.gov/healthliteracyonline/create-actionable-content/write-plain-language",
-      "author": "Office of Disease Prevention and Health Promotion",
-      "level": 2
+      "title": "Samsung Health Dashboard",
+      "type": "Repo",
+      "url": "https://github.com/leandromenzen/SAMSUNG-HEALTH-DASHBOARD",
+      "level": 2,
+      "author": "Leandro Menzen"
     },
     {
-      "title": "Section 2.1 Recruit people with a range of perspectives, experiences, skills, and abilities — including people with limited health literacy skills - Health Literacy Online | odphp.health.gov",
-      "type": "Article",
-      "url": "https://odphp.health.gov/healthliteracyonline/involve-your-audience-design-process/recruit-people-range-perspectives-experiences-skills-and-abilities-including-people-limited-health-literacy-skills",
-      "author": "Office of Disease Prevention and Health Promotion",
-      "level": 2
+      "title": "Security and privacy settings in ASICS Runkeeper | Kaspersky official blog",
+      "type": "Docs",
+      "url": "https://www.kaspersky.com/blog/running-apps-privacy-settings-part6-asics-runkeeper/52508/",
+      "level": 2,
+      "author": "Kaspersky"
     },
     {
-      "title": "Section 3.6 Make sure your site is accessible to people with disabilities. - Health Literacy Online | odphp.health.gov",
-      "type": "Article",
-      "url": "https://odphp.health.gov/healthliteracyonline/ensure-accessibility/make-sure-your-site-accessible-people-disabilities",
-      "author": "Office of Disease Prevention and Health Promotion",
-      "level": 2
+      "title": "Activities Page & Activity Summary",
+      "type": "Course",
+      "url": "https://support.coros.com/hc/en-us/articles/15284799576980-Activities-Page-Activity-Summary",
+      "level": 2,
+      "author": "COROS"
     },
     {
-      "title": "Section 4.8 Ensure forms are user-friendly - Health Literacy Online | odphp.health.gov",
-      "type": "Article",
-      "url": "https://odphp.health.gov/healthliteracyonline/create-actionable-content/ensure-forms-are-user-friendly",
-      "author": "Office of Disease Prevention and Health Promotion",
-      "level": 2
+      "title": "Connecting Wahoo with COROS",
+      "type": "Course",
+      "url": "https://support.coros.com/hc/en-us/articles/48217288496404-Connecting-Wahoo-with-COROS",
+      "level": 2,
+      "author": "COROS"
     },
     {
-      "title": "Section 2.8 Test on mobile - Health Literacy Online | odphp.health.gov",
+      "title": "Cycling Fitness Metrics",
+      "type": "Course",
+      "url": "https://support.coros.com/hc/en-us/articles/28021624992404-Cycling-Fitness-Metrics",
+      "level": 2,
+      "author": "COROS"
+    },
+    {
+      "title": "Understanding the Recovery Widget",
+      "type": "Course",
+      "url": "https://support.coros.com/hc/en-us/articles/15406707571732-Understanding-the-Recovery-Widget",
+      "level": 2,
+      "author": "COROS"
+    },
+    {
+      "title": "Authorized Apps [Wahoo app]",
+      "type": "Course",
+      "url": "https://support.wahoofitness.com/hc/en-us/articles/14467471126802-Authorized-Apps-Wahoo-app",
+      "level": 2,
+      "author": "Wahoo"
+    },
+    {
+      "title": "How to use Live Share – AllTrails Help",
+      "type": "Docs",
+      "url": "https://support.alltrails.com/hc/en-us/articles/37212858771348-How-to-use-Live-Share",
+      "level": 2,
+      "author": "AllTrails"
+    },
+    {
+      "title": "Export Your Workout Data – MapMyFitness",
+      "type": "Docs",
+      "url": "https://help.mapmyfitness.com/hc/en-us/articles/36760891103639-Export-Your-Workout-Data",
+      "level": 2,
+      "author": "MapMyFitness"
+    },
+    {
+      "title": "Activity Sharing Options",
+      "type": "Course",
+      "url": "https://support.coros.com/hc/en-us/articles/39743268450196-Activity-Sharing-Options",
+      "level": 2,
+      "author": "COROS"
+    },
+    {
+      "title": "Security and privacy settings in adidas Running | Kaspersky official blog",
+      "type": "Docs",
+      "url": "https://www.kaspersky.com.au/blog/running-apps-privacy-settings-part5-adidas-running-2/34294/",
+      "level": 2,
+      "author": "Kaspersky"
+    },
+    {
+      "title": "Customize Privacy Settings – MapMyFitness",
+      "type": "Docs",
+      "url": "https://help.mapmyfitness.com/hc/en-us/articles/36270208426391-Customize-Privacy-Settings",
+      "level": 2,
+      "author": "MapMyFitness"
+    },
+    {
+      "title": "Security and privacy settings in Strava | Kaspersky official blog",
+      "type": "Docs",
+      "url": "https://www.kaspersky.com/blog/running-apps-privacy-settings-part2-strava/52409/",
+      "level": 2,
+      "author": "Kaspersky"
+    },
+    {
+      "title": "Security and privacy settings in Nike Run Club | Kaspersky official blog",
+      "type": "Docs",
+      "url": "https://www.kaspersky.com/blog/running-apps-privacy-settings-part3-nike-run-club/52442/",
+      "level": 2,
+      "author": "Kaspersky"
+    },
+    {
+      "title": "Requesting a Bulk Export of COROS Data",
+      "type": "Course",
+      "url": "https://support.coros.com/hc/en-us/articles/25002333092500-Requesting-a-Bulk-Export-of-COROS-Data",
+      "level": 2,
+      "author": "COROS"
+    },
+    {
+      "title": "Security and privacy settings in MapMyRun | Kaspersky official blog",
+      "type": "Docs",
+      "url": "https://me-en.kaspersky.com/blog/running-apps-privacy-settings-part4-mapmyrun/23431/",
+      "level": 2,
+      "author": "Kaspersky"
+    },
+    {
+      "title": "How to Receive and Update Running Fitness Metrics",
+      "type": "Course",
+      "url": "https://support.coros.com/hc/en-us/articles/360061448611-How-to-Receive-and-Update-Running-Fitness-Metrics",
+      "level": 2,
+      "author": "COROS"
+    },
+    {
+      "title": "Track Your Fitness With Python: Analyzing Google Fit Data",
       "type": "Article",
-      "url": "https://odphp.health.gov/healthliteracyonline/involve-your-audience-design-process/test-mobile",
-      "author": "Office of Disease Prevention and Health Promotion",
-      "level": 2
+      "url": "https://www.analyticsvidhya.com/blog/2021/04/track-your-fitness-with-python-analyzing-google-fit-data/",
+      "level": 2,
+      "author": "Analytics Vidhya"
+    },
+    {
+      "title": "Analyzing Your Takeout Data From Google Fit",
+      "type": "Article",
+      "url": "https://www.henryschmale.org/2017/06/27/goog-fit-cal.html",
+      "level": 2,
+      "author": "Henry J Schmale"
+    },
+    {
+      "title": "GitHub - tsubotti63/garmin-running-data-normalizer: Local-first Python CLI and local browser GUI that turn Garmin Account Data Export into reproducible running, FIT, sleep, HRV, and training datasets with QA and provenance. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/tsubotti63/garmin-running-data-normalizer",
+      "level": 2,
+      "author": "tsubotti63"
+    },
+    {
+      "title": "Track workouts with your Fitbit device and Google Pixel Watch",
+      "type": "Docs",
+      "url": "https://support.google.com/googlehealth/answer/14237206?hl=en",
+      "level": 2,
+      "author": "Google Health Help Center"
+    },
+    {
+      "title": "GitHub - lpierron/garmin-health-history: Download Garmin Connect history and analyse the link between physical activity and health indicators · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/lpierron/garmin-health-history",
+      "level": 2,
+      "author": "lpierron"
+    },
+    {
+      "title": "GitHub - tcgoetz/GarminDB: Download and parse data from Garmin Connect or a Garmin watch, FitBit CSV, and MS Health CSV files into and analyze data in Sqlite serverless databases with Jupyter notebooks. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/tcgoetz/GarminDB",
+      "level": 2,
+      "author": "tcgoetz"
+    },
+    {
+      "title": "GitHub - markwk/ts4health: Time Series Data Analysis, Visualization and Forecasting with Python for Health and Self · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/markwk/ts4health",
+      "level": 2,
+      "author": "markwk"
+    },
+    {
+      "title": "GitHub - blockfeed/oura-ring-graph-generator: Generate publication-quality graphs from Oura Ring exports via the Oura Cloud API · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/blockfeed/oura-ring-graph-generator",
+      "level": 2,
+      "author": "blockfeed"
+    },
+    {
+      "title": "How to add, edit, or delete Google Health data & activities - Android phone & tablet",
+      "type": "Docs",
+      "url": "https://support.google.com/googlehealth/answer/14236402?co=GENIE.Platform%3DAndroid&hl=en",
+      "level": 2,
+      "author": "Google Health Help Center"
+    },
+    {
+      "title": "How connected app sharing works with your Google Fit data - Android phone & tablet - Google Fit Help",
+      "type": "Docs",
+      "url": "https://support.google.com/fit/answer/10066796?hl=en",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "My Activities Are Set to “Everyone”; Where Does That Data Go on Strava? | Strava Help Center",
+      "type": "Docs",
+      "url": "https://support.strava.com/en-us/articles/15401700-my-activities-are-set-to-everyone-where-does-that-data-go-on-strava",
+      "level": 2,
+      "author": "Strava"
+    },
+    {
+      "title": "Use GPS on your Fitbit device or Pixel Watch",
+      "type": "Docs",
+      "url": "https://support.google.com/googlehealth/answer/14225688?hl=en",
+      "level": 2,
+      "author": "Google Health Help Center"
+    },
+    {
+      "title": "Manage Google Fit's permissions - Android phone & tablet - Google Fit Help",
+      "type": "Docs",
+      "url": "https://support.google.com/fit/answer/9488336?hl=en",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Learn about cardio load and target load",
+      "type": "Docs",
+      "url": "https://support.google.com/googlehealth/answer/15402655?hl=en",
+      "level": 2,
+      "author": "Google Health Help Center"
+    },
+    {
+      "title": "How location tracking works with your Google Fit data - Android phone & tablet - Google Fit Help",
+      "type": "Docs",
+      "url": "https://support.google.com/fit/answer/10066791?hl=en",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "How to get the best GPS results on Android",
+      "type": "Docs",
+      "url": "https://help.runkeeper.com/en/hc/how-to-get-the-best-gps-results-0",
+      "level": 2,
+      "author": "Runkeeper Help Center"
+    },
+    {
+      "title": "Connect third-party devices & apps to the Google Health app",
+      "type": "Docs",
+      "url": "https://support.google.com/googlehealth/answer/14236613?hl=en",
+      "level": 2,
+      "author": "Google Health Help Center"
+    },
+    {
+      "title": "How to get the best GPS results on iPhone",
+      "type": "Docs",
+      "url": "https://help.runkeeper.com/en/hc/how-to-get-the-best-gps-results",
+      "level": 2,
+      "author": "Runkeeper Help Center"
+    },
+    {
+      "title": "Delete your data from Google Fit - Android phone and tablet - Google Fit Help",
+      "type": "Docs",
+      "url": "https://support.google.com/fit/answer/9592657?hl=en-au",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Learn more about Google Play services for fitness - Android Help",
+      "type": "Docs",
+      "url": "https://support.google.com/android/answer/13134570?hl=en",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "How accurate are Fitbit devices?",
+      "type": "Docs",
+      "url": "https://support.google.com/googlehealth/answer/14236920?hl=en",
+      "level": 2,
+      "author": "Google Health Help Center"
+    },
+    {
+      "title": "How does my Fitbit device calculate my daily activity?",
+      "type": "Docs",
+      "url": "https://support.google.com/googlehealth/answer/14237111?hl=en",
+      "level": 2,
+      "author": "Google Health Help Center"
+    },
+    {
+      "title": "Learn why Google Health app requires location services - Android phone & tablet",
+      "type": "Docs",
+      "url": "https://support.google.com/googlehealth/answer/14236528?co=GENIE.Platform%3DAndroid&hl=en",
+      "level": 2,
+      "author": "Google Health Help Center"
+    },
+    {
+      "title": "Understand and manage your training load with Suunto",
+      "type": "Article",
+      "url": "https://www.suunto.com/en-sg/sports/News-Articles-container-page/understand-and-manage-your-training-load-with-suunto/",
+      "level": 2,
+      "author": "Suunto"
+    },
+    {
+      "title": "Training Stress Score in Suunto app",
+      "type": "Article",
+      "url": "https://www.suunto.com/en-gb/sports/News-Articles-container-page/training-stress-score-in-suunto-app/",
+      "level": 2,
+      "author": "Suunto"
+    },
+    {
+      "title": "Wahoo Fitness Metrics explained",
+      "type": "Course",
+      "url": "https://support.wahoofitness.com/hc/en-us/articles/29868373177746-Wahoo-Fitness-Metrics-explained",
+      "level": 2,
+      "author": "Wahoo"
+    },
+    {
+      "title": "personal-health-dashboard/README.md at main · mrf/personal-health-dashboard · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/mrf/personal-health-dashboard/blob/main/README.md",
+      "level": 2,
+      "author": "mrf"
+    },
+    {
+      "title": "GitHub - AT-TMC/Apple-Health-Data-Analysis · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/AT-TMC/Apple-Health-Data-Analysis",
+      "level": 2,
+      "author": "AT-TMC"
+    },
+    {
+      "title": "GitHub - Thijsn04/AppleHealthDashboard: Privacy-first, 100% local Streamlit dashboard for your full Apple Health export with sleep, heart, workouts, rings, body and cross-metric insights. DuckDB-backed. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/Thijsn04/AppleHealthDashboard",
+      "level": 2,
+      "author": "Thijsn04"
+    },
+    {
+      "title": "GitHub - jimtyhurst/fitbit_data_viewer: Applications for extracting and displaying Fitbit data, providing views that are not available in the standard phone app. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/jimtyhurst/fitbit_data_viewer",
+      "level": 2,
+      "author": "jimtyhurst"
+    },
+    {
+      "title": "GitHub - jsedlacek/fitdata · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/jsedlacek/fitdata",
+      "level": 2,
+      "author": "jsedlacek"
+    },
+    {
+      "title": "GitHub - Hank95/strava-local: A self-hosted web app for analyzing your Strava data locally. Import your activity exports, compute training metrics (TSS, CTL/ATL/TSB, HR zones), explore interactive heatmaps, and track your fitness, all without sending data to external servers. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/Hank95/strava-local",
+      "level": 2,
+      "author": "Hank95"
+    },
+    {
+      "title": "GitHub - cdoern/openactivity: CLI tool for pulling, analyzing, and exporting fitness activity data from Strava and Garmin. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/cdoern/openactivity",
+      "level": 2,
+      "author": "cdoern"
+    },
+    {
+      "title": "strava-analytics/README.md at main · gtrueb/strava-analytics · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/gtrueb/strava-analytics/blob/main/README.md",
+      "level": 2,
+      "author": "gtrueb"
+    },
+    {
+      "title": "GitHub - Prattyush15/StravaViz: Visualization and analysis of your personal fitness data from Strava · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/Prattyush15/StravaViz/",
+      "level": 2,
+      "author": "Prattyush15"
+    },
+    {
+      "title": "An Introduction to TrainingPeaks Metrics",
+      "type": "Course",
+      "url": "https://www.trainingpeaks.com/learn/articles/an-introduction-to-trainingpeaks-metrics/",
+      "level": 2,
+      "author": "TrainingPeaks"
+    },
+    {
+      "title": "GitHub - geoffkip/FitbitInsights: Analysis of my fitbit wearable data · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/geoffkip/FitbitInsights",
+      "level": 2,
+      "author": "geoffkip"
+    },
+    {
+      "title": "GitHub - schbz/FitbitEDA: A Jupyter Notebook for exploratory data analysis of Fitbit fitness tracker raw data archive files · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/schbz/FitbitEDA",
+      "level": 2,
+      "author": "schbz"
+    },
+    {
+      "title": "Dimensional Training Load (DTL)",
+      "type": "Course",
+      "url": "https://support.wahoofitness.com/hc/en-us/articles/30284965030802-Dimensional-Training-Load-DTL",
+      "level": 2,
+      "author": "Wahoo"
+    },
+    {
+      "title": "Understanding Ramp Rate in TrainingPeaks",
+      "type": "Course",
+      "url": "https://www.trainingpeaks.com/blog/understanding-trainingpeaks-ramp-rate-for-better-coaching/",
+      "level": 2,
+      "author": "TrainingPeaks"
+    },
+    {
+      "title": "IF and TSS with 4DP",
+      "type": "Course",
+      "url": "https://support.wahoofitness.com/hc/en-us/articles/4405243309330-IF-and-TSS-with-4DP",
+      "level": 2,
+      "author": "Wahoo"
+    },
+    {
+      "title": "Training Stress Scores (TSS) Explained",
+      "type": "Course",
+      "url": "https://help.trainingpeaks.com/hc/en-us/articles/204071944-Training-Stress-Scores-TSS-Explained",
+      "level": 2,
+      "author": "TrainingPeaks"
+    },
+    {
+      "title": "My Readiness",
+      "type": "Course",
+      "url": "https://support.wahoofitness.com/hc/en-us/articles/39950425572498-My-Readiness",
+      "level": 2,
+      "author": "Wahoo"
+    },
+    {
+      "title": "Estimating Training Stress Score (TSS)",
+      "type": "Course",
+      "url": "https://www.trainingpeaks.com/learn/articles/estimating-training-stress-score-tss/",
+      "level": 2,
+      "author": "TrainingPeaks"
+    },
+    {
+      "title": "Short Term Load (STL), Long Term Load (LTL), and Training Trends",
+      "type": "Course",
+      "url": "https://support.wahoofitness.com/hc/en-us/articles/30285190771346-Short-Term-Load-STL-Long-Term-Load-LTL-and-Training-Trends",
+      "level": 2,
+      "author": "Wahoo"
+    },
+    {
+      "title": "Advanced Analysis Metrics",
+      "type": "Course",
+      "url": "https://help.trainingpeaks.com/hc/en-us/articles/204072154-Advanced-Analysis-Metrics",
+      "level": 2,
+      "author": "TrainingPeaks"
+    },
+    {
+      "title": "Apple Health Data How to Export Analyze Visualize Guide - ryanpraski.com",
+      "type": "Article",
+      "url": "https://www.ryanpraski.com/apple-health-data-how-to-export-analyze-visualize-guide/",
+      "level": 2,
+      "author": "www.ryanpraski.com"
+    },
+    {
+      "title": "Apple Watch Analytics: Scatter Plots with Python and Jupyter Notebooks - Welcome",
+      "type": "Article",
+      "url": "https://dailydataapps.com/apple-watch-workout-data-with-python-and-jupyter-notebooks/",
+      "level": 2,
+      "author": "dailydataapps.com"
+    },
+    {
+      "title": "How to import and use Apple Health data with R · A little lab",
+      "type": "Article",
+      "url": "https://edimah.github.io/blog/2025/importing-and-visualising-fitness-data/",
+      "level": 2,
+      "author": "edimah.github.io"
+    },
+    {
+      "title": "Strava data analysis using Python and R | Daniel Roelfs",
+      "type": "Article",
+      "url": "https://danielroelfs.com/posts/strava-data-analysis-in-python-and-r/",
+      "level": 2,
+      "author": "danielroelfs.com"
+    },
+    {
+      "title": "Analysing your Strava workouts with Python | Olly Britton",
+      "type": "Article",
+      "url": "https://ollybritton.com/blog/strava/",
+      "level": 2,
+      "author": "ollybritton.com"
+    },
+    {
+      "title": "How to Export, Parse and Explore Your Apple Health Data with Python | Mark Koester",
+      "type": "Article",
+      "url": "https://www.markwk.com/data-analysis-for-apple-health.html",
+      "level": 2,
+      "author": "www.markwk.com"
+    },
+    {
+      "title": "Apple Watch Data in R",
+      "type": "Article",
+      "url": "https://world.hey.com/catlin/apple-watch-data-in-r-fa7bc751",
+      "level": 2,
+      "author": "world.hey.com"
+    },
+    {
+      "title": "Back up & restore your Health Connect data - Android Help",
+      "type": "Docs",
+      "url": "https://support.google.com/android/answer/15323271?hl=en-5",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Strava Beacon | Strava Help Center",
+      "type": "Docs",
+      "url": "https://support.strava.com/en-us/articles/15401829-strava-beacon",
+      "level": 2,
+      "author": "Strava"
+    },
+    {
+      "title": "How do I use Health Connect with the Google Health app? - Google Health Help Center",
+      "type": "Docs",
+      "url": "https://support.google.com/googlehealth/answer/14506680?hl=en",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "How Does Strava Use My Synced Contacts and Connections? | Strava Help Center",
+      "type": "Docs",
+      "url": "https://support.strava.com/en-us/articles/15402047-how-does-strava-use-my-synced-contacts-and-connections",
+      "level": 2,
+      "author": "Strava"
+    },
+    {
+      "title": "How Do I Delete My Strava Account? | Strava Help Center",
+      "type": "Docs",
+      "url": "https://support.strava.com/en-us/articles/15401906-how-do-i-delete-my-strava-account",
+      "level": 2,
+      "author": "Strava"
+    },
+    {
+      "title": "How Do I Export My Strava Data? | Strava Help Center",
+      "type": "Docs",
+      "url": "https://support.strava.com/en-us/articles/15401919-how-do-i-export-my-strava-data",
+      "level": 2,
+      "author": "Strava"
+    },
+    {
+      "title": "How Do I Hide Details From My Activities on Strava? | Strava Help Center",
+      "type": "Docs",
+      "url": "https://support.strava.com/en-us/articles/15401769-how-do-i-hide-details-from-my-activities-on-strava",
+      "level": 2,
+      "author": "Strava"
+    },
+    {
+      "title": "Privacy Zones – Ride with GPS Help Center",
+      "type": "Article",
+      "url": "https://support.ridewithgps.com/hc/en-us/articles/4419030783643-Privacy-Zones",
+      "level": 1,
+      "author": "Ride with GPS"
+    },
+    {
+      "title": "Live Tracking: Share your live location – komoot",
+      "type": "Article",
+      "url": "https://support.komoot.com/hc/en-us/articles/10365451254298-Live-Tracking-Share-your-live-location",
+      "level": 1,
+      "author": "komoot"
+    },
+    {
+      "title": "Privacy Settings – Ride with GPS Help Center",
+      "type": "Article",
+      "url": "https://support.ridewithgps.com/hc/en-us/articles/4431569889435-Privacy-Settings",
+      "level": 1,
+      "author": "Ride with GPS"
+    },
+    {
+      "title": "Heatmaps: Frequently Asked Questions (FAQ) – komoot",
+      "type": "Article",
+      "url": "https://support.komoot.com/hc/en-us/articles/9468742939802-Heatmaps-Frequently-Asked-Questions-FAQ",
+      "level": 1,
+      "author": "komoot"
+    },
+    {
+      "title": "Manage profile and content visibility – komoot",
+      "type": "Article",
+      "url": "https://support.komoot.com/hc/en-us/articles/10197721520794-Manage-profile-and-content-visibility",
+      "level": 1,
+      "author": "komoot"
+    },
+    {
+      "title": "Delete your komoot account and personal data – komoot",
+      "type": "Article",
+      "url": "https://support.komoot.com/hc/en-us/articles/9939697895578-Delete-your-komoot-account-and-personal-data",
+      "level": 1,
+      "author": "komoot"
+    },
+    {
+      "title": "Record an activity – komoot",
+      "type": "Article",
+      "url": "https://support.komoot.com/hc/en-us/articles/10207928747546-Record-an-activity",
+      "level": 1,
+      "author": "komoot"
+    },
+    {
+      "title": "Manage your privacy zones – komoot",
+      "type": "Article",
+      "url": "https://support.komoot.com/hc/en-us/articles/10193637880986-Manage-your-privacy-zones",
+      "level": 1,
+      "author": "komoot"
+    },
+    {
+      "title": "Track your adventure streak – komoot",
+      "type": "Article",
+      "url": "https://support.komoot.com/hc/en-us/articles/10360857667226-Track-your-adventure-streak",
+      "level": 1,
+      "author": "komoot"
+    },
+    {
+      "title": "Health Apps and Services",
+      "type": "Article",
+      "url": "https://ww2.coastal.edu/mmurphy2/materials/privacy/health/apps/index.html",
+      "level": 2,
+      "author": "Coastal Carolina University"
+    },
+    {
+      "title": "Fitness Trackers",
+      "type": "Article",
+      "url": "https://ww2.coastal.edu/mmurphy2/materials/privacy/health/fitness-trackers/index.html",
+      "level": 2,
+      "author": "Coastal Carolina University"
+    },
+    {
+      "title": "Factory Reset an Oura Product",
+      "type": "Course",
+      "url": "https://support.ouraring.com/hc/en-us/articles/360025446854-Factory-Reset-an-Oura-Product",
+      "level": 2,
+      "author": "Oura"
+    },
+    {
+      "title": "Troubleshooting Sharing to 3rd Party apps.",
+      "type": "Course",
+      "url": "https://support.wahoofitness.com/hc/en-us/articles/4402747288466-Troubleshooting-Sharing-to-3rd-Party-apps",
+      "level": 2,
+      "author": "Wahoo"
+    },
+    {
+      "title": "Authorize an app partner to sync routes, planned workouts, completed rides, or segments",
+      "type": "Course",
+      "url": "https://support.wahoofitness.com/hc/en-us/articles/23541803136530-Authorize-an-app-partner-to-sync-routes-planned-workouts-completed-rides-or-segments",
+      "level": 2,
+      "author": "Wahoo"
+    },
+    {
+      "title": "How to Use the Oura App",
+      "type": "Course",
+      "url": "https://support.ouraring.com/hc/en-us/articles/360058599753-How-to-Use-the-Oura-App",
+      "level": 2,
+      "author": "Oura"
+    },
+    {
+      "title": "Using Tags",
+      "type": "Course",
+      "url": "https://support.ouraring.com/hc/en-us/articles/360038676993-Using-Tags",
+      "level": 2,
+      "author": "Oura"
+    },
+    {
+      "title": "Troubleshooting Gaps in Sleep Data",
+      "type": "Course",
+      "url": "https://support.ouraring.com/hc/en-us/articles/39695406607507-Troubleshooting-Gaps-in-Sleep-Data",
+      "level": 2,
+      "author": "Oura"
+    },
+    {
+      "title": "Activity Contributors",
+      "type": "Course",
+      "url": "https://support.ouraring.com/hc/en-us/articles/360055901214-Activity-Contributors",
+      "level": 2,
+      "author": "Oura"
+    },
+    {
+      "title": "Sleep Score",
+      "type": "Course",
+      "url": "https://support.ouraring.com/hc/en-us/articles/360025445574-Sleep-Score",
+      "level": 2,
+      "author": "Oura"
+    },
+    {
+      "title": "Readiness Contributors",
+      "type": "Course",
+      "url": "https://support.ouraring.com/hc/en-us/articles/360057791533-Readiness-Contributors",
+      "level": 2,
+      "author": "Oura"
+    },
+    {
+      "title": "Create & Manage an Oura Account",
+      "type": "Course",
+      "url": "https://support.ouraring.com/hc/en-us/articles/360025441234-Create-Manage-an-Oura-Account",
+      "level": 2,
+      "author": "Oura"
+    },
+    {
+      "title": "Readiness Score",
+      "type": "Course",
+      "url": "https://support.ouraring.com/hc/en-us/articles/360025589793-Readiness-Score",
+      "level": 2,
+      "author": "Oura"
+    },
+    {
+      "title": "Sleep Contributors",
+      "type": "Course",
+      "url": "https://support.ouraring.com/hc/en-us/articles/360057792293-Sleep-Contributors",
+      "level": 2,
+      "author": "Oura"
+    },
+    {
+      "title": "IEEE Digital Privacy Podcast: Episode 15 - IEEE Digital Privacy",
+      "type": "Article",
+      "url": "https://digitalprivacy.ieee.org/media-center/podcasts/episode-15-puja-modha/",
+      "level": 1,
+      "author": "IEEE Digital Privacy"
+    },
+    {
+      "title": "How Data Mining Targets Fun and Self-Improvement – From to Data to Information: Graduate Student Investigations into the Rhetorics of Digital Surveillance",
+      "type": "Article",
+      "url": "https://uen.pressbooks.pub/fromdatatoinfo/chapter/how-data-mining-targets-fun-and-self-improvement/",
+      "level": 1,
+      "author": "Utah Education Network"
+    },
+    {
+      "title": "How to Choose a Smartwatch or Fitness Tracker - Consumer Reports",
+      "type": "Article",
+      "url": "https://www.consumerreports.org/electronics-computers/fitness-trackers/buying-guide/",
+      "level": 1,
+      "author": "Consumer Reports"
+    },
+    {
+      "title": "Wearables | Gift Guide | eSafety Commissioner",
+      "type": "Article",
+      "url": "https://www.esafety.gov.au/parents/resources/gift-guide/wearables",
+      "level": 1,
+      "author": "eSafety Commissioner"
+    },
+    {
+      "title": "Share an activity to a third party app [Wahoo app]",
+      "type": "Course",
+      "url": "https://support.wahoofitness.com/hc/en-us/articles/204280874-Share-an-activity-to-a-third-party-app-Wahoo-app",
+      "level": 2,
+      "author": "Wahoo"
+    },
+    {
+      "title": "Privacy - FAQ",
+      "type": "Course",
+      "url": "https://support.withings.com/hc/en-us/articles/4404719917457-Privacy-FAQ",
+      "level": 2,
+      "author": "Withings"
+    },
+    {
+      "title": "Withings App - Exporting your data",
+      "type": "Course",
+      "url": "https://support.withings.com/hc/en-us/articles/31647944317201-Withings-App-Exporting-your-data",
+      "level": 2,
+      "author": "Withings"
+    },
+    {
+      "title": "Withings App - Online Dashboard - Exporting my data",
+      "type": "Course",
+      "url": "https://support.withings.com/hc/en-us/articles/201491377-Withings-App-Online-Dashboard-Exporting-my-data",
+      "level": 2,
+      "author": "Withings"
+    },
+    {
+      "title": "Partner Apps - Learn more about our Privacy Policy for Partner Apps",
+      "type": "Course",
+      "url": "https://support.withings.com/hc/en-us/articles/18903134461713-Partner-Apps-Learn-more-about-our-Privacy-Policy-for-Partner-Apps",
+      "level": 2,
+      "author": "Withings"
+    },
+    {
+      "title": "Sleep Analyzer (EU & ROW) - Reading my Sleep Data and Diary (Health Report)",
+      "type": "Course",
+      "url": "https://support.withings.com/hc/en-us/articles/4696277504785-Sleep-Analyzer-EU-ROW-Reading-my-Sleep-Data-and-Diary-Health-Report",
+      "level": 2,
+      "author": "Withings"
+    },
+    {
+      "title": "Digital Health for All: How to Ask AI Questions about Health",
+      "type": "Docs",
+      "url": "https://guides.hsict.library.utoronto.ca/c.php?g=735918&p=5458902",
+      "level": 2,
+      "author": "University Health Network, Patient & Family Learning Centres"
+    },
+    {
+      "title": "How to Use HRV to Improve Recovery and Training | Suunto",
+      "type": "Course",
+      "url": "https://www.suunto.com/en-us/sports/News-Articles-container-page/how-to-use-hrv-to-optimize-your-recovery/",
+      "level": 2,
+      "author": "Suunto"
+    },
+    {
+      "title": "Connected Exercise Machines and Workout Data",
+      "type": "Article",
+      "url": "https://pressbooks.cuny.edu/homefitness/chapter/connected-exercise-machines-and-workout-data/",
+      "level": 2,
+      "author": "City University of New York"
+    },
+    {
+      "title": "Wearable Fitness Trackers",
+      "type": "Article",
+      "url": "https://pressbooks.cuny.edu/homefitness/chapter/wearable-fitness-trackers/",
+      "level": 2,
+      "author": "City University of New York"
+    },
+    {
+      "title": "A Day in the Life of Your Data",
+      "type": "Article",
+      "url": "https://labs.icahn.mssm.edu/ensarilab/a-day-in-the-life-of-your-data/",
+      "level": 2,
+      "author": "Icahn School of Medicine at Mount Sinai"
+    },
+    {
+      "title": "Fitness Apps for Home Workouts",
+      "type": "Article",
+      "url": "https://pressbooks.cuny.edu/homefitness/chapter/fitness-apps-for-home-workouts/",
+      "level": 2,
+      "author": "City University of New York"
+    },
+    {
+      "title": "How to Track Home Fitness Progress",
+      "type": "Article",
+      "url": "https://pressbooks.cuny.edu/homefitness/chapter/tracking-home-fitness-progress/",
+      "level": 2,
+      "author": "City University of New York"
+    },
+    {
+      "title": "Patient Portal Information",
+      "type": "Course",
+      "url": "https://shs.gmu.edu/about/ptportal-info/",
+      "level": 2,
+      "author": "George Mason University"
+    },
+    {
+      "title": "Patient Portal General Information",
+      "type": "Course",
+      "url": "https://www.stonybrookmedicine.edu/MyHealtheLife",
+      "level": 2,
+      "author": "Stony Brook Medicine"
+    },
+    {
+      "title": "Understand AI",
+      "type": "Course",
+      "url": "https://library.highline.edu/ai-literacy/understand",
+      "level": 2,
+      "author": "Highline College"
+    },
+    {
+      "title": "Distinguishing Between Types of Sources",
+      "type": "Article",
+      "url": "https://open.lib.umn.edu/sleepeatandexercise/chapter/distinguishing-between-types-of-sources/",
+      "level": 2,
+      "author": "University of Minnesota"
+    },
+    {
+      "title": "SIFT for AI",
+      "type": "Article",
+      "url": "https://library.highline.edu/ai-literacy/sift",
+      "level": 2,
+      "author": "Highline College"
+    },
+    {
+      "title": "Common Mistakes in Using Sources of Health Information",
+      "type": "Article",
+      "url": "https://open.lib.umn.edu/sleepeatandexercise/chapter/common-mistakes-in-using-sources-of-health-information/",
+      "level": 2,
+      "author": "University of Minnesota"
+    },
+    {
+      "title": "Why Is It So Difficult To Determine Credibility?",
+      "type": "Article",
+      "url": "https://open.lib.umn.edu/sleepeatandexercise/chapter/why-is-it-so-difficult-to-determine-credibility/",
+      "level": 2,
+      "author": "University of Minnesota"
+    },
+    {
+      "title": "Ethics, Privacy, Copyright and Integrity",
+      "type": "Course",
+      "url": "https://libguides.andrews.edu/ai/9",
+      "level": 2,
+      "author": "Andrews University"
+    },
+    {
+      "title": "Lesson 2: Critical Thinking - Human Wisdom for the Age of AI Faculty Guide | Artificial Intelligence | Northern Illinois University",
+      "type": "Course",
+      "url": "https://www.niu.edu/artificial-intelligence/students/guide/human-wisdom/faculty-guide/critical-thinking.shtml",
+      "level": 2,
+      "author": "Northern Illinois University"
+    },
+    {
+      "title": "Questions to Ask Yourself When Analyzing the Credibility of a Source",
+      "type": "Course",
+      "url": "https://open.lib.umn.edu/sleepeatandexercise/chapter/questions-to-ask-yourself-when-analyzing-the-credibility-of-a-source/",
+      "level": 2,
+      "author": "University of Minnesota"
+    },
+    {
+      "title": "Prompting for Research and Learning",
+      "type": "Course",
+      "url": "https://libguides.andrews.edu/ai/7",
+      "level": 2,
+      "author": "Andrews University"
+    },
+    {
+      "title": "AI and Research at JWL",
+      "type": "Course",
+      "url": "https://libguides.andrews.edu/ai/4",
+      "level": 2,
+      "author": "Andrews University"
+    },
+    {
+      "title": "AI Research Tools",
+      "type": "Course",
+      "url": "https://libguides.andrews.edu/ai/5",
+      "level": 2,
+      "author": "Andrews University"
+    },
+    {
+      "title": "Apple Watch Complications & Companion App",
+      "type": "Docs",
+      "url": "https://support.ouraring.com/hc/en-us/articles/12741671118739-Apple-Watch-Complications-Companion-App",
+      "level": 1,
+      "author": "Oura"
+    },
+    {
+      "title": "The Research Process Tutorial: Fact Check with SIFT",
+      "type": "Docs",
+      "url": "https://guides.library.illinoisstate.edu/beginresearch/sift",
+      "level": 2,
+      "author": "Illinois State University"
+    },
+    {
+      "title": "AI and Information Literacy: Assess Content",
+      "type": "Docs",
+      "url": "https://guides.hshsl.umaryland.edu/c.php?g=1402917&p=10381525",
+      "level": 2,
+      "author": "University of Maryland, Baltimore"
+    },
+    {
+      "title": "AI in the Library: Evaluating AI Information",
+      "type": "Docs",
+      "url": "https://libguides.andrews.edu/ai/8",
+      "level": 2,
+      "author": "Andrews University"
+    },
+    {
+      "title": "Evaluating GenAI Outputs",
+      "type": "Docs",
+      "url": "https://libguides.usask.ca/gen_ai/evaluating",
+      "level": 2,
+      "author": "University of Saskatchewan"
+    },
+    {
+      "title": "Evaluating Information: Tip: Generative AI",
+      "type": "Docs",
+      "url": "https://guides.lib.uw.edu/research/evaluate/AI",
+      "level": 2,
+      "author": "University of Washington"
+    },
+    {
+      "title": "Media Literacy: Deepfakes",
+      "type": "Docs",
+      "url": "https://guides.lib.lsu.edu/medialiteracy/deepfakes",
+      "level": 2,
+      "author": "Louisiana State University"
+    },
+    {
+      "title": "Using Generative AI: Evaluating AI Content",
+      "type": "Docs",
+      "url": "https://guides.library.ualberta.ca/generative-ai/evaluation",
+      "level": 2,
+      "author": "University of Alberta"
+    },
+    {
+      "title": "Evaluating Online Health Information",
+      "type": "Docs",
+      "url": "https://guides.library.ubc.ca/healthmisinformation/evaluation",
+      "level": 2,
+      "author": "University of British Columbia"
+    },
+    {
+      "title": "Patient and Family Education Resources: How to Evaluate Information",
+      "type": "Docs",
+      "url": "https://guides.hsict.library.utoronto.ca/PatientFamilyEducationResources/informationevaluation",
+      "level": 2,
+      "author": "University of Toronto"
+    },
+    {
+      "title": "Find Reliable Health Information: Can I Trust the Information?",
+      "type": "Docs",
+      "url": "https://libguides.sdsu.edu/health/evaluate",
+      "level": 2,
+      "author": "San Diego State University"
+    },
+    {
+      "title": "Consumer Health Information: Evaluating Health Information",
+      "type": "Docs",
+      "url": "https://libguides.bentley.edu/ConsumerHealth/EvaluatingSources",
+      "level": 2,
+      "author": "Bentley University"
+    },
+    {
+      "title": "Fact Checking and Misinformation: SIFT Method",
+      "type": "Docs",
+      "url": "https://library.usfca.edu/c.php?g=587254&p=10564218",
+      "level": 2,
+      "author": "University of San Francisco"
+    },
+    {
+      "title": "Generative AI: Evaluating AI-generated Content",
+      "type": "Docs",
+      "url": "https://guides.library.mun.ca/c.php?g=746056&p=5403148",
+      "level": 2,
+      "author": "Memorial University of Newfoundland"
+    },
+    {
+      "title": "Fact Checking",
+      "type": "Docs",
+      "url": "https://library.une.edu/research-skills/evaluating-sources/fact-checking/",
+      "level": 2,
+      "author": "University of New England"
+    },
+    {
+      "title": "Partner Integrations",
+      "type": "Docs",
+      "url": "https://support.ouraring.com/hc/en-us/articles/10705471244947-Partner-Integrations",
+      "level": 1,
+      "author": "Oura"
+    },
+    {
+      "title": "How Oura Protects Your Data",
+      "type": "Docs",
+      "url": "https://support.ouraring.com/hc/en-us/articles/360025586673-How-Oura-Protects-Your-Data",
+      "level": 1,
+      "author": "Oura"
+    },
+    {
+      "title": "Apple Health Integration",
+      "type": "Docs",
+      "url": "https://support.ouraring.com/hc/en-us/articles/360025438734-Apple-Health-Integration",
+      "level": 1,
+      "author": "Oura"
+    },
+    {
+      "title": "Export & Share Your Oura Data",
+      "type": "Docs",
+      "url": "https://support.ouraring.com/hc/en-us/articles/360025441594-Export-Share-Your-Oura-Data",
+      "level": 1,
+      "author": "Oura"
+    },
+    {
+      "title": "Health Connect by Android Integration",
+      "type": "Docs",
+      "url": "https://support.ouraring.com/hc/en-us/articles/10786105824531-Health-Connect-by-Android-Integration",
+      "level": 1,
+      "author": "Oura"
+    },
+    {
+      "title": "Strava Integration",
+      "type": "Docs",
+      "url": "https://support.ouraring.com/hc/en-us/articles/10766662499219-Strava-Integration",
+      "level": 1,
+      "author": "Oura"
+    },
+    {
+      "title": "Transfer Your Oura Data to a New Phone",
+      "type": "Docs",
+      "url": "https://support.ouraring.com/hc/en-us/articles/360025592293-Transfer-Your-Oura-Data-to-a-New-Phone",
+      "level": 1,
+      "author": "Oura"
+    },
+    {
+      "title": "Oura Widgets",
+      "type": "Docs",
+      "url": "https://support.ouraring.com/hc/en-us/articles/11785597429907-Oura-Widgets",
+      "level": 1,
+      "author": "Oura"
+    },
+    {
+      "title": "Psychiatry.org - The App Evaluation Model",
+      "type": "Article",
+      "url": "https://www.psychiatry.org/psychiatrists/practice/mental-health-apps/the-app-evaluation-model",
+      "level": 1,
+      "author": "American Psychiatric Association"
+    },
+    {
+      "title": "Psychiatry.org - Experts Offer Tips for Navigating Mental Health Apps for Youth",
+      "type": "Article",
+      "url": "https://www.psychiatry.org/News-room/APA-Blogs/Navigating-Mental-Health-Apps-for-Youth",
+      "level": 1,
+      "author": "American Psychiatric Association"
+    },
+    {
+      "title": "Understanding your readiness score in the Google Health app",
+      "type": "Course",
+      "url": "https://support.google.com/googlehealth/answer/14236710?hl=en-GB",
+      "level": 2,
+      "author": "Google / Fitbit"
+    },
+    {
+      "title": "Use Samsung Health sleep monitoring on your Galaxy Watch",
+      "type": "Course",
+      "url": "https://www.samsung.com/us/support/answer/ANS10003657/",
+      "level": 2,
+      "author": "Samsung"
+    },
+    {
+      "title": "Samsung Health has incorrect or missing sleep data",
+      "type": "Course",
+      "url": "https://www.samsung.com/us/support/troubleshoot/TSG10003901/",
+      "level": 2,
+      "author": "Samsung"
+    },
+    {
+      "title": "FAQs on privacy: Google Health",
+      "type": "Course",
+      "url": "https://support.google.com/product-documentation/answer/13532616?hl=en-GB&ref_topic=13510581",
+      "level": 2,
+      "author": "Google / Fitbit"
+    },
+    {
+      "title": "Training Load Pro",
+      "type": "Course",
+      "url": "https://support.polar.com/en/training-load-pro",
+      "level": 2,
+      "author": "Polar"
+    },
+    {
+      "title": "Connect accessories and apps to Samsung Health",
+      "type": "Course",
+      "url": "https://www.samsung.com/us/support/answer/ANS10001380/",
+      "level": 2,
+      "author": "Samsung"
+    },
+    {
+      "title": "Recovery Pro or Nightly Recharge – which is the right one for me?",
+      "type": "Course",
+      "url": "https://support.polar.com/en/recovery-pro-or-nightly-recharge-which-is-the-right-one-for-me?product_id=26179",
+      "level": 2,
+      "author": "Polar"
+    },
+    {
+      "title": "Manage your Google Health Coach data & personalization",
+      "type": "Course",
+      "url": "https://support.google.com/googlehealth/answer/17055092?hl=en&ref_topic=14237005",
+      "level": 2,
+      "author": "Google / Fitbit"
+    },
+    {
+      "title": "Learn about Google Health sleep stages",
+      "type": "Course",
+      "url": "https://support.google.com/googlehealth/answer/14236712?hl=en-GB&ref_topic=14236503",
+      "level": 2,
+      "author": "Google / Fitbit"
+    },
+    {
+      "title": "Samsung Health data is not syncing between Galaxy watch and phone",
+      "type": "Course",
+      "url": "https://www.samsung.com/us/support/troubleshoot/TSG10004735/",
+      "level": 2,
+      "author": "Samsung"
+    },
+    {
+      "title": "How Garmin’s Body Battery Can Teach You to Thrive",
+      "type": "Course",
+      "url": "https://www.garmin.com/en-US/blog/fitness/body-battery-thrive/",
+      "level": 2,
+      "author": "Garmin"
+    },
+    {
+      "title": "What's the Sleep Score in the Google Health app",
+      "type": "Course",
+      "url": "https://support.google.com/googlehealth/answer/14236513?hl=en-VU",
+      "level": 2,
+      "author": "Google / Fitbit"
+    },
+    {
+      "title": "5 reasons your Body Battery says you’re running low",
+      "type": "Course",
+      "url": "https://www.garmin.com/en-US/blog/fitness/5-reasons-your-body-battery-running-low/",
+      "level": 2,
+      "author": "Garmin"
+    },
+    {
+      "title": "Find out what data Fitbit and Pixel Watch collect for Google Account users",
+      "type": "Course",
+      "url": "https://support.google.com/product-documentation/answer/14811751?hl=en-IN",
+      "level": 2,
+      "author": "Google / Fitbit"
+    },
+    {
+      "title": "Track sleep with Google Health",
+      "type": "Course",
+      "url": "https://support.google.com/googlehealth/answer/14236407?hl=en-BB",
+      "level": 2,
+      "author": "Google / Fitbit"
+    },
+    {
+      "title": "Find out what data Fitbit collects for Fitbit account users",
+      "type": "Course",
+      "url": "https://support.google.com/product-documentation/answer/14779613?hl=en-GB",
+      "level": 2,
+      "author": "Google / Fitbit"
+    },
+    {
+      "title": "Control your Google Health data",
+      "type": "Course",
+      "url": "https://support.google.com/googlehealth/answer/14286982?hl=en",
+      "level": 2,
+      "author": "Google / Fitbit"
+    },
+    {
+      "title": "How do I export my Google Health data?",
+      "type": "Course",
+      "url": "https://support.google.com/googlehealth/answer/14236615?hl=en-MS",
+      "level": 2,
+      "author": "Google / Fitbit"
+    },
+    {
+      "title": "Does your health app protect your sensitive info? | Consumer Advice",
+      "type": "Article",
+      "url": "https://consumer.ftc.gov/consumer-alerts/2021/01/does-your-health-app-protect-your-sensitive-info",
+      "level": 2,
+      "author": "Federal Trade Commission"
+    },
+    {
+      "title": "Sleep Plus Stages™ sleep tracking",
+      "type": "Course",
+      "url": "https://support.polar.com/en/sleep-plus-stages-sleep-tracking",
+      "level": 2,
+      "author": "Polar"
+    },
+    {
+      "title": "MedlinePlus: Transcript for Evaluating Internet Health Information: A Tutorial",
+      "type": "Course",
+      "url": "https://medlineplus.gov/webeval/webevaltranscript.html",
+      "level": 2,
+      "author": "National Library of Medicine"
+    },
+    {
+      "title": "Garmin Sleep Score and Sleep Insights",
+      "type": "Course",
+      "url": "https://www.garmin.com/en-US/blog/health/garmin-sleep-score-and-sleep-insights/",
+      "level": 2,
+      "author": "Garmin"
+    },
+    {
+      "title": "Lesson 5 How To Evaluate the Reliability of Sources? – iHERE – Health Literacy Education",
+      "type": "Course",
+      "url": "https://ihere-digitalhealthed.eu/topic/lesson-5-how-to-evaluate-the-reliability-of-sources/",
+      "level": 2,
+      "author": "iHERE"
+    },
+    {
+      "title": "Nightly Recharge™ recovery measurement",
+      "type": "Course",
+      "url": "https://support.polar.com/en/nightly-recharge-recovery-measurement",
+      "level": 2,
+      "author": "Polar"
+    },
+    {
+      "title": "Why tracking your heart rate can help you get better sleep",
+      "type": "Course",
+      "url": "https://blog.google/products-and-platforms/devices/fitbit/heart-rate-tracking-sleep-benefits-fitbit/",
+      "level": 2,
+      "author": "Fitbit"
+    },
+    {
+      "title": "Download or erase your personal data from Samsung Health",
+      "type": "Course",
+      "url": "https://www.samsung.com/us/support/answer/ANS10001379/",
+      "level": 2,
+      "author": "Samsung"
+    },
+    {
+      "title": "How Garmin watches track your sleep, calculate sleep score",
+      "type": "Course",
+      "url": "https://www.garmin.com/en-US/blog/fitness/how-garmin-watches-track-your-sleep-calculate-sleep-score/",
+      "level": 2,
+      "author": "Garmin"
+    },
+    {
+      "title": "Sleep Plus Stages™ FAQs",
+      "type": "Course",
+      "url": "https://support.polar.com/en/sleep-plus-stages-faqs",
+      "level": 2,
+      "author": "Polar"
+    },
+    {
+      "title": "How we trained Fitbit’s Body Response feature to detect stress",
+      "type": "Course",
+      "url": "https://blog.google/products-and-platforms/devices/fitbit/how-we-trained-fitbits-body-response-feature-to-detect-stress/",
+      "level": 2,
+      "author": "Fitbit"
+    },
+    {
+      "title": "How to download all your data from the Polar ecosystem",
+      "type": "Course",
+      "url": "https://support.polar.com/en/how-to-download-all-your-data-from-polar-flow",
+      "level": 2,
+      "author": "Polar"
+    },
+    {
+      "title": "Nominated representatives",
+      "type": "Docs",
+      "url": "https://www.digitalhealth.gov.au/initiatives-and-programs/my-health-record/manage-your-record/privacy-and-access/nominated-representatives",
+      "level": 1,
+      "author": "Australian Digital Health Agency"
+    },
+    {
+      "title": "Get It - ONC - Office of the National Coordinator for Health Information Technology",
+      "type": "Docs",
+      "url": "https://healthit.gov/get-it-check-it-use-it/get-it/",
+      "level": 1,
+      "author": "ONC"
+    },
+    {
+      "title": "Using family and carer access – NHS App help - NHS",
+      "type": "Docs",
+      "url": "https://www.nhs.uk/nhs-app/help/profile/family-and-carer-access/",
+      "level": 1,
+      "author": "NHS"
+    },
+    {
+      "title": "Check It - ONC - Office of the National Coordinator for Health Information Technology",
+      "type": "Docs",
+      "url": "https://healthit.gov/get-it-check-it-use-it/check-it/",
+      "level": 1,
+      "author": "ONC"
+    },
+    {
+      "title": "Access history",
+      "type": "Docs",
+      "url": "https://www.digitalhealth.gov.au/initiatives-and-programs/my-health-record/manage-your-record/privacy-and-access/access-history",
+      "level": 1,
+      "author": "Australian Digital Health Agency"
+    },
+    {
+      "title": "Use It - ONC - Office of the National Coordinator for Health Information Technology",
+      "type": "Docs",
+      "url": "https://healthit.gov/get-it-check-it-use-it/use-it/",
+      "level": 1,
+      "author": "ONC"
+    },
+    {
+      "title": "Restrict access to your record",
+      "type": "Docs",
+      "url": "https://www.digitalhealth.gov.au/initiatives-and-programs/my-health-record/manage-your-record/privacy-and-access/restrict-access-to-your-record",
+      "level": 1,
+      "author": "Australian Digital Health Agency"
+    },
+    {
+      "title": "Restrict access to documents in your record",
+      "type": "Docs",
+      "url": "https://www.digitalhealth.gov.au/initiatives-and-programs/my-health-record/manage-your-record/privacy-and-access/restrict-access-to-documents-in-your-record",
+      "level": 1,
+      "author": "Australian Digital Health Agency"
+    },
+    {
+      "title": "Secondary use of data",
+      "type": "Docs",
+      "url": "https://www.digitalhealth.gov.au/initiatives-and-programs/my-health-record/manage-your-record/privacy-and-access/secondary-use-of-data",
+      "level": 1,
+      "author": "Australian Digital Health Agency"
+    },
+    {
+      "title": "View and update profile details",
+      "type": "Docs",
+      "url": "https://www.digitalhealth.gov.au/initiatives-and-programs/my-health-record/manage-your-record/profile-and-settings/view-and-update-profile-details",
+      "level": 1,
+      "author": "Australian Digital Health Agency"
+    },
+    {
+      "title": "Hide or remove documents from a record",
+      "type": "Docs",
+      "url": "https://www.digitalhealth.gov.au/initiatives-and-programs/my-health-record/manage-your-record/privacy-and-access/hide-or-remove-documents-from-a-record",
+      "level": 1,
+      "author": "Australian Digital Health Agency"
+    },
+    {
+      "title": "Notification and message settings",
+      "type": "Docs",
+      "url": "https://www.digitalhealth.gov.au/initiatives-and-programs/my-health-record/manage-your-record/profile-and-settings/notification-and-message-settings",
+      "level": 1,
+      "author": "Australian Digital Health Agency"
+    },
+    {
+      "title": "Wearables: Smartwatches, fitness trackers, smart glasses",
+      "type": "Article",
+      "url": "https://www.edoeb.admin.ch/en/smart-devices",
+      "level": 2,
+      "author": "Swiss Federal Data Protection and Information Commissioner"
+    },
+    {
+      "title": "How to find reliable information online - University Hospitals Sussex NHS Foundation Trust",
+      "type": "Article",
+      "url": "https://www.uhsussex.nhs.uk/resources/how-to-find-reliable-information-online/",
+      "level": 2,
+      "author": "University Hospitals Sussex NHS"
+    },
+    {
+      "title": "Health literacy – NHS digital service manual",
+      "type": "Article",
+      "url": "https://service-manual.nhs.uk/content/health-literacy",
+      "level": 2,
+      "author": "NHS England"
+    },
+    {
+      "title": "AI and health information - PIF TICK",
+      "type": "Article",
+      "url": "https://piftick.org.uk/guide/ai-and-health-information/",
+      "level": 2,
+      "author": "Patient Information Forum"
+    },
+    {
+      "title": "Use the Health app on your iPhone or iPad - Apple Support",
+      "type": "Docs",
+      "url": "https://support.apple.com/en-us/104997",
+      "level": 1,
+      "author": "Apple"
+    },
+    {
+      "title": "Strava’s Privacy Controls FAQ | Strava Help Center",
+      "type": "Docs",
+      "url": "https://support.strava.com/en-us/articles/15401776-strava-s-privacy-controls-faq",
+      "level": 1,
+      "author": "Strava"
+    },
+    {
+      "title": "Share your data in Health on iPhone - Apple Support",
+      "type": "Docs",
+      "url": "https://support.apple.com/en-us/108323",
+      "level": 1,
+      "author": "Apple"
+    },
+    {
+      "title": "Delete your data from Health Connect - Android Help",
+      "type": "Docs",
+      "url": "https://support.google.com/android/answer/12201232?hl=en",
+      "level": 1,
+      "author": "Google"
+    },
+    {
+      "title": "Learn about Health Connect - Android Help",
+      "type": "Docs",
+      "url": "https://support.google.com/android/answer/13770320",
+      "level": 1,
+      "author": "Google"
+    },
+    {
+      "title": "What Are Strava's Profile Page Privacy Controls? | Strava Help Center",
+      "type": "Docs",
+      "url": "https://support.strava.com/en-us/articles/15401967-profile-page-privacy-controls",
+      "level": 1,
+      "author": "Strava"
+    },
+    {
+      "title": "Manage Health data on your iPhone, iPad, or Apple Watch - Apple Support",
+      "type": "Docs",
+      "url": "https://support.apple.com/en-us/108779",
+      "level": 1,
+      "author": "Apple"
+    },
+    {
+      "title": "Find your Health Connect data - Android Help",
+      "type": "Docs",
+      "url": "https://support.google.com/android/answer/12201872",
+      "level": 1,
+      "author": "Google"
+    },
+    {
+      "title": "How Do My Activity Privacy Controls Work on Strava? | Strava Help Center",
+      "type": "Docs",
+      "url": "https://support.strava.com/en-us/articles/15401987-activity-privacy-controls",
+      "level": 1,
+      "author": "Strava"
+    },
+    {
+      "title": "Troubleshoot Health Connect & send feedback - Android Help",
+      "type": "Docs",
+      "url": "https://support.google.com/android/answer/13770384",
+      "level": 1,
+      "author": "Google"
+    },
+    {
+      "title": "How Do Group Activities Privacy Controls Work on Strava? | Strava Help Center",
+      "type": "Docs",
+      "url": "https://support.strava.com/en-us/articles/15401990-group-activities-privacy-controls",
+      "level": 1,
+      "author": "Strava"
+    },
+    {
+      "title": "How Do I Edit My Map Visibility on Strava? | Strava Help Center",
+      "type": "Docs",
+      "url": "https://support.strava.com/en-us/articles/15402012-how-do-i-edit-my-map-visibility-on-strava",
+      "level": 1,
+      "author": "Strava"
+    },
+    {
+      "title": "Track your fitness activity - Android phone & tablet - Google Fit Help",
+      "type": "Docs",
+      "url": "https://support.google.com/fit/answer/6075066",
+      "level": 1,
+      "author": "Google"
+    },
+    {
+      "title": "What Are My Privacy Defaults When I Create a Strava Account? | Strava Help Center",
+      "type": "Docs",
+      "url": "https://support.strava.com/en-us/articles/15401763-what-are-my-privacy-defaults-when-i-create-a-strava-account",
+      "level": 1,
+      "author": "Strava"
+    },
+    {
+      "title": "Get started with Health Connect - Android Help",
+      "type": "Docs",
+      "url": "https://support.google.com/android/answer/12201227",
+      "level": 1,
+      "author": "Google"
+    },
+    {
+      "title": "Manage connected apps in Health Connect - Android Help",
+      "type": "Docs",
+      "url": "https://support.google.com/android/answer/12201230",
+      "level": 1,
+      "author": "Google"
+    },
+    {
+      "title": "How Do Flyby Privacy Controls Work on Strava? | Strava Help Center",
+      "type": "Docs",
+      "url": "https://support.strava.com/en-us/articles/15401996-flyby-privacy-controls",
+      "level": 1,
+      "author": "Strava"
+    },
+    {
+      "title": "Manage your Health Connect data - Android Help",
+      "type": "Docs",
+      "url": "https://support.google.com/android/answer/12990553",
+      "level": 1,
+      "author": "Google"
+    },
+    {
+      "title": "How AI Is Used in Healthcare",
+      "type": "Article",
+      "url": "https://health.clevelandclinic.org/ai-in-healthcare",
+      "level": 2,
+      "author": "Cleveland Clinic"
+    },
+    {
+      "title": "AI chatbots can be a valuable health resource for older adults – if they embrace ‘informed skepticism’",
+      "type": "Article",
+      "url": "https://theconversation.com/ai-chatbots-can-be-a-valuable-health-resource-for-older-adults-if-they-embrace-informed-skepticism-283955",
+      "level": 2,
+      "author": "Robin Brewer, The Conversation"
+    },
+    {
+      "title": "Artificial intelligence (AI) in health care | Australian Government Department of Health, Disability and Ageing",
+      "type": "Article",
+      "url": "https://www.health.gov.au/topics/health-technologies-and-digital-health/what-we-do/artificial-intelligence-ai-in-health-care",
+      "level": 2,
+      "author": "Australian Government Department of Health"
+    },
+    {
+      "title": "Thinking about AI to diagnose symptoms? Know this first - Mayo Clinic",
+      "type": "Article",
+      "url": "https://www.mayoclinic.org/healthy-lifestyle/consumer-health/in-depth/can-ai-help-diagnose-symptoms/art-80011182",
+      "level": 2,
+      "author": "Mayo Clinic"
     }
   ]
 }

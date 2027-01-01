@@ -721,6 +721,783 @@
       "url": "https://motioncanvas.io/docs/hierarchy",
       "author": "Motion Canvas",
       "level": 2
+    },
+    {
+      "title": "I bake my physics in Node, then play it back in Remotion — here's why stepping physics inside React broke my renders",
+      "type": "Article",
+      "url": "https://dev.to/imtiazali/i-bake-my-physics-in-node-then-play-it-back-in-remotion-heres-why-stepping-physics-inside-react-3oc4",
+      "level": 2,
+      "author": "DEV Community"
+    },
+    {
+      "title": "Stop hand-timing captions: word-by-word Remotion captions from ElevenLabs timestamps",
+      "type": "Article",
+      "url": "https://dev.to/heynstudio/stop-hand-timing-captions-word-by-word-remotion-captions-from-elevenlabs-timestamps-1ell",
+      "level": 2,
+      "author": "DEV Community"
+    },
+    {
+      "title": "How We Make \"In This Town\" Videos With Code (No Camera, No Video Editor)",
+      "type": "Article",
+      "url": "https://dev.to/robertadam987_/how-we-make-in-this-town-videos-with-code-no-camera-no-video-editor-8nn",
+      "level": 2,
+      "author": "DEV Community"
+    },
+    {
+      "title": "I Replaced After Effects With 200 Lines of React",
+      "type": "Article",
+      "url": "https://dev.to/ryancwynar/i-replaced-after-effects-with-200-lines-of-react-408o",
+      "level": 2,
+      "author": "DEV Community"
+    },
+    {
+      "title": "Building a Product Demo Video with Remotion",
+      "type": "Course",
+      "url": "https://asshvinkumar1999.github.io/my-video-tutorial/out/stripe-demo-tutorial.html",
+      "level": 2,
+      "author": "Product Demo Video Tutorial"
+    },
+    {
+      "title": "Create Stunning Videos with JavaScript Using Remotion & Kiro IDE",
+      "type": "Article",
+      "url": "https://dev.to/zendizmo/create-stunning-videos-with-javascript-using-remotion-kiro-ide-12l0",
+      "level": 2,
+      "author": "DEV Community"
+    },
+    {
+      "title": "How to Make a Product Demo Video with Remotion (and When Not to Build It Yourself)",
+      "type": "Article",
+      "url": "https://dev.to/demovexa/how-to-make-a-product-demo-video-with-remotion-and-when-not-to-build-it-yourself-2mhm",
+      "level": 2,
+      "author": "DEV Community"
+    },
+    {
+      "title": "We cut a scene out of our Remotion reel and slowed the rest to 80%, and two one-line functions kept every cue on its frame",
+      "type": "Article",
+      "url": "https://dev.to/daniel_pertu/we-cut-a-scene-out-of-our-remotion-reel-and-slowed-the-rest-to-80-and-two-one-line-functions-kept-1oon",
+      "level": 2,
+      "author": "DEV Community"
+    },
+    {
+      "title": "🌊 spring & composition",
+      "type": "Course",
+      "url": "https://inematds.github.io/remotion-templates/en/curso-remotion/curso/trilha1/modulo-1-3.html",
+      "level": 2,
+      "author": "INEMA.CLUB"
+    },
+    {
+      "title": "🖼️ Image & Media",
+      "type": "Course",
+      "url": "https://inematds.github.io/remotion-templates/en/curso-remotion/curso/trilha2/modulo-2-4.html",
+      "level": 2,
+      "author": "INEMA.CLUB"
+    },
+    {
+      "title": "🌌 Backgrounds / Background",
+      "type": "Course",
+      "url": "https://inematds.github.io/remotion-templates/en/curso-remotion/curso/trilha2/modulo-2-5.html",
+      "level": 2,
+      "author": "INEMA.CLUB"
+    },
+    {
+      "title": "📈 Data Story",
+      "type": "Course",
+      "url": "https://inematds.github.io/remotion-templates/en/curso-remotion/curso/trilha4/modulo-4-3.html",
+      "level": 2,
+      "author": "INEMA.CLUB"
+    },
+    {
+      "title": "🎬 Intro & Outro",
+      "type": "Course",
+      "url": "https://inematds.github.io/remotion-templates/en/curso-remotion/curso/trilha2/modulo-2-8.html",
+      "level": 2,
+      "author": "INEMA.CLUB"
+    },
+    {
+      "title": "🕐 The Time Engine",
+      "type": "Course",
+      "url": "https://inematds.github.io/remotion-templates/en/curso-remotion/curso/trilha1/modulo-1-1.html",
+      "level": 2,
+      "author": "INEMA.CLUB"
+    },
+    {
+      "title": "I Built a Programmatic Video Pipeline with Remotion (And You Should Too)",
+      "type": "Article",
+      "url": "https://dev.to/ryancwynar/i-built-a-programmatic-video-pipeline-with-remotion-and-you-should-too-jaa",
+      "level": 2,
+      "author": "DEV Community"
+    },
+    {
+      "title": "How to make Videos with React using Remotion",
+      "type": "Article",
+      "url": "https://www.thisdot.co/blog/how-to-make-videos-with-react-using-remotion",
+      "level": 2,
+      "author": "This Dot Labs"
+    },
+    {
+      "title": "Camera | Motion Canvas",
+      "type": "Docs",
+      "url": "https://motioncanvas.io/docs/camera",
+      "level": 2,
+      "author": "Motion Canvas"
+    },
+    {
+      "title": "Layouts | Motion Canvas",
+      "type": "Docs",
+      "url": "https://motioncanvas.io/docs/layouts",
+      "level": 2,
+      "author": "Motion Canvas"
+    },
+    {
+      "title": "Code | Motion Canvas",
+      "type": "Docs",
+      "url": "https://motioncanvas.io/docs/code",
+      "level": 2,
+      "author": "Motion Canvas"
+    },
+    {
+      "title": "Effects | Motion Canvas",
+      "type": "Docs",
+      "url": "https://motioncanvas.io/docs/effects",
+      "level": 2,
+      "author": "Motion Canvas"
+    },
+    {
+      "title": "Shaders | Motion Canvas",
+      "type": "Docs",
+      "url": "https://motioncanvas.io/docs/shaders",
+      "level": 2,
+      "author": "Motion Canvas"
+    },
+    {
+      "title": "Remotion Tutorial: Your First React Video, Step by Step — AdAnt",
+      "type": "Article",
+      "url": "https://adant.ai/guides/remotion-tutorial",
+      "level": 2,
+      "author": "AdAnt"
+    },
+    {
+      "title": "Remotion Tutorial for Windows with React and Claude Code",
+      "type": "Article",
+      "url": "https://vicblog.com/learn/remotion-react-ai-video-workflow/",
+      "level": 2,
+      "author": "VicBlog"
+    },
+    {
+      "title": "How to Create Videos With React - Webtips",
+      "type": "Article",
+      "url": "https://webtips.dev/how-to-create-videos-with-react",
+      "level": 2,
+      "author": "Webtips"
+    },
+    {
+      "title": "How to render code videos with React - DEV Community",
+      "type": "Article",
+      "url": "https://dev.to/ddoemonn/how-to-render-code-videos-with-react-44nh",
+      "level": 2,
+      "author": "DEV Community"
+    },
+    {
+      "title": "TransitionSeries component (@remotion/transitions) | Remotion",
+      "type": "Docs",
+      "url": "https://www.remotion.dev/docs/transitions/transitionseries",
+      "level": 2,
+      "author": "Remotion"
+    },
+    {
+      "title": "OffthreadVideo component | Remotion",
+      "type": "Docs",
+      "url": "https://www.remotion.dev/docs/offthreadvideo",
+      "level": 2,
+      "author": "Remotion"
+    },
+    {
+      "title": "calculateMetadata() | Remotion",
+      "type": "Docs",
+      "url": "https://www.remotion.dev/docs/calculate-metadata",
+      "level": 2,
+      "author": "Remotion"
+    },
+    {
+      "title": "interpolateColors() | Remotion",
+      "type": "Docs",
+      "url": "https://www.remotion.dev/docs/interpolate-colors",
+      "level": 2,
+      "author": "Remotion"
+    },
+    {
+      "title": "Loop component | Remotion",
+      "type": "Docs",
+      "url": "https://www.remotion.dev/docs/loop",
+      "level": 2,
+      "author": "Remotion"
+    },
+    {
+      "title": "Series component | Remotion",
+      "type": "Docs",
+      "url": "https://www.remotion.dev/docs/series",
+      "level": 2,
+      "author": "Remotion"
+    },
+    {
+      "title": "remotion/packages/example/src/3DEngine/Outer.tsx at main · remotion-dev/remotion · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/remotion-dev/remotion/blob/main/packages/example/src/3DEngine/Outer.tsx",
+      "level": 2,
+      "author": "Remotion"
+    },
+    {
+      "title": "remotion/packages/example/src/AudioVisualization/index.tsx at main · remotion-dev/remotion · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/remotion-dev/remotion/blob/main/packages/example/src/AudioVisualization/index.tsx",
+      "level": 2,
+      "author": "Remotion"
+    },
+    {
+      "title": "visualizeAudio()",
+      "type": "Docs",
+      "url": "https://www.remotion.dev/docs/visualize-audio",
+      "level": 2,
+      "author": "Remotion"
+    },
+    {
+      "title": "Learn Remotion: Create Animated Video with HTML, CSS &#038; React",
+      "type": "Article",
+      "url": "https://www.sitepoint.com/remotion-create-animated-videos-using-html-css-react/",
+      "level": 2,
+      "author": "SitePoint"
+    },
+    {
+      "title": "Remotion: A framework for making videos in React",
+      "type": "Article",
+      "url": "https://blog.logrocket.com/remotion-a-framework-for-making-videos-in-react/",
+      "level": 2,
+      "author": "LogRocket"
+    },
+    {
+      "title": "Dynamic video creation with React and Remotion",
+      "type": "Article",
+      "url": "https://qubika.com/blog/dynamic-video-creation-react-remotion/",
+      "level": 2,
+      "author": "Qubika"
+    },
+    {
+      "title": "Cinema Pre-show Generator - Practical Python Projects",
+      "type": "Course",
+      "url": "https://practicalpython.yasoob.me/chapter7",
+      "level": 3,
+      "author": "Yasoob Khalid"
+    },
+    {
+      "title": "Manim Animations – Course Materials Handbook",
+      "type": "Course",
+      "url": "https://au-mbg.github.io/course-materials-handbook/content/examples/manim/manim.html",
+      "level": 2,
+      "author": "Aarhus University"
+    },
+    {
+      "title": "How simply use Manim to create animated charts and graphs",
+      "type": "Article",
+      "url": "https://shiri-tech.blogspot.com/2026/02/how-simply-use-manim-to-create-animated.html",
+      "level": 2,
+      "author": "Shiri Tech"
+    },
+    {
+      "title": "[Tutorial] Learn to Create Videos with Code Using Remotion",
+      "type": "Article",
+      "url": "https://prismic.io/blog/create-videos-with-code-remotion-tutorial",
+      "level": 2,
+      "author": "Prismic"
+    },
+    {
+      "title": "Generative Animated Videos with Remotion (and Solandra)",
+      "type": "Article",
+      "url": "https://www.amimetic.co.uk/blog/an-introduction-to-generative-animations-with-remotion-and-solandra",
+      "level": 2,
+      "author": "Amimetic"
+    },
+    {
+      "title": "How to replace screen recordings with Remotion",
+      "type": "Article",
+      "url": "https://blog.logrocket.com/remotion-screen-recordings/",
+      "level": 2,
+      "author": "LogRocket"
+    },
+    {
+      "title": "How to Create Programmatic Video with React and Remotion",
+      "type": "Article",
+      "url": "https://www.rendercomp.com/blog/how-to-create-programmatic-video-react-remotion/",
+      "level": 2,
+      "author": "RenderComp"
+    },
+    {
+      "title": "API Calls",
+      "type": "Article",
+      "url": "https://tomkotech.io/docs/motion-canvas/projects/api",
+      "level": 2,
+      "author": "Tomko Tech"
+    },
+    {
+      "title": "delayRender() and continueRender()",
+      "type": "Docs",
+      "url": "https://www.remotion.dev/docs/delay-render",
+      "level": 2,
+      "author": "Remotion"
+    },
+    {
+      "title": "Chapter 3.3-3.6: Manim Complete Guide – CS Quests - Coding Adventures",
+      "type": "Course",
+      "url": "https://cs-quests.com/projects/manim/03-combined-advanced.html",
+      "level": 3,
+      "author": "CS Quests"
+    },
+    {
+      "title": "Your first animation · Manim Formula Editor",
+      "type": "Course",
+      "url": "https://zavden.github.io/mfe/web/start/first-animation.html",
+      "level": 2,
+      "author": "Manim Formula Editor"
+    },
+    {
+      "title": "Chapter 3.1: Welcome to Manim - Math Animations! – CS Quests - Coding Adventures",
+      "type": "Course",
+      "url": "https://cs-quests.com/projects/manim/01-intro-manim.html",
+      "level": 2,
+      "author": "CS Quests"
+    },
+    {
+      "title": "Chapter 3.2: Installing Manim & Your First Animation – CS Quests - Coding Adventures",
+      "type": "Course",
+      "url": "https://cs-quests.com/projects/manim/02-setup-manim.html",
+      "level": 2,
+      "author": "CS Quests"
+    },
+    {
+      "title": "How to Add Audio to Video in Python - The Python Code",
+      "type": "Article",
+      "url": "https://thepythoncode.com/article/add-audio-to-video-in-python",
+      "level": 2,
+      "author": "The Python Code"
+    },
+    {
+      "title": "Motion Graphic in JavaScript with motion-canvas",
+      "type": "Article",
+      "url": "https://ahmadrosid.com/blog/motion-canvas-animation-tutorial",
+      "level": 2,
+      "author": "Ahmad Rosid"
+    },
+    {
+      "title": "How to Concatenate Video Files in Python - The Python Code",
+      "type": "Article",
+      "url": "https://thepythoncode.com/article/concatenate-video-files-in-python",
+      "level": 2,
+      "author": "The Python Code"
+    },
+    {
+      "title": "How to Combine a Static Image with Audio in Python - The Python Code",
+      "type": "Article",
+      "url": "https://thepythoncode.com/article/add-static-image-to-audio-in-python",
+      "level": 2,
+      "author": "The Python Code"
+    },
+    {
+      "title": "Manim | PGM IT Exploration",
+      "type": "Course",
+      "url": "https://pgm-2425-itexploration.github.io/syllabus/tutorials/front-end/manim.html",
+      "level": 2,
+      "author": "PGM IT Exploration"
+    },
+    {
+      "title": "GitHub - Elteoremadebeethoven/AnimationsWithManim: Animation course with Manim · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/Elteoremadebeethoven/AnimationsWithManim",
+      "level": 2,
+      "author": "Theorem of Beethoven"
+    },
+    {
+      "title": "Creating math animations in Python with Manim | Gilbert Tanner",
+      "type": "Article",
+      "url": "https://gilberttanner.com/blog/creating-math-animations-in-python-with-manim/",
+      "level": 2,
+      "author": "Gilbert Tanner"
+    },
+    {
+      "title": "Using Manim For Making UI Animations — Smashing Magazine",
+      "type": "Article",
+      "url": "https://www.smashingmagazine.com/2025/04/using-manim-making-ui-animations/",
+      "level": 2,
+      "author": "Smashing Magazine"
+    },
+    {
+      "title": "Importing assets",
+      "type": "Docs",
+      "url": "https://www.remotion.dev/docs/assets",
+      "level": 2,
+      "author": "Remotion"
+    },
+    {
+      "title": "Motion blur",
+      "type": "Docs",
+      "url": "https://www.remotion.dev/docs/motion-blur/",
+      "level": 2,
+      "author": "Remotion"
+    },
+    {
+      "title": "Color correction",
+      "type": "Docs",
+      "url": "https://www.remotion.dev/docs/color-correction",
+      "level": 2,
+      "author": "Remotion"
+    },
+    {
+      "title": "@remotion/lambda",
+      "type": "Docs",
+      "url": "https://www.remotion.dev/docs/lambda",
+      "level": 2,
+      "author": "Remotion"
+    },
+    {
+      "title": "@remotion/cloudrun",
+      "type": "Docs",
+      "url": "https://www.remotion.dev/docs/cloudrun",
+      "level": 2,
+      "author": "Remotion"
+    },
+    {
+      "title": "Video Generation with Python - DEV Community",
+      "type": "Article",
+      "url": "https://dev.to/emigs1995/video-generation-with-python-192f",
+      "level": 3,
+      "author": "Stack Builders"
+    },
+    {
+      "title": "I Spent 5 Years Making Math Animations in Python. Here's Everything I Wish I Knew on Day One. - DEV Community",
+      "type": "Article",
+      "url": "https://dev.to/sohaibhasan/i-spent-5-years-making-math-animations-in-python-heres-everything-i-wish-i-knew-on-day-one-5054",
+      "level": 2,
+      "author": "Sohaib Hasan"
+    },
+    {
+      "title": "GitHub - malhotra5/Manim-Tutorial: A tutorial for manim, a mathematical animation engine made by 3b1b · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/malhotra5/Manim-Tutorial",
+      "level": 2,
+      "author": "Malhotra"
+    },
+    {
+      "title": "Camera and Graphs – slama.dev",
+      "type": "Course",
+      "url": "https://slama.dev/manim/camera-and-graphs/",
+      "level": 3,
+      "author": "Marek Slama"
+    },
+    {
+      "title": "Plotting and 3D Scenes – slama.dev",
+      "type": "Course",
+      "url": "https://slama.dev/manim/plotting-and-3d-scenes/",
+      "level": 3,
+      "author": "Marek Slama"
+    },
+    {
+      "title": "GitHub - hariship/manim-visuals · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/hariship/manim-visuals",
+      "level": 2,
+      "author": "Hariship"
+    },
+    {
+      "title": "Groups, Transforms, Updaters – slama.dev",
+      "type": "Course",
+      "url": "https://slama.dev/manim/groups-transformations-updaters/",
+      "level": 3,
+      "author": "Marek Slama"
+    },
+    {
+      "title": "Weather Preview | Tomko Tech",
+      "type": "Course",
+      "url": "https://tomkotech.io/docs/motion-canvas/projects/weatherpreview/",
+      "level": 3,
+      "author": "Tomko Tech"
+    },
+    {
+      "title": "MoviePy in 10 Minutes: Creating a Trailer from “Big Buck Bunny” — MoviePy  documentation",
+      "type": "Course",
+      "url": "https://zulko.github.io/moviepy/getting_started/moviepy_10_minutes.html",
+      "level": 2,
+      "author": "MoviePy"
+    },
+    {
+      "title": "Gears | Tomko Tech",
+      "type": "Course",
+      "url": "https://tomkotech.io/docs/motion-canvas/projects/gears/",
+      "level": 3,
+      "author": "Tomko Tech"
+    },
+    {
+      "title": "How to Create Videos using Node.js? - Creatomate",
+      "type": "Article",
+      "url": "https://creatomate.com/how-to/nodejs/create-videos",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "MoviePy: Tutorial to Video Editing with Python",
+      "type": "Article",
+      "url": "https://www.devaccelerate.com/en/moviepy-tutorial-to-video-editing-with-python/",
+      "level": 2,
+      "author": "DevAccelerate"
+    },
+    {
+      "title": "How to Add an AI Voice Over to a Video using Node.js? - Creatomate",
+      "type": "Article",
+      "url": "https://creatomate.com/how-to/nodejs/add-voiceover-to-a-video",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "How to Auto-Generate Subtitles using Node.js? - Creatomate",
+      "type": "Article",
+      "url": "https://creatomate.com/how-to/nodejs/auto-generate-subtitles",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "How to Add Text to Video using Node.js? - Creatomate",
+      "type": "Article",
+      "url": "https://creatomate.com/how-to/nodejs/add-text-to-video",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "How to Create Split Screen Videos using Node.js? - Creatomate",
+      "type": "Article",
+      "url": "https://creatomate.com/how-to/nodejs/create-split-screen-videos",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "Automating Content Creation with Python: Editing with MoviePy - DEV Community",
+      "type": "Article",
+      "url": "https://dev.to/viniciusenari/automating-content-creation-with-python-a-guide-to-building-a-twitch-highlights-bot-part-3-pk9",
+      "level": 3,
+      "author": "Vinicius Enari"
+    },
+    {
+      "title": "OpenAI Video Creator (5/6): Combining All Elements To Produce The Final Cut – Finxter Academy",
+      "type": "Article",
+      "url": "https://academy.finxter.com/openai-video-creator-5-6/",
+      "level": 3,
+      "author": "Finxter"
+    },
+    {
+      "title": "How to Turn Images Into Slideshow Videos using Node.js? - Creatomate",
+      "type": "Article",
+      "url": "https://creatomate.com/how-to/nodejs/turn-images-into-slideshow-videos",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "How to Merge Videos using Node.js? - Creatomate",
+      "type": "Article",
+      "url": "https://creatomate.com/how-to/nodejs/merge-videos",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "How to Blur the Background of a Video using Node.js? - Creatomate",
+      "type": "Article",
+      "url": "https://creatomate.com/how-to/nodejs/blur-the-background-of-a-video",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "How to Convert a Video to GIF using Node.js? - Creatomate",
+      "type": "Article",
+      "url": "https://creatomate.com/how-to/nodejs/convert-a-video-to-gif",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "How to Add a Watermark to a Video using Node.js? - Creatomate",
+      "type": "Article",
+      "url": "https://creatomate.com/how-to/nodejs/add-a-watermark-to-a-video",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "How to Trim a Video using Node.js? - Creatomate",
+      "type": "Article",
+      "url": "https://creatomate.com/how-to/nodejs/trim-a-video",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "How to Extract an Image from a Video using Node.js? - Creatomate",
+      "type": "Article",
+      "url": "https://creatomate.com/how-to/nodejs/extract-an-image-from-a-video",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "Import from Spline",
+      "type": "Course",
+      "url": "https://www.remotion.dev/docs/spline",
+      "level": 2,
+      "author": "Remotion"
+    },
+    {
+      "title": "How to automate video creation on a schedule with the Shotstack API — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/automate-video-creation-on-a-schedule/",
+      "level": 2,
+      "author": "Shotstack"
+    },
+    {
+      "title": "Generate videos in bulk using the Shotstack API — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/bulk-create-videos-from-csv-and-ai/",
+      "level": 2,
+      "author": "Shotstack"
+    },
+    {
+      "title": "How to Use FFmpeg in Node.js — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/how-to-use-ffmpeg-in-nodejs/",
+      "level": 2,
+      "author": "Shotstack"
+    },
+    {
+      "title": "Make a video with images using the Edit API — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/video-with-images-api/",
+      "level": 2,
+      "author": "Shotstack"
+    },
+    {
+      "title": "Remove green screen from video with Python and a chroma key API — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/remove-green-screen-video-python/",
+      "level": 2,
+      "author": "Shotstack"
+    },
+    {
+      "title": "Mute a video or replace its audio with Python and the Shotstack API — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/mute-video-replace-audio-python/",
+      "level": 2,
+      "author": "Shotstack"
+    },
+    {
+      "title": "Generate audio waveform videos using FFmpeg — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/ffmpeg-create-waveform/",
+      "level": 2,
+      "author": "Shotstack"
+    },
+    {
+      "title": "How to watermark videos using Python — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/python-watermark-videos/",
+      "level": 2,
+      "author": "Shotstack"
+    },
+    {
+      "title": "Turn images into slideshow videos using Python — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/turn-images-to-slideshow-video-using-python/",
+      "level": 2,
+      "author": "Shotstack"
+    },
+    {
+      "title": "How to make a count-up number animation video with Python — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/count-up-animation-video/",
+      "level": 2,
+      "author": "Shotstack"
+    },
+    {
+      "title": "Resize and crop videos using the Edit and Ingest API — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/crop-resize-videos/",
+      "level": 2,
+      "author": "Shotstack"
+    },
+    {
+      "title": "How to use FFmpeg to convert images to video — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/use-ffmpeg-to-convert-images-to-video/",
+      "level": 2,
+      "author": "Shotstack"
+    },
+    {
+      "title": "How to convert MOV to MP4 with the Shotstack Ingest API in Python — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/convert-mov-to-mp4-api/",
+      "level": 2,
+      "author": "Shotstack"
+    },
+    {
+      "title": "Burn subtitles into a video using a captions API — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/burn-subtitles-captions-api/",
+      "level": 2,
+      "author": "Shotstack"
+    },
+    {
+      "title": "How to trim videos using Python — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/trim-videos-using-python/",
+      "level": 2,
+      "author": "Shotstack"
+    },
+    {
+      "title": "How to change the frame rate of a video (Python and FFmpeg) — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/change-video-frame-rate/",
+      "level": 2,
+      "author": "Shotstack"
+    },
+    {
+      "title": "How to edit a picture-in-picture video using Node.js — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/add-picture-in-picture-to-your-videos-using-code/",
+      "level": 2,
+      "author": "Shotstack"
+    },
+    {
+      "title": "Position elements using the Edit API — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/how-to-position-clips/",
+      "level": 2,
+      "author": "Shotstack"
+    },
+    {
+      "title": "Add fades and dissolves using the Edit API — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/how-to-fade-dissolve-video/",
+      "level": 2,
+      "author": "Shotstack"
+    },
+    {
+      "title": "Create a picture-in-picture video with Node.js and dynamic templates — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/add-picture-in-picture-pip-via-dynamic-video-templates/",
+      "level": 2,
+      "author": "Shotstack"
+    },
+    {
+      "title": "How to add captions to video using PHP — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/add-captions-subtitles-using-php/",
+      "level": 2,
+      "author": "Shotstack"
+    },
+    {
+      "title": "Position HTML assets and content with the Edit API — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/how-to-position-html-clips/",
+      "level": 2,
+      "author": "Shotstack"
     }
   ]
 }

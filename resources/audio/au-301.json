@@ -1873,6 +1873,587 @@
       "url": "https://github.com/thewh1teagle/kokoro-onnx",
       "author": "thewh1teagle",
       "level": 2
+    },
+    {
+      "title": "Tutorial: Free Text to Speech Service | Microsoft Azure Cognitive Services",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=e6ifJTTKX1E",
+      "level": 2,
+      "author": "Marvijo AI Software"
+    },
+    {
+      "title": "How Good is Free AI Voice Cloning Software?",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=PGDPRVDdqfc",
+      "level": 2,
+      "author": "Doctor Volt"
+    },
+    {
+      "title": "Clone Anyone Voice Instantly with AI OpenVoice !",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=dLNN36hU06M",
+      "level": 2,
+      "author": "MG"
+    },
+    {
+      "title": "Transform text to speech for free with parler TTS",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=cNg-xHZ2ZQo",
+      "level": 2,
+      "author": "Champion Edtech"
+    },
+    {
+      "title": "How to Create a 2-Person Dialogue in ElevenLabs From One File",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=NWUesS-tzaE",
+      "level": 2,
+      "author": "I Figured It Out"
+    },
+    {
+      "title": "How To Use Speech To Speech On ElevenLabs (Easy Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=74VCogMQKNc",
+      "level": 2,
+      "author": "Justin Tutorials"
+    },
+    {
+      "title": "How to lower speech synthesis latency using Speech SDK - Foundry Tools | Microsoft Learn",
+      "type": "Article",
+      "url": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-lower-speech-synthesis-latency",
+      "level": 2,
+      "author": "learn.microsoft.com"
+    },
+    {
+      "title": "Speak addresses with SSML  |  Cloud Text-to-Speech  |  Google Cloud Documentation",
+      "type": "Article",
+      "url": "https://docs.cloud.google.com/text-to-speech/docs/ssml-tutorial",
+      "level": 2,
+      "author": "docs.cloud.google.com"
+    },
+    {
+      "title": "Generate speech with Gemini TTS  |  Gemini platform  |  Google Cloud Documentation",
+      "type": "Article",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/text-to-speech",
+      "level": 2,
+      "author": "docs.cloud.google.com"
+    },
+    {
+      "title": "Synthesizing speech with a custom voice - Amazon Polly",
+      "type": "Article",
+      "url": "https://docs.aws.amazon.com/polly/latest/dg/synthesizing-custom-voices.html",
+      "level": 2,
+      "author": "docs.aws.amazon.com"
+    },
+    {
+      "title": "Synthesizing an SSML-enhanced document - Amazon Polly",
+      "type": "Article",
+      "url": "https://docs.aws.amazon.com/polly/latest/dg/example-ssml-synthesize-document.html",
+      "level": 2,
+      "author": "docs.aws.amazon.com"
+    },
+    {
+      "title": "Using SSML with the Synthesize-Speech command - Amazon Polly",
+      "type": "Article",
+      "url": "https://docs.aws.amazon.com/polly/latest/dg/example-ssml-synthesize-speech-cli.html",
+      "level": 2,
+      "author": "docs.aws.amazon.com"
+    },
+    {
+      "title": "Synthesizing speech with Amazon Polly example - Amazon Polly",
+      "type": "Article",
+      "url": "https://docs.aws.amazon.com/polly/latest/dg/synthesize-example.html",
+      "level": 2,
+      "author": "docs.aws.amazon.com"
+    },
+    {
+      "title": "Getting Started With Azure Text-To-Speech API In Python To Convert Text To Realistic Human Voice",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=e4_AytZ264Q",
+      "level": 2,
+      "author": "Jie Jenn"
+    },
+    {
+      "title": "Azure AI Speech Service Tutorial | Speech-to-Text + Text-to-Speech #azureai #aifordevelopers",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1Z_Et4_rg0w",
+      "level": 2,
+      "author": "D365 Tech"
+    },
+    {
+      "title": "Running a local Piper TTS server with Python on Linux",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=pLR5AsbCMHs",
+      "level": 2,
+      "author": "Thorsten-Voice"
+    },
+    {
+      "title": "CosyVoice TTS #3 |  Open-source Instruct Model Text-to-Speech",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Zhl4KLqJidc",
+      "level": 2,
+      "author": "Tech Giant"
+    },
+    {
+      "title": "GitHub - ming024/FastSpeech2: An implementation of Microsoft's \"FastSpeech 2: Fast and High-Quality End-to-End Text to Speech\" · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/ming024/FastSpeech2",
+      "level": 2,
+      "author": "ming024"
+    },
+    {
+      "title": "CosyVoice TTS  #2 | Open-source Base Model Voice Cloning & Cross-Lingual",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ewm3K9EUlLo",
+      "level": 2,
+      "author": "Tech Giant"
+    },
+    {
+      "title": "GitHub - jaywalnut310/vits: VITS: Conditional Variational Autoencoder with Adversarial Learning for End-to-End Text-to-Speech · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/jaywalnut310/vits",
+      "level": 2,
+      "author": "jaywalnut310"
+    },
+    {
+      "title": "GitHub - spaceexpanse/dia-tts: A TTS model capable of generating ultra-realistic dialogue in one pass. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/spaceexpanse/dia-tts",
+      "level": 2,
+      "author": "spaceexpanse"
+    },
+    {
+      "title": "GitHub - wildminder/ComfyUI-VoxCPM: ComfyUI node for highly expressive speech and realistic zero-shot voice cloning · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/wildminder/ComfyUI-VoxCPM",
+      "level": 2,
+      "author": "wildminder"
+    },
+    {
+      "title": "Build an AI Voice Acting Studio with ElevenLabs API and Nextjs Route Handlers",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=wUwOZGyu4j0",
+      "level": 2,
+      "author": "Ido Evergreen"
+    },
+    {
+      "title": "How to Create & Remix AI Voices with ElevenLabs",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=F_cxt0jpkXc",
+      "level": 2,
+      "author": "Ritesh Hegde - Your AI Partner"
+    },
+    {
+      "title": "\"Easy\" Computer Speech Recognition with Azure Cognitive Services and Python",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Ninm-0fMkQo",
+      "level": 2,
+      "author": "Eli the Computer Guy"
+    },
+    {
+      "title": "GitHub - treesirop/gpt-sovits: 1 min voice data can also be used to train a good TTS model! (few shot voice cloning) · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/treesirop/gpt-sovits",
+      "level": 2,
+      "author": "treesirop"
+    },
+    {
+      "title": "GitHub - QwenLM/Qwen3-TTS: Qwen3-TTS is an open-source series of TTS models developed by the Qwen team at Alibaba Group, supporting stable, expressive, and streaming speech generation, free-form voice design, and vivid voice cloning. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/QwenLM/Qwen3-TTS",
+      "level": 2,
+      "author": "QwenLM"
+    },
+    {
+      "title": "How To Edit A Generated Voiceover In ElevenLabs (Easy Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=B4BXVmQ1Y90",
+      "level": 2,
+      "author": "Justin Tutorials"
+    },
+    {
+      "title": "Build an AI Text-to-Speech (TTS) App Using Next.js and ElevenLabs (2024)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=JgoWMTa0pa4",
+      "level": 2,
+      "author": "Code Spirit"
+    },
+    {
+      "title": "GitHub - saghul/local-tts: Local Text-to-Speech server · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/saghul/local-tts",
+      "level": 2,
+      "author": "saghul"
+    },
+    {
+      "title": "GitHub - MayaResearch/maya2-native: Maya TTS: streaming Indic + English text-to-speech (inference engine) · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/MayaResearch/maya2-native",
+      "level": 2,
+      "author": "MayaResearch"
+    },
+    {
+      "title": "GitHub - sicambria/tts-oss: Text to Speech with Python GUI using multiple OSS TTS engines. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/sicambria/tts-oss",
+      "level": 2,
+      "author": "sicambria"
+    },
+    {
+      "title": "GitHub - Alberto-Hache/local-tts-lab: Testing open-source text-to-speech models on my iMac (including local macos_speech) · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/Alberto-Hache/local-tts-lab",
+      "level": 2,
+      "author": "Alberto-Hache"
+    },
+    {
+      "title": "GitHub - gooofy/zerovox: zero-shot realtime TTS system, fully offline, free and open source · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/gooofy/zerovox",
+      "level": 2,
+      "author": "gooofy"
+    },
+    {
+      "title": "GitHub - sammy995/Local-TTS-Studio: Local, offline text-to-speech with custom voices, voice design, and cloning. Powered by Qwen3-TTS and GPU inference. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/sammy995/Local-TTS-Studio",
+      "level": 2,
+      "author": "sammy995"
+    },
+    {
+      "title": "GitHub - Hert4/Confucius4-TTS-mlx: MLX port of Confucius4-TTS for fast on-device multilingual speech synthesis. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/Hert4/Confucius4-TTS-mlx",
+      "level": 2,
+      "author": "Hert4"
+    },
+    {
+      "title": "Best ElevenLabs Voice Settings For YouTube Videos [Easy Guide]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=xXgBn-uJzsw",
+      "level": 2,
+      "author": "Justin Tutorials"
+    },
+    {
+      "title": "Eleven Labs: Best Voice Settings (Amazing Results!)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8texxrZW0TQ",
+      "level": 2,
+      "author": "AI in 5 Minutes"
+    },
+    {
+      "title": "GitHub - zszheng147/ctrlspeech: Coarse-to-Fine Control for Expressive Speech Synthesis · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/zszheng147/ctrlspeech",
+      "level": 2,
+      "author": "zszheng147"
+    },
+    {
+      "title": "GitHub - DigitalPhonetics/IMS-Toucan: Controllable and fast Text-to-Speech for over 7000 languages! · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/DigitalPhonetics/IMS-Toucan",
+      "level": 2,
+      "author": "DigitalPhonetics"
+    },
+    {
+      "title": "GitHub - androiddrew/kokoro-run: A local US/UK English text-to-speech inference application written in Go, using Kokoro and ONNX Runtime · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/androiddrew/kokoro-run",
+      "level": 2,
+      "author": "androiddrew"
+    },
+    {
+      "title": "ElevenLabs v4: AI Voices with Natural Emotion",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=pETibmVVs5Q",
+      "level": 2,
+      "author": "Excelerator"
+    },
+    {
+      "title": "Setting up CosyVoice TTS  #1 |  Open-source SFT Model Text to Speech",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=NDckWBZztTI",
+      "level": 2,
+      "author": "Tech Giant"
+    },
+    {
+      "title": "Create your own Text to Speech voice clone | FREE | LOCAL",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4YT8WZT_x48",
+      "level": 2,
+      "author": "Thorsten-Voice"
+    },
+    {
+      "title": "How To Adjust ElevenLabs Voice Settings (Easy Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=JFpVialwOJo",
+      "level": 2,
+      "author": "Justin Tutorials"
+    },
+    {
+      "title": "GitHub - tronghieuit/tiny-tts: The Smallest English TTS Model with only 1M parameters · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/tronghieuit/tiny-tts",
+      "level": 2,
+      "author": "tronghieuit"
+    },
+    {
+      "title": "GitHub - Jellypod-Inc/speech-sdk: Universal Text-To-Speech TypeScript SDK with Multi-Provider Support. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/Jellypod-Inc/speech-sdk",
+      "level": 2,
+      "author": "Jellypod-Inc"
+    },
+    {
+      "title": "GitHub - WhisperSpeech/WhisperSpeech: An Open Source text-to-speech system built by inverting Whisper. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/whisperspeech/whisperspeech",
+      "level": 2,
+      "author": "whisperspeech"
+    },
+    {
+      "title": "New Local Text to Speech! CosyVoice Tutorial for Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8IePL1J-jVw",
+      "level": 2,
+      "author": "GRANDE AI"
+    },
+    {
+      "title": "Train a VITS Speech Model using Coqui TTS | Updated Script and Audio Processing Tools",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8v18u8PQXgs",
+      "level": 2,
+      "author": "NanoNomad"
+    },
+    {
+      "title": "Coqui TTS model training configuration (where's that parameter gone???)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=C62nykAda7w",
+      "level": 2,
+      "author": "Thorsten-Voice"
+    },
+    {
+      "title": "Create your AI digital voice clone locally with Piper TTS | Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=b_we_jma220",
+      "level": 2,
+      "author": "Thorsten-Voice"
+    },
+    {
+      "title": "Free MP3 AI Voiceovers: Set up Azure Text-to-Speech how to.",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=L9yN_tEBLq4",
+      "level": 2,
+      "author": "David's How To"
+    },
+    {
+      "title": "How to Clone Your Voice in ElevenLabs and HeyGen (2026 Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=E2SICz1RSIk",
+      "level": 2,
+      "author": "Lukas Huettis | AI tools tested"
+    },
+    {
+      "title": "ElevenLabs Stability & Similarity the Settings That Actually Matter",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=pVUhLXdoEXk",
+      "level": 2,
+      "author": "TechGuru 5280"
+    },
+    {
+      "title": "ElevenLabs Best Voice Settings (Easy Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8evWXobgfik",
+      "level": 2,
+      "author": "Justin Tutorials"
+    },
+    {
+      "title": "ElevenLabs v4: How I Clone My Voice for Every Video",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6egs0Jm3i04",
+      "level": 2,
+      "author": "Baran Robin"
+    },
+    {
+      "title": "ElevenLabs v4 Audio Tags: How to Use Them (Real Before & After Examples)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8sdp88VhbWo",
+      "level": 2,
+      "author": "Day One AI"
+    },
+    {
+      "title": "ElevenLabs Voice Settings High Quality AI Voices (Easy Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=NWsMPAkXee0",
+      "level": 2,
+      "author": "Micheal Teaches - AI & Web Hosting"
+    },
+    {
+      "title": "Text-to-Speech with Tacotron2 — Torchaudio 2.11 documentation",
+      "type": "Article",
+      "url": "https://docs.pytorch.org/audio/stable/tutorials/tacotron2_pipeline_tutorial.html",
+      "level": 2,
+      "author": "docs.pytorch.org"
+    },
+    {
+      "title": "How to synthesize speech from text - Speech service - Foundry Tools | Microsoft Learn",
+      "type": "Article",
+      "url": "https://learn.microsoft.com/en-us//azure/ai-services/speech-service/how-to-speech-synthesis",
+      "level": 2,
+      "author": "learn.microsoft.com"
+    },
+    {
+      "title": "Voice cloning - coqui-tts 0.29.0 documentation",
+      "type": "Article",
+      "url": "https://coqui-tts.readthedocs.io/en/latest/cloning.html",
+      "level": 2,
+      "author": "coqui-tts.readthedocs.io"
+    },
+    {
+      "title": "Synthesizing speech - coqui-tts 0.29.0 documentation",
+      "type": "Article",
+      "url": "https://coqui-tts.readthedocs.io/en/latest/inference.html",
+      "level": 2,
+      "author": "coqui-tts.readthedocs.io"
+    },
+    {
+      "title": "Voice conversion - coqui-tts 0.29.0 documentation",
+      "type": "Article",
+      "url": "https://coqui-tts.readthedocs.io/en/latest/vc.html",
+      "level": 2,
+      "author": "coqui-tts.readthedocs.io"
+    },
+    {
+      "title": "How to use batch synthesis for text to speech avatar - Speech service - Foundry Tools | Microsoft Learn",
+      "type": "Article",
+      "url": "https://learn.microsoft.com/en-us/azure/ai-services/Speech-Service/text-to-speech-avatar/batch-synthesis-avatar",
+      "level": 2,
+      "author": "learn.microsoft.com"
+    },
+    {
+      "title": "ElevenLabs Pronunciation Editor Explained",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=jeinPy59YEU",
+      "level": 2,
+      "author": "Ritesh Hegde - Your AI Partner"
+    },
+    {
+      "title": "Pronunciation with Speech Synthesis Markup Language (SSML) - Speech service - Foundry Tools | Microsoft Learn",
+      "type": "Article",
+      "url": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-synthesis-markup-pronunciation",
+      "level": 2,
+      "author": "learn.microsoft.com"
+    },
+    {
+      "title": "Voice and sound with Speech Synthesis Markup Language (SSML) - Speech service - Foundry Tools | Microsoft Learn",
+      "type": "Article",
+      "url": "https://learn.microsoft.com/en-us/azure/cognitive-services/speech-service/speech-synthesis-markup-voice",
+      "level": 2,
+      "author": "learn.microsoft.com"
+    },
+    {
+      "title": "Pronunciation dictionaries | ElevenLabs Documentation",
+      "type": "Article",
+      "url": "https://elevenlabs.io/docs/eleven-agents/customization/voice/pronunciation-dictionary",
+      "level": 2,
+      "author": "elevenlabs.io"
+    },
+    {
+      "title": "ElevenLabs Voice API with Python",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=3BMy5KPa_kQ",
+      "level": 2,
+      "author": "Computing Power"
+    },
+    {
+      "title": "Audio content creation tool - Foundry Tools | Microsoft Learn",
+      "type": "Article",
+      "url": "https://learn.microsoft.com/en-us/%20%20azure/ai-services/speech-service/how-to-audio-content-creation",
+      "level": 2,
+      "author": "learn.microsoft.com"
+    },
+    {
+      "title": "ElevenLabs Agents  voice design guide | ElevenLabs Documentation",
+      "type": "Article",
+      "url": "https://elevenlabs.io/docs/eleven-agents/customization/voice/best-practices/conversational-voice-design",
+      "level": 2,
+      "author": "elevenlabs.io"
+    },
+    {
+      "title": "Create custom lexicons - Microsoft Copilot Studio | Microsoft Learn",
+      "type": "Article",
+      "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/voice-custom-lexicon",
+      "level": 2,
+      "author": "learn.microsoft.com"
+    },
+    {
+      "title": "Studio Quality AI Voiceovers in Minutes | ElevenLabs Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=d5LQiIXzBhc",
+      "level": 2,
+      "author": "CustomChatAI"
+    },
+    {
+      "title": "ElevenLabs Speech To Speech (Easy Step-By-Step Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Uz2fDYXAXq0",
+      "level": 2,
+      "author": "Justin Tutorials"
+    },
+    {
+      "title": "GitHub - Neywa-Labs/mlx-audio: A text-to-speech (TTS), speech-to-text (STT) and speech-to-speech (STS) library built on Apple's MLX framework, providing efficient speech analysis on Apple Silicon. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/Neywa-Labs/mlx-audio",
+      "level": 2,
+      "author": "Neywa-Labs"
+    },
+    {
+      "title": "How I Make AI Voice Sound Real with ElevenLabs (Full Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zjXjGjsz1Ts",
+      "level": 2,
+      "author": "Frank Creates"
+    },
+    {
+      "title": "AI Voiceover for eLearning with ElevenLabs: Script, Voice, Takes and Sign-off",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=BN85_RQBySc",
+      "level": 2,
+      "author": "Dr. Pooja Jaisingh"
+    },
+    {
+      "title": "GitHub - mozilla/TTS: :robot: Deep learning for Text to Speech  (Discussion forum: https://discourse.mozilla.org/c/tts) · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/mozilla/TTS",
+      "level": 2,
+      "author": "mozilla"
+    },
+    {
+      "title": "GitHub - X-T-E-R/GPT-SoVITS-Inference: Inference Specialization · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/X-T-E-R/GPT-SoVITS-Inference",
+      "level": 2,
+      "author": "X-T-E-R"
+    },
+    {
+      "title": "GitHub - lucasnewman/nanospeech: A simple, hackable text-to-speech system in PyTorch and MLX · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/lucasnewman/nanospeech",
+      "level": 2,
+      "author": "lucasnewman"
+    },
+    {
+      "title": "Add an AI voice over to a video using an API — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/ai-voice-over-api/",
+      "level": 2,
+      "author": "Shotstack"
+    },
+    {
+      "title": "Use Amazon Polly to create a video voice over — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/aws-polly-video-voice-over/",
+      "level": 2,
+      "author": "Shotstack"
     }
   ]
 }

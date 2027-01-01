@@ -1936,20 +1936,6 @@
       "level": 2
     },
     {
-      "title": "8.4. Lesson: Supplementary Exercise ",
-      "type": "Course",
-      "url": "https://docs.qgis.org/3.40/en/docs/training_manual/complete_analysis/analysis_exercise.html",
-      "author": "QGIS",
-      "level": 2
-    },
-    {
-      "title": "2.4. Lesson: Symbology ",
-      "type": "Course",
-      "url": "https://docs.qgis.org/3.40/en/docs/training_manual/basic_map/symbology.html",
-      "author": "QGIS",
-      "level": 2
-    },
-    {
       "title": "Clip Vector Data with GeoPandas — GeoPandas 1.2.1 documentation",
       "type": "Course",
       "url": "https://geopandas.org/en/stable/gallery/plot_clip.html",
@@ -2151,6 +2137,895 @@
       "url": "https://geopandas.org/en/stable/docs/user_guide/pygeos_to_shapely.html",
       "author": "GeoPandas",
       "level": 2
+    },
+    {
+      "title": "Week 1: Spatial analysis for data sciences",
+      "type": "Docs",
+      "url": "https://uclpg-msc-sgds.github.io/GEOG0114/03-spatial_analysis_for_data_science.html",
+      "level": 2,
+      "author": "UCL GEOG0114, Principles of Spatial Analysis"
+    },
+    {
+      "title": "Excercises — University of Washington Geospatial Data Analysis with Python",
+      "type": "Docs",
+      "url": "https://uwgda-jupyterbook.readthedocs.io/en/2021/modules/04_Vector1_Geopandas_CRS_Proj/04_Vector1_Geopandas_CRS_Proj_exercises.html",
+      "level": 2,
+      "author": "David Shean, University of Washington"
+    },
+    {
+      "title": "Featuring the best * raster of all: DEMs",
+      "type": "Docs",
+      "url": "https://uwgda-jupyterbook.readthedocs.io/en/2021/modules/07_Raster2_DEMs_Warp_Clip_Sample/07_Raster2_DEMs_Warp_Clip_Sample_exercises.html",
+      "level": 2,
+      "author": "David Shean, University of Washington"
+    },
+    {
+      "title": "Demo: GeoPandas — University of Washington Geospatial Data Analysis with Python",
+      "type": "Docs",
+      "url": "https://uwgda-jupyterbook.readthedocs.io/en/2021/modules/04_Vector1_Geopandas_CRS_Proj/04_Vector1_Geopandas_CRS_Proj_demo.html",
+      "level": 2,
+      "author": "David Shean, University of Washington"
+    },
+    {
+      "title": "Practical 9: Prioritising urban green areas",
+      "type": "Docs",
+      "url": "https://urbangis.readthedocs.io/en/latest/lessons/9/practical9.html",
+      "level": 2,
+      "author": "Urban GIS and Visual Tools course"
+    },
+    {
+      "title": "Basic Raster Operations in R",
+      "type": "Docs",
+      "url": "https://nkaza.github.io/post/basic-raster-operations-in-r/",
+      "level": 2,
+      "author": "Nikhil Kaza, University of North Carolina at Chapel Hill"
+    },
+    {
+      "title": "Practical 7: Spatial Accessibility and GIS",
+      "type": "Docs",
+      "url": "https://urbangis.readthedocs.io/en/latest/lessons/7/practical7.html",
+      "level": 2,
+      "author": "Urban GIS and Visual Tools course"
+    },
+    {
+      "title": "Mapping in Python with geopandas",
+      "type": "Docs",
+      "url": "https://darribas.org/gds17/content/labs/lab_02.html",
+      "level": 2,
+      "author": "Dani Arribas-Bel, Geographic Data Science lab"
+    },
+    {
+      "title": "2.4. Geospatial Data",
+      "type": "Docs",
+      "url": "https://dataandcrowd.github.io/python-gis/2.4.geospatial.html",
+      "level": 2,
+      "author": "University of Auckland, Python GIS at UoA"
+    },
+    {
+      "title": "Problem 21: Final exam, Fall 2020: The legacy of \"redlining\"",
+      "type": "Docs",
+      "url": "https://cse6040.gatech.edu/active/img/PFX-P21.html",
+      "level": 2,
+      "author": "Georgia Institute of Technology, CSE 6040"
+    },
+    {
+      "title": "Week 4: Multi-Decision Criteria Analysis",
+      "type": "Docs",
+      "url": "https://uclpg-msc-sgds.github.io/GEOG0114/06-suitability_mapping_AHP.html",
+      "level": 2,
+      "author": "UCL MSc Spatial Data Science, GEOG0114"
+    },
+    {
+      "title": "Week 2: Graphical representation of spatial data",
+      "type": "Docs",
+      "url": "https://uclpg-msc-sgds.github.io/GEOG0114/04-graphical_representation.html",
+      "level": 2,
+      "author": "UCL GEOG0114, Principles of Spatial Analysis"
+    },
+    {
+      "title": "Week 9: Spatial Lag & Error Regression",
+      "type": "Docs",
+      "url": "https://uclpg-msc-sgds.github.io/GEOG0114/09-spatial_lag_error_regressions.html",
+      "level": 2,
+      "author": "UCL MSc Spatial Data Science, GEOG0114"
+    },
+    {
+      "title": "Accessibility Analysis",
+      "type": "Docs",
+      "url": "https://jtvandijk.github.io/GEOG0114/02-network.html",
+      "level": 2,
+      "author": "UCL GEOG0114, Principles of Spatial Analysis"
+    },
+    {
+      "title": "Week 10: Geographically Weighted Regression (GWR)",
+      "type": "Docs",
+      "url": "https://uclpg-msc-sgds.github.io/GEOG0114/10-gwr_models.html",
+      "level": 2,
+      "author": "UCL MSc Spatial Data Science, GEOG0114"
+    },
+    {
+      "title": "Chapter 2 Geographic data in R | Geocomputation with R",
+      "type": "Docs",
+      "url": "https://r.geocompx.org/spatial-class",
+      "level": 2,
+      "author": "Robin Lovelace, Jakub Nowosad and Jannes Muenchow, Geocomputation with R"
+    },
+    {
+      "title": "Introduction to Spatial Data",
+      "type": "Docs",
+      "url": "https://geo200cn.github.io/introspatial.html",
+      "level": 2,
+      "author": "Noli Brazil, University of California Davis"
+    },
+    {
+      "title": "Chapter 3 Attribute data operations | Geocomputation with R",
+      "type": "Docs",
+      "url": "https://r.geocompx.org/attr",
+      "level": 2,
+      "author": "Robin Lovelace, Jakub Nowosad and Jannes Muenchow, Geocomputation with R"
+    },
+    {
+      "title": "Chapter 8 Geographic data I/O | Geocomputation with R",
+      "type": "Docs",
+      "url": "https://r.geocompx.org/read-write",
+      "level": 2,
+      "author": "Robin Lovelace, Jakub Nowosad and Jannes Muenchow, Geocomputation with R"
+    },
+    {
+      "title": "Chapter 10 Bridges to GIS software | Geocomputation with R",
+      "type": "Docs",
+      "url": "https://r.geocompx.org/gis",
+      "level": 2,
+      "author": "Robin Lovelace, Jakub Nowosad and Jannes Muenchow, Geocomputation with R"
+    },
+    {
+      "title": "Chapter 6 Mapping Census data with R | Analyzing US Census Data",
+      "type": "Docs",
+      "url": "https://walker-data.com/census-r/mapping-census-data-with-r.html",
+      "level": 2,
+      "author": "Kyle Walker, Analyzing US Census Data"
+    },
+    {
+      "title": "Chapter 8 Modeling US Census data | Analyzing US Census Data",
+      "type": "Docs",
+      "url": "https://walker-data.com/census-r/modeling-us-census-data.html",
+      "level": 2,
+      "author": "Kyle Walker, Analyzing US Census Data"
+    },
+    {
+      "title": "Spatial Autocorrelation",
+      "type": "Docs",
+      "url": "https://geo200cn.github.io/spatialautocorrelation.html",
+      "level": 2,
+      "author": "Noli Brazil, University of California Davis"
+    },
+    {
+      "title": "Spatial Interpolation",
+      "type": "Docs",
+      "url": "https://geo200cn.github.io/interpolation.html",
+      "level": 2,
+      "author": "Noli Brazil, University of California Davis"
+    },
+    {
+      "title": "Chapter 5 Census geographic data and applications in R | Analyzing US Census Data",
+      "type": "Docs",
+      "url": "https://walker-data.com/census-r/census-geographic-data-and-applications-in-r.html",
+      "level": 2,
+      "author": "Kyle Walker, Analyzing US Census Data"
+    },
+    {
+      "title": "Chapter 7 Spatial analysis with US Census data | Analyzing US Census Data",
+      "type": "Docs",
+      "url": "https://walker-data.com/census-r/spatial-analysis-with-us-census-data.html",
+      "level": 2,
+      "author": "Kyle Walker, Analyzing US Census Data"
+    },
+    {
+      "title": "Chapter 5 Geometry operations | Geocomputation with R",
+      "type": "Docs",
+      "url": "https://r.geocompx.org/geometry-operations",
+      "level": 2,
+      "author": "Robin Lovelace, Jakub Nowosad and Jannes Muenchow, Geocomputation with R"
+    },
+    {
+      "title": "Chapter 9 Making maps with R | Geocomputation with R",
+      "type": "Docs",
+      "url": "https://r.geocompx.org/adv-map",
+      "level": 2,
+      "author": "Robin Lovelace, Jakub Nowosad and Jannes Muenchow, Geocomputation with R"
+    },
+    {
+      "title": "Chapter 13 Transportation | Geocomputation with R",
+      "type": "Docs",
+      "url": "https://r.geocompx.org/transport",
+      "level": 2,
+      "author": "Robin Lovelace, Jakub Nowosad and Jannes Muenchow, Geocomputation with R"
+    },
+    {
+      "title": "Chapter 4 Spatial data operations | Geocomputation with R",
+      "type": "Docs",
+      "url": "https://r.geocompx.org/spatial-operations",
+      "level": 2,
+      "author": "Robin Lovelace, Jakub Nowosad and Jannes Muenchow, Geocomputation with R"
+    },
+    {
+      "title": "Chapter 6 Raster-vector interactions | Geocomputation with R",
+      "type": "Docs",
+      "url": "https://r.geocompx.org/raster-vector",
+      "level": 2,
+      "author": "Robin Lovelace, Jakub Nowosad and Jannes Muenchow, Geocomputation with R"
+    },
+    {
+      "title": "Chapter 7 Reprojecting geographic data | Geocomputation with R",
+      "type": "Docs",
+      "url": "https://r.geocompx.org/reproj-geo-data",
+      "level": 2,
+      "author": "Robin Lovelace, Jakub Nowosad and Jannes Muenchow, Geocomputation with R"
+    },
+    {
+      "title": "Chapter 12 Statistical learning | Geocomputation with R",
+      "type": "Docs",
+      "url": "https://r.geocompx.org/spatial-cv",
+      "level": 2,
+      "author": "Robin Lovelace, Jakub Nowosad and Jannes Muenchow, Geocomputation with R"
+    },
+    {
+      "title": "Chapter 14 Geomarketing | Geocomputation with R",
+      "type": "Docs",
+      "url": "https://r.geocompx.org/location",
+      "level": 2,
+      "author": "Robin Lovelace, Jakub Nowosad and Jannes Muenchow, Geocomputation with R"
+    },
+    {
+      "title": "Lab 6 - Regression and spatial residuals | R code example",
+      "type": "Docs",
+      "url": "https://psu-spatial.github.io/Geog364-2026/lab-6---regression-and-spatial-residuals.html",
+      "level": 2,
+      "author": "Dr Greatrex, Penn State GEOG-364"
+    },
+    {
+      "title": "Lab: Land Use Land Cover (LULC)",
+      "type": "Docs",
+      "url": "https://michaelfrancenelson.github.io/spatial_data_r/labs/lab_lulc_2022.html",
+      "level": 2,
+      "author": "Michael France Nelson, UMass course Spatial Data in R"
+    },
+    {
+      "title": "Lab: Spatial Dependence/Autocorrelation 1",
+      "type": "Docs",
+      "url": "https://michaelfrancenelson.github.io/spatial_data_r/labs/lab_interpolation_2022.html",
+      "level": 2,
+      "author": "Michael France Nelson, UMass course Spatial Data in R"
+    },
+    {
+      "title": "Chapter 15 Dr G’s Autocorrelation Tutorial | R code example",
+      "type": "Docs",
+      "url": "https://psu-spatial.github.io/Geog364-2026/T15_Autocorrelation.html",
+      "level": 2,
+      "author": "Dr Greatrex, Penn State GEOG-364"
+    },
+    {
+      "title": "Chapter 16 TUTORIAL: Simple Linear Regression | R code example",
+      "type": "Docs",
+      "url": "https://psu-spatial.github.io/Geog364-2026/T16_Regression.html",
+      "level": 2,
+      "author": "Dr Greatrex, Penn State GEOG-364"
+    },
+    {
+      "title": "Lab: Working With Spatial Data in R 1 - Vectors",
+      "type": "Docs",
+      "url": "https://michaelfrancenelson.github.io/spatial_data_r/labs/lab_spatial_data_vectors_2022.html",
+      "level": 2,
+      "author": "Michael France Nelson, UMass course Spatial Data in R"
+    },
+    {
+      "title": "Lab: Working With Spatial Data in R 2 - Rasters and Scale",
+      "type": "Docs",
+      "url": "https://michaelfrancenelson.github.io/spatial_data_r/labs/lab_spatial_data_rasters_2022.html",
+      "level": 2,
+      "author": "Michael France Nelson, UMass course Spatial Data in R"
+    },
+    {
+      "title": "Chapter 1 Spatial Data Handling | Hands-On Spatial Data Science with R",
+      "type": "Docs",
+      "url": "https://spatialanalysis.github.io/handsonspatialdata/spatial-data-handling.html",
+      "level": 2,
+      "author": "Luc Anselin, Grant Morrison, Angela Li and Karina Acosta, University of Chicago"
+    },
+    {
+      "title": "Ignacio Sarmiento Barbieri",
+      "type": "Docs",
+      "url": "https://ignaciomsarmiento.github.io/2017/02/07/An-Introduction-to-Spatial-Econometrics-in-R.html",
+      "level": 2,
+      "author": "Ignacio Sarmiento Barbieri, University of Illinois workshop"
+    },
+    {
+      "title": "DSPG Workshop - Introduction to Remote Sensing and Google Earth Engine",
+      "type": "Docs",
+      "url": "https://yuetong233.github.io/DSPG_2025/code/rs_intro.html",
+      "level": 2,
+      "author": "DSPG 2025 workshop, Elinor Benami and Yuetong Zhang"
+    },
+    {
+      "title": "Chapter 2 Exploratory Data Analysis 1 | Hands-On Spatial Data Science with R",
+      "type": "Docs",
+      "url": "https://spatialanalysis.github.io/handsonspatialdata/exploratory-data-analysis-1.html",
+      "level": 2,
+      "author": "Luc Anselin, Grant Morrison, Angela Li and Karina Acosta, University of Chicago"
+    },
+    {
+      "title": "13  Lab: Analysis elevation data (continued) – Spatial Statistics",
+      "type": "Docs",
+      "url": "https://spatialstatistics.geo.uu.nl/_book/13-lab-geostats-analysis-elevation.html",
+      "level": 2,
+      "author": "Utrecht University, Spatial Statistics"
+    },
+    {
+      "title": "Chapter 4 Basic Mapping | Hands-On Spatial Data Science with R",
+      "type": "Docs",
+      "url": "https://spatialanalysis.github.io/handsonspatialdata/basic-mapping.html",
+      "level": 2,
+      "author": "Luc Anselin, Grant Morrison, Angela Li and Karina Acosta, University of Chicago"
+    },
+    {
+      "title": "16  Lab: Lognormal kriging and anisotropy – Spatial Statistics",
+      "type": "Docs",
+      "url": "https://spatialstatistics.geo.uu.nl/_book/16-lab-geostats-lognormal-anisotropy.html",
+      "level": 2,
+      "author": "Utrecht University, Spatial Statistics"
+    },
+    {
+      "title": "5  Lab: 1. steps of geostatistical analysis – Spatial Statistics",
+      "type": "Docs",
+      "url": "https://spatialstatistics.geo.uu.nl/_book/05-lab-first-geostats-analysis.html",
+      "level": 2,
+      "author": "Utrecht University, Spatial Statistics"
+    },
+    {
+      "title": "26  Lab: Evaluate model performance – Spatial Statistics",
+      "type": "Docs",
+      "url": "https://spatialstatistics.geo.uu.nl/_book/26-lab-model-assessment.html",
+      "level": 2,
+      "author": "Utrecht University, Spatial Statistics"
+    },
+    {
+      "title": "4  Machine Learning methods applied to spatial data – Spatial Statistics with R",
+      "type": "Docs",
+      "url": "https://edzer.github.io/sswr/day4.html",
+      "level": 2,
+      "author": "Edzer Pebesma and Roger Bivand, Spatial Statistics with R"
+    },
+    {
+      "title": "5  Analysing lattice data; big geospatial datasets – Spatial Statistics with R",
+      "type": "Docs",
+      "url": "https://edzer.github.io/sswr/day5.html",
+      "level": 2,
+      "author": "Edzer Pebesma and Roger Bivand, Spatial Statistics with R"
+    },
+    {
+      "title": "Demo: Fundamentals, GDAL, rasterio Discussion — University of Washington Geospatial Data Analysis with Python",
+      "type": "Docs",
+      "url": "https://uwgda-jupyterbook.readthedocs.io/en/2021/modules/05_Raster1_GDAL_rasterio_LS8/05_Raster1_GDAL_rasterio_Demo.html",
+      "level": 2,
+      "author": "University of Washington, Geospatial Data Analysis with Python"
+    },
+    {
+      "title": "Lab Week 02",
+      "type": "Docs",
+      "url": "https://dataandcrowd.github.io/python-gis/labs/lab-week02.html",
+      "level": 2,
+      "author": "University of Auckland, Python GIS at UoA"
+    },
+    {
+      "title": "BSAN 750 Lab 3: Linear Regression with Boston Housing",
+      "type": "Docs",
+      "url": "https://shaobo-li.github.io/Teaching/Lab/2026/Lab3_Linear_Regression.html",
+      "level": 2,
+      "author": "Shaobo Li, University of Kansas"
+    },
+    {
+      "title": "Lab 6: Exploratory Spatial Data Analysis",
+      "type": "Docs",
+      "url": "https://crd150.github.io/lab6.html",
+      "level": 2,
+      "author": "UC Davis CRD 150"
+    },
+    {
+      "title": "Lab Week 03 GIS – Python GIS at UoA",
+      "type": "Docs",
+      "url": "https://dataandcrowd.github.io/python-gis/labs/lab-week03-GIS.html",
+      "level": 2,
+      "author": "University of Auckland, Python GIS at UoA"
+    },
+    {
+      "title": "3.5. Mapping Auckland Open Data",
+      "type": "Docs",
+      "url": "https://dataandcrowd.github.io/python-gis/3.5.mapping-open-data.html",
+      "level": 2,
+      "author": "University of Auckland, Python GIS at UoA"
+    },
+    {
+      "title": "Local regression — R Spatial",
+      "type": "Docs",
+      "url": "https://rspatial.org/analysis/6-local_regression.html",
+      "level": 2,
+      "author": "Robert J. Hijmans, UC Davis"
+    },
+    {
+      "title": "2.6 Urban analytics indicators",
+      "type": "Docs",
+      "url": "https://dataandcrowd.github.io/python-gis/2.6.urban-analytics.html",
+      "level": 2,
+      "author": "University of Auckland, Python GIS at UoA"
+    },
+    {
+      "title": "Lab in Python – A course in Geographic Data Science",
+      "type": "Docs",
+      "url": "https://pietrostefani.github.io/gds/maprasterPy.html",
+      "level": 2,
+      "author": "Elisabetta Pietrostefani and Carmen Cabrera-Arnau, University of Liverpool"
+    },
+    {
+      "title": "Tutorial 1 - Spatial analysis with Python",
+      "type": "Docs",
+      "url": "https://spatial-analytics.readthedocs.io/en/latest/lessons/L1/intro-to-python-geostack.html",
+      "level": 2,
+      "author": "Spatial Analytics course team"
+    },
+    {
+      "title": "Lab in R – A course in Geographic Data Science",
+      "type": "Docs",
+      "url": "https://pietrostefani.github.io/gds/spatialdataR.html",
+      "level": 2,
+      "author": "Elisabetta Pietrostefani and Carmen Cabrera-Arnau, University of Liverpool"
+    },
+    {
+      "title": "Creating networks",
+      "type": "Docs",
+      "url": "https://pietrostefani.github.io/gds/spatialnetworksR.html",
+      "level": 2,
+      "author": "Elisabetta Pietrostefani and Carmen Cabrera-Arnau, University of Liverpool"
+    },
+    {
+      "title": "Choropleths",
+      "type": "Docs",
+      "url": "https://pietrostefani.github.io/gds/mapvectorPy.html",
+      "level": 2,
+      "author": "Elisabetta Pietrostefani and Carmen Cabrera-Arnau, University of Liverpool"
+    },
+    {
+      "title": "Building spatial weights",
+      "type": "Docs",
+      "url": "https://pietrostefani.github.io/gds/spatialwR.html",
+      "level": 2,
+      "author": "Elisabetta Pietrostefani and Carmen Cabrera-Arnau, University of Liverpool"
+    },
+    {
+      "title": "Spatial autocorrelation and Exploratory Spatial Data Analysis",
+      "type": "Docs",
+      "url": "https://pietrostefani.github.io/gds/esdaPy.html",
+      "level": 2,
+      "author": "Elisabetta Pietrostefani and Carmen Cabrera-Arnau, University of Liverpool"
+    },
+    {
+      "title": "Lab 4: Exploratory Data Analysis",
+      "type": "Docs",
+      "url": "https://crd150.github.io/lab4.html",
+      "level": 2,
+      "author": "UC Davis CRD 150"
+    },
+    {
+      "title": "Exercises Ib – Geodata & Spatial Regression",
+      "type": "Docs",
+      "url": "https://ruettenauer.github.io/Geodata_Spatial_Regression/03_exercise1b.html",
+      "level": 2,
+      "author": "Tobias Rüttenauer, GESIS"
+    },
+    {
+      "title": "Spatial autocorrelation — R Spatial",
+      "type": "Docs",
+      "url": "https://rspatial.org/analysis/3-spauto.html",
+      "level": 2,
+      "author": "Robert J. Hijmans, UC Davis"
+    },
+    {
+      "title": "Exercises II – Geodata & Spatial Regression",
+      "type": "Docs",
+      "url": "https://ruettenauer.github.io/Geodata_Spatial_Regression/06_exercise2.html",
+      "level": 2,
+      "author": "Tobias Rüttenauer, GESIS"
+    },
+    {
+      "title": "Spatial regression models — R Spatial",
+      "type": "Docs",
+      "url": "https://rspatial.org/analysis/7-spregression.html",
+      "level": 2,
+      "author": "Robert J. Hijmans, UC Davis"
+    },
+    {
+      "title": "Spatial Relationships W – Geodata & Spatial Regression",
+      "type": "Docs",
+      "url": "https://ruettenauer.github.io/Geodata_Spatial_Regression/03_weights.html",
+      "level": 2,
+      "author": "Tobias Rüttenauer, GESIS"
+    },
+    {
+      "title": "Detecting Spatial Dependence – Geodata & Spatial Regression",
+      "type": "Docs",
+      "url": "https://ruettenauer.github.io/Geodata_Spatial_Regression/04_dependence.html",
+      "level": 2,
+      "author": "Tobias Rüttenauer, GESIS"
+    },
+    {
+      "title": "Spatial Regression Models – Geodata & Spatial Regression",
+      "type": "Docs",
+      "url": "https://ruettenauer.github.io/Geodata_Spatial_Regression/05_regression-theory.html",
+      "level": 2,
+      "author": "Tobias Rüttenauer, GESIS"
+    },
+    {
+      "title": "Spatial Regression Models: Estimation – Geodata & Spatial Regression",
+      "type": "Docs",
+      "url": "https://ruettenauer.github.io/Geodata_Spatial_Regression/06_regression-estimation.html",
+      "level": 2,
+      "author": "Tobias Rüttenauer, GESIS"
+    },
+    {
+      "title": "Spatial Impacts – Geodata & Spatial Regression",
+      "type": "Docs",
+      "url": "https://ruettenauer.github.io/Geodata_Spatial_Regression/07_impacts.html",
+      "level": 2,
+      "author": "Tobias Rüttenauer, GESIS"
+    },
+    {
+      "title": "Exercises III – Geodata & Spatial Regression",
+      "type": "Docs",
+      "url": "https://ruettenauer.github.io/Geodata_Spatial_Regression/08_exercise3.html",
+      "level": 2,
+      "author": "Tobias Rüttenauer, GESIS"
+    },
+    {
+      "title": "Exercises IIIb – Geodata & Spatial Regression",
+      "type": "Docs",
+      "url": "https://ruettenauer.github.io/Geodata_Spatial_Regression/08_exercise3b.html",
+      "level": 2,
+      "author": "Tobias Rüttenauer, GESIS"
+    },
+    {
+      "title": "Exercises I – Geodata & Spatial Regression",
+      "type": "Docs",
+      "url": "https://ruettenauer.github.io/Geodata_Spatial_Regression/03_exercise1.html",
+      "level": 2,
+      "author": "Tobias Rüttenauer, GESIS"
+    },
+    {
+      "title": "Lab: Spatial machine learning – regression",
+      "type": "Docs",
+      "url": "https://spatialstatistics.geo.uu.nl/_book/23-lab-spatial-prediction-regression.html",
+      "level": 2,
+      "author": "Utrecht University"
+    },
+    {
+      "title": "Lab 5a: Spatial Accessibility",
+      "type": "Docs",
+      "url": "https://crd230.github.io/lab5a.html",
+      "level": 2,
+      "author": "Noli Brazil, University of California, Davis"
+    },
+    {
+      "title": "Spatial network analysis",
+      "type": "Docs",
+      "url": "https://python-gis-book.readthedocs.io/en/latest/part2/chapter-08/nb/01-spatial-network-analysis.html",
+      "level": 2,
+      "author": "Henrikki Tenkanen, Vuokko Heikinheimo, David Whipp"
+    },
+    {
+      "title": "Applications of Spatial Weights",
+      "type": "Docs",
+      "url": "https://spatialanalysis.github.io/lab_tutorials/Applications_of_Spatial_Weights.html",
+      "level": 2,
+      "author": "Luc Anselin and Grant Morrison"
+    },
+    {
+      "title": "Tutorial 3: Spatial Regression in Python",
+      "type": "Docs",
+      "url": "https://sustainability-gis.readthedocs.io/en/develop/tutorials/spatial_regression.html",
+      "level": 2,
+      "author": "Spatial Data Science for Sustainable Development course team"
+    },
+    {
+      "title": "Lab: Spatial sampling",
+      "type": "Docs",
+      "url": "https://spatialstatistics.geo.uu.nl/_book/28-lab-sampling-design.html",
+      "level": 2,
+      "author": "Utrecht University"
+    },
+    {
+      "title": "Lab 7: Spatial Autocorrelation",
+      "type": "Docs",
+      "url": "https://crd230.github.io/lab7.html",
+      "level": 2,
+      "author": "Noli Brazil, University of California, Davis"
+    },
+    {
+      "title": "Mapping using ggplot2",
+      "type": "Docs",
+      "url": "https://mdlutoronto.github.io/r-gis-intro/5-mapping-using-ggplot2/",
+      "level": 2,
+      "author": "University of Toronto Map & Data Library"
+    },
+    {
+      "title": "Representing geographic data in vector format",
+      "type": "Docs",
+      "url": "https://python-gis-book.readthedocs.io/en/latest/part2/chapter-06/nb/00-introduction-to-geographic-objects.html",
+      "level": 2,
+      "author": "Henrikki Tenkanen, Vuokko Heikinheimo, David Whipp"
+    },
+    {
+      "title": "Lab 8: Spatial Regression",
+      "type": "Docs",
+      "url": "https://crd230.github.io/lab8.html",
+      "level": 2,
+      "author": "Noli Brazil, University of California, Davis"
+    },
+    {
+      "title": "Lab 3: Spatial Data in R",
+      "type": "Docs",
+      "url": "https://crd230.github.io/lab3.html",
+      "level": 2,
+      "author": "Noli Brazil, University of California, Davis"
+    },
+    {
+      "title": "Lab: Spatial data in R",
+      "type": "Docs",
+      "url": "https://spatialstatistics.geo.uu.nl/_book/03-lab-spatial-objects.html",
+      "level": 2,
+      "author": "Utrecht University"
+    },
+    {
+      "title": "Lab: Spatial ML – classification",
+      "type": "Docs",
+      "url": "https://spatialstatistics.geo.uu.nl/_book/24-lab-spatial-prediction-classification.html",
+      "level": 2,
+      "author": "Utrecht University"
+    },
+    {
+      "title": "Rasters (rasterio)",
+      "type": "Docs",
+      "url": "https://bgu-geography.com/py/10-rasterio1.html",
+      "level": 2,
+      "author": "Ben-Gurion University of the Negev"
+    },
+    {
+      "title": "Working with spatial data in R",
+      "type": "Docs",
+      "url": "https://www.emilyburchfield.org/courses/gsa/5_spatial_intro_lab.html",
+      "level": 2,
+      "author": "Emily Burchfield"
+    },
+    {
+      "title": "More vector data analysis",
+      "type": "Docs",
+      "url": "https://ryan-lab-duke.github.io/programming-for-sds-site/demos/08b-demo.html",
+      "level": 2,
+      "author": "Johnny Ryan, University of Oregon"
+    },
+    {
+      "title": "Raster-vector interactions",
+      "type": "Docs",
+      "url": "https://bgu-geography.com/py/11-rasterio2.html",
+      "level": 2,
+      "author": "Ben-Gurion University of the Negev"
+    },
+    {
+      "title": "Raster data analysis",
+      "type": "Docs",
+      "url": "https://ryan-lab-duke.github.io/programming-for-sds-site/demos/09a-demo.html",
+      "level": 2,
+      "author": "Johnny Ryan, University of Oregon"
+    },
+    {
+      "title": "Geographic data in Python",
+      "type": "Docs",
+      "url": "https://python-gis-book.readthedocs.io/en/latest/part2/chapter-05/nb/01-introduction-to-geographic-data-in-python.html",
+      "level": 2,
+      "author": "Henrikki Tenkanen, Vuokko Heikinheimo, David Whipp"
+    },
+    {
+      "title": "Spatial Analysis",
+      "type": "Docs",
+      "url": "https://mdlutoronto.github.io/r-gis-intro/6-spatial-analysis/",
+      "level": 2,
+      "author": "University of Toronto Map & Data Library"
+    },
+    {
+      "title": "Vector data analysis",
+      "type": "Docs",
+      "url": "https://ryan-lab-duke.github.io/programming-for-sds-site/demos/08a-demo.html",
+      "level": 2,
+      "author": "Johnny Ryan, University of Oregon"
+    },
+    {
+      "title": "Selecting data based on spatial relationships",
+      "type": "Docs",
+      "url": "https://python-gis-book.readthedocs.io/en/latest/part2/chapter-06/nb/05-spatial-queries.html",
+      "level": 2,
+      "author": "Henrikki Tenkanen, Vuokko Heikinheimo, David Whipp"
+    },
+    {
+      "title": "Sampling raster data",
+      "type": "Docs",
+      "url": "https://ryan-lab-duke.github.io/programming-for-sds-site/demos/10a-demo.html",
+      "level": 2,
+      "author": "Johnny Ryan, University of Oregon"
+    },
+    {
+      "title": "Spatial join",
+      "type": "Docs",
+      "url": "https://python-gis-book.readthedocs.io/en/latest/part2/chapter-06/nb/06-spatial-join.html",
+      "level": 2,
+      "author": "Henrikki Tenkanen, Vuokko Heikinheimo, David Whipp"
+    },
+    {
+      "title": "Classifying raster data",
+      "type": "Docs",
+      "url": "https://ryan-lab-duke.github.io/programming-for-sds-site/demos/10b-demo.html",
+      "level": 2,
+      "author": "Johnny Ryan, University of Oregon"
+    },
+    {
+      "title": "Common raster operations",
+      "type": "Docs",
+      "url": "https://python-gis-book.readthedocs.io/en/latest/part2/chapter-07/nb/02-common-raster-operations.html",
+      "level": 2,
+      "author": "Henrikki Tenkanen, Vuokko Heikinheimo, David Whipp"
+    },
+    {
+      "title": "Representing geographic data as networks",
+      "type": "Docs",
+      "url": "https://python-gis-book.readthedocs.io/en/latest/part2/chapter-08/nb/00-representing-spatial-networks.html",
+      "level": 2,
+      "author": "Henrikki Tenkanen, Vuokko Heikinheimo, David Whipp"
+    },
+    {
+      "title": "Spatial accessibility modelling based on travel times",
+      "type": "Docs",
+      "url": "https://python-gis-book.readthedocs.io/en/latest/part3/chapter-11/nb/01-spatial-accessibility-modelling.html",
+      "level": 2,
+      "author": "Henrikki Tenkanen, Vuokko Heikinheimo, David Whipp"
+    },
+    {
+      "title": "Reading data from spatial databases",
+      "type": "Docs",
+      "url": "https://python-gis-book.readthedocs.io/en/latest/part2/chapter-10/nb/03-read-data-from-spatial-databases.html",
+      "level": 2,
+      "author": "Henrikki Tenkanen, Vuokko Heikinheimo, David Whipp"
+    },
+    {
+      "title": "HISTARFM: How to work with gap-filled imagery  |  Google Earth Engine  |  Google for Developers",
+      "type": "Course",
+      "url": "https://developers.google.com/earth-engine/tutorials/community/histarfm-cloud-and-gap-free-landsat",
+      "level": 2,
+      "author": "Google Earth Engine"
+    },
+    {
+      "title": "Unsupervised Classification with Satellite Embedding Dataset  |  Google Earth Engine  |  Google for Developers",
+      "type": "Course",
+      "url": "https://developers.google.com/earth-engine/tutorials/community/satellite-embedding-02-unsupervised-classification",
+      "level": 2,
+      "author": "Google Earth Engine"
+    },
+    {
+      "title": "Regression with Satellite Embedding Dataset  |  Google Earth Engine  |  Google for Developers",
+      "type": "Course",
+      "url": "https://developers.google.com/earth-engine/tutorials/community/satellite-embedding-04-regression",
+      "level": 2,
+      "author": "Google Earth Engine"
+    },
+    {
+      "title": "Anomalies Analysis of Soil Moisture and Precipitation Over a River Basin  |  Google Earth Engine  |  Google for Developers",
+      "type": "Course",
+      "url": "https://developers.google.com/earth-engine/tutorials/community/anomalies-analysis-smo-and-pre",
+      "level": 2,
+      "author": "Google Earth Engine"
+    },
+    {
+      "title": "Similarity Search with Satellite Embedding Dataset  |  Google Earth Engine  |  Google for Developers",
+      "type": "Course",
+      "url": "https://developers.google.com/earth-engine/tutorials/community/satellite-embedding-05-similarity-search",
+      "level": 2,
+      "author": "Google Earth Engine"
+    },
+    {
+      "title": "Monitoring Forest Vegetation Condition  |  Google Earth Engine  |  Google for Developers",
+      "type": "Course",
+      "url": "https://developers.google.com/earth-engine/tutorials/community/forest-vegetation-condition",
+      "level": 2,
+      "author": "Google Earth Engine"
+    },
+    {
+      "title": "13 Spatial Regression",
+      "type": "Course",
+      "url": "https://geographicdata.science/book/notebooks/11_regression.html",
+      "level": 2,
+      "author": "geographicdata.science"
+    },
+    {
+      "title": "5 Spatial Data",
+      "type": "Course",
+      "url": "https://geographicdata.science/book/notebooks/03_spatial_data.html",
+      "level": 2,
+      "author": "geographicdata.science"
+    },
+    {
+      "title": "6 Spatial Weights",
+      "type": "Course",
+      "url": "https://geographicdata.science/book/notebooks/04_spatial_weights.html",
+      "level": 2,
+      "author": "geographicdata.science"
+    },
+    {
+      "title": "7 Choropleth Mapping",
+      "type": "Course",
+      "url": "https://geographicdata.science/book/notebooks/05_choropleth.html",
+      "level": 2,
+      "author": "geographicdata.science"
+    },
+    {
+      "title": "8 Global Spatial Autocorrelation",
+      "type": "Course",
+      "url": "https://geographicdata.science/book/notebooks/06_spatial_autocorrelation.html",
+      "level": 2,
+      "author": "geographicdata.science"
+    },
+    {
+      "title": "9 Local Spatial Autocorrelation",
+      "type": "Course",
+      "url": "https://geographicdata.science/book/notebooks/07_local_autocorrelation.html",
+      "level": 2,
+      "author": "geographicdata.science"
+    },
+    {
+      "title": "14.7. Lesson: Calculating the Forest Parameters",
+      "type": "Course",
+      "url": "https://docs.qgis.org/3.40/en/docs/training_manual/forestry/parameters_calculation.html",
+      "level": 2,
+      "author": "QGIS"
+    },
+    {
+      "title": "10 Point Pattern Analysis",
+      "type": "Course",
+      "url": "https://geographicdata.science/book/notebooks/08_point_pattern_analysis.html",
+      "level": 2,
+      "author": "geographicdata.science"
+    },
+    {
+      "title": "11 Spatial Inequality Dynamics",
+      "type": "Course",
+      "url": "https://geographicdata.science/book/notebooks/09_spatial_inequality.html",
+      "level": 2,
+      "author": "geographicdata.science"
+    },
+    {
+      "title": "12 Clustering and Regionalization",
+      "type": "Course",
+      "url": "https://geographicdata.science/book/notebooks/10_clustering_and_regionalization.html",
+      "level": 2,
+      "author": "geographicdata.science"
+    },
+    {
+      "title": "14 Spatial Feature Engineering",
+      "type": "Course",
+      "url": "https://geographicdata.science/book/notebooks/12_feature_engineering.html",
+      "level": 2,
+      "author": "geographicdata.science"
+    },
+    {
+      "title": "18.3. Lesson: Working with SpatiaLite databases in QGIS",
+      "type": "Course",
+      "url": "https://docs.qgis.org/3.40/en/docs/training_manual/databases/spatialite.html",
+      "level": 2,
+      "author": "QGIS"
     }
   ]
 }

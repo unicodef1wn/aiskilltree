@@ -975,6 +975,1399 @@
       "url": "https://airc.nist.gov/airmf-resources/playbook/manage/",
       "author": "NIST",
       "level": 2
+    },
+    {
+      "title": "Epic Sepsis Model: An AI Transparency Ethics Case Study",
+      "type": "Article",
+      "url": "https://ethicsunwrapped.utexas.edu/case-study/a-i-transparency-an-epic-deception",
+      "level": 2,
+      "author": "Ethics Unwrapped, University of Texas at Austin"
+    },
+    {
+      "title": "AI Overreliance: When Does a Helpful Tool Replace Thinking?",
+      "type": "Article",
+      "url": "https://ethicsunwrapped.utexas.edu/case-study/ai-overreliance-professor-peats-dilemma",
+      "level": 2,
+      "author": "Ethics Unwrapped, University of Texas at Austin"
+    },
+    {
+      "title": "AI Recommender Systems: An Ethics Case on Agency & Autonomy",
+      "type": "Article",
+      "url": "https://ethicsunwrapped.utexas.edu/case-study/a-i-agency-because-you-liked",
+      "level": 2,
+      "author": "Ethics Unwrapped, University of Texas at Austin"
+    },
+    {
+      "title": "AI Data Centers in West Texas: Energy, Water and Ethics",
+      "type": "Article",
+      "url": "https://ethicsunwrapped.utexas.edu/case-study/ai-energy-the-environment-data-centers-come-to-west-texas",
+      "level": 2,
+      "author": "Ethics Unwrapped, University of Texas at Austin"
+    },
+    {
+      "title": "Chapter 31: The Environmental Cost of AI",
+      "type": "Course",
+      "url": "https://datafield.dev/ai-ethics/ch31-environmental-cost-ai/",
+      "level": 2,
+      "author": "DataField.Dev"
+    },
+    {
+      "title": "Surveillance Capitalism | Springer Nature Link",
+      "type": "Article",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-031-17040-9_4",
+      "level": 2,
+      "author": "Stahl, Schroeder, Rodrigues / Springer"
+    },
+    {
+      "title": "Chapter 5: The Business Case for Ethical AI",
+      "type": "Course",
+      "url": "https://datafield.dev/ai-ethics/ch05-business-case-ethical-ai/",
+      "level": 2,
+      "author": "DataField.Dev"
+    },
+    {
+      "title": "Chapter 13: The Black Box Problem",
+      "type": "Course",
+      "url": "https://datafield.dev/ai-ethics/ch13-black-box-problem/",
+      "level": 2,
+      "author": "DataField.Dev"
+    },
+    {
+      "title": "Chapter 16: Transparency in AI Marketing and Advertising",
+      "type": "Course",
+      "url": "https://datafield.dev/ai-ethics/ch16-transparency-marketing/",
+      "level": 2,
+      "author": "DataField.Dev"
+    },
+    {
+      "title": "Chapter 22: Whistleblowing and Ethical Dissent in AI Organi... | AI Ethics",
+      "type": "Course",
+      "url": "https://datafield.dev/ai-ethics/ch22-whistleblowing-ethical-dissent/",
+      "level": 2,
+      "author": "DataField.Dev"
+    },
+    {
+      "title": "Case Study 5.1: How Ethical AI Became a Competitive Advantage — Salesforce's Journey",
+      "type": "Course",
+      "url": "https://datafield.dev/ai-ethics/ch05-business-case-ethical-ai/case-study-01.html",
+      "level": 2,
+      "author": "DataField.Dev"
+    },
+    {
+      "title": "Case Study 5.2: The Cost of Getting It Wrong — Clearview AI's Legal, Reputational, and Operational Consequences",
+      "type": "Course",
+      "url": "https://datafield.dev/ai-ethics/ch05-business-case-ethical-ai/case-study-02.html",
+      "level": 2,
+      "author": "DataField.Dev"
+    },
+    {
+      "title": "Case Study 22.1: Timnit Gebru and the Limits of Internal AI Ethics at Google",
+      "type": "Course",
+      "url": "https://datafield.dev/ai-ethics/ch22-whistleblowing-ethical-dissent/case-study-01.html",
+      "level": 2,
+      "author": "DataField.Dev"
+    },
+    {
+      "title": "Case Study 22.2: Frances Haugen and the Facebook Whistleblower Model",
+      "type": "Course",
+      "url": "https://datafield.dev/ai-ethics/ch22-whistleblowing-ethical-dissent/case-study-02.html",
+      "level": 2,
+      "author": "DataField.Dev"
+    },
+    {
+      "title": "Case Study 16.1: \"Facebook's Ad Discrimination Machine\"",
+      "type": "Course",
+      "url": "https://datafield.dev/ai-ethics/ch16-transparency-marketing/case-study-01.html",
+      "level": 2,
+      "author": "DataField.Dev"
+    },
+    {
+      "title": "Case Study 16.2: \"Algorithmic Manipulation\"",
+      "type": "Course",
+      "url": "https://datafield.dev/ai-ethics/ch16-transparency-marketing/case-study-02.html",
+      "level": 2,
+      "author": "DataField.Dev"
+    },
+    {
+      "title": "Trust and Fairness in AI Systems",
+      "type": "Course",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-030-51110-4_4",
+      "level": 3,
+      "author": "Springer / An Introduction to Ethics in Robotics and AI"
+    },
+    {
+      "title": "Responsibility and Liability in the Case of AI Systems",
+      "type": "Course",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-030-51110-4_5",
+      "level": 3,
+      "author": "Springer / An Introduction to Ethics in Robotics and AI"
+    },
+    {
+      "title": "Risks in the Business of AI",
+      "type": "Course",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-030-51110-4_6",
+      "level": 3,
+      "author": "Springer / An Introduction to Ethics in Robotics and AI"
+    },
+    {
+      "title": "Chapter 1: What Is AI Ethics? Framing the Challenge",
+      "type": "Course",
+      "url": "https://datafield.dev/ai-ethics/ch01-what-is-ai-ethics/",
+      "level": 2,
+      "author": "DataField.Dev"
+    },
+    {
+      "title": "Privacy Issues of AI",
+      "type": "Course",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-030-51110-4_8",
+      "level": 3,
+      "author": "Springer / An Introduction to Ethics in Robotics and AI"
+    },
+    {
+      "title": "Risks: From Privacy and Manipulation to Bias and Displacement",
+      "type": "Course",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-031-21491-2_3",
+      "level": 3,
+      "author": "Springer / Business Data Ethics"
+    },
+    {
+      "title": "Concepts of Ethics and Their Application to AI",
+      "type": "Course",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-030-69978-9_3",
+      "level": 3,
+      "author": "Springer / Artificial Intelligence for a Better Future"
+    },
+    {
+      "title": "Chapter 8: Sources of Bias in Data and Models",
+      "type": "Course",
+      "url": "https://datafield.dev/ai-ethics/ch08-sources-of-bias/",
+      "level": 2,
+      "author": "DataField.Dev"
+    },
+    {
+      "title": "Management Structures and Functions",
+      "type": "Course",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-031-21491-2_7",
+      "level": 3,
+      "author": "Springer / Business Data Ethics"
+    },
+    {
+      "title": "Ethical Issues of AI",
+      "type": "Course",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-030-69978-9_4",
+      "level": 3,
+      "author": "Springer / Artificial Intelligence for a Better Future"
+    },
+    {
+      "title": "Ethics in AI and Robotics: A Strategic Challenge",
+      "type": "Course",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-030-51110-4_12",
+      "level": 3,
+      "author": "Springer / An Introduction to Ethics in Robotics and AI"
+    },
+    {
+      "title": "Chapter 9: Measuring Fairness — Metrics and Trade-offs",
+      "type": "Course",
+      "url": "https://datafield.dev/ai-ethics/ch09-measuring-fairness/",
+      "level": 2,
+      "author": "DataField.Dev"
+    },
+    {
+      "title": "Management Processes",
+      "type": "Course",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-031-21491-2_8",
+      "level": 3,
+      "author": "Springer / Business Data Ethics"
+    },
+    {
+      "title": "Addressing Ethical Issues in AI",
+      "type": "Course",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-030-69978-9_5",
+      "level": 3,
+      "author": "Springer / Artificial Intelligence for a Better Future"
+    },
+    {
+      "title": "Chapter 10: Bias in Hiring and HR Systems",
+      "type": "Course",
+      "url": "https://datafield.dev/ai-ethics/ch10-bias-hiring-hr/",
+      "level": 2,
+      "author": "DataField.Dev"
+    },
+    {
+      "title": "Technical Solutions",
+      "type": "Course",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-031-21491-2_9",
+      "level": 3,
+      "author": "Springer / Business Data Ethics"
+    },
+    {
+      "title": "AI Ecosystems for Human Flourishing: The Background",
+      "type": "Course",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-030-69978-9_6",
+      "level": 3,
+      "author": "Springer / Artificial Intelligence for a Better Future"
+    },
+    {
+      "title": "Chapter 11: Bias in Financial Services and Credit",
+      "type": "Course",
+      "url": "https://datafield.dev/ai-ethics/ch11-bias-financial-services/",
+      "level": 2,
+      "author": "DataField.Dev"
+    },
+    {
+      "title": "Data Analytics for the Social Good",
+      "type": "Course",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-031-21491-2_10",
+      "level": 3,
+      "author": "Springer / Business Data Ethics"
+    },
+    {
+      "title": "Chapter 12: Bias in Healthcare AI",
+      "type": "Course",
+      "url": "https://datafield.dev/ai-ethics/ch12-bias-healthcare-ai/",
+      "level": 2,
+      "author": "DataField.Dev"
+    },
+    {
+      "title": "What is Business Data Ethics Management?",
+      "type": "Course",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-031-21491-2_4",
+      "level": 3,
+      "author": "Springer / Business Data Ethics"
+    },
+    {
+      "title": "Chapter 14: Explainable AI (XAI) Techniques",
+      "type": "Course",
+      "url": "https://datafield.dev/ai-ethics/ch14-explainable-ai-techniques/",
+      "level": 2,
+      "author": "DataField.Dev"
+    },
+    {
+      "title": "Chapter 15: Communicating AI Decisions to Stakeholders",
+      "type": "Course",
+      "url": "https://datafield.dev/ai-ethics/ch15-communicating-ai-decisions/",
+      "level": 2,
+      "author": "DataField.Dev"
+    },
+    {
+      "title": "Chapter 18: Who Is Responsible When AI Fails?",
+      "type": "Course",
+      "url": "https://datafield.dev/ai-ethics/ch18-who-is-responsible/",
+      "level": 2,
+      "author": "DataField.Dev"
+    },
+    {
+      "title": "Chapter 19: Auditing AI Systems",
+      "type": "Course",
+      "url": "https://datafield.dev/ai-ethics/ch19-auditing-ai-systems/",
+      "level": 2,
+      "author": "DataField.Dev"
+    },
+    {
+      "title": "Chapter 21: Corporate Governance of AI",
+      "type": "Course",
+      "url": "https://datafield.dev/ai-ethics/ch21-corporate-governance-ai/",
+      "level": 2,
+      "author": "DataField.Dev"
+    },
+    {
+      "title": "Chapter 23: Data Privacy Fundamentals",
+      "type": "Course",
+      "url": "https://datafield.dev/ai-ethics/ch23-data-privacy-fundamentals/",
+      "level": 2,
+      "author": "DataField.Dev"
+    },
+    {
+      "title": "Chapter 24: Surveillance Capitalism and AI",
+      "type": "Course",
+      "url": "https://datafield.dev/ai-ethics/ch24-surveillance-capitalism/",
+      "level": 2,
+      "author": "DataField.Dev"
+    },
+    {
+      "title": "Chapter 26: Biometrics and Facial Recognition Ethics",
+      "type": "Course",
+      "url": "https://datafield.dev/ai-ethics/ch26-biometrics-facial-recognition/",
+      "level": 2,
+      "author": "DataField.Dev"
+    },
+    {
+      "title": "Chapter 27: Privacy-Preserving AI Techniques",
+      "type": "Course",
+      "url": "https://datafield.dev/ai-ethics/ch27-privacy-preserving-ai/",
+      "level": 2,
+      "author": "DataField.Dev"
+    },
+    {
+      "title": "Chapter 29: AI and Democratic Processes",
+      "type": "Course",
+      "url": "https://datafield.dev/ai-ethics/ch29-ai-democratic-processes/",
+      "level": 2,
+      "author": "DataField.Dev"
+    },
+    {
+      "title": "Chapter 30: AI in Criminal Justice Systems",
+      "type": "Course",
+      "url": "https://datafield.dev/ai-ethics/ch30-ai-criminal-justice/",
+      "level": 2,
+      "author": "DataField.Dev"
+    },
+    {
+      "title": "Chapter 32: Global AI Governance Frameworks",
+      "type": "Course",
+      "url": "https://datafield.dev/ai-ethics/ch32-global-ai-governance/",
+      "level": 2,
+      "author": "DataField.Dev"
+    },
+    {
+      "title": "Chapter 34: AI Ethics in Emerging Markets",
+      "type": "Course",
+      "url": "https://datafield.dev/ai-ethics/ch34-ai-ethics-emerging-markets/",
+      "level": 2,
+      "author": "DataField.Dev"
+    },
+    {
+      "title": "Chapter 35: Generative AI Ethics",
+      "type": "Course",
+      "url": "https://datafield.dev/ai-ethics/ch35-generative-ai-ethics/",
+      "level": 2,
+      "author": "DataField.Dev"
+    },
+    {
+      "title": "Chapter 36: AI in Healthcare Decision-Making",
+      "type": "Course",
+      "url": "https://datafield.dev/ai-ethics/ch36-ai-healthcare-decisions/",
+      "level": 2,
+      "author": "DataField.Dev"
+    },
+    {
+      "title": "Case Study 1: The SyRI Affair — When Government AI Goes Wrong",
+      "type": "Course",
+      "url": "https://datafield.dev/ai-ethics/ch01-what-is-ai-ethics/case-study-01.html",
+      "level": 2,
+      "author": "DataField.Dev"
+    },
+    {
+      "title": "Case Study 8.1: The Pulse Oximeter Problem — When Medical Device Bias Becomes a Matter of Life and Death",
+      "type": "Course",
+      "url": "https://datafield.dev/ai-ethics/ch08-sources-of-bias/case-study-01.html",
+      "level": 2,
+      "author": "DataField.Dev"
+    },
+    {
+      "title": "Case Study 8.2: GPT-3 and the Encoding of Cultural Bias in Large Language Models",
+      "type": "Course",
+      "url": "https://datafield.dev/ai-ethics/ch08-sources-of-bias/case-study-02.html",
+      "level": 2,
+      "author": "DataField.Dev"
+    },
+    {
+      "title": "Case Study 9.1: COMPAS and the Impossibility of Algorithmic Fairness",
+      "type": "Course",
+      "url": "https://datafield.dev/ai-ethics/ch09-measuring-fairness/case-study-01.html",
+      "level": 2,
+      "author": "DataField.Dev"
+    },
+    {
+      "title": "Case Study 9.2: Fairness Metrics in Loan Approval — The HMDA Data and Algorithmic Lending",
+      "type": "Course",
+      "url": "https://datafield.dev/ai-ethics/ch09-measuring-fairness/case-study-02.html",
+      "level": 2,
+      "author": "DataField.Dev"
+    },
+    {
+      "title": "Case Study 10.1: HireVue and AI-Powered Video Interviews — Science, Validity, and the Collapse of Facial Analysis",
+      "type": "Course",
+      "url": "https://datafield.dev/ai-ethics/ch10-bias-hiring-hr/case-study-01.html",
+      "level": 2,
+      "author": "DataField.Dev"
+    },
+    {
+      "title": "Case Study 10.2: Résumé Screening at Scale — Opportunity and Risk in Automated Applicant Tracking",
+      "type": "Course",
+      "url": "https://datafield.dev/ai-ethics/ch10-bias-hiring-hr/case-study-02.html",
+      "level": 2,
+      "author": "DataField.Dev"
+    },
+    {
+      "title": "Case Study 11.1: The Apple Card Gender Discrimination Controversy",
+      "type": "Course",
+      "url": "https://datafield.dev/ai-ethics/ch11-bias-financial-services/case-study-01.html",
+      "level": 2,
+      "author": "DataField.Dev"
+    },
+    {
+      "title": "Case Study 11.2: Algorithmic Redlining in Digital Lending",
+      "type": "Course",
+      "url": "https://datafield.dev/ai-ethics/ch11-bias-financial-services/case-study-02.html",
+      "level": 2,
+      "author": "DataField.Dev"
+    },
+    {
+      "title": "Case Study 12.1: The Optum Health Algorithm — How Cost Became a Proxy for Race",
+      "type": "Course",
+      "url": "https://datafield.dev/ai-ethics/ch12-bias-healthcare-ai/case-study-01.html",
+      "level": 2,
+      "author": "DataField.Dev"
+    },
+    {
+      "title": "Case Study 12.2: Skin Lesion Classifiers and Demographic Gaps — When Dermatology AI Fails Darker Skin",
+      "type": "Course",
+      "url": "https://datafield.dev/ai-ethics/ch12-bias-healthcare-ai/case-study-02.html",
+      "level": 2,
+      "author": "DataField.Dev"
+    },
+    {
+      "title": "Case Study 01: The Algorithm in the Dock",
+      "type": "Course",
+      "url": "https://datafield.dev/ai-ethics/ch13-black-box-problem/case-study-01.html",
+      "level": 2,
+      "author": "DataField.Dev"
+    },
+    {
+      "title": "Case Study 14.1: SHAP in Practice — How a Bank Used Explainability to Detect Hidden Discrimination",
+      "type": "Course",
+      "url": "https://datafield.dev/ai-ethics/ch14-explainable-ai-techniques/case-study-01.html",
+      "level": 2,
+      "author": "DataField.Dev"
+    },
+    {
+      "title": "Case Study 14.2: When Explanation Goes Wrong — Adversarial XAI and the Limits of Post-Hoc Methods",
+      "type": "Course",
+      "url": "https://datafield.dev/ai-ethics/ch14-explainable-ai-techniques/case-study-02.html",
+      "level": 2,
+      "author": "DataField.Dev"
+    },
+    {
+      "title": "Case Study 35.2: Non-Consensual Intimate Imagery — The Generative AI Harm Frontier",
+      "type": "Course",
+      "url": "https://datafield.dev/ai-ethics/ch35-generative-ai-ethics/case-study-02.html",
+      "level": 2,
+      "author": "DataField.Dev"
+    },
+    {
+      "title": "Case Study 15.1: \"The Welfare Algorithm Letter\"",
+      "type": "Course",
+      "url": "https://datafield.dev/ai-ethics/ch15-communicating-ai-decisions/case-study-01.html",
+      "level": 2,
+      "author": "DataField.Dev"
+    },
+    {
+      "title": "Case Study 15.2: \"Explaining AI to Patients\"",
+      "type": "Course",
+      "url": "https://datafield.dev/ai-ethics/ch15-communicating-ai-decisions/case-study-02.html",
+      "level": 2,
+      "author": "DataField.Dev"
+    },
+    {
+      "title": "Case Study 21.1: Microsoft's Responsible AI Journey — Building Governance That Works",
+      "type": "Course",
+      "url": "https://datafield.dev/ai-ethics/ch21-corporate-governance-ai/case-study-01.html",
+      "level": 2,
+      "author": "DataField.Dev"
+    },
+    {
+      "title": "Case Study 21.2: The Axon Ethics Board Resignation — When Governance Has No Power",
+      "type": "Course",
+      "url": "https://datafield.dev/ai-ethics/ch21-corporate-governance-ai/case-study-02.html",
+      "level": 2,
+      "author": "DataField.Dev"
+    },
+    {
+      "title": "Case Study 1: The Brussels Effect — How the EU Shapes Global AI Regulation",
+      "type": "Course",
+      "url": "https://datafield.dev/ai-ethics/ch32-global-ai-governance/case-study-01.html",
+      "level": 2,
+      "author": "DataField.Dev"
+    },
+    {
+      "title": "Case Study 1: EU AI Act Compliance — What a High-Risk AI Hiring Tool Requires",
+      "type": "Course",
+      "url": "https://datafield.dev/ai-ethics/ch33-regulation-compliance/case-study-01.html",
+      "level": 2,
+      "author": "DataField.Dev"
+    },
+    {
+      "title": "Case Study 1: Content Moderation and the African Labor Force — Inside the Sama Group Controversy",
+      "type": "Course",
+      "url": "https://datafield.dev/ai-ethics/ch34-ai-ethics-emerging-markets/case-study-01.html",
+      "level": 2,
+      "author": "DataField.Dev"
+    },
+    {
+      "title": "Case Study 35.1: The Schwartz Case — Legal Hallucination and Professional Liability",
+      "type": "Course",
+      "url": "https://datafield.dev/ai-ethics/ch35-generative-ai-ethics/case-study-01.html",
+      "level": 2,
+      "author": "DataField.Dev"
+    },
+    {
+      "title": "Case Study 36.1: IBM Watson for Oncology — The Rise and Fall of AI's Healthcare Moonshot",
+      "type": "Course",
+      "url": "https://datafield.dev/ai-ethics/ch36-ai-healthcare-decisions/case-study-01.html",
+      "level": 2,
+      "author": "DataField.Dev"
+    },
+    {
+      "title": "Case Study 36.2: The Epic Deterioration Index and Opaque Clinical AI",
+      "type": "Course",
+      "url": "https://datafield.dev/ai-ethics/ch36-ai-healthcare-decisions/case-study-02.html",
+      "level": 2,
+      "author": "DataField.Dev"
+    },
+    {
+      "title": "Case Study 3.2: Virtue Ethics and Corporate AI Culture — Google's Project Maven",
+      "type": "Course",
+      "url": "https://datafield.dev/ai-ethics/ch03-ethical-frameworks/case-study-02.html",
+      "level": 2,
+      "author": "DataField.Dev"
+    },
+    {
+      "title": "Chapter 3: Ethical Frameworks for AI Decision-Making",
+      "type": "Course",
+      "url": "https://datafield.dev/ai-ethics/ch03-ethical-frameworks/",
+      "level": 2,
+      "author": "DataField.Dev"
+    },
+    {
+      "title": "Chapter 4: Stakeholders in the AI Ecosystem",
+      "type": "Course",
+      "url": "https://datafield.dev/ai-ethics/ch04-stakeholders-ai-ecosystem/",
+      "level": 2,
+      "author": "DataField.Dev"
+    },
+    {
+      "title": "Chapter 6: Introduction to AI Governance",
+      "type": "Course",
+      "url": "https://datafield.dev/ai-ethics/ch06-intro-ai-governance/",
+      "level": 2,
+      "author": "DataField.Dev"
+    },
+    {
+      "title": "Chapter 7: Understanding Algorithmic Bias",
+      "type": "Course",
+      "url": "https://datafield.dev/ai-ethics/ch07-understanding-algorithmic-bias/",
+      "level": 2,
+      "author": "DataField.Dev"
+    },
+    {
+      "title": "Case Study 3.1: Utilitarianism and the Autonomous Vehicle Trolley Problem",
+      "type": "Course",
+      "url": "https://datafield.dev/ai-ethics/ch03-ethical-frameworks/case-study-01.html",
+      "level": 2,
+      "author": "DataField.Dev"
+    },
+    {
+      "title": "Case Study 4.1: Mapping Stakeholders in a Predictive Policing Deployment",
+      "type": "Course",
+      "url": "https://datafield.dev/ai-ethics/ch04-stakeholders-ai-ecosystem/case-study-01.html",
+      "level": 2,
+      "author": "DataField.Dev"
+    },
+    {
+      "title": "Case Study 4.2: The Invisible Stakeholder — Data Subjects and the Problem of Consent",
+      "type": "Course",
+      "url": "https://datafield.dev/ai-ethics/ch04-stakeholders-ai-ecosystem/case-study-02.html",
+      "level": 2,
+      "author": "DataField.Dev"
+    },
+    {
+      "title": "Case Study 6.1: Building an AI Ethics Board — Microsoft's Responsible AI Journey",
+      "type": "Course",
+      "url": "https://datafield.dev/ai-ethics/ch06-intro-ai-governance/case-study-01.html",
+      "level": 2,
+      "author": "DataField.Dev"
+    },
+    {
+      "title": "Case Study 6.2: When AI Governance Fails — Lessons from Social Media Platforms",
+      "type": "Course",
+      "url": "https://datafield.dev/ai-ethics/ch06-intro-ai-governance/case-study-02.html",
+      "level": 2,
+      "author": "DataField.Dev"
+    },
+    {
+      "title": "Case Study 7.1: Amazon's Hiring Algorithm and Gender Bias",
+      "type": "Course",
+      "url": "https://datafield.dev/ai-ethics/ch07-understanding-algorithmic-bias/case-study-01.html",
+      "level": 2,
+      "author": "DataField.Dev"
+    },
+    {
+      "title": "Case Study 7.2: Racial Bias in Facial Recognition",
+      "type": "Course",
+      "url": "https://datafield.dev/ai-ethics/ch07-understanding-algorithmic-bias/case-study-02.html",
+      "level": 2,
+      "author": "DataField.Dev"
+    },
+    {
+      "title": "Unfair and Illegal Discrimination | Springer Nature Link",
+      "type": "Article",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-031-17040-9_2",
+      "level": 2,
+      "author": "Stahl, Schroeder, Rodrigues / Springer"
+    },
+    {
+      "title": "DWP: Child Maintenance Service (CMS) - Predictive Analytics Compliance",
+      "type": "Article",
+      "url": "https://www.gov.uk/algorithmic-transparency-records/dwp-child-maintenance-service-cms-predictive-analytics-compliance",
+      "level": 2,
+      "author": "Government Digital Service"
+    },
+    {
+      "title": "Privacy | Springer Nature Link",
+      "type": "Article",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-031-17040-9_3",
+      "level": 2,
+      "author": "Stahl, Schroeder, Rodrigues / Springer"
+    },
+    {
+      "title": "Ofsted: Survey Summarisation Tool",
+      "type": "Article",
+      "url": "https://www.gov.uk/algorithmic-transparency-records/survey-summarisation-tool",
+      "level": 2,
+      "author": "Government Digital Service"
+    },
+    {
+      "title": "My Pal, HAL — National High School Ethics Bowl",
+      "type": "Article",
+      "url": "https://nhseb.org/case-library/my-pal-hal",
+      "level": 2,
+      "author": "National High School Ethics Bowl"
+    },
+    {
+      "title": "Manipulation | Springer Nature Link",
+      "type": "Article",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-031-17040-9_5",
+      "level": 2,
+      "author": "Stahl, Schroeder, Rodrigues / Springer"
+    },
+    {
+      "title": "FCDO: Correspondence Triage",
+      "type": "Article",
+      "url": "https://www.gov.uk/algorithmic-transparency-records/fcdo-correspondence-triage",
+      "level": 2,
+      "author": "Government Digital Service"
+    },
+    {
+      "title": "Data Violence — National High School Ethics Bowl",
+      "type": "Article",
+      "url": "https://nhseb.org/case-library/data-violence",
+      "level": 2,
+      "author": "National High School Ethics Bowl"
+    },
+    {
+      "title": "Dignity | Springer Nature Link",
+      "type": "Article",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-031-17040-9_7",
+      "level": 2,
+      "author": "Stahl, Schroeder, Rodrigues / Springer"
+    },
+    {
+      "title": "HMPPS: Key Work quality assurance automation",
+      "type": "Article",
+      "url": "https://www.gov.uk/algorithmic-transparency-records/hmpps-key-work-quality-assurance-automation",
+      "level": 2,
+      "author": "Government Digital Service"
+    },
+    {
+      "title": "Fake Views — National High School Ethics Bowl",
+      "type": "Article",
+      "url": "https://nhseb.org/case-library/fake-views",
+      "level": 2,
+      "author": "National High School Ethics Bowl"
+    },
+    {
+      "title": "AI for Good and the SDGs | Springer Nature Link",
+      "type": "Article",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-031-17040-9_8",
+      "level": 2,
+      "author": "Stahl, Schroeder, Rodrigues / Springer"
+    },
+    {
+      "title": "DWP: Employment and Support Allowance Online Medical Matching",
+      "type": "Article",
+      "url": "https://www.gov.uk/algorithmic-transparency-records/dwp-employment-and-support-allowance-online-medical-matching",
+      "level": 2,
+      "author": "Government Digital Service"
+    },
+    {
+      "title": "I’m Afraid — National High School Ethics Bowl",
+      "type": "Article",
+      "url": "https://nhseb.org/case-library/im-afraid",
+      "level": 2,
+      "author": "National High School Ethics Bowl"
+    },
+    {
+      "title": "ICO: ICE 360 Case Creation Automation",
+      "type": "Article",
+      "url": "https://www.gov.uk/algorithmic-transparency-records/ico-ice-360-case-creation-automation",
+      "level": 2,
+      "author": "Government Digital Service"
+    },
+    {
+      "title": "Grade Expectations — National High School Ethics Bowl",
+      "type": "Article",
+      "url": "https://nhseb.org/case-library/grade-expectations",
+      "level": 2,
+      "author": "National High School Ethics Bowl"
+    },
+    {
+      "title": "NICE: Priority Screening Algorithm",
+      "type": "Article",
+      "url": "https://www.gov.uk/algorithmic-transparency-records/nice-priority-screening-algorithm",
+      "level": 2,
+      "author": "Government Digital Service"
+    },
+    {
+      "title": "An Honest Chat — National High School Ethics Bowl",
+      "type": "Article",
+      "url": "https://nhseb.org/case-library/an-honest-chat",
+      "level": 2,
+      "author": "National High School Ethics Bowl"
+    },
+    {
+      "title": "HMRC: Logo Detection and Classification Toolkit (LDK)",
+      "type": "Article",
+      "url": "https://www.gov.uk/algorithmic-transparency-records/hmrc-logo-detection-and-classification-toolkit-ldk",
+      "level": 2,
+      "author": "Government Digital Service"
+    },
+    {
+      "title": "HMT: Correspondence Triage Automation Tool",
+      "type": "Article",
+      "url": "https://www.gov.uk/algorithmic-transparency-records/hmt-correspondence-triage-automation-tool",
+      "level": 2,
+      "author": "Government Digital Service"
+    },
+    {
+      "title": "Home Office: 101 Natural Language Switchboard",
+      "type": "Article",
+      "url": "https://www.gov.uk/algorithmic-transparency-records/home-office-101-natural-language-switchboard",
+      "level": 2,
+      "author": "Government Digital Service"
+    },
+    {
+      "title": "DfT: AI Consultation Analysis Tool (CAT)",
+      "type": "Article",
+      "url": "https://www.gov.uk/algorithmic-transparency-records/dft-ai-consultation-analysis-tool-cat",
+      "level": 2,
+      "author": "Government Digital Service"
+    },
+    {
+      "title": "Royal Armouries: AI Avatar of fictional character Thomas Wardley",
+      "type": "Article",
+      "url": "https://www.gov.uk/algorithmic-transparency-records/royal-armouries-ai-avatar-of-fictional-character-thomas-wardley",
+      "level": 2,
+      "author": "Government Digital Service"
+    },
+    {
+      "title": "Disclosure and Barring Service Barring Referral AI Summary Tool",
+      "type": "Article",
+      "url": "https://www.gov.uk/algorithmic-transparency-records/disclosure-and-barring-service-barring-referral-ai-summary-tool",
+      "level": 2,
+      "author": "Government Digital Service"
+    },
+    {
+      "title": "Ofsted: AI Writing Assistant (Social Care)",
+      "type": "Article",
+      "url": "https://www.gov.uk/algorithmic-transparency-records/ai-writing-assistant-social-care",
+      "level": 2,
+      "author": "Government Digital Service"
+    },
+    {
+      "title": "Environment Agency: Regulatory Guidance Assistant",
+      "type": "Article",
+      "url": "https://www.gov.uk/algorithmic-transparency-records/environment-agency-regulatory-guidance-assistant",
+      "level": 2,
+      "author": "Government Digital Service"
+    },
+    {
+      "title": "Office of the Public Guardian: Investigations Assistant",
+      "type": "Article",
+      "url": "https://www.gov.uk/algorithmic-transparency-records/office-of-public-guardian-investigations-assistant",
+      "level": 2,
+      "author": "Government Digital Service"
+    },
+    {
+      "title": "DfE: Recruit an Apprentice AI Vacancy Quality Assurance API",
+      "type": "Article",
+      "url": "https://www.gov.uk/algorithmic-transparency-records/recruit-an-apprentice-ai-vacancy-quality-assurance-api",
+      "level": 2,
+      "author": "Government Digital Service"
+    },
+    {
+      "title": "DVLA: Contact Centre Natural Language IVR",
+      "type": "Article",
+      "url": "https://www.gov.uk/algorithmic-transparency-records/dvla-contact-centre-natural-language-ivr",
+      "level": 2,
+      "author": "Government Digital Service"
+    },
+    {
+      "title": "AI Insights: Large language models (LLMs) Bias (HTML)",
+      "type": "Article",
+      "url": "https://www.gov.uk/government/publications/ai-insights/ai-insights-large-language-models-llms-bias-html",
+      "level": 2,
+      "author": "Government Digital Service"
+    },
+    {
+      "title": "AI Insights: Using AI to manage the digital heap (HTML)",
+      "type": "Article",
+      "url": "https://www.gov.uk/government/publications/ai-insights/ai-insights-using-ai-to-manage-the-digital-heap-html",
+      "level": 2,
+      "author": "Government Digital Service"
+    },
+    {
+      "title": "AI insights: Using AI to manage shared drives (HTML)",
+      "type": "Article",
+      "url": "https://www.gov.uk/government/publications/ai-insights/ai-insights-using-ai-to-manage-shared-drives-html",
+      "level": 2,
+      "author": "Government Digital Service"
+    },
+    {
+      "title": "DBT: Business Growth Service AI Summariser",
+      "type": "Article",
+      "url": "https://www.gov.uk/algorithmic-transparency-records/dbt-business-growth-service-ai-summariser",
+      "level": 2,
+      "author": "Government Digital Service"
+    },
+    {
+      "title": "DfE: Apprenticeship Withdrawal Rate AI",
+      "type": "Article",
+      "url": "https://www.gov.uk/algorithmic-transparency-records/dfe-apprenticeship-withdrawal-rate-ai",
+      "level": 2,
+      "author": "Government Digital Service"
+    },
+    {
+      "title": "Barnet Council: Ami Chatbot",
+      "type": "Article",
+      "url": "https://www.gov.uk/algorithmic-transparency-records/barnet-council-ami-chatbot",
+      "level": 2,
+      "author": "Government Digital Service"
+    },
+    {
+      "title": "Social Care Wales: Qualification Chatbot",
+      "type": "Article",
+      "url": "https://www.gov.uk/algorithmic-transparency-records/social-care-wales-qualification-chatbot",
+      "level": 2,
+      "author": "Government Digital Service"
+    },
+    {
+      "title": "Network Rail: Digital Assistant",
+      "type": "Article",
+      "url": "https://www.gov.uk/algorithmic-transparency-records/network-rail-digital-assistant",
+      "level": 2,
+      "author": "Government Digital Service"
+    },
+    {
+      "title": "Oak National Academy: Aila (Oak's AI Lesson Assistant)",
+      "type": "Article",
+      "url": "https://www.gov.uk/algorithmic-transparency-records/oak-national-academy-aila-oaks-ai-lesson-assistant",
+      "level": 2,
+      "author": "Government Digital Service"
+    },
+    {
+      "title": "FCDO: Consular Digital Triage - Written Enquiries LLM",
+      "type": "Article",
+      "url": "https://www.gov.uk/algorithmic-transparency-records/fcdo-consular-digital-triage-written-enquiries-llm",
+      "level": 2,
+      "author": "Government Digital Service"
+    },
+    {
+      "title": "DSIT: Ask Ops Chatbot",
+      "type": "Article",
+      "url": "https://www.gov.uk/algorithmic-transparency-records/dsit-ask-ops-chatbot",
+      "level": 2,
+      "author": "Government Digital Service"
+    },
+    {
+      "title": "LGSCO: LGSCO Chatbot",
+      "type": "Article",
+      "url": "https://www.gov.uk/algorithmic-transparency-records/lgsco-lgsco-chatbot",
+      "level": 2,
+      "author": "Government Digital Service"
+    },
+    {
+      "title": "Standards and Testing Agency: Colossyan AI for voiceovers and videos",
+      "type": "Article",
+      "url": "https://www.gov.uk/algorithmic-transparency-records/standards-and-testing-agency-colossyan-ai-for-voiceovers-and-videos",
+      "level": 2,
+      "author": "Government Digital Service"
+    },
+    {
+      "title": "Welsh Government: Dylun - A content design assistant",
+      "type": "Article",
+      "url": "https://www.gov.uk/algorithmic-transparency-records/welsh-government-dylun-a-content-design-assistant",
+      "level": 2,
+      "author": "Government Digital Service"
+    },
+    {
+      "title": "Leeds City Council: Money Information Centre Chatbot",
+      "type": "Article",
+      "url": "https://www.gov.uk/algorithmic-transparency-records/leeds-city-council-money-information-centre-chatbot",
+      "level": 2,
+      "author": "Government Digital Service"
+    },
+    {
+      "title": "DfE: Virtual Assistant for Education Providers and Learners (Davina)",
+      "type": "Article",
+      "url": "https://www.gov.uk/algorithmic-transparency-records/dfe-virtual-assistant-for-education-providers-and-learners-davina",
+      "level": 2,
+      "author": "Government Digital Service"
+    },
+    {
+      "title": "Cafcass: Genesys ChatBot",
+      "type": "Article",
+      "url": "https://www.gov.uk/algorithmic-transparency-records/cafcass-genesys-chatbot",
+      "level": 2,
+      "author": "Government Digital Service"
+    },
+    {
+      "title": "MoJ: AICE Chatbot \"Nova\"",
+      "type": "Article",
+      "url": "https://www.gov.uk/algorithmic-transparency-records/moj-aice-chatbot-nova",
+      "level": 2,
+      "author": "Government Digital Service"
+    },
+    {
+      "title": "Career Choices Dewis Gyrfa Ltd (CCDG): Cari - 16-18 Triage Chatbot",
+      "type": "Article",
+      "url": "https://www.gov.uk/algorithmic-transparency-records/career-choices-dewis-gyrfa-ltd-ccdg-cari-16-18-triage-chatbot",
+      "level": 2,
+      "author": "Government Digital Service"
+    },
+    {
+      "title": "DBT: AI Chatbot",
+      "type": "Article",
+      "url": "https://www.gov.uk/algorithmic-transparency-records/dbt-ai-chatbot",
+      "level": 2,
+      "author": "Government Digital Service"
+    },
+    {
+      "title": "Standards and Testing Agency: LLM - KS2 Writing Sample Generator",
+      "type": "Article",
+      "url": "https://www.gov.uk/algorithmic-transparency-records/standards-and-testing-agency-llm-ks2-writing-sample-generator",
+      "level": 2,
+      "author": "Government Digital Service"
+    },
+    {
+      "title": "ICO: Chatbot",
+      "type": "Article",
+      "url": "https://www.gov.uk/algorithmic-transparency-records/ico-chatbot",
+      "level": 2,
+      "author": "Government Digital Service"
+    },
+    {
+      "title": "AI Insights: Synthetic Data (HTML)",
+      "type": "Article",
+      "url": "https://www.gov.uk/government/publications/ai-insights/ai-insights-synthetic-data-html",
+      "level": 2,
+      "author": "Government Digital Service"
+    },
+    {
+      "title": "Metrics with Multiple Features — Fairlearn 0.17.0.dev0 documentation",
+      "type": "Article",
+      "url": "https://fairlearn.org/main/auto_examples/plot_new_metrics.html",
+      "level": 3,
+      "author": "Fairlearn"
+    },
+    {
+      "title": "GridSearch with Census Data — Fairlearn 0.17.0.dev0 documentation",
+      "type": "Article",
+      "url": "https://fairlearn.org/main/auto_examples/plot_grid_search_census.html",
+      "level": 3,
+      "author": "Fairlearn"
+    },
+    {
+      "title": "Adversarial Mitigation on a Synthetic Toy Problem — Fairlearn 0.17.0.dev0 documentation",
+      "type": "Article",
+      "url": "https://fairlearn.org/main/auto_examples/plot_adversarial_toy.html",
+      "level": 3,
+      "author": "Fairlearn"
+    },
+    {
+      "title": "MetricFrame: Beyond Binary Classification — Fairlearn 0.17.0.dev0 documentation",
+      "type": "Article",
+      "url": "https://fairlearn.org/main/auto_examples/plot_metricframe_beyond_binary_classification.html",
+      "level": 3,
+      "author": "Fairlearn"
+    },
+    {
+      "title": "Microsoft's Tay AI Chatbot: An AI Ethics Case on Trust",
+      "type": "Article",
+      "url": "https://ethicsunwrapped.utexas.edu/case-study/a-i-trust-tays-trespasses",
+      "level": 2,
+      "author": "Ethics Unwrapped, University of Texas at Austin"
+    },
+    {
+      "title": "Open Pedagogy, Collective Scholarship & Transparent Generative AI Use in a Master of Science in Nursing-Nurse Educator (MSN-NE) Residency",
+      "type": "Article",
+      "url": "https://open.library.okstate.edu/ai-oercasestudies/chapter/open-pedagogy-collective-scholarship-transparent-generative-ai-use-in-a-master-of-science-in-nursing-nurse-educator-msn-ne-residency/",
+      "level": 2,
+      "author": "DOERS / Oklahoma State University"
+    },
+    {
+      "title": "Making Derived Metrics — Fairlearn 0.17.0.dev0 documentation",
+      "type": "Article",
+      "url": "https://fairlearn.org/main/auto_examples/plot_make_derived_metric.html",
+      "level": 3,
+      "author": "Fairlearn"
+    },
+    {
+      "title": "AdversarialFairness Fine Tuning — Fairlearn 0.17.0.dev0 documentation",
+      "type": "Article",
+      "url": "https://fairlearn.org/main/auto_examples/plot_adversarial_fine_tuning.html",
+      "level": 3,
+      "author": "Fairlearn"
+    },
+    {
+      "title": "Centering Our Values in Engaging With AI: A Programmatic Approach",
+      "type": "Article",
+      "url": "https://open.library.okstate.edu/ai-oercasestudies/chapter/centering-our-values-in-engaging-with-ai-a-programmatic-approach/",
+      "level": 2,
+      "author": "DOERS / Oklahoma State University"
+    },
+    {
+      "title": "Getting to Guidelines: Corralling Competing Needs at CUNY",
+      "type": "Article",
+      "url": "https://open.library.okstate.edu/ai-oercasestudies/chapter/getting-to-guidelines-corralling-competing-needs-at-cuny/",
+      "level": 2,
+      "author": "DOERS / Oklahoma State University"
+    },
+    {
+      "title": "Plotting ROC curves by sensitive feature — Fairlearn 0.17.0.dev0 documentation",
+      "type": "Article",
+      "url": "https://fairlearn.org/main/auto_examples/plot_roc_auc.html",
+      "level": 3,
+      "author": "Fairlearn"
+    },
+    {
+      "title": "AI + OER in Practice: Building a Community-Centered Model for Responsible Innovation",
+      "type": "Article",
+      "url": "https://open.library.okstate.edu/ai-oercasestudies/chapter/ai-oer-in-practice-building-a-community-centered-model-for-responsible-innovation/",
+      "level": 2,
+      "author": "DOERS / Oklahoma State University"
+    },
+    {
+      "title": "Plotting with control features — Fairlearn 0.17.0.dev0 documentation",
+      "type": "Article",
+      "url": "https://fairlearn.org/main/auto_examples/plot_metricframe_control_features.html",
+      "level": 3,
+      "author": "Fairlearn"
+    },
+    {
+      "title": "Basics & Model Specification of AdversarialFairness — Fairlearn 0.17.0.dev0 documentation",
+      "type": "Article",
+      "url": "https://fairlearn.org/main/auto_examples/plot_adversarial_basics.html",
+      "level": 3,
+      "author": "Fairlearn"
+    },
+    {
+      "title": "All the Statements! A Crowdsourced Approach to Navigating AI Policy in Classrooms",
+      "type": "Article",
+      "url": "https://open.library.okstate.edu/ai-oercasestudies/chapter/all-the-statements-a-crowdsourced-approach-to-navigating-ai-policy-in-classrooms/",
+      "level": 2,
+      "author": "DOERS / Oklahoma State University"
+    },
+    {
+      "title": "CorrelationRemover visualization — Fairlearn 0.17.0.dev0 documentation",
+      "type": "Article",
+      "url": "https://fairlearn.org/main/auto_examples/plot_correlationremover_before_after.html",
+      "level": 3,
+      "author": "Fairlearn"
+    },
+    {
+      "title": "Co-Creating Institutional AI Policy with Students: A Student-Centered, Open Pedagogy Approach",
+      "type": "Article",
+      "url": "https://open.library.okstate.edu/ai-oercasestudies/chapter/co-creating-institutional-ai-policy-with-students-a-student-centered-open-pedagogy-approach/",
+      "level": 2,
+      "author": "DOERS / Oklahoma State University"
+    },
+    {
+      "title": "Passing pipelines to mitigation techniques — Fairlearn 0.17.0.dev0 documentation",
+      "type": "Article",
+      "url": "https://fairlearn.org/main/auto_examples/plot_mitigation_pipeline.html",
+      "level": 3,
+      "author": "Fairlearn"
+    },
+    {
+      "title": "Consent and Consequences: An AI ethics case study - Markkula Center for Applied Ethics",
+      "type": "Article",
+      "url": "https://www.scu.edu/ethics/focus-areas/internet-ethics/resources/consent-and-consequences-an-ai-ethics-case-study/",
+      "level": 2,
+      "author": "Markkula Center for Applied Ethics, Santa Clara University"
+    },
+    {
+      "title": "Prompt Privacy: An AI Ethics Case Study - Markkula Center for Applied Ethics",
+      "type": "Article",
+      "url": "https://www.scu.edu/ethics/focus-areas/internet-ethics/resources/prompt-privacy-an-ai-ethics-case-study/",
+      "level": 2,
+      "author": "Markkula Center for Applied Ethics, Santa Clara University"
+    },
+    {
+      "title": "Data and AI Ethics Framework - GOV.UK",
+      "type": "Article",
+      "url": "https://www.gov.uk/government/publications/data-ethics-framework/data-and-ai-ethics-framework",
+      "level": 2,
+      "author": "Government Digital Service"
+    },
+    {
+      "title": "Guidance on the Impact Evaluation of AI Interventions (HTML) - GOV.UK",
+      "type": "Article",
+      "url": "https://www.gov.uk/government/publications/the-magenta-book/guidance-on-the-impact-evaluation-of-ai-interventions-html",
+      "level": 2,
+      "author": "UK Government"
+    },
+    {
+      "title": "Teaching AI Ethics 2026: Emotions and Social Chatbots | Teaching AI Ethics",
+      "type": "Article",
+      "url": "https://teachingaiethics.com/articles/teaching-ai-ethics-2026-emotions",
+      "level": 2,
+      "author": "Leon Furze"
+    },
+    {
+      "title": "User Needs + Defining Success",
+      "type": "Article",
+      "url": "https://pair.withgoogle.com/guidebook-v2/chapter/user-needs/",
+      "level": 2,
+      "author": "Google People + AI Research"
+    },
+    {
+      "title": "Chatbots and Agency - Markkula Center for Applied Ethics",
+      "type": "Article",
+      "url": "https://www.scu.edu/ethics/focus-areas/internet-ethics/resources/chatbots-and-agency/",
+      "level": 2,
+      "author": "Markkula Center for Applied Ethics, Santa Clara University"
+    },
+    {
+      "title": "Artificial Intelligence Playbook for the UK Government (HTML) - GOV.UK",
+      "type": "Article",
+      "url": "https://www.gov.uk/government/publications/ai-playbook-for-the-uk-government/artificial-intelligence-playbook-for-the-uk-government-html",
+      "level": 2,
+      "author": "Government Digital Service"
+    },
+    {
+      "title": "Data Collection + Evaluation",
+      "type": "Article",
+      "url": "https://pair.withgoogle.com/guidebook-v2/chapter/data-collection/",
+      "level": 2,
+      "author": "Google People + AI Research"
+    },
+    {
+      "title": "Algorithmic Transparency Recording Standard - guidance for public sector bodies  - GOV.UK",
+      "type": "Article",
+      "url": "https://www.gov.uk/government/publications/guidance-for-organisations-using-the-algorithmic-transparency-recording-standard/algorithmic-transparency-recording-standard-guidance-for-public-sector-bodies",
+      "level": 2,
+      "author": "Government Digital Service"
+    },
+    {
+      "title": "Teaching AI Ethics 2026: Human Labour | Teaching AI Ethics",
+      "type": "Article",
+      "url": "https://teachingaiethics.com/articles/teaching-ai-ethics-2026-human-labour",
+      "level": 2,
+      "author": "Leon Furze"
+    },
+    {
+      "title": "Mental Models",
+      "type": "Article",
+      "url": "https://pair.withgoogle.com/guidebook-v2/chapter/mental-models/",
+      "level": 2,
+      "author": "Google People + AI Research"
+    },
+    {
+      "title": "Ethics of AI in Scientific Research: Case Study on AI-Powered Diagnostic Tools - Markkula Center for Applied Ethics",
+      "type": "Article",
+      "url": "https://www.scu.edu/ethics/focus-areas/technology-ethics/resources/ethics-of-ai-in-scientific-research-case-study-on-ai-powered-diagnostic-tools/",
+      "level": 2,
+      "author": "Markkula Center for Applied Ethics, Santa Clara University"
+    },
+    {
+      "title": "Teaching AI Ethics 2025: Truth | Teaching AI Ethics",
+      "type": "Article",
+      "url": "https://teachingaiethics.com/articles/teaching-ai-ethics-2025-truth",
+      "level": 2,
+      "author": "Leon Furze"
+    },
+    {
+      "title": "Explainability + Trust",
+      "type": "Article",
+      "url": "https://pair.withgoogle.com/guidebook-v2/chapter/explainability-trust/",
+      "level": 2,
+      "author": "Google People + AI Research"
+    },
+    {
+      "title": "Meeting Avatars: An AI Ethics Case Study - Markkula Center for Applied Ethics",
+      "type": "Article",
+      "url": "https://www.scu.edu/ethics/focus-areas/internet-ethics/resources/meeting-avatars-an-ai-ethics-case-study/",
+      "level": 2,
+      "author": "Markkula Center for Applied Ethics, Santa Clara University"
+    },
+    {
+      "title": "Teaching AI Ethics: Power | Teaching AI Ethics",
+      "type": "Article",
+      "url": "https://teachingaiethics.com/articles/teaching-ai-ethics-power",
+      "level": 2,
+      "author": "Leon Furze"
+    },
+    {
+      "title": "Feedback + Control",
+      "type": "Article",
+      "url": "https://pair.withgoogle.com/guidebook-v2/chapter/feedback-controls/",
+      "level": 2,
+      "author": "Google People + AI Research"
+    },
+    {
+      "title": "VR Motion Data Privacy and Re-identification Risks - Markkula Center for Applied Ethics",
+      "type": "Article",
+      "url": "https://www.scu.edu/ethics/focus-areas/bioethics/resources/immersive-technologies-and-human-subjects-protections/vr-motion-data-privacy-and-re-identification-risks/",
+      "level": 2,
+      "author": "Markkula Center for Applied Ethics, Santa Clara University"
+    },
+    {
+      "title": "Errors + Graceful Failure",
+      "type": "Article",
+      "url": "https://pair.withgoogle.com/guidebook-v2/chapter/errors-failing/",
+      "level": 2,
+      "author": "Google People + AI Research"
+    },
+    {
+      "title": "Teaching AI Ethics: Privacy 2025 | Teaching AI Ethics",
+      "type": "Article",
+      "url": "https://teachingaiethics.com/articles/teaching-ai-ethics-privacy-2025",
+      "level": 2,
+      "author": "Leon Furze"
+    },
+    {
+      "title": "Teaching AI Ethics 2025: Environment | Teaching AI Ethics",
+      "type": "Article",
+      "url": "https://teachingaiethics.com/articles/teaching-ai-ethics-2025-environment",
+      "level": 2,
+      "author": "Leon Furze"
+    },
+    {
+      "title": "Teaching AI Ethics: Datafication | Teaching AI Ethics",
+      "type": "Article",
+      "url": "https://teachingaiethics.com/articles/teaching-ai-ethics-datafication",
+      "level": 2,
+      "author": "Leon Furze"
+    },
+    {
+      "title": "Lecture 9: Ethics - The Full Stack",
+      "type": "Docs",
+      "url": "https://fullstackdeeplearning.com/course/2022/lecture-9-ethics/",
+      "level": 3,
+      "author": "Full Stack Deep Learning"
+    },
+    {
+      "title": "Generate Responsible AI insights with YAML and Python - Azure Machine Learning | Microsoft Learn",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/azure/machine-learning/how-to-responsible-ai-insights-sdk-cli",
+      "level": 3,
+      "author": "Microsoft"
+    },
+    {
+      "title": "Generate Responsible AI insights in the studio UI - Azure Machine Learning | Microsoft Learn",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/azure/machine-learning/how-to-responsible-ai-insights-ui",
+      "level": 3,
+      "author": "Microsoft"
+    },
+    {
+      "title": "Use the Responsible AI dashboard in Azure Machine Learning studio - Azure Machine Learning | Microsoft Learn",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/azure/machine-learning/how-to-responsible-ai-dashboard",
+      "level": 3,
+      "author": "Microsoft"
+    },
+    {
+      "title": "Machine learning fairness - Azure Machine Learning | Microsoft Learn",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/azure/machine-learning/concept-fairness-ml",
+      "level": 3,
+      "author": "Microsoft"
+    },
+    {
+      "title": "Use Responsible AI scorecard (preview) in Azure Machine Learning - Azure Machine Learning | Microsoft Learn",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/azure/machine-learning/how-to-responsible-ai-scorecard",
+      "level": 3,
+      "author": "Microsoft"
+    },
+    {
+      "title": "Product Fairness Testing for Developers  |  Google for Developers",
+      "type": "Docs",
+      "url": "https://developers.google.com/codelabs/product-fairness-testing",
+      "level": 3,
+      "author": "Google"
+    },
+    {
+      "title": "Fairness: Types of bias  |  Machine Learning  |  Google for Developers",
+      "type": "Docs",
+      "url": "https://developers.google.com/machine-learning/crash-course/fairness/types-of-bias",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Fairness: Counterfactual fairness  |  Machine Learning  |  Google for Developers",
+      "type": "Docs",
+      "url": "https://developers.google.com/machine-learning/crash-course/fairness/counterfactual-fairness",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Fairness: Identifying bias  |  Machine Learning  |  Google for Developers",
+      "type": "Docs",
+      "url": "https://developers.google.com/machine-learning/crash-course/fairness/identifying-bias",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Fairness: Mitigating bias  |  Machine Learning  |  Google for Developers",
+      "type": "Docs",
+      "url": "https://developers.google.com/machine-learning/crash-course/fairness/mitigating-bias",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Fairness: Equality of opportunity  |  Machine Learning  |  Google for Developers",
+      "type": "Docs",
+      "url": "https://developers.google.com/machine-learning/crash-course/fairness/equality-of-opportunity",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Fairness: Evaluating for bias  |  Machine Learning  |  Google for Developers",
+      "type": "Docs",
+      "url": "https://developers.google.com/machine-learning/crash-course/fairness/evaluating-for-bias",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Relative notions of fairness",
+      "type": "Docs",
+      "url": "https://fairmlbook.org/relative.html",
+      "level": 3,
+      "author": "Barocas, Hardt and Narayanan"
+    },
+    {
+      "title": "Causality",
+      "type": "Docs",
+      "url": "https://fairmlbook.org/causal.html",
+      "level": 3,
+      "author": "Barocas, Hardt and Narayanan"
+    },
+    {
+      "title": "Testing discrimination in practice",
+      "type": "Docs",
+      "url": "https://fairmlbook.org/testing.html",
+      "level": 3,
+      "author": "Barocas, Hardt and Narayanan"
+    },
+    {
+      "title": "Assess privacy risks with the TensorFlow Privacy Report  |  Responsible AI Toolkit",
+      "type": "Docs",
+      "url": "https://www.tensorflow.org/responsible_ai/privacy/tutorials/privacy_report",
+      "level": 2,
+      "author": "TensorFlow"
     }
   ]
 }

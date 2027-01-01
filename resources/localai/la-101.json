@@ -1225,12 +1225,6 @@
       "level": 1
     },
     {
-      "title": "Ollama documentation - Ollama",
-      "type": "Docs",
-      "url": "https://docs.ollama.com/",
-      "level": 1
-    },
-    {
       "title": "Cloud FAQ - Ollama",
       "type": "Docs",
       "url": "https://docs.ollama.com/cloud/faq",
@@ -1264,12 +1258,6 @@
       "title": "OpenClaw - Ollama",
       "type": "Docs",
       "url": "https://docs.ollama.com/integrations/openclaw",
-      "level": 1
-    },
-    {
-      "title": "Overview - Ollama",
-      "type": "Docs",
-      "url": "https://docs.ollama.com/integrations",
       "level": 1
     },
     {
@@ -9423,6 +9411,440 @@
       "url": "https://docs.openvino.ai/2024/notebooks/janus-multimodal-generation-with-output.html",
       "author": "Intel OpenVINO",
       "level": 3
+    },
+    {
+      "title": "Building a Fully Local RAG System with LM Studio and ChromaDB",
+      "type": "Article",
+      "url": "https://blog.gopenai.com/building-a-fully-local-rag-system-with-lm-studio-and-chromadb-197b025de54f",
+      "level": 3,
+      "author": "Anil"
+    },
+    {
+      "title": "GitHub - NUMAIRn/PDF-RAG-Chatbot-Ollama · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/NUMAIRn/PDF-RAG-Chatbot-Ollama",
+      "level": 3,
+      "author": "NUMAIRn"
+    },
+    {
+      "title": "Local RAG Chatbot",
+      "type": "Repo",
+      "url": "https://github.com/malakblh/local-rag-chatbot",
+      "level": 3,
+      "author": "malakblh"
+    },
+    {
+      "title": "How to build an AI Agent on Raspberry PI with LangChain and Ollama",
+      "type": "Article",
+      "url": "https://peppe8o.com/ai-agent-raspberry-pi/",
+      "level": 2,
+      "author": "Peppe8o"
+    },
+    {
+      "title": "Ollama - local ChatGPT on Pi 5",
+      "type": "Article",
+      "url": "https://www.kevsrobots.com/blog/ollama",
+      "level": 2,
+      "author": "KevsRobots"
+    },
+    {
+      "title": "LM Studio Tutorial: Download Models and Start a Local Server",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=396Xg5ZSL80",
+      "level": 2,
+      "author": "Laxmi Kant | KGP Talkie"
+    },
+    {
+      "title": "Run LLMs Locally Using llama.cpp",
+      "type": "Docs",
+      "url": "https://gist.github.com/iam-veeramalla/53c24be8ad5941c233258fc647ce1f8d",
+      "level": 2,
+      "author": "CPU Architecture tutorial"
+    },
+    {
+      "title": "Serve a quantised GGUF model with llama.cpp",
+      "type": "Article",
+      "url": "https://padding.tech/tutorials/serve-a-gguf-model-with-llama-cpp",
+      "level": 2,
+      "author": "Padding"
+    },
+    {
+      "title": "llama.cpp on Raspberry Pi: Build, Memory Locking, and Benchmark",
+      "type": "Article",
+      "url": "https://ohyaan.github.io/tips/local_llm_optimization_with_llama.cpp_-_on-device_ai/",
+      "level": 2,
+      "author": "With Raspberry Pi"
+    },
+    {
+      "title": "Use LM Studio to build automatic tool calling with Granite",
+      "type": "Article",
+      "url": "https://www.ibm.com/think/tutorials/use-lm-studio-to-build-automatic-tool-calling-granite",
+      "level": 2,
+      "author": "IBM"
+    },
+    {
+      "title": "Module 02: First steps: llama cli - llama.cpp Practical Course",
+      "type": "Course",
+      "url": "https://corso-llamacpp.giuseppebosi.com/en/moduli/02-primi-passi/",
+      "level": 2,
+      "author": "Giuseppe Bosi"
+    },
+    {
+      "title": "Module 04: llama serve: server and API - llama.cpp Practical Course",
+      "type": "Course",
+      "url": "https://corso-llamacpp.giuseppebosi.com/en/moduli/04-server-api/",
+      "level": 2,
+      "author": "Giuseppe Bosi"
+    },
+    {
+      "title": "Module 07: Multimodality: vision, audio, voice - llama.cpp Practical Course",
+      "type": "Course",
+      "url": "https://corso-llamacpp.giuseppebosi.com/en/moduli/07-multimodale/",
+      "level": 2,
+      "author": "Giuseppe Bosi"
+    },
+    {
+      "title": "Module 09: Going to production - llama.cpp Practical Course",
+      "type": "Course",
+      "url": "https://corso-llamacpp.giuseppebosi.com/en/moduli/09-deploy-produzione/",
+      "level": 2,
+      "author": "Giuseppe Bosi"
+    },
+    {
+      "title": "Module 00: Introduction to llama.cpp - llama.cpp Practical Course",
+      "type": "Course",
+      "url": "https://corso-llamacpp.giuseppebosi.com/en/moduli/00-introduzione/",
+      "level": 2,
+      "author": "Giuseppe Bosi"
+    },
+    {
+      "title": "Module 01: Installation on different platforms - llama.cpp Practical Course",
+      "type": "Course",
+      "url": "https://corso-llamacpp.giuseppebosi.com/en/moduli/01-installazione/",
+      "level": 2,
+      "author": "Giuseppe Bosi"
+    },
+    {
+      "title": "Module 02b: Choosing the model for your machine - llama.cpp Practical Course",
+      "type": "Course",
+      "url": "https://corso-llamacpp.giuseppebosi.com/en/moduli/02b-scegliere-modello/",
+      "level": 2,
+      "author": "Giuseppe Bosi"
+    },
+    {
+      "title": "Module 03: Models, GGUF and quantization - llama.cpp Practical Course",
+      "type": "Course",
+      "url": "https://corso-llamacpp.giuseppebosi.com/en/moduli/03-modelli-gguf-quantizzazione/",
+      "level": 2,
+      "author": "Giuseppe Bosi"
+    },
+    {
+      "title": "Module 05: Performance and optimization - llama.cpp Practical Course",
+      "type": "Course",
+      "url": "https://corso-llamacpp.giuseppebosi.com/en/moduli/05-prestazioni/",
+      "level": 2,
+      "author": "Giuseppe Bosi"
+    },
+    {
+      "title": "Module 06: Structured output: GBNF grammars and JSON Schema - llama.cpp Practical Course",
+      "type": "Course",
+      "url": "https://corso-llamacpp.giuseppebosi.com/en/moduli/06-output-strutturato/",
+      "level": 2,
+      "author": "Giuseppe Bosi"
+    },
+    {
+      "title": "Module 08: Integrating llama.cpp into applications - llama.cpp Practical Course",
+      "type": "Course",
+      "url": "https://corso-llamacpp.giuseppebosi.com/en/moduli/08-integrazione-sviluppo/",
+      "level": 2,
+      "author": "Giuseppe Bosi"
+    },
+    {
+      "title": "Module 10: Deep dives: inside ggml and llama.cpp - llama.cpp Practical Course",
+      "type": "Course",
+      "url": "https://corso-llamacpp.giuseppebosi.com/en/moduli/10-approfondimenti/",
+      "level": 2,
+      "author": "Giuseppe Bosi"
+    },
+    {
+      "title": "Lesson 9 · Ollama + Function Calling - local-ai-lab",
+      "type": "Course",
+      "url": "https://nikolareljin.github.io/local-ai-lab/lesson-9-ollama-function-calling.html",
+      "level": 2,
+      "author": "Nikolaj Reljin"
+    },
+    {
+      "title": "GitHub - kaymen99/local-rag-researcher-deepseek: Local RAG researcher agent built using Langgraph, DeepSeek R1 and Ollama · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/kaymen99/local-rag-researcher-deepseek",
+      "level": 3,
+      "author": "Kaymen"
+    },
+    {
+      "title": "Lab 00-02: Anatomy of a GGUF file",
+      "type": "Course",
+      "url": "https://corso-llamacpp.giuseppebosi.com/en/laboratori/lab-00-02-anatomia-gguf/",
+      "level": 3,
+      "author": "Giuseppe Bosi"
+    },
+    {
+      "title": "Lab 01-01: Installing from binaries/packages",
+      "type": "Course",
+      "url": "https://corso-llamacpp.giuseppebosi.com/en/laboratori/lab-01-01-binari-precompilati/",
+      "level": 3,
+      "author": "Giuseppe Bosi"
+    },
+    {
+      "title": "Lab 01-03: Building with a GPU backend",
+      "type": "Course",
+      "url": "https://corso-llamacpp.giuseppebosi.com/en/laboratori/lab-01-03-build-gpu/",
+      "level": 3,
+      "author": "Giuseppe Bosi"
+    },
+    {
+      "title": "Lab 01-04: llama.cpp in Docker",
+      "type": "Course",
+      "url": "https://corso-llamacpp.giuseppebosi.com/en/laboratori/lab-01-04-docker/",
+      "level": 3,
+      "author": "Giuseppe Bosi"
+    },
+    {
+      "title": "Lab 07-01: Describing and querying images",
+      "type": "Course",
+      "url": "https://corso-llamacpp.giuseppebosi.com/en/laboratori/lab-07-01-visione/",
+      "level": 3,
+      "author": "Giuseppe Bosi"
+    },
+    {
+      "title": "Lab 02-02: Sampling experiments - llama.cpp Practical Course",
+      "type": "Course",
+      "url": "https://corso-llamacpp.giuseppebosi.com/en/laboratori/lab-02-02-campionamento/",
+      "level": 3,
+      "author": "Giuseppe Bosi"
+    },
+    {
+      "title": "Lab 03-01: From Hugging Face to GGUF",
+      "type": "Course",
+      "url": "https://corso-llamacpp.giuseppebosi.com/en/laboratori/lab-03-01-conversione/",
+      "level": 3,
+      "author": "Giuseppe Bosi"
+    },
+    {
+      "title": "OpenAI Compatible Web Server - llama-cpp-python",
+      "type": "Article",
+      "url": "https://llama-cpp-python.readthedocs.io/en/latest/server/",
+      "level": 3,
+      "author": "llama-cpp-python"
+    },
+    {
+      "title": "Home Assistant Ollama Integration: An Easy Step-by-Step Guide - Kiril Peyanski Blog",
+      "type": "Article",
+      "url": "https://peyanski.com/home-assistant-ollama-integration/",
+      "level": 2,
+      "author": "Kiril Peyanski"
+    },
+    {
+      "title": "Deploy a ChatGPT-like LLM on Jetstream with llama.cpp - Andrea Zonca",
+      "type": "Article",
+      "url": "https://www.zonca.dev/posts/2025-09-30-jetstream-llm-llama-cpp",
+      "level": 3,
+      "author": "Andrea Zonca"
+    },
+    {
+      "title": "03 · Build It Locally with Ollama — CIS 4394 Week 5",
+      "type": "Course",
+      "url": "https://xinyufu.org/cis4394-agentic-ai/week5/local.html",
+      "level": 2,
+      "author": "Xinyu Fu"
+    },
+    {
+      "title": "Week 14: LLM & Ollama - Local Large Language Models on Edge Devices",
+      "type": "Course",
+      "url": "https://faculty.uaeu.ac.ae/mffbataineh/week14.html",
+      "level": 3,
+      "author": "UAEU"
+    },
+    {
+      "title": "autocon5-ai-for-the-networking-curious-workshop/Lab_1_Hello_LLMs/README.md at main · networktocode/autocon5-ai-for-the-networking-curious-workshop · GitHub",
+      "type": "Course",
+      "url": "https://github.com/networktocode/autocon5-ai-for-the-networking-curious-workshop/blob/main/Lab_1_Hello_LLMs/README.md",
+      "level": 2,
+      "author": "Network to Code"
+    },
+    {
+      "title": "Day 277: Running Local Models with Ollama · 365 Days of AI Mastery",
+      "type": "Course",
+      "url": "https://ai-roadmap-365.github.io/day-277-running-local-models-with-ollama",
+      "level": 2,
+      "author": "365 Days of AI Mastery"
+    },
+    {
+      "title": "GitHub - ijstokes/tutorial-local-llm: Tutorial: Hosting local LLMs using Ollama and the HuggingFace ecosystem · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/ijstokes/tutorial-local-llm",
+      "level": 2,
+      "author": "Ian Stokes"
+    },
+    {
+      "title": "Lab 01-02: Building from source (CPU)",
+      "type": "Course",
+      "url": "https://corso-llamacpp.giuseppebosi.com/en/laboratori/lab-01-02-build-sorgenti-cpu/",
+      "level": 3,
+      "author": "Giuseppe Bosi"
+    },
+    {
+      "title": "GitHub - Abhishek-009-Mishra/Local-LLM-Agents-with-Ollama: A hands-on collection of 7 Python scripts demonstrating how to build AI agents on top of local LLMs using Ollama — starting with a simple chatbot and progressing through memory, system prompts, ReAct reasoning, ReWOO, and tool-calling agents. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/Abhishek-009-Mishra/Local-LLM-Agents-with-Ollama",
+      "level": 2,
+      "author": "Abhishek Mishra"
+    },
+    {
+      "title": "GitHub - fpinero/local-llm-deployment-lab: Hands-on lab to learn local LLM deployment: llama.cpp, Ollama and vLLM on a Mac and on Kaggle's free T4 and TPU, with measured prefill, decode and TTFT · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/fpinero/local-llm-deployment-lab",
+      "level": 3,
+      "author": "fpinero"
+    },
+    {
+      "title": "Exercise: Design Your Own Local AI Stack — Local AI / Local LLM | ThutaLab",
+      "type": "Course",
+      "url": "https://thutalab.com/en/tutorials/local-ai/exercise-design-your-local-ai-stack",
+      "level": 2,
+      "author": "ThutaLab"
+    },
+    {
+      "title": "Project: A Local Chat Assistant (with Burmese System Prompt) — Local AI / Local LLM | ThutaLab",
+      "type": "Course",
+      "url": "https://thutalab.com/en/tutorials/local-ai/project-local-chat-assistant",
+      "level": 2,
+      "author": "ThutaLab"
+    },
+    {
+      "title": "Project: A Private Document Q&A Assistant — Local AI / Local LLM | ThutaLab",
+      "type": "Course",
+      "url": "https://thutalab.com/en/tutorials/local-ai/project-private-document-assistant",
+      "level": 2,
+      "author": "ThutaLab"
+    },
+    {
+      "title": "Project: A Local Coding Agent with Safe Permissions — Local AI / Local LLM | ThutaLab",
+      "type": "Course",
+      "url": "https://thutalab.com/en/tutorials/local-ai/project-local-coding-agent",
+      "level": 2,
+      "author": "ThutaLab"
+    },
+    {
+      "title": "Exercise: Diagnose a Slow Local Setup — Local AI / Local LLM | ThutaLab",
+      "type": "Course",
+      "url": "https://thutalab.com/en/tutorials/local-ai/exercise-diagnose-a-slow-local-setup",
+      "level": 2,
+      "author": "ThutaLab"
+    },
+    {
+      "title": "Serving, Docker, and Hybrid Architecture — Local AI / Local LLM | ThutaLab",
+      "type": "Course",
+      "url": "https://thutalab.com/en/tutorials/local-ai/serving-docker-and-hybrid-architecture",
+      "level": 2,
+      "author": "ThutaLab"
+    },
+    {
+      "title": "Compile llama.cpp on Windows with CUDA and VS 2022",
+      "type": "Article",
+      "url": "https://www.jbitc.de/2026/08/02/compile-llama-cpp-windows-visual-studio-2022-cuda/",
+      "level": 3,
+      "author": "Jochen Bandhauer"
+    },
+    {
+      "title": "Quantize Your Own GGUF: Picking Q4 vs Q5 vs Q6 With Numbers, Not Vibes — Arya Kusuma",
+      "type": "Article",
+      "url": "https://kusuma.dev/en/blog/quantize-gguf-llama-cpp-imatrix/",
+      "level": 3,
+      "author": "Arya Kusuma"
+    },
+    {
+      "title": "Running Models with Ollama — Local AI / Local LLM | ThutaLab",
+      "type": "Course",
+      "url": "https://thutalab.com/en/tutorials/local-ai/running-models-with-ollama",
+      "level": 2,
+      "author": "ThutaLab"
+    },
+    {
+      "title": "LM Studio and llama.cpp — Local AI / Local LLM | ThutaLab",
+      "type": "Course",
+      "url": "https://thutalab.com/en/tutorials/local-ai/lm-studio-and-llama-cpp",
+      "level": 2,
+      "author": "ThutaLab"
+    },
+    {
+      "title": "The Local AI API — Local AI / Local LLM | ThutaLab",
+      "type": "Course",
+      "url": "https://thutalab.com/en/tutorials/local-ai/the-local-ai-api",
+      "level": 2,
+      "author": "ThutaLab"
+    },
+    {
+      "title": "Local RAG: Retrieval-Augmented Generation — Local AI / Local LLM | ThutaLab",
+      "type": "Course",
+      "url": "https://thutalab.com/en/tutorials/local-ai/local-rag-architecture",
+      "level": 2,
+      "author": "ThutaLab"
+    },
+    {
+      "title": "Hardware Basics: CPU, GPU, RAM, VRAM — Local AI / Local LLM | ThutaLab",
+      "type": "Course",
+      "url": "https://thutalab.com/en/tutorials/local-ai/local-ai-hardware-basics",
+      "level": 2,
+      "author": "ThutaLab"
+    },
+    {
+      "title": "Parameters, Tokens, and Context Windows — Local AI / Local LLM | ThutaLab",
+      "type": "Course",
+      "url": "https://thutalab.com/en/tutorials/local-ai/model-parameters-and-context",
+      "level": 2,
+      "author": "ThutaLab"
+    },
+    {
+      "title": "Generation Settings and System Prompts — Local AI / Local LLM | ThutaLab",
+      "type": "Course",
+      "url": "https://thutalab.com/en/tutorials/local-ai/generation-settings-and-system-prompts",
+      "level": 2,
+      "author": "ThutaLab"
+    },
+    {
+      "title": "Building a Local AI App (JavaScript/TypeScript) — Local AI / Local LLM | ThutaLab",
+      "type": "Course",
+      "url": "https://thutalab.com/en/tutorials/local-ai/building-a-local-ai-app",
+      "level": 2,
+      "author": "ThutaLab"
+    },
+    {
+      "title": "CPU vs GPU Inference and Performance — Local AI / Local LLM | ThutaLab",
+      "type": "Course",
+      "url": "https://thutalab.com/en/tutorials/local-ai/cpu-gpu-inference-and-performance",
+      "level": 2,
+      "author": "ThutaLab"
+    },
+    {
+      "title": "Local AI Agents and Tool Calling — Local AI / Local LLM | ThutaLab",
+      "type": "Course",
+      "url": "https://thutalab.com/en/tutorials/local-ai/local-ai-agents-and-tool-calling",
+      "level": 2,
+      "author": "ThutaLab"
+    },
+    {
+      "title": "Quantization: Making Models Smaller — Local AI / Local LLM | ThutaLab",
+      "type": "Course",
+      "url": "https://thutalab.com/en/tutorials/local-ai/quantization-explained",
+      "level": 2,
+      "author": "ThutaLab"
+    },
+    {
+      "title": "Model Formats and How to Choose a Model — Local AI / Local LLM | ThutaLab",
+      "type": "Course",
+      "url": "https://thutalab.com/en/tutorials/local-ai/model-formats-and-choosing-a-model",
+      "level": 2,
+      "author": "ThutaLab"
     }
   ]
 }

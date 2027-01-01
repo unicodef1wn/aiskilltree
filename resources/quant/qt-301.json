@@ -282,13 +282,6 @@
       "author": "Xero"
     },
     {
-      "title": "Internal audit: types, process, and tips for small businesses",
-      "type": "Article",
-      "url": "https://www.xero.com/us/guides/internal-audit/",
-      "level": 2,
-      "author": "Xero"
-    },
-    {
       "title": "What is an audit trail? Why your business needs one",
       "type": "Article",
       "url": "https://www.xero.com/us/guides/audit-trail/",
@@ -478,13 +471,6 @@
       "author": "Xero"
     },
     {
-      "title": "Accounts receivable: definition, process, and management tips",
-      "type": "Article",
-      "url": "https://www.xero.com/us/guides/what-is-accounts-receivable/",
-      "level": 2,
-      "author": "Xero"
-    },
-    {
       "title": "Construction accounting: a complete guide for contractors",
       "type": "Article",
       "url": "https://www.xero.com/us/guides/construction-accounting/",
@@ -667,13 +653,6 @@
       "author": "Xero"
     },
     {
-      "title": "What is bookkeeping? Definition, basics, and how it helps your small business",
-      "type": "Article",
-      "url": "https://www.xero.com/us/guides/what-is-bookkeeping/",
-      "level": 2,
-      "author": "Xero"
-    },
-    {
       "title": "What is fund accounting? Types and examples for nonprofits",
       "type": "Article",
       "url": "https://www.xero.com/us/guides/fund-accounting/",
@@ -747,13 +726,6 @@
       "title": "Accounts payable automation: benefits and how it works",
       "type": "Article",
       "url": "https://www.xero.com/us/guides/accounts-payable-automation/",
-      "level": 2,
-      "author": "Xero"
-    },
-    {
-      "title": "Accounts payable process: a complete guide for small businesses",
-      "type": "Article",
-      "url": "https://www.xero.com/us/guides/accounts-payable-process/",
       "level": 2,
       "author": "Xero"
     },
@@ -835,13 +807,6 @@
       "author": "Xero"
     },
     {
-      "title": "Understanding online payroll",
-      "type": "Article",
-      "url": "https://www.xero.com/us/guides/understanding-online-payroll/",
-      "level": 2,
-      "author": "Xero"
-    },
-    {
       "title": "What is payroll?",
       "type": "Article",
       "url": "https://www.xero.com/us/guides/what-is-payroll/",
@@ -887,13 +852,6 @@
       "title": "Accounting system for small businesses: types and setup",
       "type": "Article",
       "url": "https://www.xero.com/us/guides/how-to-develop-accounting-system/",
-      "level": 2,
-      "author": "Xero"
-    },
-    {
-      "title": "Accounting transactions",
-      "type": "Article",
-      "url": "https://www.xero.com/guides/record-accounting-transactions/",
       "level": 2,
       "author": "Xero"
     },
@@ -1013,13 +971,6 @@
       "title": "Bookkeeping for freelancers: taxes, expenses, cash flow",
       "type": "Article",
       "url": "https://www.xero.com/us/guides/bookkeeping-freelancers/",
-      "level": 2,
-      "author": "Xero"
-    },
-    {
-      "title": "Cash flow forecasting for small businesses",
-      "type": "Article",
-      "url": "https://www.xero.com/guides/cash-flow-forecasting/",
       "level": 2,
       "author": "Xero"
     },
@@ -1533,6 +1484,1133 @@
       "url": "https://openstax.org/books/principles-financial-accounting/pages/6-5-discuss-and-record-transactions-applying-the-two-commonly-used-freight-in-methods",
       "author": "OpenStax",
       "level": 2
+    },
+    {
+      "title": "Debits and Credits (Practice Quiz)",
+      "type": "Course",
+      "url": "https://www.accountingcoach.com/debits-and-credits/quiz",
+      "level": 2,
+      "author": "Harold Averkamp, AccountingCoach"
+    },
+    {
+      "title": "Closing Journal Entries",
+      "type": "Course",
+      "url": "https://www.double-entry-bookkeeping.com/bookkeeping-basics/closing-journal-entries/",
+      "level": 1,
+      "author": "Double Entry Bookkeeping"
+    },
+    {
+      "title": "Accounting Principles (Practice Quiz)",
+      "type": "Course",
+      "url": "https://www.accountingcoach.com/accounting-principles/quiz",
+      "level": 2,
+      "author": "Harold Averkamp, AccountingCoach"
+    },
+    {
+      "title": "Branch Accounting System",
+      "type": "Course",
+      "url": "https://www.double-entry-bookkeeping.com/bookkeeping-basics/branch-accounting/",
+      "level": 1,
+      "author": "Double Entry Bookkeeping"
+    },
+    {
+      "title": "Adjusting Entries (Practice Quiz)",
+      "type": "Course",
+      "url": "https://www.accountingcoach.com/adjusting-entries/quiz",
+      "level": 2,
+      "author": "Harold Averkamp, AccountingCoach"
+    },
+    {
+      "title": "Capitalized Interest Cost",
+      "type": "Course",
+      "url": "https://www.double-entry-bookkeeping.com/fixed-assets/capitalized-interest/",
+      "level": 1,
+      "author": "Double Entry Bookkeeping"
+    },
+    {
+      "title": "Balance Sheet (Practice Quiz)",
+      "type": "Course",
+      "url": "https://www.accountingcoach.com/balance-sheet/quiz",
+      "level": 2,
+      "author": "Harold Averkamp, AccountingCoach"
+    },
+    {
+      "title": "Accounts Payable Control Account",
+      "type": "Course",
+      "url": "https://www.double-entry-bookkeeping.com/accounts-payable/accounts-payable-control-account/",
+      "level": 1,
+      "author": "Double Entry Bookkeeping"
+    },
+    {
+      "title": "Cash Flow Statement (Practice Quiz)",
+      "type": "Course",
+      "url": "https://www.accountingcoach.com/cash-flow-statement/quiz",
+      "level": 2,
+      "author": "Harold Averkamp, AccountingCoach"
+    },
+    {
+      "title": "Accounts Receivable Control Account",
+      "type": "Course",
+      "url": "https://www.double-entry-bookkeeping.com/accounts-receivable/accounts-receivable-control-account/",
+      "level": 1,
+      "author": "Double Entry Bookkeeping"
+    },
+    {
+      "title": "Bank Reconciliation (Practice Quiz)",
+      "type": "Course",
+      "url": "https://www.accountingcoach.com/bank-reconciliation/quiz",
+      "level": 2,
+      "author": "Harold Averkamp, AccountingCoach"
+    },
+    {
+      "title": "Cash to Accrual Conversion",
+      "type": "Course",
+      "url": "https://www.double-entry-bookkeeping.com/bookkeeping-basics/cash-to-accrual-conversion/",
+      "level": 1,
+      "author": "Double Entry Bookkeeping"
+    },
+    {
+      "title": "Inventory and Cost of Goods Sold (Practice Quiz)",
+      "type": "Course",
+      "url": "https://www.accountingcoach.com/inventory-and-cost-of-goods-sold/quiz",
+      "level": 2,
+      "author": "Harold Averkamp, AccountingCoach"
+    },
+    {
+      "title": "Royalties in Accounting",
+      "type": "Course",
+      "url": "https://www.double-entry-bookkeeping.com/bookkeeping-basics/royalties-accounting/",
+      "level": 1,
+      "author": "Double Entry Bookkeeping"
+    },
+    {
+      "title": "Depreciation (Practice Quiz)",
+      "type": "Course",
+      "url": "https://www.accountingcoach.com/depreciation/quiz",
+      "level": 2,
+      "author": "Harold Averkamp, AccountingCoach"
+    },
+    {
+      "title": "Self Balancing Accounts System",
+      "type": "Course",
+      "url": "https://www.double-entry-bookkeeping.com/bookkeeping-basics/self-balancing-accounts/",
+      "level": 1,
+      "author": "Double Entry Bookkeeping"
+    },
+    {
+      "title": "Accounting Equation (Practice Quiz)",
+      "type": "Course",
+      "url": "https://www.accountingcoach.com/accounting-equation/quiz",
+      "level": 2,
+      "author": "Harold Averkamp, AccountingCoach"
+    },
+    {
+      "title": "Consignment Accounting",
+      "type": "Course",
+      "url": "https://www.double-entry-bookkeeping.com/partnership/consignment-accounting/",
+      "level": 1,
+      "author": "Double Entry Bookkeeping"
+    },
+    {
+      "title": "Financial Ratios (Practice Quiz)",
+      "type": "Course",
+      "url": "https://www.accountingcoach.com/financial-ratios/quiz",
+      "level": 2,
+      "author": "Harold Averkamp, AccountingCoach"
+    },
+    {
+      "title": "Depreciation Expense",
+      "type": "Course",
+      "url": "https://www.double-entry-bookkeeping.com/depreciation/depreciation-expense/",
+      "level": 1,
+      "author": "Double Entry Bookkeeping"
+    },
+    {
+      "title": "Break-even Point (Practice Quiz)",
+      "type": "Course",
+      "url": "https://www.accountingcoach.com/break-even-point/quiz",
+      "level": 2,
+      "author": "Harold Averkamp, AccountingCoach"
+    },
+    {
+      "title": "Allowance Method for Uncollectible Accounts",
+      "type": "Course",
+      "url": "https://www.double-entry-bookkeeping.com/accounts-receivable/allowance-method/",
+      "level": 1,
+      "author": "Double Entry Bookkeeping"
+    },
+    {
+      "title": "Standard Costing (Practice Quiz)",
+      "type": "Course",
+      "url": "https://www.accountingcoach.com/standard-costing/quiz",
+      "level": 2,
+      "author": "Harold Averkamp, AccountingCoach"
+    },
+    {
+      "title": "Capital Lease Accounting",
+      "type": "Course",
+      "url": "https://www.double-entry-bookkeeping.com/other-long-term-debt/capital-lease-accounting/",
+      "level": 1,
+      "author": "Double Entry Bookkeeping"
+    },
+    {
+      "title": "Working Capital and Liquidity (Practice Quiz)",
+      "type": "Course",
+      "url": "https://www.accountingcoach.com/working-capital/quiz",
+      "level": 2,
+      "author": "Harold Averkamp, AccountingCoach"
+    },
+    {
+      "title": "Reimbursed Employee Expenses Journal",
+      "type": "Course",
+      "url": "https://www.double-entry-bookkeeping.com/payroll/reimbursed-employee-expenses/",
+      "level": 1,
+      "author": "Double Entry Bookkeeping"
+    },
+    {
+      "title": "Income Statement (Practice Quiz)",
+      "type": "Course",
+      "url": "https://www.accountingcoach.com/income-statement/quiz",
+      "level": 2,
+      "author": "Harold Averkamp, AccountingCoach"
+    },
+    {
+      "title": "Cash vs Accrual Accounting",
+      "type": "Course",
+      "url": "https://www.double-entry-bookkeeping.com/bookkeeping-basics/cash-vs-accrual/",
+      "level": 1,
+      "author": "Double Entry Bookkeeping"
+    },
+    {
+      "title": "Accounts Receivable and Bad Debts Expense (Practice Quiz)",
+      "type": "Course",
+      "url": "https://www.accountingcoach.com/accounts-receivable-and-bad-debts-expense/quiz",
+      "level": 2,
+      "author": "Harold Averkamp, AccountingCoach"
+    },
+    {
+      "title": "Amortisation",
+      "type": "Course",
+      "url": "https://www.double-entry-bookkeeping.com/depreciation/amortisation/",
+      "level": 1,
+      "author": "Double Entry Bookkeeping"
+    },
+    {
+      "title": "Payroll Accounting (Practice Quiz)",
+      "type": "Course",
+      "url": "https://www.accountingcoach.com/payroll-accounting/quiz",
+      "level": 2,
+      "author": "Harold Averkamp, AccountingCoach"
+    },
+    {
+      "title": "Accounting For Gift Cards",
+      "type": "Course",
+      "url": "https://www.double-entry-bookkeeping.com/deferred-revenue/accounting-for-gift-cards/",
+      "level": 1,
+      "author": "Double Entry Bookkeeping"
+    },
+    {
+      "title": "Accounting Basics (Practice Quiz)",
+      "type": "Course",
+      "url": "https://www.accountingcoach.com/accounting-basics/quiz",
+      "level": 2,
+      "author": "Harold Averkamp, AccountingCoach"
+    },
+    {
+      "title": "Non Cash Expenses",
+      "type": "Course",
+      "url": "https://www.double-entry-bookkeeping.com/cash-flow-basics/non-cash-expenses/",
+      "level": 1,
+      "author": "Double Entry Bookkeeping"
+    },
+    {
+      "title": "Financial Statements (Practice Quiz)",
+      "type": "Course",
+      "url": "https://www.accountingcoach.com/financial-statements/quiz",
+      "level": 2,
+      "author": "Harold Averkamp, AccountingCoach"
+    },
+    {
+      "title": "Received Cash on Account Journal Entry",
+      "type": "Course",
+      "url": "https://www.double-entry-bookkeeping.com/accounts-receivable/received-cash-on-account-journal-entry/",
+      "level": 1,
+      "author": "Double Entry Bookkeeping"
+    },
+    {
+      "title": "Bonds Payable (Practice Quiz)",
+      "type": "Course",
+      "url": "https://www.accountingcoach.com/bonds-payable/quiz",
+      "level": 2,
+      "author": "Harold Averkamp, AccountingCoach"
+    },
+    {
+      "title": "Received Utilities Bill",
+      "type": "Course",
+      "url": "https://www.double-entry-bookkeeping.com/accounts-payable/utilities-bill/",
+      "level": 1,
+      "author": "Double Entry Bookkeeping"
+    },
+    {
+      "title": "Stockholders' Equity (Practice Quiz)",
+      "type": "Course",
+      "url": "https://www.accountingcoach.com/stockholders-equity/quiz",
+      "level": 2,
+      "author": "Harold Averkamp, AccountingCoach"
+    },
+    {
+      "title": "Rent Deposit Accounting Journal Entry",
+      "type": "Course",
+      "url": "https://www.double-entry-bookkeeping.com/other-current-assets/rent-deposit-accounting/",
+      "level": 1,
+      "author": "Double Entry Bookkeeping"
+    },
+    {
+      "title": "Nonprofit Accounting (Practice Quiz)",
+      "type": "Course",
+      "url": "https://www.accountingcoach.com/nonprofit-accounting/quiz",
+      "level": 2,
+      "author": "Harold Averkamp, AccountingCoach"
+    },
+    {
+      "title": "Revenue Received in Advance Journal Entry",
+      "type": "Course",
+      "url": "https://www.double-entry-bookkeeping.com/sales/revenue-received-in-advance/",
+      "level": 1,
+      "author": "Double Entry Bookkeeping"
+    },
+    {
+      "title": "Manufacturing Overhead (Practice Quiz)",
+      "type": "Course",
+      "url": "https://www.accountingcoach.com/manufacturing-overhead/quiz",
+      "level": 2,
+      "author": "Harold Averkamp, AccountingCoach"
+    },
+    {
+      "title": "Sale of Inventory on Account",
+      "type": "Course",
+      "url": "https://www.double-entry-bookkeeping.com/inventory/sale-of-inventory/",
+      "level": 1,
+      "author": "Double Entry Bookkeeping"
+    },
+    {
+      "title": "Activity Based Costing (Practice Quiz)",
+      "type": "Course",
+      "url": "https://www.accountingcoach.com/activity-based-costing/quiz",
+      "level": 2,
+      "author": "Harold Averkamp, AccountingCoach"
+    },
+    {
+      "title": "Sales Return",
+      "type": "Course",
+      "url": "https://www.double-entry-bookkeeping.com/inventory/sales-return/",
+      "level": 1,
+      "author": "Double Entry Bookkeeping"
+    },
+    {
+      "title": "Chart of Accounts (Practice Quiz)",
+      "type": "Course",
+      "url": "https://www.accountingcoach.com/chart-of-accounts/quiz",
+      "level": 2,
+      "author": "Harold Averkamp, AccountingCoach"
+    },
+    {
+      "title": "Accounts Receivable",
+      "type": "Course",
+      "url": "https://www.double-entry-bookkeeping.com/accounts-receivable/accounts-receivable/",
+      "level": 1,
+      "author": "Double Entry Bookkeeping"
+    },
+    {
+      "title": "Bookkeeping (Practice Quiz)",
+      "type": "Course",
+      "url": "https://www.accountingcoach.com/bookkeeping/quiz",
+      "level": 2,
+      "author": "Harold Averkamp, AccountingCoach"
+    },
+    {
+      "title": "Financial Accounting (Practice Quiz)",
+      "type": "Course",
+      "url": "https://www.accountingcoach.com/financial-accounting/quiz",
+      "level": 2,
+      "author": "Harold Averkamp, AccountingCoach"
+    },
+    {
+      "title": "Accounts Payable (Practice Quiz)",
+      "type": "Course",
+      "url": "https://www.accountingcoach.com/accounts-payable/quiz",
+      "level": 2,
+      "author": "Harold Averkamp, AccountingCoach"
+    },
+    {
+      "title": "Nonmanufacturing Overhead (Practice Quiz)",
+      "type": "Course",
+      "url": "https://www.accountingcoach.com/nonmanufacturing-overhead/quiz",
+      "level": 2,
+      "author": "Harold Averkamp, AccountingCoach"
+    },
+    {
+      "title": "Accounting Errors and Corrections",
+      "type": "Course",
+      "url": "https://www.double-entry-bookkeeping.com/bookkeeping-basics/accounting-errors/",
+      "level": 1,
+      "author": "Double Entry Bookkeeping"
+    },
+    {
+      "title": "Unearned Revenue Journal Entry",
+      "type": "Course",
+      "url": "https://www.double-entry-bookkeeping.com/sales/unearned-revenue-journal-entry/",
+      "level": 1,
+      "author": "Double Entry Bookkeeping"
+    },
+    {
+      "title": "Barter Transaction Accounting",
+      "type": "Course",
+      "url": "https://www.double-entry-bookkeeping.com/inventory/barter-transaction-accounting/",
+      "level": 1,
+      "author": "Double Entry Bookkeeping"
+    },
+    {
+      "title": "Inventory Shrinkage",
+      "type": "Course",
+      "url": "https://www.double-entry-bookkeeping.com/inventory/inventory-shrinkage/",
+      "level": 1,
+      "author": "Double Entry Bookkeeping"
+    },
+    {
+      "title": "Certificate of Deposit in Accounting",
+      "type": "Course",
+      "url": "https://www.double-entry-bookkeeping.com/bank-cash/certificate-of-deposit/",
+      "level": 1,
+      "author": "Double Entry Bookkeeping"
+    },
+    {
+      "title": "Bad Debt Recovery – Allowance Method",
+      "type": "Course",
+      "url": "https://www.double-entry-bookkeeping.com/accounts-receivable/bad-debt-recovery-allowance-method/",
+      "level": 1,
+      "author": "Double Entry Bookkeeping"
+    },
+    {
+      "title": "Cash Advance Received From Customer",
+      "type": "Course",
+      "url": "https://www.double-entry-bookkeeping.com/sales/cash-advance-received-from-customer/",
+      "level": 1,
+      "author": "Double Entry Bookkeeping"
+    },
+    {
+      "title": "Cash Deposit Bank Journal Entry",
+      "type": "Course",
+      "url": "https://www.double-entry-bookkeeping.com/bank-cash/cash-deposit-bank-journal-entry/",
+      "level": 1,
+      "author": "Double Entry Bookkeeping"
+    },
+    {
+      "title": "Cash Discount",
+      "type": "Course",
+      "url": "https://www.double-entry-bookkeeping.com/accounts-receivable/cash-discount/",
+      "level": 1,
+      "author": "Double Entry Bookkeeping"
+    },
+    {
+      "title": "Cash Discount Received",
+      "type": "Course",
+      "url": "https://www.double-entry-bookkeeping.com/accounts-payable/cash-discount-received/",
+      "level": 1,
+      "author": "Double Entry Bookkeeping"
+    },
+    {
+      "title": "Credit Card Sales Accounting",
+      "type": "Course",
+      "url": "https://www.double-entry-bookkeeping.com/sales/credit-card-sales/",
+      "level": 1,
+      "author": "Double Entry Bookkeeping"
+    },
+    {
+      "title": "Deferred Revenue Journal Entry",
+      "type": "Course",
+      "url": "https://www.double-entry-bookkeeping.com/sales/deferred-revenue-journal-entry/",
+      "level": 1,
+      "author": "Double Entry Bookkeeping"
+    },
+    {
+      "title": "Goods Distributed as Free Samples",
+      "type": "Course",
+      "url": "https://www.double-entry-bookkeeping.com/inventory/goods-distributed-as-free-samples/",
+      "level": 1,
+      "author": "Double Entry Bookkeeping"
+    },
+    {
+      "title": "Goods Given as Charity Journal Entry",
+      "type": "Course",
+      "url": "https://www.double-entry-bookkeeping.com/inventory/goods-given-as-charity/",
+      "level": 1,
+      "author": "Double Entry Bookkeeping"
+    },
+    {
+      "title": "Inventory Write Down",
+      "type": "Course",
+      "url": "https://www.double-entry-bookkeeping.com/inventory/inventory-write-down/",
+      "level": 1,
+      "author": "Double Entry Bookkeeping"
+    },
+    {
+      "title": "Inventory Write Off",
+      "type": "Course",
+      "url": "https://www.double-entry-bookkeeping.com/inventory/inventory-write-off/",
+      "level": 1,
+      "author": "Double Entry Bookkeeping"
+    },
+    {
+      "title": "Obsolete Inventory Allowance",
+      "type": "Course",
+      "url": "https://www.double-entry-bookkeeping.com/inventory/obsolete-inventory-allowance/",
+      "level": 1,
+      "author": "Double Entry Bookkeeping"
+    },
+    {
+      "title": "Opening Entry In Accounting",
+      "type": "Course",
+      "url": "https://www.double-entry-bookkeeping.com/bookkeeping-basics/opening-entry/",
+      "level": 1,
+      "author": "Double Entry Bookkeeping"
+    },
+    {
+      "title": "Payroll Advance to an Employee Journal Entry",
+      "type": "Course",
+      "url": "https://www.double-entry-bookkeeping.com/payroll/payroll-advance-journal-entry/",
+      "level": 1,
+      "author": "Double Entry Bookkeeping"
+    },
+    {
+      "title": "Prepaid Expense Journal Entry",
+      "type": "Course",
+      "url": "https://www.double-entry-bookkeeping.com/other-current-assets/prepaid-expense/",
+      "level": 1,
+      "author": "Double Entry Bookkeeping"
+    },
+    {
+      "title": "Prepaid Rent Accounting Entry",
+      "type": "Course",
+      "url": "https://www.double-entry-bookkeeping.com/other-current-assets/prepaid-rent/",
+      "level": 1,
+      "author": "Double Entry Bookkeeping"
+    },
+    {
+      "title": "Property Purchase Deposit Journal Entry",
+      "type": "Course",
+      "url": "https://www.double-entry-bookkeeping.com/fixed-assets/property-purchase-deposit/",
+      "level": 1,
+      "author": "Double Entry Bookkeeping"
+    },
+    {
+      "title": "Purchase Allowance Journal Entry",
+      "type": "Course",
+      "url": "https://www.double-entry-bookkeeping.com/inventory/purchase-allowance/",
+      "level": 1,
+      "author": "Double Entry Bookkeeping"
+    },
+    {
+      "title": "Vacation Accrual Journal Entry",
+      "type": "Course",
+      "url": "https://www.double-entry-bookkeeping.com/payroll/vacation-accrual/",
+      "level": 1,
+      "author": "Double Entry Bookkeeping"
+    },
+    {
+      "title": "Utilities Expense",
+      "type": "Course",
+      "url": "https://www.double-entry-bookkeeping.com/operating-expenses/utilities-expense/",
+      "level": 1,
+      "author": "Double Entry Bookkeeping"
+    },
+    {
+      "title": "Using Personal Credit Card For Business Expenses",
+      "type": "Course",
+      "url": "https://www.double-entry-bookkeeping.com/capital/using-personal-credit-card-for-business-expenses/",
+      "level": 1,
+      "author": "Double Entry Bookkeeping"
+    },
+    {
+      "title": "Paid Cash on Account Journal Entry",
+      "type": "Course",
+      "url": "https://www.double-entry-bookkeeping.com/accounts-payable/paid-cash-on-account-journal-entry/",
+      "level": 1,
+      "author": "Double Entry Bookkeeping"
+    },
+    {
+      "title": "Account Receivable Collection Journal Entry",
+      "type": "Course",
+      "url": "https://www.double-entry-bookkeeping.com/accounts-receivable/account-receivable-collection/",
+      "level": 1,
+      "author": "Double Entry Bookkeeping"
+    },
+    {
+      "title": "Accounting for Funds held in Escrow",
+      "type": "Course",
+      "url": "https://www.double-entry-bookkeeping.com/other-current-assets/accounting-for-funds-held-in-escrow/",
+      "level": 1,
+      "author": "Double Entry Bookkeeping"
+    },
+    {
+      "title": "Accounts Payable Payment",
+      "type": "Course",
+      "url": "https://www.double-entry-bookkeeping.com/accounts-payable/accounts-payable-payment/",
+      "level": 1,
+      "author": "Double Entry Bookkeeping"
+    },
+    {
+      "title": "Accrued Expenses Example",
+      "type": "Course",
+      "url": "https://www.double-entry-bookkeeping.com/other-liabilities/accrued-expenses/",
+      "level": 1,
+      "author": "Double Entry Bookkeeping"
+    },
+    {
+      "title": "Accrued Income Tax",
+      "type": "Course",
+      "url": "https://www.double-entry-bookkeeping.com/other-liabilities/accrued-income-tax/",
+      "level": 1,
+      "author": "Double Entry Bookkeeping"
+    },
+    {
+      "title": "Accrued Interest Income Journal Entry",
+      "type": "Course",
+      "url": "https://www.double-entry-bookkeeping.com/sales/accrued-interest-income-journal-entry/",
+      "level": 1,
+      "author": "Double Entry Bookkeeping"
+    },
+    {
+      "title": "Accrued Revenue Accounting",
+      "type": "Course",
+      "url": "https://www.double-entry-bookkeeping.com/sales/accrued-revenue/",
+      "level": 1,
+      "author": "Double Entry Bookkeeping"
+    },
+    {
+      "title": "Accrued Salaries",
+      "type": "Course",
+      "url": "https://www.double-entry-bookkeeping.com/other-liabilities/accrued-salaries/",
+      "level": 1,
+      "author": "Double Entry Bookkeeping"
+    },
+    {
+      "title": "Allowance for Doubtful Accounts",
+      "type": "Course",
+      "url": "https://www.double-entry-bookkeeping.com/accounts-receivable/allowance-for-doubtful-accounts/",
+      "level": 1,
+      "author": "Double Entry Bookkeeping"
+    },
+    {
+      "title": "Allowance Method For Bad Debt",
+      "type": "Course",
+      "url": "https://www.double-entry-bookkeeping.com/accounts-receivable/allowance-method-for-bad-debt/",
+      "level": 1,
+      "author": "Double Entry Bookkeeping"
+    },
+    {
+      "title": "Bad Debt Provision Accounting",
+      "type": "Course",
+      "url": "https://www.double-entry-bookkeeping.com/accounts-receivable/bad-debt-provision/",
+      "level": 1,
+      "author": "Double Entry Bookkeeping"
+    },
+    {
+      "title": "Bad Debt Write Off Journal Entry",
+      "type": "Course",
+      "url": "https://www.double-entry-bookkeeping.com/accounts-receivable/bad-debt-write-off/",
+      "level": 1,
+      "author": "Double Entry Bookkeeping"
+    },
+    {
+      "title": "Buy Goods on Credit from a Supplier",
+      "type": "Course",
+      "url": "https://www.double-entry-bookkeeping.com/accounts-payable/buy-goods-on-credit/",
+      "level": 1,
+      "author": "Double Entry Bookkeeping"
+    },
+    {
+      "title": "Capital Introduction",
+      "type": "Course",
+      "url": "https://www.double-entry-bookkeeping.com/capital/capital-introduction/",
+      "level": 1,
+      "author": "Double Entry Bookkeeping"
+    },
+    {
+      "title": "Cash Purchase of Goods",
+      "type": "Course",
+      "url": "https://www.double-entry-bookkeeping.com/inventory/cash-purchase/",
+      "level": 1,
+      "author": "Double Entry Bookkeeping"
+    },
+    {
+      "title": "Cash Receipt",
+      "type": "Course",
+      "url": "https://www.double-entry-bookkeeping.com/accounts-receivable/cash-receipt/",
+      "level": 1,
+      "author": "Double Entry Bookkeeping"
+    },
+    {
+      "title": "Consumable Supplies Expense",
+      "type": "Course",
+      "url": "https://www.double-entry-bookkeeping.com/other-current-assets/consumable-supplies/",
+      "level": 1,
+      "author": "Double Entry Bookkeeping"
+    },
+    {
+      "title": "Contra Entry Journal",
+      "type": "Course",
+      "url": "https://www.double-entry-bookkeeping.com/accounts-receivable/contra-entry-journal/",
+      "level": 1,
+      "author": "Double Entry Bookkeeping"
+    },
+    {
+      "title": "Credit Note for Discount Allowed",
+      "type": "Course",
+      "url": "https://www.double-entry-bookkeeping.com/accounts-receivable/credit-note-for-discount-allowed/",
+      "level": 1,
+      "author": "Double Entry Bookkeeping"
+    },
+    {
+      "title": "Customer Credit Note Issued",
+      "type": "Course",
+      "url": "https://www.double-entry-bookkeeping.com/accounts-receivable/customer-credit-note/",
+      "level": 1,
+      "author": "Double Entry Bookkeeping"
+    },
+    {
+      "title": "Depreciation of Fixed Assets",
+      "type": "Course",
+      "url": "https://www.double-entry-bookkeeping.com/depreciation/depreciation-of-fixed-assets/",
+      "level": 1,
+      "author": "Double Entry Bookkeeping"
+    },
+    {
+      "title": "Dividends Declared Journal Entry",
+      "type": "Course",
+      "url": "https://www.double-entry-bookkeeping.com/capital/dividends-declared-journal-entry/",
+      "level": 1,
+      "author": "Double Entry Bookkeeping"
+    },
+    {
+      "title": "Drawings Accounting",
+      "type": "Course",
+      "url": "https://www.double-entry-bookkeeping.com/capital/drawings-accounting/",
+      "level": 1,
+      "author": "Double Entry Bookkeeping"
+    },
+    {
+      "title": "Equipment Purchase via Loan Journal Entry",
+      "type": "Course",
+      "url": "https://www.double-entry-bookkeeping.com/fixed-assets/equipment-purchase-via-loan/",
+      "level": 1,
+      "author": "Double Entry Bookkeeping"
+    },
+    {
+      "title": "Fixed Deposit Journal Entry",
+      "type": "Course",
+      "url": "https://www.double-entry-bookkeeping.com/bank-cash/fixed-deposit-journal-entry/",
+      "level": 1,
+      "author": "Double Entry Bookkeeping"
+    },
+    {
+      "title": "Goods Withdrawn For Personal Use",
+      "type": "Course",
+      "url": "https://www.double-entry-bookkeeping.com/inventory/goods-withdrawn-for-personal-use/",
+      "level": 1,
+      "author": "Double Entry Bookkeeping"
+    },
+    {
+      "title": "How to Record a Loan from a Friend",
+      "type": "Course",
+      "url": "https://www.double-entry-bookkeeping.com/other-long-term-debt/record-a-loan/",
+      "level": 1,
+      "author": "Double Entry Bookkeeping"
+    },
+    {
+      "title": "Incorporation Expenses",
+      "type": "Course",
+      "url": "https://www.double-entry-bookkeeping.com/other-liabilities/incorporation-expenses/",
+      "level": 1,
+      "author": "Double Entry Bookkeeping"
+    },
+    {
+      "title": "Interest Earned",
+      "type": "Course",
+      "url": "https://www.double-entry-bookkeeping.com/interest/interest-earned/",
+      "level": 1,
+      "author": "Double Entry Bookkeeping"
+    },
+    {
+      "title": "Non-Cash Capital Introduction",
+      "type": "Course",
+      "url": "https://www.double-entry-bookkeeping.com/capital/non-cash-capital-introduction/",
+      "level": 1,
+      "author": "Double Entry Bookkeeping"
+    },
+    {
+      "title": "Paid Cash for Supplies",
+      "type": "Course",
+      "url": "https://www.double-entry-bookkeeping.com/bank-cash/paid-cash-for-supplies/",
+      "level": 1,
+      "author": "Double Entry Bookkeeping"
+    },
+    {
+      "title": "Personal Expenses and Drawings",
+      "type": "Course",
+      "url": "https://www.double-entry-bookkeeping.com/capital/personal-expenses-and-drawings/",
+      "level": 1,
+      "author": "Double Entry Bookkeeping"
+    },
+    {
+      "title": "Purchase Office Supplies on Account",
+      "type": "Course",
+      "url": "https://www.double-entry-bookkeeping.com/accounts-payable/purchase-office-supplies-on-account/",
+      "level": 1,
+      "author": "Double Entry Bookkeeping"
+    },
+    {
+      "title": "Purchase Return",
+      "type": "Course",
+      "url": "https://www.double-entry-bookkeeping.com/inventory/purchase-return/",
+      "level": 1,
+      "author": "Double Entry Bookkeeping"
+    },
+    {
+      "title": "Purchase Services on Account",
+      "type": "Course",
+      "url": "https://www.double-entry-bookkeeping.com/accounts-payable/purchase-services-on-account/",
+      "level": 1,
+      "author": "Double Entry Bookkeeping"
+    },
+    {
+      "title": "Receive a Loan Journal Entry",
+      "type": "Course",
+      "url": "https://www.double-entry-bookkeeping.com/other-long-term-debt/receive-a-loan/",
+      "level": 1,
+      "author": "Double Entry Bookkeeping"
+    },
+    {
+      "title": "Security Deposit Liability",
+      "type": "Course",
+      "url": "https://www.double-entry-bookkeeping.com/other-liabilities/security-deposit-liability/",
+      "level": 1,
+      "author": "Double Entry Bookkeeping"
+    },
+    {
+      "title": "Services on Account",
+      "type": "Course",
+      "url": "https://www.double-entry-bookkeeping.com/sales/services-on-account/",
+      "level": 1,
+      "author": "Double Entry Bookkeeping"
+    },
+    {
+      "title": "Cash Received for Services Provided",
+      "type": "Course",
+      "url": "https://www.double-entry-bookkeeping.com/sales/cash-received-for-services-provided/",
+      "level": 1,
+      "author": "Double Entry Bookkeeping"
+    },
+    {
+      "title": "Cash Sale of Inventory",
+      "type": "Course",
+      "url": "https://www.double-entry-bookkeeping.com/inventory/cash-sale/",
+      "level": 1,
+      "author": "Double Entry Bookkeeping"
+    },
+    {
+      "title": "Fixed Asset Credit For Damages",
+      "type": "Course",
+      "url": "https://www.double-entry-bookkeeping.com/fixed-assets/fixed-asset-credit-for-damages/",
+      "level": 1,
+      "author": "Double Entry Bookkeeping"
+    },
+    {
+      "title": "7.1 Define and Describe the Components of an Accounting Information System",
+      "type": "Course",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/7-1-define-and-describe-the-components-of-an-accounting-information-system",
+      "level": 2,
+      "author": "OpenStax"
+    },
+    {
+      "title": "8.2 Define and Explain Internal Controls and Their Purpose within an Organization",
+      "type": "Course",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/8-2-define-and-explain-internal-controls-and-their-purpose-within-an-organization",
+      "level": 2,
+      "author": "OpenStax"
+    },
+    {
+      "title": "8.3 Describe Internal Controls within an Organization",
+      "type": "Course",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/8-3-describe-internal-controls-within-an-organization",
+      "level": 2,
+      "author": "OpenStax"
+    },
+    {
+      "title": "9.2 Account for Uncollectible Accounts Using the Balance Sheet and Income Statement Approaches",
+      "type": "Course",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/9-2-account-for-uncollectible-accounts-using-the-balance-sheet-and-income-statement-approaches",
+      "level": 2,
+      "author": "OpenStax"
+    },
+    {
+      "title": "10.3 Calculate the Cost of Goods Sold and Ending Inventory Using the Perpetual Method",
+      "type": "Course",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/10-3-calculate-the-cost-of-goods-sold-and-ending-inventory-using-the-perpetual-method",
+      "level": 2,
+      "author": "OpenStax"
+    },
+    {
+      "title": "14.2 Analyze and Record Transactions for the Issuance and Repurchase of Stock",
+      "type": "Course",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/14-2-analyze-and-record-transactions-for-the-issuance-and-repurchase-of-stock",
+      "level": 2,
+      "author": "OpenStax"
+    },
+    {
+      "title": "14.4 Compare and Contrast Owners’ Equity versus Retained Earnings",
+      "type": "Course",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/14-4-compare-and-contrast-owners-equity-versus-retained-earnings",
+      "level": 2,
+      "author": "OpenStax"
+    },
+    {
+      "title": "16.3 Prepare the Statement of Cash Flows Using the Indirect Method",
+      "type": "Course",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/16-3-prepare-the-statement-of-cash-flows-using-the-indirect-method",
+      "level": 2,
+      "author": "OpenStax"
+    },
+    {
+      "title": "12.1 Identify and Describe Current Liabilities",
+      "type": "Course",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/12-1-identify-and-describe-current-liabilities",
+      "level": 2,
+      "author": "OpenStax"
+    },
+    {
+      "title": "12.3 Define and Apply Accounting Treatment for Contingent Liabilities",
+      "type": "Course",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/12-3-define-and-apply-accounting-treatment-for-contingent-liabilities",
+      "level": 2,
+      "author": "OpenStax"
+    },
+    {
+      "title": "12.5 Record Transactions Incurred in Preparing Payroll",
+      "type": "Course",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/12-5-record-transactions-incurred-in-preparing-payroll",
+      "level": 2,
+      "author": "OpenStax"
+    },
+    {
+      "title": "13.1 Explain the Pricing of Long-Term Liabilities",
+      "type": "Course",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/13-1-explain-the-pricing-of-long-term-liabilities",
+      "level": 2,
+      "author": "OpenStax"
+    },
+    {
+      "title": "13.3 Prepare Journal Entries to Reflect the Life Cycle of Bonds",
+      "type": "Course",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/13-3-prepare-journal-entries-to-reflect-the-life-cycle-of-bonds",
+      "level": 2,
+      "author": "OpenStax"
+    },
+    {
+      "title": "13.4 Appendix: Special Topics Related to Long-Term Liabilities",
+      "type": "Course",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/13-4-appendix-special-topics-related-to-long-term-liabilities",
+      "level": 2,
+      "author": "OpenStax"
+    },
+    {
+      "title": "15.1 Describe the Advantages and Disadvantages of Organizing as a Partnership",
+      "type": "Course",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/15-1-describe-the-advantages-and-disadvantages-of-organizing-as-a-partnership",
+      "level": 2,
+      "author": "OpenStax"
+    },
+    {
+      "title": "7.2 Describe and Explain the Purpose of Special Journals and Their Importance to Stakeholders",
+      "type": "Course",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/7-2-describe-and-explain-the-purpose-of-special-journals-and-their-importance-to-stakeholders",
+      "level": 2,
+      "author": "OpenStax"
+    },
+    {
+      "title": "9.1 Explain the Revenue Recognition Principle and How It Relates to Current and Future Sales and Purchase Transactions",
+      "type": "Course",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/9-1-explain-the-revenue-recognition-principle-and-how-it-relates-to-current-and-future-sales-and-purchase-transactions",
+      "level": 2,
+      "author": "OpenStax"
+    },
+    {
+      "title": "13.2 Compute Amortization of Long-Term Liabilities Using the Effective-Interest Method",
+      "type": "Course",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/13-2-compute-amortization-of-long-term-liabilities-using-the-effective-interest-method",
+      "level": 2,
+      "author": "OpenStax"
+    },
+    {
+      "title": "7.5 Describe Career Paths Open to Individuals with a Joint Education in Accounting and Information Systems",
+      "type": "Course",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/7-5-describe-career-paths-open-to-individuals-with-a-joint-education-in-accounting-and-information-systems",
+      "level": 2,
+      "author": "OpenStax"
+    },
+    {
+      "title": "8.1 Analyze Fraud in the Accounting Workplace",
+      "type": "Course",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/8-1-analyze-fraud-in-the-accounting-workplace",
+      "level": 2,
+      "author": "OpenStax"
+    },
+    {
+      "title": "9.3 Determine the Efficiency of Receivables Management Using Financial Ratios",
+      "type": "Course",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/9-3-determine-the-efficiency-of-receivables-management-using-financial-ratios",
+      "level": 2,
+      "author": "OpenStax"
+    },
+    {
+      "title": "9.4 Discuss the Role of Accounting for Receivables in Earnings Management",
+      "type": "Course",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/9-4-discuss-the-role-of-accounting-for-receivables-in-earnings-management",
+      "level": 2,
+      "author": "OpenStax"
+    },
+    {
+      "title": "9.6 Explain How Notes Receivable and Accounts Receivable Differ",
+      "type": "Course",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/9-6-explain-how-notes-receivable-and-accounts-receivable-differ",
+      "level": 2,
+      "author": "OpenStax"
+    },
+    {
+      "title": "11.1 Distinguish between Tangible and Intangible Assets",
+      "type": "Course",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/11-1-distinguish-between-tangible-and-intangible-assets",
+      "level": 2,
+      "author": "OpenStax"
+    },
+    {
+      "title": "11.2 Analyze and Classify Capitalized Costs versus Expenses",
+      "type": "Course",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/11-2-analyze-and-classify-capitalized-costs-versus-expenses",
+      "level": 2,
+      "author": "OpenStax"
+    },
+    {
+      "title": "16.5 Use Information from the Statement of Cash Flows to Prepare Ratios to Assess Liquidity and Solvency",
+      "type": "Course",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/16-5-use-information-from-the-statement-of-cash-flows-to-prepare-ratios-to-assess-liquidity-and-solvency",
+      "level": 2,
+      "author": "OpenStax"
+    },
+    {
+      "title": "15.4 Prepare Journal Entries to Record the Admission and Withdrawal of a Partner",
+      "type": "Course",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/15-4-prepare-journal-entries-to-record-the-admission-and-withdrawal-of-a-partner",
+      "level": 2,
+      "author": "OpenStax"
+    },
+    {
+      "title": "8.4 Define the Purpose and Use of a Petty Cash Fund, and Prepare Petty Cash Journal Entries",
+      "type": "Course",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/8-4-define-the-purpose-and-use-of-a-petty-cash-fund-and-prepare-petty-cash-journal-entries",
+      "level": 2,
+      "author": "OpenStax"
+    },
+    {
+      "title": "8.7 Describe Fraud in Financial Statements and Sarbanes-Oxley Act Requirements",
+      "type": "Course",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/8-7-describe-fraud-in-financial-statements-and-sarbanes-oxley-act-requirements",
+      "level": 2,
+      "author": "OpenStax"
+    },
+    {
+      "title": "9.5 Apply Revenue Recognition Principles to Long-Term Projects",
+      "type": "Course",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/9-5-apply-revenue-recognition-principles-to-long-term-projects",
+      "level": 2,
+      "author": "OpenStax"
+    },
+    {
+      "title": "11.5 Describe Some Special Issues in Accounting for Long-Term Assets",
+      "type": "Course",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/11-5-describe-some-special-issues-in-accounting-for-long-term-assets",
+      "level": 2,
+      "author": "OpenStax"
+    },
+    {
+      "title": "12.4 Prepare Journal Entries to Record Short-Term Notes Payable",
+      "type": "Course",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/12-4-prepare-journal-entries-to-record-short-term-notes-payable",
+      "level": 2,
+      "author": "OpenStax"
+    },
+    {
+      "title": "15.2 Describe How a Partnership Is Created, Including the Associated Journal Entries",
+      "type": "Course",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/15-2-describe-how-a-partnership-is-created-including-the-associated-journal-entries",
+      "level": 2,
+      "author": "OpenStax"
+    },
+    {
+      "title": "15.3 Compute and Allocate Partners’ Share of Income and Loss",
+      "type": "Course",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/15-3-compute-and-allocate-partners-share-of-income-and-loss",
+      "level": 2,
+      "author": "OpenStax"
+    },
+    {
+      "title": "6.6 Describe and Prepare Multi-Step and Simple Income Statements for Merchandising Companies",
+      "type": "Course",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/6-6-describe-and-prepare-multi-step-and-simple-income-statements-for-merchandising-companies",
+      "level": 2,
+      "author": "OpenStax"
+    },
+    {
+      "title": "8.5 Discuss Management Responsibilities for Maintaining Internal Controls within an Organization",
+      "type": "Course",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/8-5-discuss-management-responsibilities-for-maintaining-internal-controls-within-an-organization",
+      "level": 2,
+      "author": "OpenStax"
+    },
+    {
+      "title": "11.4 Describe Accounting for Intangible Assets and Record Related Transactions",
+      "type": "Course",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/11-4-describe-accounting-for-intangible-assets-and-record-related-transactions",
+      "level": 2,
+      "author": "OpenStax"
+    },
+    {
+      "title": "15.5 Discuss and Record Entries for the Dissolution of a Partnership",
+      "type": "Course",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/15-5-discuss-and-record-entries-for-the-dissolution-of-a-partnership",
+      "level": 2,
+      "author": "OpenStax"
+    },
+    {
+      "title": "16.1 Explain the Purpose of the Statement of Cash Flows",
+      "type": "Course",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/16-1-explain-the-purpose-of-the-statement-of-cash-flows",
+      "level": 2,
+      "author": "OpenStax"
+    },
+    {
+      "title": "16.2 Differentiate between Operating, Investing, and Financing Activities",
+      "type": "Course",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/16-2-differentiate-between-operating-investing-and-financing-activities",
+      "level": 2,
+      "author": "OpenStax"
+    },
+    {
+      "title": "9.7 Appendix: Comprehensive Example of Bad Debt Estimation",
+      "type": "Course",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/9-7-appendix-comprehensive-example-of-bad-debt-estimation",
+      "level": 2,
+      "author": "OpenStax"
     }
   ]
 }

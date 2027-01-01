@@ -4060,6 +4060,2120 @@
       "url": "https://www.descript.com/blog/article/edit-short-form-video",
       "author": "Descript",
       "level": 2
+    },
+    {
+      "title": "A Comprehensive CapCut Tutorial for Beginners",
+      "type": "Course",
+      "url": "https://www.capcut.com/resource/capcut-tutorial-for-beginners",
+      "level": 2,
+      "author": "CapCut"
+    },
+    {
+      "title": "Why video advertising belongs at the heart of your marketing",
+      "type": "Course",
+      "url": "https://ads.tiktok.com/business/en/guides/video-advertising-guide",
+      "level": 2,
+      "author": "TikTok for Business"
+    },
+    {
+      "title": "DanSandler7/yt-shorts-remotion",
+      "type": "Repo",
+      "url": "https://github.com/DanSandler7/yt-shorts-remotion",
+      "level": 2,
+      "author": "DanSandler7"
+    },
+    {
+      "title": "PreachermanCain/remotion-faceless-video-starter: Minimal Remotion template for faceless short-form videos: script one JSON file, render a vertical MP4 with animated word-by-word captions. MIT.",
+      "type": "Repo",
+      "url": "https://github.com/PreachermanCain/remotion-faceless-video-starter",
+      "level": 2,
+      "author": "PreachermanCain"
+    },
+    {
+      "title": "bytepatterns/code-motion: Algorithm explainer reels drawn entirely in code: 9:16, safe-zone verified, sound synced to the algorithm's own steps. Remotion + React + synthesized audio.",
+      "type": "Repo",
+      "url": "https://github.com/bytepatterns/code-motion",
+      "level": 2,
+      "author": "bytepatterns"
+    },
+    {
+      "title": "HarshyChoc/cutroom: Local video editing from readable JSON plans. Cuts, captions, reframing, and repeatable Remotion renders.",
+      "type": "Repo",
+      "url": "https://github.com/HarshyChoc/cutroom",
+      "level": 2,
+      "author": "HarshyChoc"
+    },
+    {
+      "title": "How To Make a TikTok Video in a Few Easy Steps",
+      "type": "Course",
+      "url": "https://www.shopify.com/blog/make-tiktok-video",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "GiuliaDamianska/video-levele-remotion: Remotion v4 composition — 30s vertical video (1080×1920) with kinetic typography, SVG stroke animations, spring physics, and Google Fonts. Built in React + TypeScript.",
+      "type": "Repo",
+      "url": "https://github.com/GiuliaDamianska/video-levele-remotion",
+      "level": 2,
+      "author": "GiuliaDamianska"
+    },
+    {
+      "title": "Creative Made Simple: Creative Production for SMBs",
+      "type": "Course",
+      "url": "https://ads.tiktok.com/business/en-GB/blog/tiktok-content-production-for-smbs?redirected=1",
+      "level": 2,
+      "author": "TikTok for Business"
+    },
+    {
+      "title": "How To Use Instagram Reels For Growth and Engagement",
+      "type": "Course",
+      "url": "https://www.shopify.com/blog/how-to-use-instagram-reels-marketing",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "How to Position Yourself in Vertical Videos Perfectly",
+      "type": "Course",
+      "url": "https://www.techsmith.com/blog/position-vertical-video/",
+      "level": 2,
+      "author": "TechSmith"
+    },
+    {
+      "title": "VN Video Editing 101 | Help Center",
+      "type": "Course",
+      "url": "https://vlognow.me/help/getting-started/editing-101/",
+      "level": 2,
+      "author": "VN Video Editor"
+    },
+    {
+      "title": "How To Make a Horizontal Video Vertical Instantly Without Quality Loss",
+      "type": "Course",
+      "url": "https://www.capcut.com/resource/how-to-make-a-horizontal-video-vertical",
+      "level": 2,
+      "author": "CapCut"
+    },
+    {
+      "title": "Video Storytelling - TMU Brand - Toronto Metropolitan University (TMU)",
+      "type": "Article",
+      "url": "https://www.torontomu.ca/brand/brand-toolkit/video-storytelling/",
+      "level": 2,
+      "author": "Toronto Metropolitan University"
+    },
+    {
+      "title": "How to Edit TikToks, Reels & Shorts in DaVinci Resolve (Complete…",
+      "type": "Course",
+      "url": "https://moderncreator.app/2025-10-03-content-creators-how-to-edit-tiktoks-reels-shorts-in-davinci-resolve-complete-beginner-guide",
+      "level": 2,
+      "author": "Modern Creator"
+    },
+    {
+      "title": "How to make vertical videos in Premiere Pro · Clyper",
+      "type": "Course",
+      "url": "https://www.clyper.io/guides/how-to-make-vertical-videos-in-premiere-pro",
+      "level": 2,
+      "author": "Clyper"
+    },
+    {
+      "title": "Vertical Video in Premiere Pro: 9:16 Setup and Export",
+      "type": "Course",
+      "url": "https://premiereproclub.com/vertical-video-premiere-pro/",
+      "level": 2,
+      "author": "Premiere Pro Club"
+    },
+    {
+      "title": "How to Make Reels on DaVinci Resolve (Step-by-Step)",
+      "type": "Course",
+      "url": "https://store.hollyland.com/blogs/creator-hub/make-reels-on-davinci-resolve",
+      "level": 2,
+      "author": "Hollyland"
+    },
+    {
+      "title": "How To Edit Reels Like a Pro in DaVinci Resolve",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9vjm4wr_LZI",
+      "level": 2,
+      "author": "SUALVI"
+    },
+    {
+      "title": "How I Make SHORTS (TikTok's) from Long Form Content in DAVINCI RESOLVE 18 | Workflow, Tips & Tricks!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4eCQwUMi9aQ",
+      "level": 2,
+      "author": "Jason Yadlovski"
+    },
+    {
+      "title": "IMPROVE your Instagram Reels with these Simple Editing Steps in Final Cut Pro.",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=5kWAcd98ejY",
+      "level": 2,
+      "author": "Joey Edits - FCP"
+    },
+    {
+      "title": "Editing Vertical Videos in Premiere Pro",
+      "type": "Course",
+      "url": "https://www.enchanted.media/editing-vertical-videos-in-premiere-pro/",
+      "level": 2,
+      "author": "Enchanted Media"
+    },
+    {
+      "title": "Premiere Pro Auto Reframe – Easily Create Vertical Video for Social Media",
+      "type": "Course",
+      "url": "https://charlescabrera.com/premiere-pro-auto-reframe-create-vertical-video/",
+      "level": 2,
+      "author": "Charles Cabrera"
+    },
+    {
+      "title": "How to Make TikTok Edits in DaVinci Resolve (Step-by-Step)",
+      "type": "Course",
+      "url": "https://store.hollyland.com/blogs/creator-hub/make-tiktok-edits-in-davinci-resolve",
+      "level": 2,
+      "author": "Hollyland"
+    },
+    {
+      "title": "How to Make YouTube Shorts on PC: Step-by-Step Guide",
+      "type": "Course",
+      "url": "https://store.hollyland.com/blogs/creator-hub/make-youtube-shorts-on-pc",
+      "level": 2,
+      "author": "Hollyland"
+    },
+    {
+      "title": "How to Apply TikTok Format in Premiere Pro (Step-by-Step)",
+      "type": "Course",
+      "url": "https://www.hollyland.com/blog/topics/apply-tiktok-format-in-premiere-pro",
+      "level": 2,
+      "author": "Hollyland"
+    },
+    {
+      "title": "DaVinci Resolve Shorts Video Editing - EASY tutorial for beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=FHuCOADlQM8",
+      "level": 2,
+      "author": "Maru Hieta"
+    },
+    {
+      "title": "CapCut Tutorial For Reels (Facebook & Instagram)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=slKZYhgewCU",
+      "level": 2,
+      "author": "Jerry Potter"
+    },
+    {
+      "title": "How to use our clips feature | VEED Help Center",
+      "type": "Docs",
+      "url": "https://support.veed.io/en/articles/11652474-how-to-use-our-clips-feature",
+      "level": 1,
+      "author": "VEED"
+    },
+    {
+      "title": "How to Make Shareable Podcast Clips for Social Media | Full Guide",
+      "type": "Article",
+      "url": "https://riverside.com/blog/podcast-clips",
+      "level": 2,
+      "author": "Riverside"
+    },
+    {
+      "title": "Auto-Clip Every Podcast Episode with OpenAI Dots - OpusClip Blog",
+      "type": "Article",
+      "url": "https://www.opus.pro/blog/openai-dots-auto-clip-podcast-episodes",
+      "level": 2,
+      "author": "OpusClip"
+    },
+    {
+      "title": "Podcast video clips: Record with clipping in mind",
+      "type": "Article",
+      "url": "https://www.descript.com/blog/article/how-to-optimize-your-podcast-for-video-clips",
+      "level": 2,
+      "author": "Descript"
+    },
+    {
+      "title": "Repurpose Podcast to Video with AI (2027)",
+      "type": "Article",
+      "url": "https://pictory.ai/blog/repurpose-podcast-to-video-ai",
+      "level": 2,
+      "author": "Pictory"
+    },
+    {
+      "title": "How to Make Social-Ready Podcast Clips with AI",
+      "type": "Article",
+      "url": "https://www.kapwing.com/resources/podcast-clips/",
+      "level": 2,
+      "author": "Kapwing"
+    },
+    {
+      "title": "How to repurpose podcasts into short clips: a 9-step workflow",
+      "type": "Article",
+      "url": "https://rend.ai/blog/how-to-repurpose-podcasts-into-short-clips",
+      "level": 2,
+      "author": "Rend"
+    },
+    {
+      "title": "Introducing Clips 2.0 by VEED: Turn Your Long Videos into Short Clips",
+      "type": "Article",
+      "url": "https://www.veed.io/blog/introducing-clips-by-veed",
+      "level": 2,
+      "author": "VEED"
+    },
+    {
+      "title": "How to Repurpose Your Videos: Turn One Recording Into Shorts, Thumbnails, Blog Posts, and Audio Podcast",
+      "type": "Article",
+      "url": "https://detail.co/blog/repurpose-videos-into-shorts-thumbnails-blog-audio",
+      "level": 2,
+      "author": "Detail"
+    },
+    {
+      "title": "CapCut Mobile Editing Tutorial 2026 (Step-by-Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Ditu2loW-Y0",
+      "level": 2,
+      "author": "AI Creatives Connect"
+    },
+    {
+      "title": "Create video captions in Adobe Premiere on mobile | Premiere",
+      "type": "Article",
+      "url": "https://helpx.adobe.com/premiere/mobile/text-and-captions/create-captions.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Move clips between tracks in Premiere mobile | Premiere",
+      "type": "Article",
+      "url": "https://helpx.adobe.com/premiere/mobile/manage-clips/move-clips-from-main-track-to-overlay-track.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "A quick guide to video filming. - JMU",
+      "type": "Article",
+      "url": "https://www.jmu.edu/studentaffairs/sacm/client-resources/video-filming-tips.shtml",
+      "level": 2,
+      "author": "James Madison University"
+    },
+    {
+      "title": "Change clip aspect ratio in Premiere mobile | Premiere",
+      "type": "Article",
+      "url": "https://helpx.adobe.com/premiere/mobile/manage-clips/change-the-aspect-ratio-of-clips.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Add keyframes to animate clips in Premiere on iPhone | Premiere",
+      "type": "Article",
+      "url": "https://helpx.adobe.com/premiere/mobile/clip-effects-and-fill/add-keyframes-to-a-clip.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Transform the Horizontal Video to Vertical: A Comprehensive Guide",
+      "type": "Course",
+      "url": "https://filmora.wondershare.com/ai-efficiency/convert-horizontal-video-to-vertical.html",
+      "level": 2,
+      "author": "Wondershare"
+    },
+    {
+      "title": "How To Make Video Vertical: A Complete Guide for Beginners",
+      "type": "Course",
+      "url": "https://filmora.wondershare.com/ai-efficiency/make-video-vertical.html",
+      "level": 2,
+      "author": "Wondershare"
+    },
+    {
+      "title": "AI Video Editor for TikTok: Fast Native-Style Edits",
+      "type": "Course",
+      "url": "https://www.capcut.com/resource/ai-video-editor-for-tiktok",
+      "level": 2,
+      "author": "CapCut"
+    },
+    {
+      "title": "How to Use AutoCut for Videos: AI-Powered Video Automation Guide",
+      "type": "Course",
+      "url": "https://www.capcut.com/resource/autocut-for-videos",
+      "level": 2,
+      "author": "CapCut"
+    },
+    {
+      "title": "Filming with a Smartphone - Mobile Journalism Manual",
+      "type": "Course",
+      "url": "https://www.mojo-manual.org/storytelling/mobile-journalism-video/filming-with-a-smartphone/",
+      "level": 2,
+      "author": "Mobile Journalism Manual"
+    },
+    {
+      "title": "A Comprehensive Guide to Vertical Format Videos",
+      "type": "Docs",
+      "url": "https://www.capcut.com/resource/vertical-format-in-videos",
+      "level": 2,
+      "author": "CapCut"
+    },
+    {
+      "title": "How to Edit Reels Pro in Mobile in VN Editor",
+      "type": "Article",
+      "url": "https://ashvircreations.com/2025/04/how-to-edit-reels-pro-in-mobile-in-vn-editor.html",
+      "level": 1,
+      "author": "Ashvir Creations"
+    },
+    {
+      "title": "Instagram – Journalism Manual",
+      "type": "Article",
+      "url": "https://bcitnews.com/manual/twitter-2/",
+      "level": 2,
+      "author": "BCIT News, British Columbia Institute of Technology"
+    },
+    {
+      "title": "How to Make Reels in Canva — Bold August Design Studio | Website and Brand Design",
+      "type": "Article",
+      "url": "https://boldaugust.com/blog/how-to-make-reels-in-canva",
+      "level": 1,
+      "author": "Bold August"
+    },
+    {
+      "title": "23 Tips for Creating Vertical Video for TikTok and Instagram - #CSUSocial",
+      "type": "Article",
+      "url": "https://social.colostate.edu/best-practices/23-tips-for-creating-vertical-video-for-tiktok-and-instagram/",
+      "level": 2,
+      "author": "Colorado State University"
+    },
+    {
+      "title": "How To Repurpose Horizontal Video For Vertical Platforms - #CSUSocial",
+      "type": "Article",
+      "url": "https://social.colostate.edu/strategy/how-to-repurpose-horizontal-video-for-vertical-platforms/",
+      "level": 2,
+      "author": "Colorado State University"
+    },
+    {
+      "title": "Vertical Video and Using Composition Rules - #CSUSocial",
+      "type": "Article",
+      "url": "https://social.colostate.edu/best-practices/vertical-video-and-using-composition-rules/",
+      "level": 2,
+      "author": "Colorado State University"
+    },
+    {
+      "title": "An Easier Way to Resize Your Videos for Social Media - #CSUSocial",
+      "type": "Article",
+      "url": "https://social.colostate.edu/best-practices/an-easier-way-to-resize-your-videos-for-social-media/",
+      "level": 2,
+      "author": "Colorado State University"
+    },
+    {
+      "title": "Short form social media video",
+      "type": "Article",
+      "url": "https://www.uada.edu/employees/communications/video-help/social-media-short-video.aspx",
+      "level": 2,
+      "author": "University of Arkansas System Division of Agriculture"
+    },
+    {
+      "title": "8 Tips and Tricks for Making a Great TikTok Video - #CSUSocial",
+      "type": "Article",
+      "url": "https://social.colostate.edu/best-practices/8-tips-and-tricks-for-making-a-great-tiktok-video/",
+      "level": 2,
+      "author": "Colorado State University"
+    },
+    {
+      "title": "Vertical framing and safe zones | Journalism Training",
+      "type": "Article",
+      "url": "https://www.jeffapierson.com/journal_tools/training/11-reels/02-vertical-framing-and-safe-zones.html",
+      "level": 2,
+      "author": "Journalism Training"
+    },
+    {
+      "title": "How to Make a TikTok Video: 6 Steps From Idea to Post - NoLang",
+      "type": "Article",
+      "url": "https://no-lang.com/en/learn/how-to-make-a-tiktok-video",
+      "level": 2,
+      "author": "NoLang"
+    },
+    {
+      "title": "How to Create Storyboards for TikTok, Instagram Reels, and YouTube Shorts - ONCE一度影像",
+      "type": "Article",
+      "url": "https://oncevisual.com/en/video-production/1126.html",
+      "level": 2,
+      "author": "ONCE VISUAL"
+    },
+    {
+      "title": "From long video or article to reels, and out the door | Journalism Training",
+      "type": "Article",
+      "url": "https://www.jeffapierson.com/journal_tools/training/11-reels/06-long-to-reels-and-delivery.html",
+      "level": 2,
+      "author": "Journalism Training"
+    },
+    {
+      "title": "High Quality Instagram Reels (In-App) | Primal Video",
+      "type": "Article",
+      "url": "https://primalvideo.com/guides/how-to-make-high-quality-instagram-reels-complete-in-app-tutorial/",
+      "level": 2,
+      "author": "Justin Brown"
+    },
+    {
+      "title": "The Editor's Field Guide to Vertical Video | Smoothy",
+      "type": "Article",
+      "url": "https://smoothyedit.com/blog/editors-field-guide-vertical-video/",
+      "level": 2,
+      "author": "Smoothy"
+    },
+    {
+      "title": "The first two seconds | Journalism Training",
+      "type": "Article",
+      "url": "https://www.jeffapierson.com/journal_tools/training/11-reels/01-the-first-two-seconds.html",
+      "level": 2,
+      "author": "Journalism Training"
+    },
+    {
+      "title": "Captions burned in | Journalism Training",
+      "type": "Article",
+      "url": "https://www.jeffapierson.com/journal_tools/training/11-reels/03-burned-in-captions.html",
+      "level": 2,
+      "author": "Journalism Training"
+    },
+    {
+      "title": "Pacing and length by platform | Journalism Training",
+      "type": "Article",
+      "url": "https://www.jeffapierson.com/journal_tools/training/11-reels/04-pacing-and-length.html",
+      "level": 2,
+      "author": "Journalism Training"
+    },
+    {
+      "title": "Audio for reels | Journalism Training",
+      "type": "Article",
+      "url": "https://www.jeffapierson.com/journal_tools/training/11-reels/05-audio-for-reels.html",
+      "level": 2,
+      "author": "Journalism Training"
+    },
+    {
+      "title": "How to Shoot Vertical Video | Dimensions & Size Guide (2026)",
+      "type": "Article",
+      "url": "https://www.studiobinder.com/blog/vertical-video/",
+      "level": 3,
+      "author": "StudioBinder"
+    },
+    {
+      "title": "Instagram Reels tutorial: A beginner's guide | Creative Bloq",
+      "type": "Article",
+      "url": "https://www.creativebloq.com/how-to/instagram-reels-beginners-guide",
+      "level": 2,
+      "author": "Creative Bloq"
+    },
+    {
+      "title": "Storytelling for Vertical Platforms - Mobile Journalism Manual",
+      "type": "Article",
+      "url": "https://www.mojo-manual.org/storytelling/storytelling-for-social-media/storytelling-for-vertical-platforms/",
+      "level": 2,
+      "author": "Corinne Podger"
+    },
+    {
+      "title": "How to make your social media videos stand out: Advice from independent news creator Rahim Jessani - Journalism Institute",
+      "type": "Article",
+      "url": "https://www.pressclubinstitute.org/2026/08/07/how-to-make-your-social-media-videos-stand-out-advice-from-independent-news-creator-rahim-jessani/",
+      "level": 2,
+      "author": "Jennifer Nehrer"
+    },
+    {
+      "title": "How to make a horizontal video vertical for Reels",
+      "type": "Article",
+      "url": "https://www.descript.com/blog/article/how-to-make-horizontal-video-vertical",
+      "level": 3,
+      "author": "Descript"
+    },
+    {
+      "title": "How to Make YouTube Shorts in DaVinci Resolve (Full Guide)",
+      "type": "Article",
+      "url": "https://videowithjens.com/how-to-make-youtube-shorts-in-davinci-resolve/",
+      "level": 2,
+      "author": "Video with Jens"
+    },
+    {
+      "title": "Tips for Shooting Vertical Video as a Pro | Fstoppers",
+      "type": "Article",
+      "url": "https://fstoppers.com/originals/tips-shooting-vertical-video-pro-336284",
+      "level": 3,
+      "author": "Fstoppers"
+    },
+    {
+      "title": "The Ultimate Vertical Video Guide 2020 | Artlist — Artlist Blog",
+      "type": "Article",
+      "url": "https://artlist.io/blog/the-ultimate-vertical-video-guide-2020/",
+      "level": 3,
+      "author": "Artlist"
+    },
+    {
+      "title": "The Top 3 Ways to Shoot Vertical Video of Your Film Project",
+      "type": "Article",
+      "url": "https://www.premiumbeat.com/blog/3-ways-shoot-vertical-video/",
+      "level": 3,
+      "author": "Rubidium Wu"
+    },
+    {
+      "title": "How to Make Instagram Reels Like a Pro | Primal Video",
+      "type": "Article",
+      "url": "https://primalvideo.com/guides/how-to-make-instagram-reels-like-a-pro/",
+      "level": 2,
+      "author": "Primal Video"
+    },
+    {
+      "title": "How to create Instagram reels the easy way: in Canva! - AMR Digital",
+      "type": "Article",
+      "url": "https://amrdigital.squarespace.com/blog/how-to-create-instagram-reels-the-easy-way-in-canva-d5wrc",
+      "level": 2,
+      "author": "AMR Digital"
+    },
+    {
+      "title": "How to Make Instagram Reels With Canva (2026) | Easy Tech Tuts",
+      "type": "Article",
+      "url": "https://www.easytechtuts.shop/tutorials/instagram/how-to-make-instagram-reels-with-canva-easily-2026",
+      "level": 1,
+      "author": "Easy Tech Tuts"
+    },
+    {
+      "title": "Transform images into AI videos with MiniMax Hailuo 02. Upload to YouTube/TikTok | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/5633-transform-images-into-ai-videos-with-minimax-hailuo-02-upload-to-youtubetiktok/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "How to Use CapCut: A Complete Step-by-Step Guide for Beginners\n – Hollyland Store",
+      "type": "Article",
+      "url": "https://store.hollyland.com/blogs/creator-hub/use-capcut",
+      "level": 1,
+      "author": "Hollyland Store"
+    },
+    {
+      "title": "How to Edit Reels in CapCut PC: A Beginner's Step-by-Step Guide — Applyd Academy",
+      "type": "Article",
+      "url": "https://www.applydacademy.com/blog/how-to-edit-reels-in-capcut-pc-a-beginners-step-by-step-guide",
+      "level": 2,
+      "author": "APPLYD ACADEMY"
+    },
+    {
+      "title": "How to Edit TikTok Videos: Step-by-Step Guide | ReelXo",
+      "type": "Article",
+      "url": "https://www.reelxo.tech/blog/how-to-edit-tiktok-videos",
+      "level": 2,
+      "author": "ReelXo"
+    },
+    {
+      "title": "VN Video Editor: How to Edit Reels Without a Watermark - Digital Discite",
+      "type": "Article",
+      "url": "https://digitaldiscite.com/vn-video-editor/",
+      "level": 2,
+      "author": "Digital Discite"
+    },
+    {
+      "title": "Edit Your Own Videos in CapCut Mobile: Beginner Guide",
+      "type": "Article",
+      "url": "https://kliptuto.com/edit-your-own-videos-in-capcut-mobile/",
+      "level": 2,
+      "author": "Kliptuto"
+    },
+    {
+      "title": "How to Create iMovie Portrait Video on an iPhone",
+      "type": "Article",
+      "url": "https://filmora.wondershare.com/basic-video-editing/edit-vertical-video.html",
+      "level": 1,
+      "author": "Wondershare"
+    },
+    {
+      "title": "How to make YouTube Shorts easily | Clipchamp Blog",
+      "type": "Article",
+      "url": "https://clipchamp.com/en/blog/how-to-make-youtube-shorts/",
+      "level": 1,
+      "author": "Clipchamp"
+    },
+    {
+      "title": "CapCut App Tutorial: Edit Video Step by Step | Primal Video",
+      "type": "Article",
+      "url": "https://primalvideo.com/guides/capcut-video-editing-tutorial/",
+      "level": 1,
+      "author": "Primal Video"
+    },
+    {
+      "title": "CapCut app: How to edit videos, step by step",
+      "type": "Article",
+      "url": "https://www.descript.com/blog/article/how-to-use-capcut-to-edit-videos",
+      "level": 2,
+      "author": "Descript"
+    },
+    {
+      "title": "10 Ways To Deal With Vertical Video in iMovie",
+      "type": "Article",
+      "url": "https://macmost.com/10-ways-to-deal-with-vertical-video-in-imovie.html",
+      "level": 2,
+      "author": "MacMost"
+    },
+    {
+      "title": "How to Make Vertical Videos in iMovie  | Easy Solutions for Mac/iPhone/iPad",
+      "type": "Article",
+      "url": "https://www.capcut.com/resource/how-to-make-vertical-videos-in-imovie",
+      "level": 2,
+      "author": "CapCut"
+    },
+    {
+      "title": "CapCut Video Editing: A Beginner's Guide From Your Phone | Natalia Cely",
+      "type": "Article",
+      "url": "https://www.nataliacely.com/en/guides/capcut-video-editing/",
+      "level": 1,
+      "author": "Natalia Cely"
+    },
+    {
+      "title": "How to edit and export vertical videos in iMovie on Mac & iPhone",
+      "type": "Article",
+      "url": "https://www.idownloadblog.com/2023/05/03/how-to-work-with-vertical-videos-in-imovie/",
+      "level": 2,
+      "author": "iDownloadBlog"
+    },
+    {
+      "title": "How Can I Make and Edit Reels for Free?",
+      "type": "Article",
+      "url": "https://www.capcut.com/resource/make-edit-reels-for-free",
+      "level": 2,
+      "author": "CapCut"
+    },
+    {
+      "title": "LEVEL UP Your VERTICAL VIDEO Filming With A SMARTPHONE!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=d1h1tSU1n-A",
+      "level": 3,
+      "author": "Benjamin Brandon"
+    },
+    {
+      "title": "Editing Vertical Video with Fabiola Lara | Adobe Creative Cloud",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=DGkR2BTWeWY",
+      "level": 3,
+      "author": "Adobe Creative Cloud"
+    },
+    {
+      "title": "From Idea to Viral TikTok, YouTube & Instagram in Minutes with AI 😳 | Step-by-Step n8n Workflow",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=AzOgpdn8ngY",
+      "level": 2,
+      "author": "The AI Doctor"
+    },
+    {
+      "title": "Create YouTube Shorts FASTER with the FREE CapCut Video Editing Tool - Auto Captions Tutorial 2023",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=xy6xO7RaPCI",
+      "level": 2,
+      "author": "Sprints with Seb"
+    },
+    {
+      "title": "How to Make YouTube Shorts: A Step-by-Step Tutorial - OpusClip Blog",
+      "type": "Course",
+      "url": "https://www.opus.pro/blog/how-to-make-youtube-shorts",
+      "level": 2,
+      "author": "OpusClip"
+    },
+    {
+      "title": "Vertical Storytelling | Video Challenge",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=kCxcA0DlISE",
+      "level": 2,
+      "author": "Adobe Live"
+    },
+    {
+      "title": "How I Film and Edit My Tiktoks and IG Reels | fashion grwm",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=FrGi7OvVcec",
+      "level": 3,
+      "author": "Tyla Gomez"
+    },
+    {
+      "title": "Create Social Media Shorts With Pictory",
+      "type": "Course",
+      "url": "https://pictory.ai/blog/create-social-media-shorts-with-pictory",
+      "level": 2,
+      "author": "Pictory"
+    },
+    {
+      "title": "How to Add Captions on TikTok: The 3 Best Methods",
+      "type": "Course",
+      "url": "https://www.kapwing.com/resources/how-to-add-captions-to-tiktoks/",
+      "level": 2,
+      "author": "Kapwing"
+    },
+    {
+      "title": "How to Make YouTube Shorts from an Existing Video - OpusClip Blog",
+      "type": "Course",
+      "url": "https://www.opus.pro/blog/how-to-make-youtube-shorts-from-an-existing-video",
+      "level": 2,
+      "author": "OpusClip"
+    },
+    {
+      "title": "How to Add Auto-Captions to Instagram Reels: 2 Methods",
+      "type": "Course",
+      "url": "https://www.kapwing.com/resources/instagram-reels-captions/",
+      "level": 2,
+      "author": "Kapwing"
+    },
+    {
+      "title": "How To Edit Podcast Shorts Like a Pro: Complete Guide - OpusClip Blog",
+      "type": "Course",
+      "url": "https://www.opus.pro/blog/how-to-edit-podcast-shorts-like-a-pro-using-opus-clip-pc-mac",
+      "level": 2,
+      "author": "OpusClip"
+    },
+    {
+      "title": "YouTube Video To Instagram — Converter For Shorts, Reels And More",
+      "type": "Course",
+      "url": "https://www.kapwing.com/resources/how-to-edit-and-post-your-podcasts-on-instagram-reels/",
+      "level": 2,
+      "author": "Kapwing"
+    },
+    {
+      "title": "How To Make 30 Days Of TikToks In 1 Hour - OpusClip Blog",
+      "type": "Course",
+      "url": "https://www.opus.pro/blog/how-to-make-30-days-of-tiktoks-in-1-hour",
+      "level": 2,
+      "author": "OpusClip"
+    },
+    {
+      "title": "Social Media Video Maker: Create Videos For Social Media",
+      "type": "Course",
+      "url": "https://www.kapwing.com/resources/how-to-edit-tiktoks/",
+      "level": 2,
+      "author": "Kapwing"
+    },
+    {
+      "title": "Three Hacks to Create Engaging Shorts Faster with OpusClip - OpusClip Blog",
+      "type": "Course",
+      "url": "https://www.opus.pro/blog/three-hacks-to-create-engaging-shorts-faster-with-opus-clip",
+      "level": 2,
+      "author": "OpusClip"
+    },
+    {
+      "title": "How to Automatically Add Captions to YouTube Shorts",
+      "type": "Course",
+      "url": "https://www.kapwing.com/resources/how-to-auto-caption-youtube-shorts/",
+      "level": 2,
+      "author": "Kapwing"
+    },
+    {
+      "title": "AI-powered short-form video generator with OpenAI, Flux, Kling, and ElevenLabs | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/3121-ai-powered-short-form-video-generator-with-openai-flux-kling-and-elevenlabs/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "How to get your reporters started with vertical video - RJI",
+      "type": "Article",
+      "url": "https://rjionline.org/news/how-to-get-your-reporters-started-with-vertical-video/",
+      "level": 3,
+      "author": "Muhammad Osama Farooq"
+    },
+    {
+      "title": "How we built our vertical video guide - RJI",
+      "type": "Article",
+      "url": "https://rjionline.org/news/how-we-built-our-vertical-video-guide/",
+      "level": 3,
+      "author": "Kalyn Laire"
+    },
+    {
+      "title": "5 tips for turning your article into a short-form video | International Journalists' Network",
+      "type": "Article",
+      "url": "https://ijnet.org/en/story/5-tips-turning-your-article-short-form-video",
+      "level": 2,
+      "author": "Nikita Mandhani"
+    },
+    {
+      "title": "Starting on TikTok? How to create newsroom-specific guidelines - RJI",
+      "type": "Article",
+      "url": "https://rjionline.org/news/starting-on-tiktok-how-to-create-newsroom-specific-guidelines/",
+      "level": 2,
+      "author": "Kendall Williams"
+    },
+    {
+      "title": "Five Pro Tips for Editing Vertical Video | Fstoppers",
+      "type": "Article",
+      "url": "https://fstoppers.com/video-editing/five-pro-tips-editing-vertical-video-271714",
+      "level": 3,
+      "author": "Fstoppers"
+    },
+    {
+      "title": "How to Make TikTok Videos About News",
+      "type": "Article",
+      "url": "https://nbcuacademy.com/tiktok-social-media/",
+      "level": 2,
+      "author": "NBCU Academy"
+    },
+    {
+      "title": "Scripting for vertical video: how to send journalism viral on TikTok and Instagram Reels",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=PKjFTpg1pvE",
+      "level": 3,
+      "author": "International Journalism Festival"
+    },
+    {
+      "title": "Create & share AI videos with Telegram, Gemini & post to TikTok, Instagram, FB | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/10850-create-and-share-ai-videos-with-telegram-gemini-and-post-to-tiktok-instagram-fb/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Making news videos for TikTok",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=m0rP30lP_98",
+      "level": 3,
+      "author": "Civic Journalism Lab"
+    },
+    {
+      "title": "How to Film Vertical Video on Phone | 6 Vertical Filming Tips | iPhone Filmmaking for Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=prPxCYFlW7w",
+      "level": 3,
+      "author": "Tim Harris AI"
+    },
+    {
+      "title": "Generate daily AI reels from Google Drive images with GPT‑5.1, Wavespeed and Submagic | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/13110-generate-daily-ai-reels-from-google-drive-images-with-gpt51-wavespeed-and-submagic/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Viral video creator: Fal.ai AI videos → TikTok, YouTube & Instagram automation | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/5916-viral-video-creator-falai-ai-videos-tiktok-youtube-and-instagram-automation/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Generate & post animated anime wallpapers to TikTok with Flux AI and Fal AI | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/8641-generate-and-post-animated-anime-wallpapers-to-tiktok-with-flux-ai-and-fal-ai/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "How to turn your Twitch clip into the perfect TikTok",
+      "type": "Article",
+      "url": "https://www.streamladder.com/blog/how-to-edit-twitch-clips-for-tiktok",
+      "level": 2,
+      "author": "StreamLadder"
+    },
+    {
+      "title": "How to turn your Kick clip into the perfect TikTok",
+      "type": "Article",
+      "url": "https://www.streamladder.com/blog/how-to-turn-your-kick-clip-into-the-perfect-tiktok",
+      "level": 2,
+      "author": "StreamLadder"
+    },
+    {
+      "title": "How to turn your YouTube clip into the perfect TikTok",
+      "type": "Article",
+      "url": "https://www.streamladder.com/blog/how-to-turn-your-youtube-clip-into-the-perfect-tiktok",
+      "level": 2,
+      "author": "StreamLadder"
+    },
+    {
+      "title": "How to edit and upload Twitch clips to Instagram Reels",
+      "type": "Article",
+      "url": "https://www.streamladder.com/blog/how-to-edit-and-upload-twitch-clips-to-instagram-reels",
+      "level": 2,
+      "author": "StreamLadder"
+    },
+    {
+      "title": "Adding Captions to TikTok or YouTube Shorts",
+      "type": "Article",
+      "url": "https://www.streamladder.com/blog/adding-captions-to-tiktok-or-youtube-shorts",
+      "level": 2,
+      "author": "StreamLadder"
+    },
+    {
+      "title": "How to Create Podcast Clips for TikTok | Repurpose Podcast Content",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-cUoP8cUW_k",
+      "level": 2,
+      "author": "VEED STUDIO"
+    },
+    {
+      "title": "How to Repurpose Long Videos into Viral TikToks, Reels & Shorts (Vizard 9:16)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=QDGAOcqsyr4",
+      "level": 2,
+      "author": "Asta Tech"
+    },
+    {
+      "title": "Repurpose Videos | Turn Long Form Into Short Form",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Msi67ijwJv0",
+      "level": 2,
+      "author": "VEED STUDIO"
+    },
+    {
+      "title": "How to Make Viral Travel Reels: A Step-by-Step Guide",
+      "type": "Article",
+      "url": "https://filmora.wondershare.com/basic-video-editing-tips/how-to-make-travel-reels.html",
+      "level": 2,
+      "author": "Wondershare Filmora"
+    },
+    {
+      "title": "How to Make a Reel on Instagram",
+      "type": "Article",
+      "url": "https://vizard.ai/blog/how-to-make-a-reel-on-instagram-and-facebook",
+      "level": 2,
+      "author": "Vizard"
+    },
+    {
+      "title": "YouTube Shorts Description: Everything You Need to Know",
+      "type": "Article",
+      "url": "https://filmora.wondershare.com/youtube/all-about-youtube-shorts-description.html",
+      "level": 2,
+      "author": "Descript"
+    },
+    {
+      "title": "How to make TikTok sounds using voice effects",
+      "type": "Article",
+      "url": "https://clipchamp.com/en/blog/how-to-make-tiktok-sounds/",
+      "level": 2,
+      "author": "Clipchamp"
+    },
+    {
+      "title": "How to Make Slow Motion Videos on Instagram Reels [Step by Step]",
+      "type": "Article",
+      "url": "https://filmora.wondershare.com/instagram/how-to-make-slow-motion-videos-instagram-reels.html",
+      "level": 2,
+      "author": "Wondershare Filmora"
+    },
+    {
+      "title": "How to Edit Captions on TikTok Before & After Posting in 2024",
+      "type": "Article",
+      "url": "https://vizard.ai/blog/how-to-edit-captions-on-tiktok",
+      "level": 2,
+      "author": "Vizard"
+    },
+    {
+      "title": "How to Edit Your TikTok Videos After Posting",
+      "type": "Article",
+      "url": "https://filmora.wondershare.com/video-editing/edit-tiktok-video-after-posting.html",
+      "level": 2,
+      "author": "Wondershare Filmora"
+    },
+    {
+      "title": "How to Edit TikTok Posts: Grow Your Social Media Presence",
+      "type": "Article",
+      "url": "https://vizard.ai/blog/how-to-edit-tiktok-post",
+      "level": 2,
+      "author": "Vizard"
+    },
+    {
+      "title": "How To Add Captions To Instagram Reels in 2026",
+      "type": "Article",
+      "url": "https://invideo.io/blog/how-to-add-captions-to-reels/",
+      "level": 2,
+      "author": "InVideo"
+    },
+    {
+      "title": "How to Add Captions to TikTok Videos",
+      "type": "Article",
+      "url": "https://invideo.io/blog/how-to-add-captions-on-tiktok/",
+      "level": 2,
+      "author": "InVideo"
+    },
+    {
+      "title": "How to Edit & Export Vertical Video for Instagram in Final Cut Pro?",
+      "type": "Article",
+      "url": "https://filmora.wondershare.com/final-cut-pro/edit-vertical-video-for-instagram.html",
+      "level": 2,
+      "author": "Wondershare Filmora"
+    },
+    {
+      "title": "How to Edit Your Videos Perfectly for Tiktok",
+      "type": "Article",
+      "url": "https://filmora.wondershare.com/other-media-video/edit-video-tiktok.html",
+      "level": 2,
+      "author": "Wondershare Filmora"
+    },
+    {
+      "title": "How to Add Captions to TikTok: 3 Fast Methods for Video Captions",
+      "type": "Article",
+      "url": "https://filmora.wondershare.com/tiktok/how-to-add-captions-on-tiktok.html",
+      "level": 2,
+      "author": "Wondershare Filmora"
+    },
+    {
+      "title": "How to Upload YouTube Shorts Directly from Your Phone",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ldTuMwxkmpw",
+      "level": 2,
+      "author": "HardReset.Info"
+    },
+    {
+      "title": "How to Schedule Reels on Instagram Desktop & Mobile for FREE!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=J9-RK1uWHAM",
+      "level": 2,
+      "author": "BizCrown Media"
+    },
+    {
+      "title": "How to upload to TikTok from PC (2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=xJ7jM5GXIs0",
+      "level": 2,
+      "author": "Microsoft Clipchamp"
+    },
+    {
+      "title": "How do i edit my shorts & reels easily in 10 mins | editing tutorial | VN app | Latest trends & tips",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=AGFX8OvMJBo",
+      "level": 2,
+      "author": "Shivani & Shashi"
+    },
+    {
+      "title": "How to add captions to Tiktok or Reels ( Tutorial After Effects )",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7uxtgCLxjIE",
+      "level": 2,
+      "author": "Tetiana Bond"
+    },
+    {
+      "title": "EDIT A VIDEO WITH ME!! - How I edit my split screen videos for YT Shorts, TikTok & Reels, NO DUET!!!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fi5OjHHmy2M",
+      "level": 2,
+      "author": "Mr.SpicyGremlin"
+    },
+    {
+      "title": "Edit Instagram Reels & Vertical Video in DaVinci Resolve + CapCut (Step-by-Step Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=q2qUeRfcc5Y",
+      "level": 2,
+      "author": "JAG Videos - Winnipeg Videographer"
+    },
+    {
+      "title": "How to Edit VIRAL YouTube Shorts | YouTube Shorts Editing in Canva (Ep.9)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=rsIPWUUi0xA",
+      "level": 2,
+      "author": "Aksh Verma"
+    },
+    {
+      "title": "Edit your TIKTOK + SHORTS using ADOBE EXPRESS",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9SNNlZidZ0U",
+      "level": 2,
+      "author": "Rob Balasabas"
+    },
+    {
+      "title": "HOW I CREATED YOUTUBE \"SHORTS\" FROM A FULL PODCAST EPISODE WITH OPUS CLIP- EDITING TUTORIAL",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=OCJeIS5lxCA",
+      "level": 2,
+      "author": "CREATE with JAY"
+    },
+    {
+      "title": "how to write a youtube shorts script that actually goes viral",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4NDMwlyZ7wU",
+      "level": 2,
+      "author": "moneyboymax"
+    },
+    {
+      "title": "How to Schedule YouTube Shorts",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=dPQsiy5qH30",
+      "level": 2,
+      "author": "Taryn Allyssa"
+    },
+    {
+      "title": "CapCut for MAC & PC | Desktop Editing Tutorial [How I EDIT my IG Reels, TikToks, & YT Shorts]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=58iq-pmmDxQ",
+      "level": 2,
+      "author": "Laressa Ngoeun"
+    },
+    {
+      "title": "How to Edit Viral Reels & Shorts in After Effects | Modern Motion Graphics",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=3XxmmPon_9A",
+      "level": 2,
+      "author": "Drew mahadi"
+    },
+    {
+      "title": "How To Add Captions to YouTube Shorts - Full Guide",
+      "type": "Article",
+      "url": "https://filmora.wondershare.com/youtube-video-editing/how-to-add-captions-to-youtube-shorts.html",
+      "level": 2,
+      "author": "Filmora"
+    },
+    {
+      "title": "How to upload to TikTok from PC (2025)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hOBwnvPDa_8",
+      "level": 2,
+      "author": "Microsoft Clipchamp"
+    },
+    {
+      "title": "How to schedule TikTok posts on your PHONE or desktop",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=rf02eOxq580",
+      "level": 2,
+      "author": "Hootsuite Labs"
+    },
+    {
+      "title": "How To Edit & Upload YouTube Shorts with a Smartphone",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=D3ZECLppLe0",
+      "level": 2,
+      "author": "Think Media"
+    },
+    {
+      "title": "How To Edit A TikTok Video EASILY | 2025 TikTok Editing Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=QLTrw9LKTdM",
+      "level": 2,
+      "author": "Riverside"
+    },
+    {
+      "title": "How to edit your TikTok videos like a pro **beginner tutorial for content creators**",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=xUh3DPxwMOI",
+      "level": 2,
+      "author": "Linxx"
+    },
+    {
+      "title": "How I write skits for tiktok & instagram reels",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=utF5ICWhG3c",
+      "level": 2,
+      "author": "Nay Cook-Nelson Shorts"
+    },
+    {
+      "title": "Watch Me Write a VIRAL Tiktok Script (Full Breakdown)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_GGVRM0nQy8",
+      "level": 2,
+      "author": "Kallaway"
+    },
+    {
+      "title": "How To Edit Instagram Reels In Premiere Pro For Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=rf2Hfs5-L44",
+      "level": 2,
+      "author": "John The Video Guy"
+    },
+    {
+      "title": "Shorts editing tips - YouTube Help",
+      "type": "Article",
+      "url": "https://support.google.com/youtube/answer/13380879?hl=en",
+      "level": 2,
+      "author": "YouTube Help"
+    },
+    {
+      "title": "Insider Tips: Quickly Reframe Vertical Video in Final Cut",
+      "type": "Article",
+      "url": "https://blog.frame.io/2024/09/18/insidert-tips-reframe-vertical-video-in-final-cut-pro-fcpx/",
+      "level": 2,
+      "author": "Frame.io Insider"
+    },
+    {
+      "title": "Instagram Reels Tutorial 2026: How I Actually Edit My Posts",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=EDxTxachl0U",
+      "level": 2,
+      "author": "Build Your Tribe"
+    },
+    {
+      "title": "How to schedule Instagram Reels the REAL way ;)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=re-3bZSN0V0",
+      "level": 2,
+      "author": "Hootsuite Labs"
+    },
+    {
+      "title": "How to Repurpose Instagram Reels into YouTube Shorts in Make.com",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fYSWm8LiEcc",
+      "level": 2,
+      "author": "Yang"
+    },
+    {
+      "title": "How to Edit Instagram Reels as a Beginner in 2026 (step-by-step guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=aZB3ecP0R6I",
+      "level": 2,
+      "author": "Ellen Mackenzie | Dishing up Digital"
+    },
+    {
+      "title": "How to Edit Reels in Canva With Voice Over",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ruD1kIefYsk",
+      "level": 2,
+      "author": "Design with Canva"
+    },
+    {
+      "title": "Turn One Horizontal Shot Into a Week of Vertical Reels (Auto Reframe + Captions) | Cinema Collective",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=o3Wcjq1RP1U",
+      "level": 2,
+      "author": "Adobe Live"
+    },
+    {
+      "title": "How to Edit Viral Instagram Reels on CapCut Mobile🔥",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=3txRryBUNAs",
+      "level": 2,
+      "author": "Syed Nida Muhammad"
+    },
+    {
+      "title": "How to Do a Zoom in Effect for REELS Instagram Edits",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=HWjt6uadeUI",
+      "level": 2,
+      "author": "Wonderful Ida"
+    },
+    {
+      "title": "How To Edit & Export High Quality Instagram Reels in Adobe Premiere Pro",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=TH-wQm0y68I",
+      "level": 2,
+      "author": "Matt WhoisMatt Johnson"
+    },
+    {
+      "title": "Edit VIRAL REELS LIKE A PRO! FULL COURSE | Viral Reels Editing Part - 1 | PREMIERE PRO",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=lrFLXMC89Ks",
+      "level": 2,
+      "author": "Visuals By Lalit"
+    },
+    {
+      "title": "How I Write Scripts for TikTok Videos",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Ghj1e82K8Gs",
+      "level": 2,
+      "author": "Junius Ong"
+    },
+    {
+      "title": "How to Repurpose Podcasts Into Viral Shorts",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_XdZbmdpLn4",
+      "level": 2,
+      "author": "Edward Sturm"
+    },
+    {
+      "title": "How to Edit and Upload TikToks on PC",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=TKPGFzL6Mjc",
+      "level": 2,
+      "author": "VEED STUDIO"
+    },
+    {
+      "title": "How to Edit Reels in iPhone (tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=QUEoSOaRqaI",
+      "level": 2,
+      "author": "Foxtecc Extra"
+    },
+    {
+      "title": "How to Edit Instagram Reels using InShot Video Editor | STEP BY STEP TUTORIAL",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=jcQkcDwNHv0",
+      "level": 2,
+      "author": "Made by Mutiara"
+    },
+    {
+      "title": "How to Upload Shorts on YouTube from PC",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=L9bfA5iNRJs",
+      "level": 2,
+      "author": "Kevin Stratvert"
+    },
+    {
+      "title": "Lesson: Create reels on Facebook and Instagram that show off your products or brand",
+      "type": "Course",
+      "url": "https://en-gb.facebook.com/business/learn/lessons/fb-ig-reels-show-products-brand",
+      "level": 2,
+      "author": "Meta"
+    },
+    {
+      "title": "How to Create 30 Instagram Reels in 3 hours with VN Video Editor | Sunny Gala",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-0IivkKcx08",
+      "level": 2,
+      "author": "Sunny Gala"
+    },
+    {
+      "title": "How to edit YouTube shorts in 2025 (FULL GUIDE)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=IUpTWYWYwhY",
+      "level": 2,
+      "author": "Greg Miller Media"
+    },
+    {
+      "title": "How to Add Subtitles to Reels",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=xNPJ11GMNMY",
+      "level": 2,
+      "author": "VEED STUDIO"
+    },
+    {
+      "title": "How To Make A TikTok In Final Cut Pro X",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=epfZibzfeJA",
+      "level": 2,
+      "author": "Greg Miller Media"
+    },
+    {
+      "title": "Lesson on creating business reels on Facebook and Instagram",
+      "type": "Course",
+      "url": "https://business-auth.facebook.com/business/learn/lessons/what-are-fb-ig-reels?locale=en_GB",
+      "level": 2,
+      "author": "Meta"
+    },
+    {
+      "title": "How to make great reels on Facebook and Instagram course",
+      "type": "Course",
+      "url": "https://business-auth.facebook.com/business/learn/lessons/how-to-engaging-reels-fb-ig",
+      "level": 2,
+      "author": "Meta"
+    },
+    {
+      "title": "How to Add a Description to a YouTube Short (+ Templates)",
+      "type": "Article",
+      "url": "https://short.now/blog/youtube-shorts-description/",
+      "level": 2,
+      "author": "Descript"
+    },
+    {
+      "title": "How to Make YouTube Shorts from Long Videos",
+      "type": "Article",
+      "url": "https://short.now/blog/how-to-make-youtube-shorts-from-long-videos/",
+      "level": 2,
+      "author": "Short.now Academy"
+    },
+    {
+      "title": "How to Upload YouTube Shorts: Phone and Desktop Steps",
+      "type": "Article",
+      "url": "https://short.now/blog/how-to-upload-youtube-shorts/",
+      "level": 2,
+      "author": "Short.now Academy"
+    },
+    {
+      "title": "How to Add Captions to Instagram Reels: 3 Methods",
+      "type": "Article",
+      "url": "https://short.now/blog/how-to-add-captions-to-instagram-reels/",
+      "level": 2,
+      "author": "Short.now Academy"
+    },
+    {
+      "title": "How to Add, Edit and Turn On TikTok Captions",
+      "type": "Article",
+      "url": "https://short.now/blog/tiktok-captions/",
+      "level": 2,
+      "author": "Short.now Academy"
+    },
+    {
+      "title": "Viral Caption Animation Tutorial in Premiere Pro | Instagram Reels 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ymjkifj0Y5g",
+      "level": 2,
+      "author": "The Nicks Edit"
+    },
+    {
+      "title": "Full Tiktok Edit Tutorial in DaVinci Resolve",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8PMeHVTckvE",
+      "level": 2,
+      "author": "SKD EDITZ"
+    },
+    {
+      "title": "DaVinci Resolve: Edit Short Form FASTER & EASIER!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zJyi59GQLrk",
+      "level": 2,
+      "author": "Joe Vanz"
+    },
+    {
+      "title": "How to Make Reels - Create Eye-catching Instagram Content",
+      "type": "Article",
+      "url": "https://www.capcut.com/resource/how-to-make-reels",
+      "level": 2,
+      "author": "CapCut"
+    },
+    {
+      "title": "Short Video Structure: Hook, Setup, Payoff, Loop",
+      "type": "Course",
+      "url": "https://short.now/academy/short-video-structure/",
+      "level": 2,
+      "author": "Short.now Academy"
+    },
+    {
+      "title": "Batch Content Creation: Film Once, Post All Month",
+      "type": "Course",
+      "url": "https://short.now/academy/batch-content-creation/",
+      "level": 2,
+      "author": "Short.now Academy"
+    },
+    {
+      "title": "How to Add Subtitles to TikTok Videos for More Views",
+      "type": "Article",
+      "url": "https://www.veed.io/learn/how-to-create-tiktok-subtitles",
+      "level": 2,
+      "author": "VEED"
+    },
+    {
+      "title": "Workflow, repurposing and capstone",
+      "type": "Course",
+      "url": "https://www.hsmuniversity.org/us/course/cre-210-short-form-video/lesson-12-workflow-repurposing-and-capstone",
+      "level": 2,
+      "author": "HSM University"
+    },
+    {
+      "title": "How to Write a Script for a Short Video (With Templates)",
+      "type": "Course",
+      "url": "https://short.now/academy/how-to-write-a-short-video-script/",
+      "level": 2,
+      "author": "Short.now Academy"
+    },
+    {
+      "title": "Lighting and Audio for Beginners on a Budget (Video Guide)",
+      "type": "Course",
+      "url": "https://short.now/academy/lighting-and-audio-basics/",
+      "level": 2,
+      "author": "Short.now Academy"
+    },
+    {
+      "title": "Hooks in the first seconds",
+      "type": "Course",
+      "url": "https://www.hsmuniversity.org/us/course/cre-210-short-form-video/lesson-3-hooks-in-the-first-seconds",
+      "level": 2,
+      "author": "HSM University"
+    },
+    {
+      "title": "Content Repurposing Strategy: 1 Recording, a Month of Shorts",
+      "type": "Course",
+      "url": "https://short.now/academy/content-repurposing-system/",
+      "level": 2,
+      "author": "Short.now Academy"
+    },
+    {
+      "title": "Structure and story in under a minute",
+      "type": "Course",
+      "url": "https://www.hsmuniversity.org/us/course/cre-210-short-form-video/lesson-4-structure-and-story-in-under-a-minute",
+      "level": 2,
+      "author": "HSM University"
+    },
+    {
+      "title": "Sound, music and voice",
+      "type": "Course",
+      "url": "https://www.hsmuniversity.org/us/course/cre-210-short-form-video/lesson-8-sound-music-and-voice",
+      "level": 2,
+      "author": "HSM University"
+    },
+    {
+      "title": "How to Film Vertical Video on Your Phone (Beginner Guide)",
+      "type": "Course",
+      "url": "https://short.now/academy/how-to-film-vertical-video-on-phone/",
+      "level": 2,
+      "author": "Short.now Academy"
+    },
+    {
+      "title": "How to Edit Short-Form Videos: A Beginner's Workflow",
+      "type": "Course",
+      "url": "https://short.now/academy/how-to-edit-short-form-videos/",
+      "level": 2,
+      "author": "Short.now Academy"
+    },
+    {
+      "title": "Shooting for the edit",
+      "type": "Course",
+      "url": "https://www.hsmuniversity.org/us/course/cre-210-short-form-video/lesson-5-shooting-for-the-edit",
+      "level": 2,
+      "author": "HSM University"
+    },
+    {
+      "title": "Titles, Captions and Hashtags for Shorts, TikTok and Reels",
+      "type": "Course",
+      "url": "https://short.now/academy/titles-captions-and-hashtags/",
+      "level": 2,
+      "author": "Short.now Academy"
+    },
+    {
+      "title": "Pacing and editing for retention",
+      "type": "Course",
+      "url": "https://www.hsmuniversity.org/us/course/cre-210-short-form-video/lesson-6-pacing-and-editing-for-retention",
+      "level": 2,
+      "author": "HSM University"
+    },
+    {
+      "title": "On-screen text, captions and graphics",
+      "type": "Course",
+      "url": "https://www.hsmuniversity.org/us/course/cre-210-short-form-video/lesson-7-on-screen-text-captions-and-graphics",
+      "level": 2,
+      "author": "HSM University"
+    },
+    {
+      "title": "How to Edit Reels: A Beginner's Guide to Stunning Videos",
+      "type": "Article",
+      "url": "https://www.capcut.com/resource/how-to-edit-reels",
+      "level": 2,
+      "author": "CapCut"
+    },
+    {
+      "title": "How to Add Captions to Reels",
+      "type": "Article",
+      "url": "https://www.capcut.com/resource/how-to-add-captions-to-reels",
+      "level": 2,
+      "author": "CapCut"
+    },
+    {
+      "title": "Edit HIGH QUALITY Instagram Reels 🎥 with Adobe Premiere Pro & Export settings",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Q2q5NIb7JAw",
+      "level": 2,
+      "author": "Anthony Gugliotta"
+    },
+    {
+      "title": "How I Make Viral Instagram Reels Using CapCut (Full Workflow Tutorial) by @MoserTimmy",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=V9iD95nZsIM",
+      "level": 2,
+      "author": "Timmy Moser"
+    },
+    {
+      "title": "SCREEN RECORD YOUR IPHONE & MAC for Final Cut Pro X [Wish Video  Tips]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=SC5MDkjHmlU",
+      "level": 2,
+      "author": "Ben Halsall: Final Cut Pro & Adobe Tutorials"
+    },
+    {
+      "title": "The ONLY 4K Export Settings You Need for Instagram & YouTube Shorts | After Effects Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=uTk6NxEUDM8",
+      "level": 2,
+      "author": "AM Film"
+    },
+    {
+      "title": "Minimalistic Reel Editing in DaVinci Resolve",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4MA0SUYBHyA",
+      "level": 2,
+      "author": "Victor Grubbe"
+    },
+    {
+      "title": "FAST, Easy VERTICAL Videos for Shorts, TikTok, Reels in DaVinci Resolve 18 & How To Make it Awesome!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0vWNqPeO_6w",
+      "level": 1,
+      "author": "Jason Yadlovski"
+    },
+    {
+      "title": "Vertical Videos in FINAL CUT PRO: Reels, TikTok & Shorts",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0Ch7L5hHAkM",
+      "level": 1,
+      "author": "Tyler Stalman"
+    },
+    {
+      "title": "How to Edit Vertical Video in Premiere Pro Like a Pro with Cyn Lagos",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0U3Rj_suKCc",
+      "level": 2,
+      "author": "Adobe Live"
+    },
+    {
+      "title": "Don't Let Your Vertical Videos Get CUT OFF! Safe Zones for Facebook, Instagram, TikTok",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=I6tGaxotm1s",
+      "level": 2,
+      "author": "ShiveringCactus: VFX"
+    },
+    {
+      "title": "How to Change Timeline Resolution in DaVinci Resolve (Landscape to Vertical for Shorts & Reels)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_Uhq7WWXXag",
+      "level": 1,
+      "author": "J Tech WP"
+    },
+    {
+      "title": "How To Make Podcast Clips For TikTok & Instagram Reels",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ymW3BWV37zY",
+      "level": 2,
+      "author": "Riverside"
+    },
+    {
+      "title": "How to Make Animated Text for TikTok: Step-by-Step | Renderforest",
+      "type": "Course",
+      "url": "https://www.renderforest.com/blog/how-to-make-animated-text-for-tiktok",
+      "level": 2,
+      "author": "Renderforest"
+    },
+    {
+      "title": "How to Edit Documentary Style Reel in After Effects (Beginner Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Co2Lm8nz7jQ",
+      "level": 2,
+      "author": "Simply Put"
+    },
+    {
+      "title": "A Complete Guide to TikTok Subtitles",
+      "type": "Course",
+      "url": "https://www.kapwing.com/resources/a-complete-guide-to-tiktok-subtitles/",
+      "level": 2,
+      "author": "Kapwing"
+    },
+    {
+      "title": "Edit Reels In 20 Mins Or Less With This Workflow (Adobe Premiere Pro 2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Ue1Re-h-tiQ",
+      "level": 2,
+      "author": "Torsten Roscoe"
+    },
+    {
+      "title": "Making a month of Instagram Reels in 1 DAY | Batch create with me!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=rmrxzRQ-4Fs",
+      "level": 2,
+      "author": "Katie Steckly"
+    },
+    {
+      "title": "How to Sync TikTok Audio",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=WfwnDN7S6uw",
+      "level": 1,
+      "author": "Agorapulse"
+    },
+    {
+      "title": "Edit Short-Form Videos That Hook Viewers in Seconds with Paco Siller",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7DX7rlGuIt8",
+      "level": 2,
+      "author": "Adobe Live"
+    },
+    {
+      "title": "How To Edit VIRAL Short Form Hooks Step-By-Step! (Easy Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=YvMH3gl3Ed8",
+      "level": 2,
+      "author": "Chriss Boustedt"
+    },
+    {
+      "title": "Shooting for the edit · CRE-210 Lesson 5 · HSM University",
+      "type": "Course",
+      "url": "https://www.hsmuniversity.org/ca/course/cre-210-short-form-video/lesson-5-shooting-for-the-edit",
+      "level": 2,
+      "author": "HSM University"
+    },
+    {
+      "title": "How to Create Perfect TikTok Transitions | A Beginner’s Guide",
+      "type": "Course",
+      "url": "https://www.capcut.com/resource/tiktok-transitions",
+      "level": 1,
+      "author": "CapCut"
+    },
+    {
+      "title": "Edit Vertical Video for Instagram Reels & Stories in Premiere Pro — Crafted Video",
+      "type": "Course",
+      "url": "https://www.crafted-video.com/blog-1/edit-vertical-video-for-instagram-reels-amp-stories-in-premiere-pro",
+      "level": 1,
+      "author": "Crafted Video"
+    },
+    {
+      "title": "How to use TikTok effects: a beginner’s guide — Artlist Blog",
+      "type": "Course",
+      "url": "https://artlist.io/blog/how-to-use-tiktok-effects-a-beginners-guide/",
+      "level": 1,
+      "author": "Artlist"
+    },
+    {
+      "title": "How To Film TikTok Transitions: Guide To Shooting Videos | TikTok For Business Blog",
+      "type": "Course",
+      "url": "https://ads.tiktok.com/business/en-US/blog/behind-the-camera-shooting-tips-and-transitions-to-make-your-tiktoks",
+      "level": 1,
+      "author": "TikTok For Business"
+    },
+    {
+      "title": "How to add captions to Instagram Reels – Undertekst",
+      "type": "Course",
+      "url": "https://undertekst.theill.com/instagram-reels-captions",
+      "level": 1,
+      "author": "Undertekst"
+    },
+    {
+      "title": "Best CapCut Export Settings for TikTok, Reels and Shorts",
+      "type": "Course",
+      "url": "https://www.capcut.com/resource/best-export-settings-for-tiktok-reels-and-shorts-in-capcut",
+      "level": 1,
+      "author": "CapCut"
+    },
+    {
+      "title": "How to Turn a 30-Minute Interview into a 90-Second Reel | nando martins",
+      "type": "Article",
+      "url": "https://nandomartins.com/en/blog/entrevista-em-reels",
+      "level": 2,
+      "author": "Nando Martins"
+    },
+    {
+      "title": "Join in with Cut: 3 ways to remix videos on Shorts\n            \n          \n           - YouTube Insider",
+      "type": "Article",
+      "url": "https://blog.youtube/culture-and-trends/cut-3-ways-to-remix-videos-on-shorts/",
+      "level": 1,
+      "author": "YouTube"
+    },
+    {
+      "title": "YouTube Shorts Algorithm Explained + Tips to Grow in 2026",
+      "type": "Article",
+      "url": "https://metricool.com/youtube-shorts-algorithm/",
+      "level": 2,
+      "author": "metricool.com"
+    },
+    {
+      "title": "How to Use YouTube Shorts Analytics and Remix Metrics : Social Media Examiner",
+      "type": "Article",
+      "url": "https://www.socialmediaexaminer.com/how-to-use-youtube-shorts-analytics-and-remix-metrics/",
+      "level": 2,
+      "author": "socialmediaexaminer.com"
+    },
+    {
+      "title": "Top YouTube Shorts Engagement Tips",
+      "type": "Article",
+      "url": "https://www.tubebuddy.com/blog/youtube-shorts-engagement-tips/",
+      "level": 2,
+      "author": "tubebuddy.com"
+    },
+    {
+      "title": "How Long Does It Take for YouTube Shorts to Get Views?",
+      "type": "Article",
+      "url": "https://www.socialinsider.io/blog/how-long-does-it-take-for-yt-shorts-to-get-views/",
+      "level": 2,
+      "author": "socialinsider.io"
+    },
+    {
+      "title": "How the YouTube Shorts Algorithm Works IN 2023",
+      "type": "Article",
+      "url": "https://buffer.com/resources/youtube-shorts-algorithm/",
+      "level": 2,
+      "author": "buffer.com"
+    },
+    {
+      "title": "4 Tips to Grow Your Channel with YouTube Shorts",
+      "type": "Article",
+      "url": "https://vidiq.com/blog/post/4-tips-grow-your-channel-youtube-shorts/",
+      "level": 2,
+      "author": "vidiq.com"
+    },
+    {
+      "title": "YouTube Shorts: Hooks and Curiosity Loops That Explode Your Views : Social Media Examiner",
+      "type": "Article",
+      "url": "https://www.socialmediaexaminer.com/youtube-shorts-hooks-and-curiosity-loops-that-explode-your-views/",
+      "level": 2,
+      "author": "socialmediaexaminer.com"
+    },
+    {
+      "title": "How the YouTube Shorts Algorithm Works",
+      "type": "Article",
+      "url": "https://planoly.com/blog/youtube-shorts-algorithm",
+      "level": 2,
+      "author": "planoly.com"
+    },
+    {
+      "title": "YouTube Shorts Strategy: Grow with Short Content| TubeBuddy",
+      "type": "Article",
+      "url": "https://www.tubebuddy.com/blog/youtube-shorts-strategy-to-grow-your-channel",
+      "level": 2,
+      "author": "tubebuddy.com"
+    },
+    {
+      "title": "YouTube Shorts Strategy: Tips to Get More Views in 2026",
+      "type": "Article",
+      "url": "https://metricool.com/youtube-shorts-tips/",
+      "level": 2,
+      "author": "metricool.com"
+    },
+    {
+      "title": "YouTube Shorts strategy: Make the most of short-form content",
+      "type": "Article",
+      "url": "https://www.tubebuddy.com/blog/youtube-shorts-strategy",
+      "level": 2,
+      "author": "tubebuddy.com"
+    },
+    {
+      "title": "How to crack the YouTube Shorts algorithm 2025 with emotional transformation in 42 seconds - TubeBuddy",
+      "type": "Article",
+      "url": "https://www.tubebuddy.com/blog/this-creator-cracked-youtube-shorts-algorithm-2025/",
+      "level": 2,
+      "author": "tubebuddy.com"
+    },
+    {
+      "title": "How to Edit Viral Reels From Zero in ONLY Premiere Pro 2027 | (FREE Project Files)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=j9ye9HazQjM",
+      "level": 2,
+      "author": "HasimFX"
+    },
+    {
+      "title": "How To Make a YouTube Short With a Smartphone (Step-by-Step Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=d48r-Y02wg4",
+      "level": 1,
+      "author": "Think Media"
+    },
+    {
+      "title": "How to Make Voice Over and Mini Vlog Reels for Instagram/TikTok in 2025",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=CiwUx476Guw",
+      "level": 1,
+      "author": "Vanessa Lau"
+    },
+    {
+      "title": "Travel Video Editing: Cinematic Travel Video Tutorial | PowerDirector App",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mQR3mCOu1y4",
+      "level": 2,
+      "author": "PowerDirector Video Editor - CyberLink"
+    },
+    {
+      "title": "How To Use Split Screen On Vertical Video|CapCut Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=PpwG85mRQJI",
+      "level": 1,
+      "author": "Mike McAinsh"
+    },
+    {
+      "title": "How to Clone Yourself for Your Tik Tok Videos | Easy Video Mask Tutorial for Tik Tok",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2vY2s6980F8",
+      "level": 2,
+      "author": "Anjeez"
+    },
+    {
+      "title": "How To Mix Audio On Instagram Reels",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zZl0B-hvoRg",
+      "level": 1,
+      "author": "Celeb Unleash"
+    },
+    {
+      "title": "How I Film FOOD Videos for INSTAGRAM Reels | Food Photography",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=EXjhNIWt5vA",
+      "level": 2,
+      "author": "Christopher Cina"
+    },
+    {
+      "title": "How to Create Vertical Split Screen Videos in Adobe Premiere Pro",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=lXRNJooXN_o",
+      "level": 2,
+      "author": "Premiere Gal"
+    },
+    {
+      "title": "Shooting interview style IG reels",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=lI5jTNCmAuE",
+      "level": 2,
+      "author": "Atomic Pixel"
+    },
+    {
+      "title": "Editing Cinematic Vertical Video for Social Media in Premiere Pro with James Bonanno",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=EJO8dinLWCQ",
+      "level": 2,
+      "author": "Adobe Live"
+    },
+    {
+      "title": "My ENTIRE Short-Form Content Workflow (Idea to Premiere Pro Edit)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=VWNHAJVrovE",
+      "level": 2,
+      "author": "AB Animation Studios"
+    },
+    {
+      "title": "Navigating a Vertical Workflow in Adobe Premiere with Hallease Narvaez",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=rJ2FUxDkY9A",
+      "level": 2,
+      "author": "Adobe Live"
+    },
+    {
+      "title": "Master Fun Karaoke Subtitles In A Snap! | Adobe After Effects Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=GR7KmgVWXZw",
+      "level": 2,
+      "author": "7 Minute AE Tutorials"
+    },
+    {
+      "title": "HOOK Your Viewers With ANIMATED CAPTIONS in 2023 \"Hormozi-style\" - Capcut Editing Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1RljUhaGMJs",
+      "level": 1,
+      "author": "Sprints with Seb"
+    },
+    {
+      "title": "Shoot Like a Pro: Vertical Video for Social Media",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=PasXPQDgmTM",
+      "level": 1,
+      "author": "B&H Photo Video Pro Audio"
+    },
+    {
+      "title": "Learn How to Animate Captions in Three Minutes | @filmriot x Adobe Video",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ZCP2W_NTpLE",
+      "level": 2,
+      "author": "Adobe Video"
+    },
+    {
+      "title": "How to automate Instagram posts with AI video — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/automate-instagram-posts-with-ai-video/",
+      "level": 2,
+      "author": "Shotstack"
+    },
+    {
+      "title": "Create split screen videos for TikTok and YouTube Shorts — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/split-screen-videos-tiktok-youtube-shorts/",
+      "level": 2,
+      "author": "Shotstack"
+    },
+    {
+      "title": "Automate TikTok Video Creation with AI Using Shotstack — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/automate-tiktok-videos-with-ai/",
+      "level": 2,
+      "author": "Shotstack"
+    },
+    {
+      "title": "Vertical Video: Blur Sides Guide & How-to — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/blur-sides-vertical-video/",
+      "level": 2,
+      "author": "Shotstack"
+    },
+    {
+      "title": "3-Point Lighting Setup for Youtube, IG Reels, and TIkTok Videos",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=VekwSQgnVTg",
+      "level": 1,
+      "author": "Tayia B"
+    },
+    {
+      "title": "4 Vertical Video Motion Graphics in After Effects | \"Instagram Stories\"",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1qFy83_38gk",
+      "level": 2,
+      "author": "SonduckFilm"
+    },
+    {
+      "title": "How to Make Stop Motion REELS on Instagram",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1mL4M6b0OPc",
+      "level": 1,
+      "author": "Wonderful Ida"
+    },
+    {
+      "title": "How to Edit Like Ali Abdaal (After Effects Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0JwsimH5GPE",
+      "level": 2,
+      "author": "Skymography"
+    },
+    {
+      "title": "How to SHOOT + EDIT Instagram TRANSITION Reels | Multiple Transition Tutorial | Niharika Jain",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=e2jjxthZv2s",
+      "level": 1,
+      "author": "Niharika Jain"
+    },
+    {
+      "title": "Stop Filming With Your PhoneHow to Build the Perfect TikTok Camera Setup for Clients",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=jLW9f4XzOLc",
+      "level": 2,
+      "author": "Envy Creative"
+    },
+    {
+      "title": "How to Shoot & Edit Instagram Reels Like a Pro | Full Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=IyOiDZhuovo",
+      "level": 1,
+      "author": "Technical Ayushkushh"
+    },
+    {
+      "title": "Instagram Reels Tutorial for Photographers - Ideas + Editing Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=pRR1Zh6bS_U",
+      "level": 2,
+      "author": "Chris Pieta"
+    },
+    {
+      "title": "how to make a tiktok edit on capcut in 5 minutes! *beginners tutorial* velocity, transitions etc.",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-7r0XC7k9L0",
+      "level": 1,
+      "author": "Vivian Shea"
+    },
+    {
+      "title": "How To Animate Shorts Like Ali Abdaal (After Effects Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Q3NO_wO8L9g",
+      "level": 2,
+      "author": "Mapal"
+    },
+    {
+      "title": "Master Reel Editing in DaVinci Resolve (Free 1-Hour Course)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=U7WMPeqQ4xM",
+      "level": 2,
+      "author": "Victor Grubbe"
+    },
+    {
+      "title": "DaVinci Resolve 20 Vertical Video Editing Made EASY",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=IlU9BZwLdkQ",
+      "level": 2,
+      "author": "SamResolve"
+    },
+    {
+      "title": "How I Shoot VIRAL Instagram Reels (Step-by-Step) | BTS + Vlog",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=WG4E8v2vFss",
+      "level": 2,
+      "author": "Fit Dirprincess"
+    },
+    {
+      "title": "HOW TO FILM AND EDIT TIKTOK/REELS MINI VLOGS|BEGINNER FRIENDLY",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Lu-ztj-gc90",
+      "level": 1,
+      "author": "Liss Charlton"
+    },
+    {
+      "title": "How to add Subtitles to Tiktok & Reels for FREE",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ZcLSTO-1RD4",
+      "level": 1,
+      "author": "Design with Canva"
+    },
+    {
+      "title": "VERTICAL VIDEO in DaVinci Resolve",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=G1arCPDynIg",
+      "level": 2,
+      "author": "Chris Roberts Video Production & Training"
+    },
+    {
+      "title": "How to Make Product Reels on Instagram to Boost Sales",
+      "type": "Course",
+      "url": "https://www.capcut.com/resource/how-to-make-product-reels-on-instagram",
+      "level": 2,
+      "author": "CapCut"
+    },
+    {
+      "title": "Vertical video: Why the format took over and how to use it",
+      "type": "Course",
+      "url": "https://www.descript.com/blog/article/why-vertical-videos-make-a-difference-in-your-content",
+      "level": 2,
+      "author": "Descript"
+    },
+    {
+      "title": "How to do a Clothing Transitions in Instagram Reels",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fSPnbTNz2jM",
+      "level": 1,
+      "author": "Wonderful Ida"
     }
   ]
 }

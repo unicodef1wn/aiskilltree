@@ -1269,13 +1269,6 @@
       "level": 2
     },
     {
-      "title": "Animated yeti teaches refugee children and wins MIT Solve Award",
-      "type": "Docs",
-      "url": "https://rive.app/blog/how-rive-helped-yeti-confetti-win-the-mit-solve-award",
-      "author": "Rive",
-      "level": 2
-    },
-    {
       "title": "Getting started with Rive Data Binding: Learn by doing pt. 3",
       "type": "Docs",
       "url": "https://rive.app/blog/getting-started-with-data-binding-learn-by-doing-pt.-iii",
@@ -1365,6 +1358,587 @@
       "url": "https://rive.app/blog/accesible-web-animations-aria-live-regions",
       "author": "Rive",
       "level": 2
+    },
+    {
+      "title": "5 Rive Animation Stress Tests and How to Fix What Breaks",
+      "type": "Article",
+      "url": "https://schoolofmotion.com/blog/5-stress-tests-for-rive-animations",
+      "level": 2,
+      "author": "School of Motion"
+    },
+    {
+      "title": "4 Steps To Build Your First Rive State Machine",
+      "type": "Course",
+      "url": "https://schoolofmotion.com/blog/4-steps-to-build-your-first-rive-state-machine",
+      "level": 2,
+      "author": "School of Motion"
+    },
+    {
+      "title": "Lists - Rive",
+      "type": "Docs",
+      "url": "https://rive.app/docs/editor/data-binding/lists",
+      "level": 2,
+      "author": "Rive"
+    },
+    {
+      "title": "States - Rive",
+      "type": "Docs",
+      "url": "https://rive.app/docs/editor/state-machine/states",
+      "level": 2,
+      "author": "Rive"
+    },
+    {
+      "title": "Timeline - Rive",
+      "type": "Docs",
+      "url": "https://rive.app/docs/editor/animate-mode/timeline",
+      "level": 2,
+      "author": "Rive"
+    },
+    {
+      "title": "Actions - Rive",
+      "type": "Docs",
+      "url": "https://rive.app/docs/editor/state-machine/actions",
+      "level": 2,
+      "author": "Rive"
+    },
+    {
+      "title": "Enums - Rive",
+      "type": "Docs",
+      "url": "https://rive.app/docs/editor/data-binding/enums",
+      "level": 2,
+      "author": "Rive"
+    },
+    {
+      "title": "Build an Interactive Spinner in Rive! (You CAN’T do this in After Effects!)",
+      "type": "Article",
+      "url": "https://schoolofmotion.com/blog/rive-tutorial-interactive-spinner",
+      "level": 2,
+      "author": "School of Motion"
+    },
+    {
+      "title": "Intermediate Guide: Making a Timed Traffic Signal",
+      "type": "Docs",
+      "url": "https://docs.lottiefiles.com/en/creator/11_interactivity-and-state-machines/intermediate-guide-making-a-timed-traffic-signal",
+      "level": 2,
+      "author": "LottieFiles"
+    },
+    {
+      "title": "How to Chain Interactions with the Lottie-Interactivity Library",
+      "type": "Article",
+      "url": "https://lottiefiles.com/blog/working-with-lottie-animations/how-to-chain-interactions-lottie-interactivity",
+      "level": 2,
+      "author": "LottieFiles"
+    },
+    {
+      "title": "Rive 101 - Data Binding in Libraries",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=DO8MOk_1iG8",
+      "level": 2,
+      "author": "Rive"
+    },
+    {
+      "title": "Transition Scripts",
+      "type": "Docs",
+      "url": "https://rive.app/docs/scripting/protocols/transition-scripts",
+      "level": 2,
+      "author": "Rive"
+    },
+    {
+      "title": "View Model Properties",
+      "type": "Docs",
+      "url": "https://rive.app/docs/editor/data-binding/property-types",
+      "level": 2,
+      "author": "Rive"
+    },
+    {
+      "title": "Binding Data",
+      "type": "Docs",
+      "url": "https://rive.app/docs/editor/data-binding/binding-data",
+      "level": 2,
+      "author": "Rive"
+    },
+    {
+      "title": "Path Effect Scripts",
+      "type": "Docs",
+      "url": "https://rive.app/docs/scripting/protocols/path-effect-scripts",
+      "level": 2,
+      "author": "Rive"
+    },
+    {
+      "title": "State Machine in Rive",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=r17OBczdK4c",
+      "level": 2,
+      "author": "Rive"
+    },
+    {
+      "title": "Create interactive animation without coding | State Machines Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=STFe8zrRyN8",
+      "level": 2,
+      "author": "LottieFiles"
+    },
+    {
+      "title": "Let's animate a clock icon with Rive",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=xGGcFp5j0lY",
+      "level": 2,
+      "author": "Rive"
+    },
+    {
+      "title": "State Machines Explained: Overview of Segments, Inputs, Transitions & More",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=iexkKjQ7Zy0",
+      "level": 2,
+      "author": "LottieFiles"
+    },
+    {
+      "title": "Learn how the state machine works for this hero animation",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ATlQacW0B7w",
+      "level": 2,
+      "author": "Rive"
+    },
+    {
+      "title": "State Machines Tutorial: Implement State Machines on Web with dotlottie-react",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=TKpYefGeQT4",
+      "level": 2,
+      "author": "LottieFiles"
+    },
+    {
+      "title": "Interactive animation tutorial with After Effects & Lottie Creator",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fYOpZLAB_Mc",
+      "level": 2,
+      "author": "LottieFiles"
+    },
+    {
+      "title": "How to Migrate from Legacy Events to Data Binding Triggers",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=M5DIDVtYI_Y",
+      "level": 2,
+      "author": "Rive"
+    },
+    {
+      "title": "State Machines Tutorial Part 1: Creating an Interactive Radial Menu with Segments & States",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=l3st-U8B7Do",
+      "level": 2,
+      "author": "LottieFiles"
+    },
+    {
+      "title": "Bones in Rive",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=eUGoFK6mUy4",
+      "level": 2,
+      "author": "Rive"
+    },
+    {
+      "title": "6# Lottie-interactivity Library | Introduction to Lottie Animations for Developers",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Q2e7EDfWs1Y",
+      "level": 2,
+      "author": "LottieFiles"
+    },
+    {
+      "title": "State Machines Tutorial Part 3: Adding Interactions & Exporting the Radial Menu",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Z72oyoNd8U4",
+      "level": 2,
+      "author": "LottieFiles"
+    },
+    {
+      "title": "Listener Action Scripts in Rive — Detecting Double Clicks",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=JSa0nGNbSk4",
+      "level": 2,
+      "author": "Rive"
+    },
+    {
+      "title": "Animation tutorial: Adding interactivity into a counting number animation (Part 2)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=KITrLL-bL5Y",
+      "level": 2,
+      "author": "LottieFiles"
+    },
+    {
+      "title": "Data Binding: How to use each type in Rive",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=OBmP-KxqIyU",
+      "level": 2,
+      "author": "Rive"
+    },
+    {
+      "title": "Discover interaction chaining with the Lottie-Interactivity library",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2pTw4_4gy4I",
+      "level": 2,
+      "author": "LottieFiles"
+    },
+    {
+      "title": "Data Binding Artboards",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=bMEWNOqE-pQ",
+      "level": 2,
+      "author": "Rive"
+    },
+    {
+      "title": "Data Binding: How to update a solo group with an enum property in Rive",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=vDnrCpT-XXU",
+      "level": 2,
+      "author": "Rive"
+    },
+    {
+      "title": "Rive 101- Bind Direction",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Syt6i4-Bkm4",
+      "level": 2,
+      "author": "Rive"
+    },
+    {
+      "title": "How to Control Rive Files in CODE",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=IvkNSOFLdNg",
+      "level": 2,
+      "author": "Rive"
+    },
+    {
+      "title": "Detect View Model Property CHANGES in the Rive Editor",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=e8tNXsrEeHI",
+      "level": 2,
+      "author": "Rive"
+    },
+    {
+      "title": "Rive 101 - Common State Machine Issue",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=TnTvFkMC7iI",
+      "level": 2,
+      "author": "Rive"
+    },
+    {
+      "title": "Rive 101 - Any State",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=P6Z3oeAJWqY",
+      "level": 2,
+      "author": "Rive"
+    },
+    {
+      "title": "Rive 101 - Converters",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=td59TXa_xQI",
+      "level": 2,
+      "author": "Rive"
+    },
+    {
+      "title": "Rive 101 - Transitions",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=C4KNgrrqt7k",
+      "level": 2,
+      "author": "Rive"
+    },
+    {
+      "title": "Rive 101 - Listeners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=25uQiqdmT9c",
+      "level": 2,
+      "author": "Rive"
+    },
+    {
+      "title": "Rive 101 - Conditions",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=30HJo_DaLDk",
+      "level": 2,
+      "author": "Rive"
+    },
+    {
+      "title": "Rive 101 - Align Target",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7J3tkSUzXJw",
+      "level": 2,
+      "author": "Rive"
+    },
+    {
+      "title": "Rive 101 - State Machine Overview",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0Hb7SlEW6MI",
+      "level": 2,
+      "author": "Rive"
+    },
+    {
+      "title": "Rive 101 - 6.14 Negative Strength on a Constraint",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ve5SaGik-W0",
+      "level": 2,
+      "author": "Rive"
+    },
+    {
+      "title": "Rive 101 - 6.11 Distance Constraint",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Nvwf27EIvdw",
+      "level": 2,
+      "author": "Rive"
+    },
+    {
+      "title": "Rive 101 - 6.12 IK Constraint",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8FK5E5WBUpM",
+      "level": 2,
+      "author": "Rive"
+    },
+    {
+      "title": "Rive 101 - 6.13 Follow Path Constraint",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9Gp_Kz-ylT4",
+      "level": 2,
+      "author": "Rive"
+    },
+    {
+      "title": "Rive 101 - 6.1 Bones Overview",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=WDILxfmCEt0",
+      "level": 2,
+      "author": "Rive"
+    },
+    {
+      "title": "Rive 101 - 6.2 Bones with hierarchical connections",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=g8MWMKixURo",
+      "level": 2,
+      "author": "Rive"
+    },
+    {
+      "title": "Rive 101 - 6.3 Binding and Weighting bones",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=evn9CHmy9aY",
+      "level": 2,
+      "author": "Rive"
+    },
+    {
+      "title": "Rive 101 - 6.6 Translation Constraint",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=i6OAPcqcPBw",
+      "level": 2,
+      "author": "Rive"
+    },
+    {
+      "title": "Rive 101 - 6.7 Scale Constraint",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4fFuGQHAiIQ",
+      "level": 2,
+      "author": "Rive"
+    },
+    {
+      "title": "How to Build Your First Lottie Creator Plugin: Create and Animate a Rectangle",
+      "type": "Course",
+      "url": "https://lottiefiles.com/blog/working-with-lottie-animations/how-to-build-lottie-creator-plugin-create-and-animate-a-rectangle",
+      "level": 2,
+      "author": "LottieFiles"
+    },
+    {
+      "title": "How to Add Lottie Animations to a Website with HTML",
+      "type": "Course",
+      "url": "https://lottiefiles.com/blog/working-with-lottie-animations/how-to-add-lottie-animation-in-web-page-html",
+      "level": 2,
+      "author": "LottieFiles"
+    },
+    {
+      "title": "Getting Started with Lottie Animations in an Android App",
+      "type": "Course",
+      "url": "https://lottiefiles.com/blog/working-with-lottie-animations/getting-started-with-lottie-animations-in-android-app",
+      "level": 2,
+      "author": "LottieFiles"
+    },
+    {
+      "title": "How to Use Lottie Animations in a React App",
+      "type": "Course",
+      "url": "https://lottiefiles.com/blog/working-with-lottie-animations/how-to-use-lottie-in-react-app",
+      "level": 2,
+      "author": "LottieFiles"
+    },
+    {
+      "title": "How to Add Lottie Animations in iOS Apps (Swift)",
+      "type": "Course",
+      "url": "https://lottiefiles.com/blog/working-with-lottie-animations/how-to-add-lottie-animation-ios-app-swift",
+      "level": 2,
+      "author": "LottieFiles"
+    },
+    {
+      "title": "Multi-Animation",
+      "type": "Article",
+      "url": "https://docs.lottiefiles.com/en/creator/09_assets-and-importing/multi-animation",
+      "level": 2,
+      "author": "LottieFiles"
+    },
+    {
+      "title": "Listeners",
+      "type": "Docs",
+      "url": "https://rive.app/docs/editor/state-machine/listeners",
+      "level": 2,
+      "author": "Rive"
+    },
+    {
+      "title": "Stateful Components",
+      "type": "Docs",
+      "url": "https://rive.app/docs/editor/data-binding/stateful-components",
+      "level": 2,
+      "author": "Rive"
+    },
+    {
+      "title": "Scroll Constraints",
+      "type": "Docs",
+      "url": "https://rive.app/docs/editor/constraints/scroll-constraint",
+      "level": 2,
+      "author": "Rive"
+    },
+    {
+      "title": "Graph Editor",
+      "type": "Docs",
+      "url": "https://rive.app/docs/editor/animate-mode/graph-editor",
+      "level": 2,
+      "author": "Rive"
+    },
+    {
+      "title": "Animation",
+      "type": "Docs",
+      "url": "https://rive.app/docs/editor/animate-mode/animate-mode-overview",
+      "level": 2,
+      "author": "Rive"
+    },
+    {
+      "title": "View Models & Instances",
+      "type": "Docs",
+      "url": "https://rive.app/docs/editor/data-binding/view-models",
+      "level": 2,
+      "author": "Rive"
+    },
+    {
+      "title": "Converters",
+      "type": "Docs",
+      "url": "https://rive.app/docs/editor/data-binding/converters",
+      "level": 2,
+      "author": "Rive"
+    },
+    {
+      "title": "Speed Graph",
+      "type": "Docs",
+      "url": "https://rive.app/docs/editor/animate-mode/speed-graph",
+      "level": 2,
+      "author": "Rive"
+    },
+    {
+      "title": "Joysticks",
+      "type": "Docs",
+      "url": "https://rive.app/docs/editor/manipulating-shapes/joysticks",
+      "level": 2,
+      "author": "Rive"
+    },
+    {
+      "title": "Property Groups",
+      "type": "Docs",
+      "url": "https://rive.app/docs/editor/data-binding/property-groups",
+      "level": 2,
+      "author": "Rive"
+    },
+    {
+      "title": "IK Constraint",
+      "type": "Docs",
+      "url": "https://rive.app/docs/editor/constraints/ik-constraint",
+      "level": 2,
+      "author": "Rive"
+    },
+    {
+      "title": "Comprehensive Guide to Creating Animations with Lottie Creator",
+      "type": "Course",
+      "url": "https://lottiefiles.com/blog/working-with-lottie-animations/lottie-creator-guide",
+      "level": 2,
+      "author": "LottieFiles"
+    },
+    {
+      "title": "Customize Lottie Animation for Dark/Light Mode Using CSS",
+      "type": "Course",
+      "url": "https://lottiefiles.com/blog/working-with-lottie-animations/customize-lottie-animation-dark-light-mode-css",
+      "level": 2,
+      "author": "LottieFiles"
+    },
+    {
+      "title": "State Machines Tutorial: How Number Inputs Work with Star Rating Example",
+      "type": "Course",
+      "url": "https://lottiefiles.com/blog/working-with-lottie-animations/state-machines-tutorial-how-number-inputs-work-with-star-rating-example",
+      "level": 2,
+      "author": "LottieFiles"
+    },
+    {
+      "title": "Creating Complex Lottie Animations on Figma Using Components",
+      "type": "Course",
+      "url": "https://lottiefiles.com/blog/working-with-lottie-animations/create-complex-lottie-animations-on-figma-using-components",
+      "level": 2,
+      "author": "LottieFiles"
+    },
+    {
+      "title": "How to Add Segments to Your Animations in Lottie Creator",
+      "type": "Course",
+      "url": "https://lottiefiles.com/blog/working-with-lottie-animations/how-to-add-segments-on-your-animations-in-lottie-creator",
+      "level": 2,
+      "author": "LottieFiles"
+    },
+    {
+      "title": "Easing Editor: Give Your Animations the Flow They Deserve",
+      "type": "Course",
+      "url": "https://lottiefiles.com/blog/working-with-lottie-animations/easing-editor-give-your-animations-the-flow-they-deserve",
+      "level": 2,
+      "author": "LottieFiles"
+    },
+    {
+      "title": "Implement State Machines on iOS & Android Apps: A Guide",
+      "type": "Course",
+      "url": "https://lottiefiles.com/blog/working-with-lottie-animations/how-to-implement-dotlottie-state-machines-on-ios-and-android-apps",
+      "level": 2,
+      "author": "LottieFiles"
+    },
+    {
+      "title": "Implement State Machines on the Web: A Guide",
+      "type": "Course",
+      "url": "https://lottiefiles.com/blog/working-with-lottie-animations/how-to-implement-dotlottie-state-machines-on-the-web",
+      "level": 2,
+      "author": "LottieFiles"
+    },
+    {
+      "title": "How to Add Themes to Your Lottie Animations in Lottie Creator",
+      "type": "Course",
+      "url": "https://lottiefiles.com/blog/working-with-lottie-animations/how-to-add-themes-to-lottie-animations-in-lottie-creator",
+      "level": 2,
+      "author": "LottieFiles"
+    },
+    {
+      "title": "Pencil Park impresses with interactive proposals",
+      "type": "Course",
+      "url": "https://rive.app/blog/pencil-park-outshines-bigger-agencies-with-interactive-proposals",
+      "level": 2,
+      "author": "Rive"
+    },
+    {
+      "title": "Motion Tokens",
+      "type": "Docs",
+      "url": "https://docs.lottiefiles.com/en/creator/12_motion-tokens",
+      "level": 2,
+      "author": "LottieFiles"
+    },
+    {
+      "title": "How to Animate Lottie in Response to Audio",
+      "type": "Course",
+      "url": "https://lottiefiles.com/blog/working-with-lottie-animations/how-to-animate-lottie-in-response-to-audio",
+      "level": 2,
+      "author": "LottieFiles"
+    },
+    {
+      "title": "dotLottie State Machines Tutorial: How to Bring Your Animations From Idle to Action",
+      "type": "Course",
+      "url": "https://lottiefiles.com/blog/working-with-lottie-animations/dotlottie-state-machines-tutorial-how-to-bring-your-animations-from-idle-to-action",
+      "level": 2,
+      "author": "LottieFiles"
     }
   ]
 }

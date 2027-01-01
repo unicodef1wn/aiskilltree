@@ -2259,6 +2259,146 @@
       "url": "https://intro.quantecon.org/time_series_with_matrices.html",
       "author": "QuantEcon",
       "level": 2
+    },
+    {
+      "title": "Autoregressions",
+      "type": "Course",
+      "url": "https://www.statsmodels.org/stable/examples/notebooks/generated/autoregressions.html",
+      "level": 2,
+      "author": "www.statsmodels.org"
+    },
+    {
+      "title": "Autoregressive Distributed Lag (ARDL) models",
+      "type": "Course",
+      "url": "https://www.statsmodels.org/stable/examples/notebooks/generated/autoregressive_distributed_lag.html",
+      "level": 2,
+      "author": "www.statsmodels.org"
+    },
+    {
+      "title": "Deterministic Terms in Time Series Models",
+      "type": "Course",
+      "url": "https://www.statsmodels.org/stable/examples/notebooks/generated/deterministics.html",
+      "level": 2,
+      "author": "www.statsmodels.org"
+    },
+    {
+      "title": "Seasonality in time series data",
+      "type": "Course",
+      "url": "https://www.statsmodels.org/stable/examples/notebooks/generated/statespace_seasonal.html",
+      "level": 2,
+      "author": "www.statsmodels.org"
+    },
+    {
+      "title": "Fast Bayesian estimation of SARIMAX models",
+      "type": "Course",
+      "url": "https://www.statsmodels.org/stable/examples/notebooks/generated/statespace_sarimax_pymc.html",
+      "level": 2,
+      "author": "www.statsmodels.org"
+    },
+    {
+      "title": "Forecasting, updating datasets, and the “news”",
+      "type": "Course",
+      "url": "https://www.statsmodels.org/stable/examples/notebooks/generated/statespace_news.html",
+      "level": 2,
+      "author": "www.statsmodels.org"
+    },
+    {
+      "title": "156. Linear Regression in Python",
+      "type": "Course",
+      "url": "https://python.quantecon.org/ols.html",
+      "level": 2,
+      "author": "QuantEcon"
+    },
+    {
+      "title": "Forecasting in statsmodels",
+      "type": "Course",
+      "url": "https://www.statsmodels.org/stable/examples/notebooks/generated/statespace_forecasting.html",
+      "level": 2,
+      "author": "www.statsmodels.org"
+    },
+    {
+      "title": "Autoregressive Integrated Moving Average (ARIMA) Tutorial",
+      "type": "Course",
+      "url": "https://www.statsmodels.org/stable/examples/notebooks/generated/autoregressive_integrated_moving_average.html",
+      "level": 2,
+      "author": "www.statsmodels.org"
+    },
+    {
+      "title": "Markov switching autoregression models",
+      "type": "Course",
+      "url": "https://www.statsmodels.org/stable/examples/notebooks/generated/markov_autoregression.html",
+      "level": 2,
+      "author": "www.statsmodels.org"
+    },
+    {
+      "title": "Autoregressive Moving Average (ARMA): Sunspots data",
+      "type": "Course",
+      "url": "https://www.statsmodels.org/stable/examples/notebooks/generated/tsa_arma_0.html",
+      "level": 2,
+      "author": "www.statsmodels.org"
+    },
+    {
+      "title": "Time Series Filters",
+      "type": "Course",
+      "url": "https://www.statsmodels.org/stable/examples/notebooks/generated/tsa_filters.html",
+      "level": 2,
+      "author": "www.statsmodels.org"
+    },
+    {
+      "title": "Multiple Seasonal-Trend decomposition using LOESS (MSTL)",
+      "type": "Course",
+      "url": "https://www.statsmodels.org/stable/examples/notebooks/generated/mstl_decomposition.html",
+      "level": 2,
+      "author": "www.statsmodels.org"
+    },
+    {
+      "title": "Seasonal-Trend decomposition using LOESS (STL)",
+      "type": "Course",
+      "url": "https://www.statsmodels.org/stable/examples/notebooks/generated/stl_decomposition.html",
+      "level": 2,
+      "author": "www.statsmodels.org"
+    },
+    {
+      "title": "State space modeling: Local Linear Trends",
+      "type": "Course",
+      "url": "https://www.statsmodels.org/stable/examples/notebooks/generated/statespace_local_linear_trend.html",
+      "level": 2,
+      "author": "www.statsmodels.org"
+    },
+    {
+      "title": "Estimating or specifying parameters in state space models",
+      "type": "Course",
+      "url": "https://www.statsmodels.org/stable/examples/notebooks/generated/statespace_fixed_params.html",
+      "level": 2,
+      "author": "www.statsmodels.org"
+    },
+    {
+      "title": "The Theta Model",
+      "type": "Course",
+      "url": "https://www.statsmodels.org/stable/examples/notebooks/generated/theta-model.html",
+      "level": 2,
+      "author": "www.statsmodels.org"
+    },
+    {
+      "title": "SARIMAX: Model selection, missing data",
+      "type": "Course",
+      "url": "https://www.statsmodels.org/stable/examples/notebooks/generated/statespace_sarimax_internet.html",
+      "level": 2,
+      "author": "www.statsmodels.org"
+    },
+    {
+      "title": "ARIMA with Seasonal Differencing Using Alternative Estimators",
+      "type": "Course",
+      "url": "https://www.statsmodels.org/stable/examples/notebooks/generated/arima_alternative_estimators_seasonal_differencing.html",
+      "level": 2,
+      "author": "www.statsmodels.org"
+    },
+    {
+      "title": "Autoregressive Moving Average (ARMA): Artificial data",
+      "type": "Course",
+      "url": "https://www.statsmodels.org/stable/examples/notebooks/generated/tsa_arma_1.html",
+      "level": 2,
+      "author": "www.statsmodels.org"
     }
   ]
 }

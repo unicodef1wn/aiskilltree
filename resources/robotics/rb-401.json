@@ -343,27 +343,6 @@
       "author": "gazebosim"
     },
     {
-      "title": "Binary Installation on Windows 10/11",
-      "type": "Docs",
-      "url": "https://github.com/gazebosim/docs/blob/HEAD/harmonic/install_windows.md",
-      "level": 4,
-      "author": "gazebosim"
-    },
-    {
-      "title": "Source Installation on Windows 10 or 11",
-      "type": "Docs",
-      "url": "https://github.com/gazebosim/docs/blob/HEAD/harmonic/install_windows_src.md",
-      "level": 4,
-      "author": "gazebosim"
-    },
-    {
-      "title": "Gazebo Harmonic",
-      "type": "Docs",
-      "url": "https://github.com/gazebosim/docs/blob/HEAD/harmonic/install.md",
-      "level": 4,
-      "author": "gazebosim"
-    },
-    {
       "title": "Troubleshooting",
       "type": "Docs",
       "url": "https://github.com/gazebosim/docs/blob/HEAD/garden/troubleshooting.md",
@@ -6165,6 +6144,1245 @@
       "url": "https://docs.nav2.org/rolling/tutorials/general_tutorials/navigation2_with_zone_parameter_filter/",
       "author": "Nav2",
       "level": 3
+    },
+    {
+      "title": "6.4. SLAM — Introduction to Robotics and Perception",
+      "type": "Article",
+      "url": "https://www.roboticsbook.org/S64_driving_perception.html",
+      "level": 2,
+      "author": "Introduction to Robotics and Perception"
+    },
+    {
+      "title": "Ch. 7 - Mobile Manipulation",
+      "type": "Course",
+      "url": "https://manipulation.mit.edu/mobile.html",
+      "level": 3,
+      "author": "MIT, Russ Tedrake"
+    },
+    {
+      "title": "Optimal planning",
+      "type": "Docs",
+      "url": "https://ompl.kavrakilab.org/optimalPlanningTutorial.html",
+      "level": 3,
+      "author": "Rice University"
+    },
+    {
+      "title": "Motion planning",
+      "type": "Docs",
+      "url": "https://docs.mrpt.org/reference/latest/tutorial-motion-planning.html",
+      "level": 3,
+      "author": "MRPT"
+    },
+    {
+      "title": "Writing an Extended Kalman Filter (EKF) with mrpt::bayes",
+      "type": "Docs",
+      "url": "https://docs.mrpt.org/reference/latest/tutorial-ekf.html",
+      "level": 3,
+      "author": "MRPT"
+    },
+    {
+      "title": "Particle filters in MRPT",
+      "type": "Docs",
+      "url": "https://docs.mrpt.org/reference/latest/tutorial-particle-filters.html",
+      "level": 3,
+      "author": "MRPT"
+    },
+    {
+      "title": "RBPF-SLAM algorithms",
+      "type": "Docs",
+      "url": "https://docs.mrpt.org/reference/latest/tutorial-rbpf-slam.html",
+      "level": 3,
+      "author": "MRPT"
+    },
+    {
+      "title": "Range-only localization and mapping",
+      "type": "Docs",
+      "url": "https://docs.mrpt.org/reference/latest/range_only_localization_mapping.html",
+      "level": 3,
+      "author": "MRPT"
+    },
+    {
+      "title": "3D point clouds from RGB-D observations",
+      "type": "Docs",
+      "url": "https://docs.mrpt.org/reference/latest/tutorial-rgbd-point-clouds.html",
+      "level": 3,
+      "author": "MRPT"
+    },
+    {
+      "title": "Iterative Closest Point (ICP) and other registration algorithms",
+      "type": "Docs",
+      "url": "https://docs.mrpt.org/reference/latest/tutorial-icp-alignment.html",
+      "level": 3,
+      "author": "MRPT"
+    },
+    {
+      "title": "Your first MRPT 3 program",
+      "type": "Docs",
+      "url": "https://docs.mrpt.org/reference/latest/tutorial-first-program.html",
+      "level": 3,
+      "author": "MRPT"
+    },
+    {
+      "title": "Probabilistic motion models",
+      "type": "Docs",
+      "url": "https://docs.mrpt.org/reference/latest/tutorial-motion-models.html",
+      "level": 3,
+      "author": "MRPT"
+    },
+    {
+      "title": "MRPT and ROS 2",
+      "type": "Docs",
+      "url": "https://docs.mrpt.org/reference/latest/tutorial-mrpt-ros2.html",
+      "level": 3,
+      "author": "MRPT"
+    },
+    {
+      "title": "MRPT design of map classes",
+      "type": "Docs",
+      "url": "https://docs.mrpt.org/reference/latest/tutorial-mrpt-maps-model.html",
+      "level": 3,
+      "author": "MRPT"
+    },
+    {
+      "title": "EKF Localization (Nived Chebrolu)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=PiCC-SxWlH8",
+      "level": 3,
+      "author": "Cyrill Stachniss"
+    },
+    {
+      "title": "RANSAC - Random Sample Consensus (Cyrill Stachniss)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Cu1f6vpEilg",
+      "level": 3,
+      "author": "Cyrill Stachniss"
+    },
+    {
+      "title": "Graph-Based SLAM with Landmarks (Cyrill Stachniss)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mZBdPgBtrCM",
+      "level": 3,
+      "author": "Cyrill Stachniss"
+    },
+    {
+      "title": "Kalman Filter - 5 Minutes with Cyrill",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=o_HW6GnLqvg",
+      "level": 3,
+      "author": "Cyrill Stachniss"
+    },
+    {
+      "title": "Particle Filter - 5 Minutes with Cyrill",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=YBeVDxTHiYM",
+      "level": 3,
+      "author": "Cyrill Stachniss"
+    },
+    {
+      "title": "Robot Motion Planning using A* (Cyrill Stachniss)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=HR1TNa8Lp7w",
+      "level": 3,
+      "author": "Cyrill Stachniss"
+    },
+    {
+      "title": "Iterative Closest Point (ICP) - 5 Minutes with Cyrill",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=QWDM4cFdKrE",
+      "level": 3,
+      "author": "Cyrill Stachniss"
+    },
+    {
+      "title": "RANSAC - 5 Minutes with Cyrill",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9D5rrtCC_E0",
+      "level": 3,
+      "author": "Cyrill Stachniss"
+    },
+    {
+      "title": "SLAM - 5 Minutes with Cyrill",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=BuRCJ2fegcc",
+      "level": 3,
+      "author": "Cyrill Stachniss"
+    },
+    {
+      "title": "Factor Graph - 5 Minutes with Cyrill",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=uuiaqGLFYa4",
+      "level": 3,
+      "author": "Cyrill Stachniss"
+    },
+    {
+      "title": "Localization - 5 Minutes with Cyrill",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=TLe4otkRAts",
+      "level": 3,
+      "author": "Cyrill Stachniss"
+    },
+    {
+      "title": "Occupancy Grid Maps  (Cyrill Stachniss)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=v-Rm9TUG9LA",
+      "level": 3,
+      "author": "Cyrill Stachniss"
+    },
+    {
+      "title": "Princeton Intro to Robotics (Fall 2026) | Lecture 2: Discrete Motion Planning",
+      "type": "Video",
+      "url": "https://youtu.be/LhLd8Kon1GY",
+      "level": 3,
+      "author": "Introduction to Robotics @ Princeton"
+    },
+    {
+      "title": "Princeton Intro to Robotics (Fall 2026) | Lecture 13: Occupancy-Grid SLAM",
+      "type": "Video",
+      "url": "https://youtu.be/3r22OMZiQ4Y",
+      "level": 3,
+      "author": "Introduction to Robotics @ Princeton"
+    },
+    {
+      "title": "Princeton Intro to Robotics (Fall 2026) | Lecture 3: Rapidly Exploring Randomized Trees (RRTs)",
+      "type": "Video",
+      "url": "https://youtu.be/KDIe1094FMo",
+      "level": 3,
+      "author": "Introduction to Robotics @ Princeton"
+    },
+    {
+      "title": "Princeton Intro to Robotics (Fall 2026) | Lecture 6: Trajectory Optimization",
+      "type": "Video",
+      "url": "https://youtu.be/ETOwJ-aPWe8",
+      "level": 3,
+      "author": "Introduction to Robotics @ Princeton"
+    },
+    {
+      "title": "Princeton Intro to Robotics (Fall 2026) | Lecture 9: Optical Flow",
+      "type": "Video",
+      "url": "https://youtu.be/wvuVX9L7v4Y",
+      "level": 3,
+      "author": "Introduction to Robotics @ Princeton"
+    },
+    {
+      "title": "Princeton Intro to Robotics (Fall 2026) | Lecture 10: Nondeterministic filter",
+      "type": "Video",
+      "url": "https://youtu.be/T7Uf2u3VVZ8",
+      "level": 3,
+      "author": "Introduction to Robotics @ Princeton"
+    },
+    {
+      "title": "Princeton Intro to Robotics (Fall 2026) | Lecture 11: Bayes filter",
+      "type": "Video",
+      "url": "https://youtu.be/mno8-hG7tJc",
+      "level": 3,
+      "author": "Introduction to Robotics @ Princeton"
+    },
+    {
+      "title": "Princeton Intro to Robotics (Fall 2026) | Lecture 12: Kalman & Particle Filters",
+      "type": "Video",
+      "url": "https://youtu.be/a3Wmophohxo",
+      "level": 3,
+      "author": "Introduction to Robotics @ Princeton"
+    },
+    {
+      "title": "Princeton Intro to Robotics (Fall 2026) | Lecture 14: Visual SLAM",
+      "type": "Video",
+      "url": "https://youtu.be/kl1KSSXlIfI",
+      "level": 3,
+      "author": "Introduction to Robotics @ Princeton"
+    },
+    {
+      "title": "Princeton Intro to Robotics (Fall 2026) | Lecture 15: SLAM with VGGT",
+      "type": "Video",
+      "url": "https://youtu.be/7OfZbaIZzks",
+      "level": 3,
+      "author": "Introduction to Robotics @ Princeton"
+    },
+    {
+      "title": "Motion Planning Lecture 03 (2024)",
+      "type": "Video",
+      "url": "https://youtu.be/s42T_iu0QBo",
+      "level": 3,
+      "author": "Intelligent Multi-Robot Coordination Lab"
+    },
+    {
+      "title": "Motion Planning Lecture 05 (2024)",
+      "type": "Video",
+      "url": "https://youtu.be/vwtut4z8-PQ",
+      "level": 3,
+      "author": "Intelligent Multi-Robot Coordination Lab"
+    },
+    {
+      "title": "Motion Planning Lecture 01 (2024)",
+      "type": "Video",
+      "url": "https://youtu.be/Cey4ICbze-U",
+      "level": 3,
+      "author": "Intelligent Multi-Robot Coordination Lab"
+    },
+    {
+      "title": "Motion Planning Lecture 02 (2024)",
+      "type": "Video",
+      "url": "https://youtu.be/3Ihx-EWsYjU",
+      "level": 3,
+      "author": "Intelligent Multi-Robot Coordination Lab"
+    },
+    {
+      "title": "Motion Planning Lecture 04 (2023)",
+      "type": "Video",
+      "url": "https://youtu.be/6QqoMX1p94s",
+      "level": 3,
+      "author": "Intelligent Multi-Robot Coordination Lab"
+    },
+    {
+      "title": "Motion Planning Lecture 06 (2024)",
+      "type": "Video",
+      "url": "https://youtu.be/I8Fca2qbI7E",
+      "level": 3,
+      "author": "Intelligent Multi-Robot Coordination Lab"
+    },
+    {
+      "title": "Motion Planning Lecture 07 (2024)",
+      "type": "Video",
+      "url": "https://youtu.be/T5s5GKuvlOg",
+      "level": 3,
+      "author": "Intelligent Multi-Robot Coordination Lab"
+    },
+    {
+      "title": "Motion Planning Lecture 08 (2024)",
+      "type": "Video",
+      "url": "https://youtu.be/An6nlvbdKpw",
+      "level": 3,
+      "author": "Intelligent Multi-Robot Coordination Lab"
+    },
+    {
+      "title": "Motion Planning Lecture 09 (2024)",
+      "type": "Video",
+      "url": "https://youtu.be/rtgcQTX64IU",
+      "level": 3,
+      "author": "Intelligent Multi-Robot Coordination Lab"
+    },
+    {
+      "title": "Motion Planning Lecture 10 (2024)",
+      "type": "Video",
+      "url": "https://youtu.be/6OBuc06CU3c",
+      "level": 3,
+      "author": "Intelligent Multi-Robot Coordination Lab"
+    },
+    {
+      "title": "Motion Planning Lecture 11 (2024)",
+      "type": "Video",
+      "url": "https://youtu.be/Uhhvi9Hw-7g",
+      "level": 3,
+      "author": "Intelligent Multi-Robot Coordination Lab"
+    },
+    {
+      "title": "Motion Planning Lecture 12 (2024)",
+      "type": "Video",
+      "url": "https://youtu.be/Ks0B_KtV0j4",
+      "level": 3,
+      "author": "Intelligent Multi-Robot Coordination Lab"
+    },
+    {
+      "title": "Motion Planning Lecture 13 (2024)",
+      "type": "Video",
+      "url": "https://youtu.be/8t_YzC4ljnU",
+      "level": 3,
+      "author": "Intelligent Multi-Robot Coordination Lab"
+    },
+    {
+      "title": "Mobile Robot Navigation System – Modeling, Motion Planning, and Control of Manipulators and Mobile Robots",
+      "type": "Article",
+      "url": "https://opentextbooks.clemson.edu/wangrobotics/chapter/mobile-robot-navigation-system/",
+      "level": 2,
+      "author": "Clemson University"
+    },
+    {
+      "title": "10. Impedance Control",
+      "type": "Article",
+      "url": "https://opentextbooks.clemson.edu/wangrobotics/chapter/impedance-control/",
+      "level": 2,
+      "author": "Clemson University"
+    },
+    {
+      "title": "6. Trajectory Generation",
+      "type": "Article",
+      "url": "https://opentextbooks.clemson.edu/wangrobotics/chapter/trajectory-generation/",
+      "level": 2,
+      "author": "Clemson University"
+    },
+    {
+      "title": "Geometric planning for a rigid body in 3D",
+      "type": "Docs",
+      "url": "https://ompl.kavrakilab.org/geometricPlanningSE3.html",
+      "level": 3,
+      "author": "Rice University"
+    },
+    {
+      "title": "Planning for differentially flat systems",
+      "type": "Docs",
+      "url": "https://ompl.kavrakilab.org/flatPlanning.html",
+      "level": 3,
+      "author": "Rice University"
+    },
+    {
+      "title": "Working with states and state spaces",
+      "type": "Docs",
+      "url": "https://ompl.kavrakilab.org/workingWithStates.html",
+      "level": 3,
+      "author": "Rice University"
+    },
+    {
+      "title": "Motion planning for realistic robot arms with VAMP",
+      "type": "Docs",
+      "url": "https://ompl.kavrakilab.org/vampPlanningTutorial.html",
+      "level": 3,
+      "author": "Rice University"
+    },
+    {
+      "title": "Moving in 2D",
+      "type": "Article",
+      "url": "https://www.roboticsbook.org/S42_logistics_actions.html",
+      "level": 2,
+      "author": "Introduction to Robotics and Perception"
+    },
+    {
+      "title": "Path Planning",
+      "type": "Article",
+      "url": "https://www.roboticsbook.org/S55_diffdrive_planning.html",
+      "level": 2,
+      "author": "Introduction to Robotics and Perception"
+    },
+    {
+      "title": "Kinematics for Driving",
+      "type": "Article",
+      "url": "https://www.roboticsbook.org/S62_driving_actions.html",
+      "level": 2,
+      "author": "Introduction to Robotics and Perception"
+    },
+    {
+      "title": "Planar Geometry",
+      "type": "Article",
+      "url": "https://www.roboticsbook.org/S61_driving_state.html",
+      "level": 2,
+      "author": "Introduction to Robotics and Perception"
+    },
+    {
+      "title": "Planning for Autonomous Driving",
+      "type": "Article",
+      "url": "https://www.roboticsbook.org/S65_driving_planning.html",
+      "level": 2,
+      "author": "Introduction to Robotics and Perception"
+    },
+    {
+      "title": "Some System Identification",
+      "type": "Article",
+      "url": "https://www.roboticsbook.org/S46_logistics_learning.html",
+      "level": 2,
+      "author": "Introduction to Robotics and Perception"
+    },
+    {
+      "title": "Planning for Logistics",
+      "type": "Article",
+      "url": "https://www.roboticsbook.org/S45_logistics_planning.html",
+      "level": 2,
+      "author": "Introduction to Robotics and Perception"
+    },
+    {
+      "title": "State Space for a differential-drive robot",
+      "type": "Article",
+      "url": "https://www.roboticsbook.org/S51_diffdrive_state.html",
+      "level": 2,
+      "author": "Introduction to Robotics and Perception"
+    },
+    {
+      "title": "Generic instructions for setting up a planning context",
+      "type": "Docs",
+      "url": "https://ompl.kavrakilab.org/genericPlanning.html",
+      "level": 3,
+      "author": "Rice University"
+    },
+    {
+      "title": "Constrained planning",
+      "type": "Docs",
+      "url": "https://ompl.kavrakilab.org/constrainedPlanningTutorial.html",
+      "level": 3,
+      "author": "Rice University"
+    },
+    {
+      "title": "ompl_doc: Using the ODESolver for Planning with Controls",
+      "type": "Docs",
+      "url": "https://ompl.kavrakilab.org/odeint.html",
+      "level": 3,
+      "author": "Rice University"
+    },
+    {
+      "title": "Multilevel planning",
+      "type": "Docs",
+      "url": "https://ompl.kavrakilab.org/multiLevelPlanningTutorial.html",
+      "level": 3,
+      "author": "Rice University"
+    },
+    {
+      "title": "Representing goals",
+      "type": "Docs",
+      "url": "https://ompl.kavrakilab.org/goalRepresentation.html",
+      "level": 3,
+      "author": "Rice University"
+    },
+    {
+      "title": "Actions over time",
+      "type": "Article",
+      "url": "https://www.roboticsbook.org/S32_vacuum_actions.html",
+      "level": 2,
+      "author": "Introduction to Robotics and Perception"
+    },
+    {
+      "title": "Markov Decision Processes",
+      "type": "Article",
+      "url": "https://www.roboticsbook.org/S35_vacuum_decision.html",
+      "level": 2,
+      "author": "Introduction to Robotics and Perception"
+    },
+    {
+      "title": "Continuous State",
+      "type": "Article",
+      "url": "https://www.roboticsbook.org/S41_logistics_state.html",
+      "level": 2,
+      "author": "Introduction to Robotics and Perception"
+    },
+    {
+      "title": "Modeling the State of the Vacuum Cleaning Robot",
+      "type": "Article",
+      "url": "https://www.roboticsbook.org/S31_vacuum_state.html",
+      "level": 2,
+      "author": "Introduction to Robotics and Perception"
+    },
+    {
+      "title": "14 . 5 . 2 Dynamic Programming with Interpolation",
+      "type": "Article",
+      "url": "https://msl.cs.uiuc.edu/planning/node785.html",
+      "level": 3,
+      "author": "Steven M. LaValle"
+    },
+    {
+      "title": "15 . 3 . 1 Dubins Curves",
+      "type": "Article",
+      "url": "https://msl.cs.uiuc.edu/planning/node821.html",
+      "level": 3,
+      "author": "Steven M. LaValle"
+    },
+    {
+      "title": "6 . 2 . 3 Maximum-Clearance Roadmaps",
+      "type": "Article",
+      "url": "https://msl.cs.uiuc.edu/planning/node270.html",
+      "level": 3,
+      "author": "Steven M. LaValle"
+    },
+    {
+      "title": "6 . 2 . 4 Shortest-Path Roadmaps",
+      "type": "Article",
+      "url": "https://msl.cs.uiuc.edu/planning/node271.html",
+      "level": 3,
+      "author": "Steven M. LaValle"
+    },
+    {
+      "title": "8 . 4 . 2 Vector Fields Over Cell Complexes",
+      "type": "Article",
+      "url": "https://msl.cs.uiuc.edu/planning/node392.html",
+      "level": 3,
+      "author": "Steven M. LaValle"
+    },
+    {
+      "title": "15 . 3 . 2 Reeds-Shepp Curves",
+      "type": "Article",
+      "url": "https://msl.cs.uiuc.edu/planning/node822.html",
+      "level": 3,
+      "author": "Steven M. LaValle"
+    },
+    {
+      "title": "5 . 6 . 2 Visibility Roadmap",
+      "type": "Article",
+      "url": "https://msl.cs.uiuc.edu/planning/node245.html",
+      "level": 3,
+      "author": "Steven M. LaValle"
+    },
+    {
+      "title": "8 . 2 . 3 Grid-Based Navigation Functions for Motion Planning",
+      "type": "Article",
+      "url": "https://msl.cs.uiuc.edu/planning/node371.html",
+      "level": 3,
+      "author": "Steven M. LaValle"
+    },
+    {
+      "title": "15 . 1 . 2 Lyapunov Functions",
+      "type": "Article",
+      "url": "https://msl.cs.uiuc.edu/planning/node806.html",
+      "level": 3,
+      "author": "Steven M. LaValle"
+    },
+    {
+      "title": "6 . 4 . 3 Canny's Roadmap Algorithm",
+      "type": "Article",
+      "url": "https://msl.cs.uiuc.edu/planning/node298.html",
+      "level": 3,
+      "author": "Steven M. LaValle"
+    },
+    {
+      "title": "15 . 2 . 3 Pontryagin's Minimum Principle",
+      "type": "Article",
+      "url": "https://msl.cs.uiuc.edu/planning/node818.html",
+      "level": 3,
+      "author": "Steven M. LaValle"
+    },
+    {
+      "title": "14 . 3 . 4 General Framework Under Differential Constraints",
+      "type": "Article",
+      "url": "https://msl.cs.uiuc.edu/planning/node755.html",
+      "level": 3,
+      "author": "Steven M. LaValle"
+    },
+    {
+      "title": "14 . 6 . 2 Plan and Transform",
+      "type": "Article",
+      "url": "https://msl.cs.uiuc.edu/planning/node788.html",
+      "level": 3,
+      "author": "Steven M. LaValle"
+    },
+    {
+      "title": "14 . 7 Gradient-Based Trajectory Optimization",
+      "type": "Article",
+      "url": "https://msl.cs.uiuc.edu/planning/node795.html",
+      "level": 3,
+      "author": "Steven M. LaValle"
+    },
+    {
+      "title": "6 . 2 . 1 Representation",
+      "type": "Article",
+      "url": "https://msl.cs.uiuc.edu/planning/node261.html",
+      "level": 3,
+      "author": "Steven M. LaValle"
+    },
+    {
+      "title": "6 . 3 . 3 3D Vertical Decomposition",
+      "type": "Article",
+      "url": "https://msl.cs.uiuc.edu/planning/node279.html",
+      "level": 3,
+      "author": "Steven M. LaValle"
+    },
+    {
+      "title": "7 . 1 . 3 The Velocity-Tuning Method",
+      "type": "Article",
+      "url": "https://msl.cs.uiuc.edu/planning/node317.html",
+      "level": 3,
+      "author": "Steven M. LaValle"
+    },
+    {
+      "title": "7 . 7 . 2 Multiple-Robot Optimality",
+      "type": "Article",
+      "url": "https://msl.cs.uiuc.edu/planning/node358.html",
+      "level": 3,
+      "author": "Steven M. LaValle"
+    },
+    {
+      "title": "8 . 4 . 3 Optimal Navigation Functions",
+      "type": "Article",
+      "url": "https://msl.cs.uiuc.edu/planning/node393.html",
+      "level": 3,
+      "author": "Steven M. LaValle"
+    },
+    {
+      "title": "13 . 2 . 2 Linear Systems",
+      "type": "Article",
+      "url": "https://msl.cs.uiuc.edu/planning/node672.html",
+      "level": 3,
+      "author": "Steven M. LaValle"
+    },
+    {
+      "title": "14 . 2 . 3 Motion Primitives",
+      "type": "Article",
+      "url": "https://msl.cs.uiuc.edu/planning/node738.html",
+      "level": 3,
+      "author": "Steven M. LaValle"
+    },
+    {
+      "title": "14 . 3 . 3 Local Planning",
+      "type": "Article",
+      "url": "https://msl.cs.uiuc.edu/planning/node754.html",
+      "level": 3,
+      "author": "Steven M. LaValle"
+    },
+    {
+      "title": "14 . 4 . 3 RDT-Based Methods",
+      "type": "Article",
+      "url": "https://msl.cs.uiuc.edu/planning/node772.html",
+      "level": 3,
+      "author": "Steven M. LaValle"
+    },
+    {
+      "title": "8 . 5 . 1 Computing a Composition of Funnels",
+      "type": "Article",
+      "url": "https://msl.cs.uiuc.edu/planning/node400.html",
+      "level": 3,
+      "author": "Steven M. LaValle"
+    },
+    {
+      "title": "13 . 2 . 3 Nonlinear Systems",
+      "type": "Article",
+      "url": "https://msl.cs.uiuc.edu/planning/node673.html",
+      "level": 3,
+      "author": "Steven M. LaValle"
+    },
+    {
+      "title": "13 . 3 . 3 Motion of a Rigid Body",
+      "type": "Article",
+      "url": "https://msl.cs.uiuc.edu/planning/node686.html",
+      "level": 3,
+      "author": "Steven M. LaValle"
+    },
+    {
+      "title": "14 . 2 . 2 The Discrete-Time Model",
+      "type": "Article",
+      "url": "https://msl.cs.uiuc.edu/planning/node734.html",
+      "level": 3,
+      "author": "Steven M. LaValle"
+    },
+    {
+      "title": "15 . 2 . 2 Linear-Quadratic Problems",
+      "type": "Article",
+      "url": "https://msl.cs.uiuc.edu/planning/node817.html",
+      "level": 3,
+      "author": "Steven M. LaValle"
+    },
+    {
+      "title": "Amazon Warehouse",
+      "type": "Course",
+      "url": "https://jderobot.github.io/RoboticsAcademy/exercises/MobileRobots/amazon_warehouse/",
+      "level": 2,
+      "author": "JdeRobot"
+    },
+    {
+      "title": "Example 7: Full tutorial with a 6DOF robot",
+      "type": "Docs",
+      "url": "https://control.ros.org/master/doc/ros2_control_demos/example_7/doc/userdoc.html",
+      "level": 3,
+      "author": "ros2_control"
+    },
+    {
+      "title": "Adding a New Nav2 Task Server",
+      "type": "Docs",
+      "url": "https://docs.nav2.org/rolling/tutorials/general_tutorials/adding_a_nav2_task_server/",
+      "level": 3,
+      "author": "Nav2"
+    },
+    {
+      "title": "End to End Visual Control",
+      "type": "Course",
+      "url": "https://jderobot.github.io/RoboticsAcademy/exercises/AutonomousCars/end_to_end_visual_control/",
+      "level": 2,
+      "author": "JdeRobot"
+    },
+    {
+      "title": "Example 3: Robots with multiple interfaces — ROS2_Control: Rolling Jan 2027 documentation",
+      "type": "Docs",
+      "url": "https://control.ros.org/master/doc/ros2_control_demos/example_3/doc/userdoc.html",
+      "level": 3,
+      "author": "ros2_control"
+    },
+    {
+      "title": "Local navigation with VFF",
+      "type": "Course",
+      "url": "https://jderobot.github.io/RoboticsAcademy/exercises/AutonomousCars/obstacle_avoidance",
+      "level": 2,
+      "author": "JdeRobot"
+    },
+    {
+      "title": "Adding a Smoother to a BT",
+      "type": "Docs",
+      "url": "https://docs.nav2.org/rolling/tutorials/general_tutorials/adding_smoother/adding_smoother/",
+      "level": 3,
+      "author": "Nav2"
+    },
+    {
+      "title": "Localized Vacuum Cleaner",
+      "type": "Course",
+      "url": "https://jderobot.github.io/RoboticsAcademy/exercises/MobileRobots/vacuum_cleaner_loc",
+      "level": 2,
+      "author": "JdeRobot"
+    },
+    {
+      "title": "Example 15: Using multiple controller managers",
+      "type": "Docs",
+      "url": "https://control.ros.org/master/doc/ros2_control_demos/example_15/doc/userdoc.html",
+      "level": 3,
+      "author": "ros2_control"
+    },
+    {
+      "title": "Route Graph Generation LIF Editor",
+      "type": "Docs",
+      "url": "https://docs.nav2.org/rolling/tutorials/general_tutorials/route_server_tools/route_graph_generation_lif_editor/route_graph_generation_lif_editor/",
+      "level": 3,
+      "author": "Nav2"
+    },
+    {
+      "title": "Global Navigation using TeleTaxi",
+      "type": "Course",
+      "url": "https://jderobot.github.io/RoboticsAcademy/exercises/AutonomousCars/global_navigation",
+      "level": 2,
+      "author": "JdeRobot"
+    },
+    {
+      "title": "Laser Mapping",
+      "type": "Course",
+      "url": "https://jderobot.github.io/RoboticsAcademy/exercises/MobileRobots/laser_mapping",
+      "level": 2,
+      "author": "JdeRobot"
+    },
+    {
+      "title": "Laser SLAM",
+      "type": "Course",
+      "url": "https://jderobot.github.io/RoboticsAcademy/exercises/MobileRobots/laser_slam",
+      "level": 2,
+      "author": "JdeRobot"
+    },
+    {
+      "title": "Pick and Place",
+      "type": "Course",
+      "url": "https://jderobot.github.io/RoboticsAcademy/exercises/IndustrialRobots/pick_place",
+      "level": 2,
+      "author": "JdeRobot"
+    },
+    {
+      "title": "Mobile Manipulation",
+      "type": "Course",
+      "url": "https://jderobot.github.io/RoboticsAcademy/exercises/IndustrialRobots/mobile_manipulation",
+      "level": 2,
+      "author": "JdeRobot"
+    },
+    {
+      "title": "Example 17: RRBot with Hardware Component that publishes diagnostics",
+      "type": "Docs",
+      "url": "https://control.ros.org/master/doc/ros2_control_demos/example_17/doc/userdoc.html",
+      "level": 3,
+      "author": "ros2_control"
+    },
+    {
+      "title": "Route Graph Generation",
+      "type": "Docs",
+      "url": "https://docs.nav2.org/rolling/tutorials/general_tutorials/route_server_tools/route_graph_generation/route_graph_generation/",
+      "level": 3,
+      "author": "Nav2"
+    },
+    {
+      "title": "Sausage Packaging",
+      "type": "Course",
+      "url": "https://jderobot.github.io/RoboticsAcademy/exercises/IndustrialRobots/conveyor_exercise",
+      "level": 2,
+      "author": "JdeRobot"
+    },
+    {
+      "title": "Example 12: Controller chaining",
+      "type": "Docs",
+      "url": "https://control.ros.org/master/doc/ros2_control_demos/example_12/doc/userdoc.html",
+      "level": 3,
+      "author": "ros2_control"
+    },
+    {
+      "title": "Groot - Interacting with Behavior Trees",
+      "type": "Docs",
+      "url": "https://docs.nav2.org/rolling/tutorials/general_tutorials/groot_tutorials/groot/groot/",
+      "level": 3,
+      "author": "Nav2"
+    },
+    {
+      "title": "RRT Navigation",
+      "type": "Course",
+      "url": "https://jderobot.github.io/RoboticsAcademy/exercises/MobileRobots/rrt",
+      "level": 2,
+      "author": "JdeRobot"
+    },
+    {
+      "title": "Example 4: Industrial robot with integrated sensor",
+      "type": "Docs",
+      "url": "https://control.ros.org/master/doc/ros2_control_demos/example_4/doc/userdoc.html",
+      "level": 3,
+      "author": "ros2_control"
+    },
+    {
+      "title": "Groot2 - Interacting with Behavior Trees",
+      "type": "Docs",
+      "url": "https://docs.nav2.org/rolling/tutorials/general_tutorials/groot_tutorials/groot2/groot2/",
+      "level": 3,
+      "author": "Nav2"
+    },
+    {
+      "title": "Visual Follow Line",
+      "type": "Course",
+      "url": "https://jderobot.github.io/RoboticsAcademy/exercises/AutonomousCars/follow_line/",
+      "level": 2,
+      "author": "JdeRobot"
+    },
+    {
+      "title": "Example 5: Industrial robot with externally connected sensor — ROS2_Control: Rolling Jan 2027 documentation",
+      "type": "Docs",
+      "url": "https://control.ros.org/master/doc/ros2_control_demos/example_5/doc/userdoc.html",
+      "level": 3,
+      "author": "ros2_control"
+    },
+    {
+      "title": "Using Rotation Shim Controller",
+      "type": "Docs",
+      "url": "https://docs.nav2.org/rolling/tutorials/general_tutorials/using_shim_controller/",
+      "level": 3,
+      "author": "Nav2"
+    },
+    {
+      "title": "Basic Vacuum Cleaner",
+      "type": "Course",
+      "url": "https://jderobot.github.io/RoboticsAcademy/exercises/MobileRobots/vacuum_cleaner",
+      "level": 2,
+      "author": "JdeRobot"
+    },
+    {
+      "title": "Example 6: Modular robots with separate communication to each actuator",
+      "type": "Docs",
+      "url": "https://control.ros.org/master/doc/ros2_control_demos/example_6/doc/userdoc.html",
+      "level": 3,
+      "author": "ros2_control"
+    },
+    {
+      "title": "Filtering of Noise-Induced Obstacles",
+      "type": "Docs",
+      "url": "https://docs.nav2.org/rolling/tutorials/general_tutorials/filtering_of_noise_induced_obstacles/filtering_of_noise_induced_obstacles/",
+      "level": 3,
+      "author": "Nav2"
+    },
+    {
+      "title": "MonteCarlo laser-based robot localization",
+      "type": "Course",
+      "url": "https://jderobot.github.io/RoboticsAcademy/exercises/MobileRobots/montecarlo_laser_loc",
+      "level": 2,
+      "author": "JdeRobot"
+    },
+    {
+      "title": "Example 14: Modular robot with actuators not providing states — ROS2_Control: Rolling Jan 2027 documentation",
+      "type": "Docs",
+      "url": "https://control.ros.org/master/doc/ros2_control_demos/example_14/doc/userdoc.html",
+      "level": 3,
+      "author": "ros2_control"
+    },
+    {
+      "title": "Palletizing",
+      "type": "Course",
+      "url": "https://jderobot.github.io/RoboticsAcademy/exercises/IndustrialRobots/palletizing",
+      "level": 2,
+      "author": "JdeRobot"
+    },
+    {
+      "title": "Visibility Graph Navigation",
+      "type": "Course",
+      "url": "https://jderobot.github.io/RoboticsAcademy/exercises/MobileRobots/visibility_graph",
+      "level": 2,
+      "author": "JdeRobot"
+    },
+    {
+      "title": "Marker Based Visual Loc",
+      "type": "Course",
+      "url": "https://jderobot.github.io/RoboticsAcademy/exercises/ComputerVision/marker_visual_loc",
+      "level": 2,
+      "author": "JdeRobot"
+    },
+    {
+      "title": "Montecarlo Visual Loc",
+      "type": "Course",
+      "url": "https://jderobot.github.io/RoboticsAcademy/exercises/ComputerVision/montecarlo_visual_loc",
+      "level": 2,
+      "author": "JdeRobot"
+    },
+    {
+      "title": "Road Junction",
+      "type": "Course",
+      "url": "https://jderobot.github.io/RoboticsAcademy/exercises/AutonomousCars/car_junction",
+      "level": 2,
+      "author": "JdeRobot"
+    },
+    {
+      "title": "Line-based Mapping",
+      "type": "Course",
+      "url": "https://jderobot.github.io/RoboticsAcademy/exercises/MobileRobots/line_mapper_pr",
+      "level": 2,
+      "author": "JdeRobot"
+    },
+    {
+      "title": "Autoparking",
+      "type": "Course",
+      "url": "https://jderobot.github.io/RoboticsAcademy/exercises/AutonomousCars/autoparking",
+      "level": 2,
+      "author": "JdeRobot"
+    },
+    {
+      "title": "4 . 3 . 3 Explicitly Modeling : The General Case",
+      "type": "Article",
+      "url": "https://msl.cs.uiuc.edu/planning/node165.html",
+      "level": 3,
+      "author": "Steven M. LaValle"
+    },
+    {
+      "title": "5 . 4 . 1 The General Framework",
+      "type": "Article",
+      "url": "https://msl.cs.uiuc.edu/planning/node219.html",
+      "level": 3,
+      "author": "Steven M. LaValle"
+    },
+    {
+      "title": "5 . 5 . 1 The Exploration Algorithm",
+      "type": "Article",
+      "url": "https://msl.cs.uiuc.edu/planning/node231.html",
+      "level": 3,
+      "author": "Steven M. LaValle"
+    },
+    {
+      "title": "4 . 2 . 2 3D Rigid Bodies:",
+      "type": "Article",
+      "url": "https://msl.cs.uiuc.edu/planning/node149.html",
+      "level": 3,
+      "author": "Steven M. LaValle"
+    },
+    {
+      "title": "4 . 3 . 2 Explicitly Modeling : The Translational Case",
+      "type": "Article",
+      "url": "https://msl.cs.uiuc.edu/planning/node161.html",
+      "level": 3,
+      "author": "Steven M. LaValle"
+    },
+    {
+      "title": "4 . 4 . 3 Defining the Variety for General Linkages",
+      "type": "Article",
+      "url": "https://msl.cs.uiuc.edu/planning/node178.html",
+      "level": 3,
+      "author": "Steven M. LaValle"
+    },
+    {
+      "title": "5 . 3 . 4 Checking a Path Segment",
+      "type": "Article",
+      "url": "https://msl.cs.uiuc.edu/planning/node217.html",
+      "level": 3,
+      "author": "Steven M. LaValle"
+    },
+    {
+      "title": "5 . 4 . 3 Randomized Potential Fields",
+      "type": "Article",
+      "url": "https://msl.cs.uiuc.edu/planning/node225.html",
+      "level": 3,
+      "author": "Steven M. LaValle"
+    },
+    {
+      "title": "4 . 2 . 3 Chains and Trees of Bodies",
+      "type": "Article",
+      "url": "https://msl.cs.uiuc.edu/planning/node155.html",
+      "level": 3,
+      "author": "Steven M. LaValle"
+    },
+    {
+      "title": "5 . 1 . 2 Important Metric Spaces for Motion Planning",
+      "type": "Article",
+      "url": "https://msl.cs.uiuc.edu/planning/node188.html",
+      "level": 3,
+      "author": "Steven M. LaValle"
+    },
+    {
+      "title": "5 . 1 . 4 Using the Correct Measure",
+      "type": "Article",
+      "url": "https://msl.cs.uiuc.edu/planning/node191.html",
+      "level": 3,
+      "author": "Steven M. LaValle"
+    },
+    {
+      "title": "5 . 3 . 2 Hierarchical Methods",
+      "type": "Article",
+      "url": "https://msl.cs.uiuc.edu/planning/node215.html",
+      "level": 3,
+      "author": "Steven M. LaValle"
+    },
+    {
+      "title": "5 . 3 . 3 Incremental Methods",
+      "type": "Article",
+      "url": "https://msl.cs.uiuc.edu/planning/node216.html",
+      "level": 3,
+      "author": "Steven M. LaValle"
+    },
+    {
+      "title": "10.2.4. Graph Search",
+      "type": "Article",
+      "url": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/10-2-4-graph-search/",
+      "level": 3,
+      "author": "Northwestern University"
+    },
+    {
+      "title": "10.5. Sampling Methods for Motion Planning (Part 2 of 2)",
+      "type": "Article",
+      "url": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/10-5-sampling-methods-for-motion-planning-part-2-of-2/",
+      "level": 3,
+      "author": "Northwestern University"
+    },
+    {
+      "title": "13.2. Omnidirectional Wheeled Mobile Robots (Part 1 of 2)",
+      "type": "Article",
+      "url": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/13-2-omnidirectional-wheeled-mobile-robots-part-1-of-2/",
+      "level": 3,
+      "author": "Northwestern University"
+    },
+    {
+      "title": "10.1. Overview of Motion Planning",
+      "type": "Article",
+      "url": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/10-1-overview-of-motion-planning/",
+      "level": 3,
+      "author": "Northwestern University"
+    },
+    {
+      "title": "10.2.1. C-Space Obstacles",
+      "type": "Article",
+      "url": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/10-2-c-space-obstacles/",
+      "level": 3,
+      "author": "Northwestern University"
+    },
+    {
+      "title": "10.3. Complete Path Planners",
+      "type": "Article",
+      "url": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/10-3-complete-path-planners/",
+      "level": 3,
+      "author": "Northwestern University"
+    },
+    {
+      "title": "10.4. Grid Methods for Motion Planning",
+      "type": "Article",
+      "url": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/10-4-grid-methods-for-motion-planning/",
+      "level": 3,
+      "author": "Northwestern University"
+    },
+    {
+      "title": "10.5. Sampling Methods for Motion Planning (Part 1 of 2)",
+      "type": "Article",
+      "url": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/10-5-sampling-methods-for-motion-planning-part-1-of-2/",
+      "level": 3,
+      "author": "Northwestern University"
+    },
+    {
+      "title": "10.6. Virtual Potential Fields",
+      "type": "Article",
+      "url": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/10-6-virtual-potential-fields/",
+      "level": 3,
+      "author": "Northwestern University"
+    },
+    {
+      "title": "10.7. Nonlinear Optimization",
+      "type": "Article",
+      "url": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/10-7-nonlinear-optimization/",
+      "level": 3,
+      "author": "Northwestern University"
+    },
+    {
+      "title": "13.3.1. Modeling of Nonholonomic Wheeled Mobile Robots",
+      "type": "Article",
+      "url": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/13-3-1-modeling-of-nonholonomic-wheeled-mobile-robots/",
+      "level": 3,
+      "author": "Northwestern University"
+    },
+    {
+      "title": "13.3.2. Controllability of Wheeled Mobile Robots (Part 1 of 4)",
+      "type": "Article",
+      "url": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/13-3-2-controllability-of-wheeled-mobile-robots-part-1-of-4/",
+      "level": 3,
+      "author": "Northwestern University"
+    },
+    {
+      "title": "13.3.2. Controllability of Wheeled Mobile Robots (Part 2 of 4)",
+      "type": "Article",
+      "url": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/13-3-2-controllability-of-wheeled-mobile-robots-part-2-of-4/",
+      "level": 3,
+      "author": "Northwestern University"
+    },
+    {
+      "title": "13.3.2. Controllability of Wheeled Mobile Robots (Part 3 of 4)",
+      "type": "Article",
+      "url": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/13-3-2-controllability-of-wheeled-mobile-robots-part-3-of-4/",
+      "level": 3,
+      "author": "Northwestern University"
+    },
+    {
+      "title": "13.3.2. Controllability of Wheeled Mobile Robots (Part 4 of 4)",
+      "type": "Article",
+      "url": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/13-3-2-controllability-of-wheeled-mobile-robots-part-4-of-4/",
+      "level": 3,
+      "author": "Northwestern University"
+    },
+    {
+      "title": "10.2.3. Graphs and Trees",
+      "type": "Article",
+      "url": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/10-2-3-graphs-and-trees/",
+      "level": 3,
+      "author": "Northwestern University"
+    },
+    {
+      "title": "13.1. Wheeled Mobile Robots",
+      "type": "Article",
+      "url": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/13-1-wheeled-mobile-robots/",
+      "level": 3,
+      "author": "Northwestern University"
+    },
+    {
+      "title": "13.2. Omnidirectional Wheeled Mobile Robots (Part 2 of 2)",
+      "type": "Article",
+      "url": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/13-2-omnidirectional-wheeled-mobile-robots-part-2-of-2/",
+      "level": 3,
+      "author": "Northwestern University"
+    },
+    {
+      "title": "Ch. 21 - Imitation Learning",
+      "type": "Docs",
+      "url": "https://underactuated.csail.mit.edu/imitation.html",
+      "level": 3,
+      "author": "MIT"
+    },
+    {
+      "title": "Ch. 12 - Sampling-based motion planning",
+      "type": "Docs",
+      "url": "https://underactuated.csail.mit.edu/planning.html",
+      "level": 3,
+      "author": "MIT"
+    },
+    {
+      "title": "Ch. 14 - Feedback Motion\n  Planning",
+      "type": "Docs",
+      "url": "https://underactuated.csail.mit.edu/feedback_motion_planning.html",
+      "level": 3,
+      "author": "MIT"
+    },
+    {
+      "title": "Ch. 5 - Highly-articulated Legged\nRobots",
+      "type": "Docs",
+      "url": "https://underactuated.csail.mit.edu/humanoids.html",
+      "level": 3,
+      "author": "MIT"
+    },
+    {
+      "title": "Ch. 10 - Trajectory\n  Optimization",
+      "type": "Docs",
+      "url": "https://underactuated.csail.mit.edu/trajopt.html",
+      "level": 3,
+      "author": "MIT"
+    },
+    {
+      "title": "Ch. 15 - \nOutput Feedback (aka Pixels-to-Torques)",
+      "type": "Docs",
+      "url": "https://underactuated.csail.mit.edu/output_feedback.html",
+      "level": 3,
+      "author": "MIT"
+    },
+    {
+      "title": "Ch. 17 - Planning and\nControl through Contact",
+      "type": "Docs",
+      "url": "https://underactuated.csail.mit.edu/contact.html",
+      "level": 3,
+      "author": "MIT"
     }
   ]
 }

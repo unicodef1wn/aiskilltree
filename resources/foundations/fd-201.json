@@ -1836,6 +1836,1490 @@
       "url": "https://www.promptingguide.ai/techniques/tot",
       "author": "Prompt Engineering Guide",
       "level": 2
+    },
+    {
+      "title": "Vote-K for Few-Shot Prompts: A Graph-Based Approach to Exemplar Selection",
+      "type": "Article",
+      "url": "https://learnprompting.org/docs/advanced/few_shot/vote-k",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Compare prompts  |  Gemini platform  |  Google Cloud Documentation",
+      "type": "Docs",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/prompts/compare-prompts",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Structure prompts  |  Gemini platform  |  Google Cloud Documentation",
+      "type": "Docs",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/prompts/structure-prompts",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Zero-Shot Chain-of-Thought",
+      "type": "Docs",
+      "url": "https://learnprompting.org/docs/intermediate/zero_shot_cot",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "What is few-shot learning?",
+      "type": "Article",
+      "url": "https://www.ibm.com/think/topics/few-shot-learning",
+      "level": 2,
+      "author": "IBM"
+    },
+    {
+      "title": "Prompting Claude Opus 5.6",
+      "type": "Article",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-opus-5-6",
+      "level": 2,
+      "author": "Anthropic"
+    },
+    {
+      "title": "Prompt engineering techniques",
+      "type": "Article",
+      "url": "https://www.ibm.com/think/topics/prompt-engineering-techniques",
+      "level": 2,
+      "author": "IBM"
+    },
+    {
+      "title": "Prompting Claude Opus 4.8",
+      "type": "Article",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-opus-4-8",
+      "level": 2,
+      "author": "Anthropic"
+    },
+    {
+      "title": "ReAct prompting for financial insight—classification and summarization with Granite 4.0 Nano",
+      "type": "Article",
+      "url": "https://www.ibm.com/think/tutorials/react-prompting-classification-summarization-granite",
+      "level": 2,
+      "author": "IBM"
+    },
+    {
+      "title": "Prompting Claude Haiku 5.5",
+      "type": "Article",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-haiku-5-5",
+      "level": 2,
+      "author": "Anthropic"
+    },
+    {
+      "title": "What is zero-shot prompting?",
+      "type": "Article",
+      "url": "https://www.ibm.com/think/topics/zero-shot-prompting",
+      "level": 2,
+      "author": "IBM"
+    },
+    {
+      "title": "Prompting Claude Opus 5",
+      "type": "Article",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-opus-5",
+      "level": 2,
+      "author": "Anthropic"
+    },
+    {
+      "title": "What is few shot prompting?",
+      "type": "Article",
+      "url": "https://www.ibm.com/think/topics/few-shot-prompting",
+      "level": 2,
+      "author": "IBM"
+    },
+    {
+      "title": "Prompt Engineering with DSPy",
+      "type": "Article",
+      "url": "https://www.ibm.com/think/tutorials/prompt-engineering-with-dspy",
+      "level": 2,
+      "author": "IBM"
+    },
+    {
+      "title": "What is chain of thought (CoT) prompting?",
+      "type": "Article",
+      "url": "https://www.ibm.com/think/topics/chain-of-thoughts",
+      "level": 2,
+      "author": "IBM"
+    },
+    {
+      "title": "What is prompt tuning?",
+      "type": "Article",
+      "url": "https://www.ibm.com/think/topics/prompt-tuning",
+      "level": 2,
+      "author": "IBM"
+    },
+    {
+      "title": "Prompt tune a Granite model in Python using watsonx",
+      "type": "Article",
+      "url": "https://www.ibm.com/think/tutorials/prompt-tune-a-granite-model-using-watsonx",
+      "level": 2,
+      "author": "IBM"
+    },
+    {
+      "title": "What is zero-shot learning?",
+      "type": "Article",
+      "url": "https://www.ibm.com/think/topics/zero-shot-learning",
+      "level": 2,
+      "author": "IBM"
+    },
+    {
+      "title": "RAG vs. fine-tuning vs. prompt engineering",
+      "type": "Article",
+      "url": "https://www.ibm.com/think/topics/rag-vs-fine-tuning-vs-prompt-engineering",
+      "level": 2,
+      "author": "IBM"
+    },
+    {
+      "title": "What is one shot prompting?",
+      "type": "Article",
+      "url": "https://www.ibm.com/think/topics/one-shot-prompting",
+      "level": 2,
+      "author": "IBM"
+    },
+    {
+      "title": "What is prompt optimization?",
+      "type": "Article",
+      "url": "https://www.ibm.com/think/topics/prompt-optimization",
+      "level": 2,
+      "author": "IBM"
+    },
+    {
+      "title": "What is Prompt Caching?",
+      "type": "Article",
+      "url": "https://www.ibm.com/think/topics/prompt-caching",
+      "level": 2,
+      "author": "IBM"
+    },
+    {
+      "title": "Implement prompt caching by using LangChain for building efficient LLM applications",
+      "type": "Article",
+      "url": "https://www.ibm.com/think/tutorials/implement-prompt-caching-langchain",
+      "level": 2,
+      "author": "IBM"
+    },
+    {
+      "title": "What is directional stimulus prompting (DSP)?",
+      "type": "Article",
+      "url": "https://www.ibm.com/think/topics/directional-stimulus-prompting",
+      "level": 2,
+      "author": "IBM"
+    },
+    {
+      "title": "The 2026 Guide to Prompt Engineering",
+      "type": "Article",
+      "url": "https://www.ibm.com/think/prompt-engineering",
+      "level": 2,
+      "author": "IBM"
+    },
+    {
+      "title": "Design fine-tuning strategy and data pipelines",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/aaai-design-advanced-prompt-production-agents/8-design-fine-tune-strategy-data-pipelines",
+      "level": 2,
+      "author": "Microsoft"
+    },
+    {
+      "title": "Automate prompt regression and optimization",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/aaai-design-advanced-prompt-production-agents/7-automate-prompt-regression-optimization",
+      "level": 2,
+      "author": "Microsoft"
+    },
+    {
+      "title": "Create multi-app deliverables",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/from-prompts-to-goals/5-create-multi-app-deliverables",
+      "level": 2,
+      "author": "Microsoft"
+    },
+    {
+      "title": "Use system instructions  |  Gemini platform  |  Google Cloud Documentation",
+      "type": "Docs",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/prompts/system-instructions",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "What is prompt engineering?",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/create-prompts-for-generative-ai-training-tools/3-what-is-prompt-engineering",
+      "level": 2,
+      "author": "Microsoft"
+    },
+    {
+      "title": "Explore how Work IQ grounds Cowork",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/from-prompts-to-goals/2-work-iq-grounds-cowork",
+      "level": 2,
+      "author": "Microsoft"
+    },
+    {
+      "title": "Organize your inbox and your week",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/from-prompts-to-goals/3-organize-email-and-week",
+      "level": 2,
+      "author": "Microsoft"
+    },
+    {
+      "title": "Prepare for meetings and follow through",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/from-prompts-to-goals/4-prepare-meetings-follow-through",
+      "level": 2,
+      "author": "Microsoft"
+    },
+    {
+      "title": "Prompt-based generative AI model",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/create-prompts-for-generative-ai-training-tools/2-prompt-based-generative-ai-model",
+      "level": 2,
+      "author": "Microsoft"
+    },
+    {
+      "title": "Give clear and specific instructions  |  Gemini platform  |  Google Cloud Documentation",
+      "type": "Docs",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/prompts/clear-instructions",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Regain context and check outstanding reviews",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/work-smarter-copilot-legal/6-regain-context",
+      "level": 2,
+      "author": "Microsoft"
+    },
+    {
+      "title": "Include few-shot examples  |  Gemini platform  |  Google Cloud Documentation",
+      "type": "Docs",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/prompts/few-shot-examples",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Add contextual information  |  Gemini platform  |  Google Cloud Documentation",
+      "type": "Docs",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/prompts/contextual-information",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Instruct the model to explain its reasoning  |  Gemini platform  |  Google Cloud Documentation",
+      "type": "Docs",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/prompts/explain-reasoning",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Break down complex tasks into simpler prompts  |  Gemini platform  |  Google Cloud Documentation",
+      "type": "Docs",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/prompts/break-down-prompts",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Prompt engineering for educators – making generative AI work for you",
+      "type": "Article",
+      "url": "https://educational-innovation.sydney.edu.au/teaching@sydney/prompt-engineering-for-educators-making-generative-ai-work-for-you/",
+      "level": 2,
+      "author": "University of Sydney"
+    },
+    {
+      "title": "Prompting Claude Opus 5.5",
+      "type": "Article",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-opus-5-5",
+      "level": 2,
+      "author": "Anthropic"
+    },
+    {
+      "title": "Reasoning models",
+      "type": "Article",
+      "url": "https://developers.openai.com/api/docs/guides/reasoning",
+      "level": 2,
+      "author": "OpenAI"
+    },
+    {
+      "title": "Faculty Learning Hub",
+      "type": "Article",
+      "url": "https://tlconestoga.ca/ai/generative-ai-prompting-techniques/",
+      "level": 2,
+      "author": "tlconestoga.ca"
+    },
+    {
+      "title": "What is prompt chaining?",
+      "type": "Article",
+      "url": "https://www.ibm.com/think/topics/prompt-chaining",
+      "level": 2,
+      "author": "IBM"
+    },
+    {
+      "title": "Prompting Claude Sonnet 5.5",
+      "type": "Article",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-sonnet-5-5",
+      "level": 2,
+      "author": "Anthropic"
+    },
+    {
+      "title": "Design multimodal prompts",
+      "type": "Article",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/capabilities/design-multimodal-prompts",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Instructor Guide to Generative AI",
+      "type": "Article",
+      "url": "https://libguides.baylor.edu/instructorsguidetogenai/prompting",
+      "level": 2,
+      "author": "Baylor University"
+    },
+    {
+      "title": "Prompting for Instructors",
+      "type": "Article",
+      "url": "https://kb.ndsu.edu/it/163241",
+      "level": 2,
+      "author": "kb.ndsu.edu"
+    },
+    {
+      "title": "Prompt engineering for students – making generative AI work for you",
+      "type": "Article",
+      "url": "https://educational-innovation.sydney.edu.au/teaching%40sydney/prompt-engineering-for-students-making-generative-ai-work-for-you/",
+      "level": 2,
+      "author": "University of Sydney"
+    },
+    {
+      "title": "AI Virtual Tutors – Effective Prompting Strategies",
+      "type": "Article",
+      "url": "https://teaching.utoronto.ca/teaching-uoft-genai/teaching-tips/effective-prompting-strategies/",
+      "level": 2,
+      "author": "University of Toronto"
+    },
+    {
+      "title": "8 Prompt Engineering in Teaching",
+      "type": "Article",
+      "url": "https://telucation.tugraz.at/en/articles/tools/08-prompt-engineering/",
+      "level": 2,
+      "author": "Graz University of Technology"
+    },
+    {
+      "title": "What is meta prompting?",
+      "type": "Article",
+      "url": "https://www.ibm.com/think/topics/meta-prompting",
+      "level": 2,
+      "author": "IBM"
+    },
+    {
+      "title": "Practising Prompting",
+      "type": "Article",
+      "url": "https://www.uu.se/en/staff/gateway/teaching/ai-in-teaching-and-learning/using-generative-ai--for-teaching-and-learning/practising-prompting",
+      "level": 2,
+      "author": "www.uu.se"
+    },
+    {
+      "title": "Connect a target to Promptfoo",
+      "type": "Article",
+      "url": "https://developers.openai.com/api/docs/guides/promptfoo-targets",
+      "level": 2,
+      "author": "OpenAI"
+    },
+    {
+      "title": "Prompting Claude Fable 5.2",
+      "type": "Article",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-fable-5-2",
+      "level": 2,
+      "author": "Anthropic"
+    },
+    {
+      "title": "8 Prompt Engineering in der Lehre",
+      "type": "Article",
+      "url": "https://telucation.tugraz.at/beitraege/tools/08-prompt-engineering/",
+      "level": 2,
+      "author": "Graz University of Technology"
+    },
+    {
+      "title": "Öva promptning",
+      "type": "Article",
+      "url": "https://www.uu.se/medarbetare/ingang/undervisning/ai-i-undervisningen/generativ-ai-i-undervisning/ova-promptning",
+      "level": 2,
+      "author": "www.uu.se"
+    },
+    {
+      "title": "Prompting Claude Fable 5.1",
+      "type": "Article",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-fable-5-1",
+      "level": 2,
+      "author": "Anthropic"
+    },
+    {
+      "title": "Thinking prompting guide",
+      "type": "Article",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/capabilities/thinking/prompting-guide",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Prompting Claude Fable 5",
+      "type": "Article",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-fable-5",
+      "level": 2,
+      "author": "Anthropic"
+    },
+    {
+      "title": "Welcome to the Basics Guide to Generative AI and Prompt Engineering!",
+      "type": "Article",
+      "url": "https://learnprompting.org/docs/basics/introduction",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Lyria music generation prompt guide",
+      "type": "Article",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/music/music-gen-prompt-guide",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Prompting Claude Sonnet 5.6",
+      "type": "Article",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-sonnet-5-6",
+      "level": 2,
+      "author": "Anthropic"
+    },
+    {
+      "title": "Gemini TTS prompting guide",
+      "type": "Article",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/text-to-speech/prompting-guide",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Prompting Claude Sonnet 5",
+      "type": "Article",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-sonnet-5",
+      "level": 2,
+      "author": "Anthropic"
+    },
+    {
+      "title": "Tool use with prompt caching",
+      "type": "Article",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/tool-use-with-prompt-caching",
+      "level": 2,
+      "author": "Anthropic"
+    },
+    {
+      "title": "Design chat prompts",
+      "type": "Article",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/capabilities/chat-prompts",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Save and share prompts",
+      "type": "Article",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/prompt-sharing",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Build system prompt frameworks for agent control",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/aaai-design-advanced-prompt-production-agents/4-build-system-prompt-frameworks-agent-control",
+      "level": 2,
+      "author": "Microsoft"
+    },
+    {
+      "title": "Design multiturn reasoning prompt architectures",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/aaai-design-advanced-prompt-production-agents/2-design-multiturn-reason-prompt-architectures",
+      "level": 2,
+      "author": "Microsoft"
+    },
+    {
+      "title": "Design multi-intervention guardrail architectures",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/aaai-design-advanced-prompt-production-agents/5-design-multi-intervention-guardrail-architectures",
+      "level": 2,
+      "author": "Microsoft"
+    },
+    {
+      "title": "Implement prompt versioning and optimization",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/aaai-design-advanced-prompt-production-agents/6-implement-prompt-version-optimization",
+      "level": 2,
+      "author": "Microsoft"
+    },
+    {
+      "title": "Organize prompts in GitHub repositories",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/prompt-versioning-genaiops/4-github-repository-structure",
+      "level": 2,
+      "author": "Microsoft"
+    },
+    {
+      "title": "Apply version control to prompts",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/prompt-versioning-genaiops/2-version-control-for-prompts",
+      "level": 2,
+      "author": "Microsoft"
+    },
+    {
+      "title": "Understand Microsoft Foundry agents and prompt versioning",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/prompt-versioning-genaiops/3-foundry-agents-prompt-versioning",
+      "level": 2,
+      "author": "Microsoft"
+    },
+    {
+      "title": "Develop safe prompt deployment workflows",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/prompt-versioning-genaiops/5-prompt-workflow-development",
+      "level": 2,
+      "author": "Microsoft"
+    },
+    {
+      "title": "Data-driven prompt optimizer",
+      "type": "Article",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/prompts/data-driven-optimizer",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Build a procurement compliance agent with active prompting on IBM watsonx Orchestrate",
+      "type": "Article",
+      "url": "https://www.ibm.com/think/tutorials/active-prompting",
+      "level": 2,
+      "author": "IBM"
+    },
+    {
+      "title": "What is in-context learning?",
+      "type": "Article",
+      "url": "https://www.ibm.com/think/topics/in-context-learning",
+      "level": 2,
+      "author": "IBM"
+    },
+    {
+      "title": "Experiment with parameter values",
+      "type": "Article",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/prompts/adjust-parameter-values",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Chain-of-Thought Reasoning Example with Granite",
+      "type": "Article",
+      "url": "https://www.ibm.com/think/tutorials/llm-chain-of-thought-reasoning-granite",
+      "level": 2,
+      "author": "IBM"
+    },
+    {
+      "title": "Zero-shot optimizer",
+      "type": "Article",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/prompts/zero-shot-optimizer",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "What is Generative AI?",
+      "type": "Article",
+      "url": "https://learnprompting.org/docs/basics/generative_ai",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Zero-shot versus few-shot prompting",
+      "type": "Article",
+      "url": "https://www.ibm.com/think/topics/zero-shot-vs-few-shot-prompting",
+      "level": 2,
+      "author": "IBM"
+    },
+    {
+      "title": "Few-shot prompt optimizer",
+      "type": "Article",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/prompts/few-shot-optimizer",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "ChatGPT Basics",
+      "type": "Article",
+      "url": "https://learnprompting.org/docs/basics/chatgpt_basics_prompt",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "What Can Generative AI Create Beyond Text?",
+      "type": "Article",
+      "url": "https://learnprompting.org/docs/basics/generative_ai_applications",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Optimize prompts",
+      "type": "Article",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/prompts/prompt-optimizer",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "How to Solve Problems Using Generative AI: A Simple Method",
+      "type": "Article",
+      "url": "https://learnprompting.org/docs/basics/learn_prompting_method",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "OpenAI Playground",
+      "type": "Article",
+      "url": "https://learnprompting.org/docs/intermediate/openai_playground",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Differences Between Chatbots and LLMs",
+      "type": "Article",
+      "url": "https://learnprompting.org/docs/basics/chatbot_basics",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "LLM Limitations: When Models and Chatbots Make Mistakes",
+      "type": "Article",
+      "url": "https://learnprompting.org/docs/basics/pitfalls",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "LLMs Using Tools",
+      "type": "Article",
+      "url": "https://learnprompting.org/docs/agents/mrkl",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Hot Topics",
+      "type": "Article",
+      "url": "https://learnprompting.org/docs/hot_topics",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Fix Deformed Generations",
+      "type": "Article",
+      "url": "https://learnprompting.org/docs/image_prompting/fix_deformed_generations",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Shot type",
+      "type": "Article",
+      "url": "https://learnprompting.org/docs/image_prompting/shot_type",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Detecting AI Generated Text",
+      "type": "Article",
+      "url": "https://learnprompting.org/docs/miscl/detect",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "LLMs that Reason and Act",
+      "type": "Article",
+      "url": "https://learnprompting.org/docs/agents/react",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Music Generation",
+      "type": "Article",
+      "url": "https://learnprompting.org/docs/miscl/music",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Quality Boosters",
+      "type": "Article",
+      "url": "https://learnprompting.org/docs/image_prompting/quality_boosters",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Style Modifiers",
+      "type": "Article",
+      "url": "https://learnprompting.org/docs/image_prompting/style_modifiers",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Prompted Products",
+      "type": "Docs",
+      "url": "https://learnprompting.org/docs/products",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "System instructions",
+      "type": "Docs",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/prompts/system-instruction-introduction",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Optimizing generative AI prompts",
+      "type": "Docs",
+      "url": "https://docs.aws.amazon.com/prescriptive-guidance/latest/gen-ai-lifecycle-operational-excellence/dev-experimenting-prompt-optimization.html",
+      "level": 2,
+      "author": "AWS"
+    },
+    {
+      "title": "Iterative Prompting With WatsonX Orchestrate",
+      "type": "Docs",
+      "url": "https://www.ibm.com/think/tutorials/iterative-prompting",
+      "level": 2,
+      "author": "IBM"
+    },
+    {
+      "title": "Using Handlebars prompt template syntax with Semantic Kernel",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/semantic-kernel/concepts/prompts/handlebars-prompt-templates",
+      "level": 2,
+      "author": "Microsoft"
+    },
+    {
+      "title": "Technique #3: Examples in Prompts: From Zero-Shot to Few-Shot",
+      "type": "Docs",
+      "url": "https://learnprompting.org/docs/basics/few_shot",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Optimize a prompt",
+      "type": "Docs",
+      "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/prompt-management-optimize.html",
+      "level": 2,
+      "author": "AWS"
+    },
+    {
+      "title": "Prompt iteration strategies",
+      "type": "Docs",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/prompts/prompt-iteration",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Using Liquid prompt template syntax with Semantic Kernel",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/semantic-kernel/concepts/prompts/liquid-prompt-templates",
+      "level": 2,
+      "author": "Microsoft"
+    },
+    {
+      "title": "Semantic Kernel prompt template syntax",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/semantic-kernel/concepts/prompts/prompt-template-syntax",
+      "level": 2,
+      "author": "Microsoft"
+    },
+    {
+      "title": "Emotion Prompting",
+      "type": "Docs",
+      "url": "https://learnprompting.org/docs/advanced/zero_shot/emotion_prompting",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Re-reading (RE2) Prompting",
+      "type": "Docs",
+      "url": "https://learnprompting.org/docs/advanced/zero_shot/re_reading",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Prompt Priming: Setting Context for AI",
+      "type": "Docs",
+      "url": "https://learnprompting.org/docs/basics/priming_prompt",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Rephrase and Respond (RaR) Prompting",
+      "type": "Docs",
+      "url": "https://learnprompting.org/docs/advanced/zero_shot/rephrase_and_respond",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Technique #2: Roles in Prompts",
+      "type": "Docs",
+      "url": "https://learnprompting.org/docs/basics/roles",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Basic Prompt Structure and Key Parts",
+      "type": "Docs",
+      "url": "https://learnprompting.org/docs/basics/prompt_structure",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Prompt Ensembling",
+      "type": "Docs",
+      "url": "https://learnprompting.org/docs/reliability/ensembling",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "K-Nearest Neighbor (KNN) Prompting",
+      "type": "Docs",
+      "url": "https://learnprompting.org/docs/advanced/few_shot/k_nearest_neighbor_knn",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Least-to-Most Prompting",
+      "type": "Docs",
+      "url": "https://learnprompting.org/docs/intermediate/least_to_most",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Active Prompting",
+      "type": "Docs",
+      "url": "https://learnprompting.org/docs/advanced/thought_generation/active_prompting",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Step-Back Prompting",
+      "type": "Docs",
+      "url": "https://learnprompting.org/docs/advanced/thought_generation/step_back_prompting",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "System 2 Attention (S2A) Prompting",
+      "type": "Docs",
+      "url": "https://learnprompting.org/docs/advanced/zero_shot/s2a",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Prompt Engineering Tools",
+      "type": "Docs",
+      "url": "https://learnprompting.org/docs/tooling/tools",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Tips for Writing Better Prompts",
+      "type": "Docs",
+      "url": "https://learnprompting.org/docs/basics/ai_prompt_tips",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Technique #1: Instructions in Prompts",
+      "type": "Docs",
+      "url": "https://learnprompting.org/docs/basics/instructions",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Introduction to Zero-Shot Prompting Techniques",
+      "type": "Docs",
+      "url": "https://learnprompting.org/docs/advanced/zero_shot/introduction",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Introduction to Decomposition Prompting Techniques",
+      "type": "Docs",
+      "url": "https://learnprompting.org/docs/advanced/decomposition/introduction",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Plan-and-Solve Prompting",
+      "type": "Docs",
+      "url": "https://learnprompting.org/docs/advanced/decomposition/plan_and_solve",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Program of Thoughts Prompting",
+      "type": "Docs",
+      "url": "https://learnprompting.org/docs/advanced/decomposition/program_of_thoughts",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Faithful Chain-of-Thought (CoT) Reasoning",
+      "type": "Docs",
+      "url": "https://learnprompting.org/docs/advanced/decomposition/faithful_cot",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Tree of Thoughts (ToT) Prompting",
+      "type": "Docs",
+      "url": "https://learnprompting.org/docs/advanced/decomposition/tree_of_thoughts",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Duty-Distinct Chain-of-Thought (DDCoT)",
+      "type": "Docs",
+      "url": "https://learnprompting.org/docs/advanced/decomposition/duty-distinct-chain-of-thought",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Universal Self-Adaptive Prompting (USP)",
+      "type": "Docs",
+      "url": "https://learnprompting.org/docs/advanced/ensembling/universal_self_adaptive_prompting",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Universal Self-Consistency",
+      "type": "Docs",
+      "url": "https://learnprompting.org/docs/advanced/ensembling/universal_self_consistency",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Self-Ask Prompting",
+      "type": "Docs",
+      "url": "https://learnprompting.org/docs/advanced/few_shot/self_ask",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Prompt Mining",
+      "type": "Docs",
+      "url": "https://learnprompting.org/docs/advanced/few_shot/prompt_mining",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Self-Generated In-Context Learning (SG-ICL)",
+      "type": "Docs",
+      "url": "https://learnprompting.org/docs/advanced/few_shot/self_generated_icl",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Self-Verification Prompting",
+      "type": "Docs",
+      "url": "https://learnprompting.org/docs/advanced/self_criticism/self_verification",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Chain-of-Verification (CoVe) Prompting",
+      "type": "Docs",
+      "url": "https://learnprompting.org/docs/advanced/self_criticism/chain_of_verification",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "SimToM Prompting",
+      "type": "Docs",
+      "url": "https://learnprompting.org/docs/advanced/zero_shot/simtom",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Self-Consistency",
+      "type": "Docs",
+      "url": "https://learnprompting.org/docs/intermediate/self_consistency",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Memory-of-Thought (MoT) Prompting",
+      "type": "Docs",
+      "url": "https://learnprompting.org/docs/advanced/thought_generation/memory_of_thought",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Analogical Prompting",
+      "type": "Docs",
+      "url": "https://learnprompting.org/docs/advanced/thought_generation/analogical_prompting",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Complexity-Based Prompting",
+      "type": "Docs",
+      "url": "https://learnprompting.org/docs/advanced/thought_generation/complexity_based_prompting",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Code as Reasoning",
+      "type": "Docs",
+      "url": "https://learnprompting.org/docs/agents/pal",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "More About Prompt Elements",
+      "type": "Docs",
+      "url": "https://learnprompting.org/docs/intermediate/whats_in_a_prompt",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Reverse Prompt Engineering (RPE)",
+      "type": "Docs",
+      "url": "https://learnprompting.org/docs/language-model-inversion/reverse-prompt-engineering",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "logit2prompt",
+      "type": "Docs",
+      "url": "https://learnprompting.org/docs/language-model-inversion/logit2prompt",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "output2prompt",
+      "type": "Docs",
+      "url": "https://learnprompting.org/docs/language-model-inversion/output2prompt",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Aligned Chain-of-Thought (AlignedCoT)",
+      "type": "Docs",
+      "url": "https://learnprompting.org/docs/new_techniques/aligned_cot",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Code Prompting",
+      "type": "Docs",
+      "url": "https://learnprompting.org/docs/new_techniques/code_prompting",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "End-to-End DAG-Path (EEDP) Prompting",
+      "type": "Docs",
+      "url": "https://learnprompting.org/docs/new_techniques/end_to_end_dag_path_prompting",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Instance-adaptive Zero-Shot Chain-of-Thought Prompting (IAP)",
+      "type": "Docs",
+      "url": "https://learnprompting.org/docs/new_techniques/instance_adaptive_zero_shot_chain_of_thought",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Self-Harmonized Chain-of-Thought (ECHO)",
+      "type": "Docs",
+      "url": "https://learnprompting.org/docs/new_techniques/self_harmonized_chain_of_thought",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Prompt Debiasing",
+      "type": "Docs",
+      "url": "https://learnprompting.org/docs/reliability/debiasing",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Testing Prompts with Interactive Learn Prompting Embeds",
+      "type": "Docs",
+      "url": "https://learnprompting.org/docs/basics/embeds",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Interpretable Soft Prompts",
+      "type": "Docs",
+      "url": "https://learnprompting.org/docs/trainable/discretized",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Dynamic Prompting",
+      "type": "Docs",
+      "url": "https://learnprompting.org/docs/trainable/dynamic-prompting",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Gradient-Free Prompt Tuning",
+      "type": "Docs",
+      "url": "https://learnprompting.org/docs/trainable/gradient-free-prompt-tuning",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Low-Rank Prompt Tuning (LoPT)",
+      "type": "Docs",
+      "url": "https://learnprompting.org/docs/trainable/low-rank-prompt-tuning",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Multitask Prompt Tuning",
+      "type": "Docs",
+      "url": "https://learnprompting.org/docs/trainable/multitask-prompt-tuning",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Prompt-Tuning with Perturbation-Based Regularizer",
+      "type": "Docs",
+      "url": "https://learnprompting.org/docs/trainable/prompt-tuning-with-perturbation-based-regularizer",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Prompt Tuning with Soft Prompts",
+      "type": "Docs",
+      "url": "https://learnprompting.org/docs/trainable/soft_prompting",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Combining Prompting Techniques",
+      "type": "Docs",
+      "url": "https://learnprompting.org/docs/basics/combining_techniques",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Introduction to Self-Criticism Prompting Techniques",
+      "type": "Docs",
+      "url": "https://learnprompting.org/docs/advanced/self_criticism/introduction",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Decomposed (DecomP) Prompting",
+      "type": "Docs",
+      "url": "https://learnprompting.org/docs/advanced/decomposition/decomp",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Skeleton-of-Thought Prompting",
+      "type": "Docs",
+      "url": "https://learnprompting.org/docs/advanced/decomposition/skeleton_of_thoughts",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Recursion of Thought Prompting",
+      "type": "Docs",
+      "url": "https://learnprompting.org/docs/advanced/decomposition/recursion_of_thought",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Consistency-based Self-adaptive Prompting (COSP)",
+      "type": "Docs",
+      "url": "https://learnprompting.org/docs/advanced/ensembling/consistency_based_self_adaptive_prompting",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "DiVeRSe (Diverse Verifier on Reasoning Step)",
+      "type": "Docs",
+      "url": "https://learnprompting.org/docs/advanced/ensembling/diverse_verifier_on_reasoning_step",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Mixture of Reasoning Experts (MoRE)",
+      "type": "Docs",
+      "url": "https://learnprompting.org/docs/advanced/ensembling/mixture_of_reasoning_experts_more",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Multi-Chain Reasoning (MCR)",
+      "type": "Docs",
+      "url": "https://learnprompting.org/docs/advanced/ensembling/multi-chain-reasoning",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Prompt Paraphrasing",
+      "type": "Docs",
+      "url": "https://learnprompting.org/docs/advanced/ensembling/prompt_paraphrasing",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Self-Refine Prompting",
+      "type": "Docs",
+      "url": "https://learnprompting.org/docs/advanced/self_criticism/self_refine",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Reversing Chain-of-Thought (RCoT) Prompting",
+      "type": "Docs",
+      "url": "https://learnprompting.org/docs/advanced/self_criticism/rcot",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Cumulative Reasoning Prompting",
+      "type": "Docs",
+      "url": "https://learnprompting.org/docs/advanced/self_criticism/cumulative_reasoning",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Contrastive Chain-of-Thought (CoT) Prompting",
+      "type": "Docs",
+      "url": "https://learnprompting.org/docs/advanced/thought_generation/contrastive_cot",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Automatic Chain of Thought (Auto-CoT)",
+      "type": "Docs",
+      "url": "https://learnprompting.org/docs/advanced/thought_generation/automatic_chain_of_thought",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Tabular Chain-of-Thought (Tab-CoT)",
+      "type": "Docs",
+      "url": "https://learnprompting.org/docs/advanced/thought_generation/tabular_chain_of_thought_tab_cot",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Self-Calibration Prompting",
+      "type": "Docs",
+      "url": "https://learnprompting.org/docs/advanced/self_criticism/self_calibration",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "PAL (Program-Aided Language Models)",
+      "type": "Article",
+      "url": "https://www.promptingguide.ai/techniques/pal",
+      "level": 2,
+      "author": "Prompt Engineering Guide"
+    },
+    {
+      "title": "Knowledge Base Chatbot",
+      "type": "Article",
+      "url": "https://learnprompting.org/docs/basic_applications/build_chatbot_from_kb",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Coding Assistance",
+      "type": "Article",
+      "url": "https://learnprompting.org/docs/basic_applications/coding_assistance",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Legal Documents",
+      "type": "Article",
+      "url": "https://learnprompting.org/docs/basic_applications/contracts",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Narrative-of-Thought (NoT)",
+      "type": "Article",
+      "url": "https://learnprompting.org/docs/new_techniques/narrative_of_thought",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "How to Build a Chatbot Using LLMs",
+      "type": "Article",
+      "url": "https://learnprompting.org/docs/basic_applications/build_chatgpt",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Digital Marketing",
+      "type": "Article",
+      "url": "https://learnprompting.org/docs/basic_applications/digital_marketing",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Short-Form Content",
+      "type": "Article",
+      "url": "https://learnprompting.org/docs/basic_applications/short_response",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Generated Knowledge",
+      "type": "Article",
+      "url": "https://learnprompting.org/docs/intermediate/generated_knowledge",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Basic LLM Settings",
+      "type": "Article",
+      "url": "https://learnprompting.org/docs/intermediate/configuration_hyperparameters",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Chain of Code (CoC)",
+      "type": "Article",
+      "url": "https://learnprompting.org/docs/advanced/decomposition/chain-of-code",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Chain-of-Logic",
+      "type": "Article",
+      "url": "https://learnprompting.org/docs/advanced/decomposition/chain-of-logic",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Chain-of-Dictionary (CoD)",
+      "type": "Article",
+      "url": "https://learnprompting.org/docs/advanced/few_shot/chain-of-dictionary",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Thread of Thought (ThoT)",
+      "type": "Article",
+      "url": "https://learnprompting.org/docs/advanced/thought_generation/thread_of_thought",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Blog Writing",
+      "type": "Article",
+      "url": "https://learnprompting.org/docs/basic_applications/blog_generation",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Multiple Choice Questions",
+      "type": "Article",
+      "url": "https://learnprompting.org/docs/basic_applications/mc_tutorial",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Text Summarization",
+      "type": "Article",
+      "url": "https://learnprompting.org/docs/basic_applications/summarize",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Writing in Different Styles",
+      "type": "Article",
+      "url": "https://learnprompting.org/docs/basic_applications/writing_in_diff_voices",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Zapier for Emails",
+      "type": "Article",
+      "url": "https://learnprompting.org/docs/basic_applications/zapier_for_emails",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Logic-of-Thought (LoT)",
+      "type": "Article",
+      "url": "https://learnprompting.org/docs/new_techniques/logic_of_thought",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Max Mutual Information (MMI) Method",
+      "type": "Article",
+      "url": "https://learnprompting.org/docs/advanced/ensembling/max_mutual_information_method",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Chain of Density (CoD)",
+      "type": "Article",
+      "url": "https://learnprompting.org/docs/advanced/self_criticism/chain-of-density",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Chain of Draft (CoD)",
+      "type": "Article",
+      "url": "https://learnprompting.org/docs/advanced/thought_generation/chain-of-draft",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Finding Emojis",
+      "type": "Article",
+      "url": "https://learnprompting.org/docs/basic_applications/emojis",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Writing Emails",
+      "type": "Article",
+      "url": "https://learnprompting.org/docs/basic_applications/writing_emails",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Study Buddy",
+      "type": "Article",
+      "url": "https://learnprompting.org/docs/basic_applications/study_tool",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Table Generation",
+      "type": "Article",
+      "url": "https://learnprompting.org/docs/basic_applications/table_generation",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Revisiting Roles",
+      "type": "Article",
+      "url": "https://learnprompting.org/docs/intermediate/revisiting_roles",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Dealing With Long Form Content",
+      "type": "Article",
+      "url": "https://learnprompting.org/docs/intermediate/long_form_content",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Chain of Knowledge (CoK)",
+      "type": "Article",
+      "url": "https://learnprompting.org/docs/advanced/few_shot/chain-of-knowledge",
+      "level": 2,
+      "author": "Learn Prompting"
     }
   ]
 }

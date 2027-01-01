@@ -29716,6 +29716,2113 @@
       "url": "https://proceedings.mlr.press/v235/akeweje24a.html",
       "author": "PMLR",
       "level": 3
+    },
+    {
+      "title": "Byzantine-Robust Federated Learning: Impact of Client Subsampling and Local Updates",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/allouah24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Bipartite Matching in Massive Graphs: A Tight Analysis of EDCS",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/azarmehr24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "A Field Guide for Pacing Budget and ROS Constraints",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/balseiro24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Analyzing $D^α$ seeding for $k$-means",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/bamas24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Provable Benefits of Local Steps in Heterogeneous Federated Learning for Neural Networks: A Feature Learning Perspective",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/bao24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "On dimensionality of feature vectors in MPNNs",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/bravo24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Weak-to-Strong Generalization: Eliciting Strong Capabilities With Weak Supervision",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/burns24b.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "AI Alignment with Changing and Influenceable Reward Functions",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/carroll24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Performance Bounds for Active Binary Testing with Information Maximization",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/chattopadhyay24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "MusicRL: Aligning Music Generation to Human Preferences",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/cideron24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Exploring the Enigma of Neural Dynamics Through A Scattering-Transform Mixer Landscape for Riemannian Manifold",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/dan24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Neural Collapse for Cross-entropy Class-Imbalanced Learning with Unconstrained ReLU Features Model",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/dang24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Asymptotically Optimal and Computationally Efficient Average Treatment Effect Estimation in A/B testing",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/deep24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Double Stochasticity Gazes Faster: Snap-Shot Decentralized Stochastic Gradient Tracking Methods",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/di24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Position: Near to Mid-term Risks and Opportunities of Open-Source Generative AI",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/eiras24b.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Adapt and Diffuse: Sample-adaptive Reconstruction via Latent Diffusion Models",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/fabian24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "BayOTIDE: Bayesian Online Multivariate Time Series Imputation with Functional Decomposition",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/fang24d.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Encodings for Prediction-based Neural Architecture Search",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/akhauri24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Iterated Denoising Energy Matching for Sampling from Boltzmann Densities",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/akhound-sadegh24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "In-Context Language Learning: Architectures and Algorithms",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/akyurek24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Nonlinear Filtering with Brenier Optimal Transport Maps",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/al-jarrah24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Revisiting Inexact Fixed-Point Iterations for Min-Max Problems: Stochasticity and Structured Nonconvexity",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/alacaoglu24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Gaussian Processes on Cellular Complexes",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/alain24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Stochastic Interpolants with Data-Dependent Couplings",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/albergo24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Energy-Efficient Gaussian Processes Using Low-Precision Arithmetic",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/alder24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Evaluation of Test-Time Adaptation Under Computational Time Constraints",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/alfarra24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "On the Weight Dynamics of Deep Normalized Networks",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/ali-mehmeti-gopel24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "No Dimensional Sampling Coresets for Classification",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/alishahi24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Physics of Language Models: Part 3.1, Knowledge Storage and Extraction",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/allen-zhu24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "The Privacy Power of Correlated Noise in Decentralized Learning",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/allouah24b.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Predicting Dose-Response Curves with Deep Neural Networks",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/alonso-campana24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Robust and Conjugate Gaussian Process Regression",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/altamirano24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Beyond the Norms: Detecting Prediction Errors in Regression Models",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/altieri24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Position: Stop Making Unscientific AGI Performance Claims",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/altmeyer24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Stationarity without mean reversion in improper Gaussian processes",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/ambrogioni24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Robust Graph Matching when Nodes are Corrupt",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/ameen24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Scalable and Flexible Causal Discovery with an Efficient Test for Adjacency",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/amin24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "WAVES: Benchmarking the Robustness of Image Watermarks",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/an24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Training-Free Long-Context Scaling of Large Language Models",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/an24b.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Navigating Scaling Laws: Compute Optimality in Adaptive Model Training",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/anagnostidis24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Adaptive Hierarchical Certification for Segmentation using Randomized Smoothing",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/anani24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Adaptive Observation Cost Control for Variational Quantum Eigensolvers",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/anders24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Fast, Scalable, Warm-Start Semidefinite Programming with Spectral Bundling and Sketching",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/angell24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "A Rate-Distortion View of Uncertainty Quantification",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/apostolopoulou24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Practical Performance Guarantees for Pipelined DNN Inference",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/archer24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Unsupervised Concept Discovery Mitigates Spurious Correlations",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/arefin24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Accelerating Legacy Numerical Solvers by Non-intrusive Gradient-based Meta-solving",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/arisaka24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Causal Action Influence Aware Counterfactual Data Augmentation",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/armengol-urpi-24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Online Learning and Information Exponents: The Importance of Batch size & Time/Complexity Tradeoffs",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/arnaboldi24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "An amortized approach to non-linear mixed-effects modeling based on neural posterior estimation",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/arruda24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Learning the Target Network in Function Space",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/asadi24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Private Vector Mean Estimation in the Shuffle Model: Optimal Rates Require Many Messages",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/asi24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Delaunay Graph: Addressing Over-Squashing and Over-Smoothing Using Delaunay Triangulation",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/attali24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "How Free is Parameter-Free Stochastic Optimization?",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/attia24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Information Complexity of Stochastic Convex Optimization: Applications to Generalization, Memorization, and Tracing",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/attias24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Agnostic Sample Compression Schemes for Regression",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/attias24b.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Data-Efficient Learning via Clustering-Based Sensitivity Sampling: Foundation Models and Beyond",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/axiotis24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Random features models: a way to study the success of naive imputation",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/ayme24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Switching the Loss Reduces the Cost in Batch Reinforcement Learning",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/ayoub24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "HyperFields: Towards Zero-Shot Generation of NeRFs from Text",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/babu24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Online Matrix Completion: A Collaborative Approach with Hott Items",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/baby24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "The Pitfalls of Next-Token Prediction",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/bachmann24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Simulation of Graph Algorithms with Looped Transformers",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/back-de-luca24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "QBMK: Quantum-based Matching Kernels for Un-attributed Graphs",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/bai24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Diffusion Models Demand Contrastive Guidance for Adversarial Purification to Advance",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/bai24b.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "On the Complexity of Finite-Sum Smooth Optimization under the Polyak–Łojasiewicz Condition",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/bai24c.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Constrained Ensemble Exploration for Unsupervised Skill Discovery",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/bai24d.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Image Hijacks: Adversarial Images can Control Generative Models at Runtime",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/bailey24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "An Explicit Frame Construction for Normalizing 3D Point Clouds",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/baker24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Disentanglement Learning via Topology",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/balabin24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Memory Consolidation Enables Long-Context Video Understanding",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/balazevic24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Characterizing Large Language Model Geometry Helps Solve Toxicity Detection and Generation",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/balestriero24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "How Learning by Reconstruction Produces Uninformative Features For Perception",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/balestriero24b.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Combinatorial Approximations for Cluster Deletion: Simpler, Faster, and Better",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/balmaseda24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "On the Identifiability of Switching Dynamical Systems",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/balsells-rodas24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Parsimonious Learning-Augmented Approximations for Dense Instances of $\\mathcalNP$-hard Problems",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/bampis24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Fair Resource Allocation in Multi-Task Learning",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/ban24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Linguistic Calibration of Long-Form Generations",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/band24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Relational DNN Verification With Cross Executional Bound Refinement",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/banerjee24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "A Dynamic Algorithm for Weighted Submodular Cover Problem",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/banihashem24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Dynamic Metric Embedding into lp Space",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/banihashem24b.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Self-attention Networks Localize When QK-eigenspectrum Concentrates",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/bao24b.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Graph Out-of-Distribution Detection Goes Neighborhood Shaping",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/bao24c.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Stochastic positional embeddings improve masked image modeling",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/bar24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Subgraphormer: Unifying Subgraph GNNs and Graph Transformers via Graph Products",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/bar-shalom24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Scale-Free Image Keypoints Using Differentiable Persistent Homology",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/barbarani24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Sliding Down the Stairs: How Correlated Latent Variables Accelerate Learning with Neural Networks",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/bardone24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Adversarial Robustness Limits via Scaling-Law and Human-Alignment Studies",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/bartoldson24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Neural Diffusion Models",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/bartosh24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Generalization in Kernel Regression Under Realistic Assumptions",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/barzilai24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Local vs. Global Interpretability: A Computational Complexity Perspective",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/bassan24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Differentially Private Domain Adaptation with Theoretical Guarantees",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/bassily24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Monotone Individual Fairness",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/bechavod24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Diffusion Tempering Improves Parameter Estimation with Probabilistic Integrators for Ordinary Differential Equations",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/beck24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Unsupervised Representation Learning of Brain Activity via Bridging Voxel Activity and Functional Connectivity",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/behrouz24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Accelerating Federated Learning with Quick Distributed Mean Estimation",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/ben-basat24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "The Role of Learning Algorithms in Collective Action",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/ben-dov24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "D-Flow: Differentiating through Flows for Controlled Generation",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/ben-hamu24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Transitional Uncertainty with Layered Intermediate Predictions",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/benkert24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Non-clairvoyant Scheduling with Partial Predictions",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/benomar24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Sequential Disentanglement by Extracting Static Information From A Single Sequence Element",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/berman24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "CoLoRA: Continuous low-rank adaptation for reduced implicit neural modeling of parameterized partial differential equations",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/berman24b.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "By Tying Embeddings You Are Assuming the Distributional Hypothesis",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/bertolotti24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Controlling Behavioral Diversity in Multi-Agent Reinforcement Learning",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/bettini24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Refining Minimax Regret for Unsupervised Environment Design",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/beukman24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Guiding LLMs The Right Way: Fast, Non-Invasive Constrained Generation",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/beurer-kellner24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Prompt Sketching for Large Language Models",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/beurer-kellner24b.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Counterfactual Metarules for Local and Global Recourse",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/bewley24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Sarah Frank-Wolfe: Methods for Constrained Optimization with Best Rates and Practical Features",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/beznosikov24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Dynamic Facility Location in High Dimensional Euclidean Spaces",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/bhattacharya24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Total Variation Distance Meets Probabilistic Inference",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/bhattacharyya24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Hierarchical State Space Models for Continuous Sequence-to-Sequence Modeling",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/bhirangi24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Why do Variational Autoencoders Really Promote Disentanglement?",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/bhowal24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Best of Both Worlds Guarantees for Smoothed Online Quadratic Optimization",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/bhuyan24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Multi-Patch Prediction: Adapting Language Models for Time Series Representation Learning",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/bian24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Naive Bayes Classifiers over Missing Data: Decision and Poisoning",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/bian24b.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Scalable Safe Policy Improvement for Factored Multi-Agent MDPs",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/bianchi24b.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Improving fine-grained understanding in image-text pre-training",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/bica24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Position: Explain to Question not to Justify",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/biecek24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "ETHER: Efficient Finetuning of Large-Scale Models with Hyperplane Reflections",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/bini24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Incorporating Information into Shapley Values: Reweighting via a Maximum Entropy Approach",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/biparva24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Graph2Tac: Online Representation Learning of Formal Math Concepts",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/blaauwbroek24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Stability Evaluation through Distributional Perturbation Analysis",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/blanchet24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Dynamic Survival Analysis with Controlled Latent States",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/bleistein24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Beyond ELBOs: A Large-Scale Evaluation of Variational Methods for Sampling",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/blessing24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Shifted Interpolation for Differential Privacy",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/bok24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "How Spurious Features are Memorized: Precise Analysis for Random and NTK Features",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/bombari24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Towards Understanding the Word Sensitivity of Attention Layers: A Study via Random Features",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/bombari24b.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Position: Machine Learning-powered Assessments of the EU Digital Services Act Aid Quantify Policy Impacts on Online Harms",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/bonel24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "A Dynamical Model of Neural Scaling Laws",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/bordelon24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "A New Computationally Efficient Algorithm to solve Feature Selection for Functional Data Classification in High-dimensional Spaces",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/boschi24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Random matrix theory improved Fréchet mean of symmetric positive definite matrices",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/bouchard24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Improving Neural Additive Models with Bayesian Principles",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/bouchiat24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "S$Ω$I: Score-based O-INFORMATION Estimation",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/bounoua24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Integrating Multimodal Data for Joint Generative Modeling of Complex Dynamics",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/brenner24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Private Gradient Descent for Linear Regression: Tighter Error Bounds and Instance-Specific Uncertainty Estimation",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/brown24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Scalable AI Safety via Doubly-Efficient Debate",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/brown-cohen24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Genie: Generative Interactive Environments",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/bruce24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Provably Neural Active Learning Succeeds via Prioritizing Perplexing Samples",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/bu24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Tackling Prevalent Conditions in Unsupervised Combinatorial Optimization: Cardinality, Minimum, Covering, and More",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/bu24b.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Differentially Private Bias-Term Fine-tuning of Foundation Models",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/bu24c.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Bayesian Optimization of Function Networks with Partial Evaluations",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/buathong24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Robustness of Nonlinear Representation Learning",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/buchholz24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Density-Softmax: Efficient Test-time Model for Uncertainty Estimation and Robustness under Distribution Shifts",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/bui24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Semantically-correlated memories in a dense associative model",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/burns24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Estimating Distributional Treatment Effects in Randomized Experiments: Machine Learning for Variance Reduction",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/byambadalai24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Vocabulary for Universal Approximation: A Linguistic Perspective of Mapping Compositions",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/cai24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Enhancing Cross-Modal Fine-Tuning with Gradually Intermediate Modality Generation",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/cai24c.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Batch and match: black-box variational inference with a score-based divergence",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/cai24d.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Flextron: Many-in-One Flexible Large Language Model",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/cai24e.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Accelerated Algorithms for Constrained Nonconvex-Nonconcave Min-Max Optimization and Comonotone Inclusion",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/cai24f.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "LoCoCo: Dropping In Convolutions for Long Context Compression",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/cai24g.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "On Gradient-like Explanation under a Black-box Setting: When Black-box Explanations Become as Good as White-box",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/cai24h.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Sample-specific Masks for Visual Reprogramming-based Prompting",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/cai24i.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Partially Stochastic Infinitely Deep Bayesian Neural Networks",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/calvo-ordonez24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Generative Flows on Discrete State-Spaces: Enabling Multimodal Flows with Applications to Protein Co-Design",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/campbell24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Mimicking Better by Matching the Approximate Action Distribution",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/candido-ramos24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Graph Positional and Structural Encoder",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/canturk24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Successor Features for Efficient Multi-Subject Controlled Text Generation",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/cao24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Limited Preference Aided Imitation Learning from Imperfect Demonstrations",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/cao24b.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Predictive Dynamic Fusion",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/cao24c.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Can a Few Decide for Many? The Metric Distortion of Sortition",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/caragiannis24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Stealing part of a production language model",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/carlini24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Near-Optimal Regret in Linear MDPs with Aggregate Bandit Feedback",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/cassel24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Online Learning under Budget and ROI Constraints via Weak Adaptivity",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/castiglioni24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "How Smooth Is Attention?",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/castin24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Hierarchical Integral Probability Metrics: A distance on random probability measures with low sample complexity",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/catalano24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "On the Implicit Bias of Adam",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/cattaneo24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Acquiring Diverse Skills using Curriculum Reinforcement Learning with Mixture of Experts",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/celik24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Centralized Selection with Preferences in the Presence of Biases",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/celis24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Using Left and Right Brains Together: Towards Vision and Language Planning",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/cen24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Feasibility Consistent Representation Learning for Safe Reinforcement Learning",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/cen24b.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Simple Ingredients for Offline Reinforcement Learning",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/cetin24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Regularizing with Pseudo-Negatives for Continual Self-Supervised Learning",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/cha24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Auditing Private Prediction",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/chadha24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Position: On the Possibilities of AI-Generated Text Detection",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/chakraborty24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "MaxMin-RLHF: Alignment with Diverse Human Preferences",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/chakraborty24b.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Dense Reward for Free in Reinforcement Learning from Human Feedback",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/chan24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Scribble-Supervised Semantic Segmentation with Prototype-based Feature Augmentation",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/chan24b.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Feature Importance Disparities for Data Bias Investigations",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/chang24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Inferring Dynamic Networks from Marginals with Iterative Proportional Fitting",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/chang24b.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "LaMAGIC: Language-Model-based Topology Generation for Analog Integrated Circuits",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/chang24c.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "MagicPose: Realistic Human Poses and Facial Expressions Retargeting with Identity-aware Diffusion",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/chang24d.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "From Biased Selective Labels to Pseudo-Labels: An Expectation-Maximization Framework for Learning from Biased Decisions",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/chang24e.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "On the Role of Edge Dependency in Graph Generative Models",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/chanpuriya24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Target Networks and Over-parameterization Stabilize Off-policy Bootstrapping with Function Approximation",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/che24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "PlanDQ: Hierarchical Plan Orchestration via D-Conductor and Q-Performer",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/chen24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "How Interpretable Are Interpretable Graph Neural Networks?",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/chen24b.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Doubly Robust Causal Effect Estimation under Networked Interference via Targeted Learning",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/chen24c.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Feature Attribution with Necessity and Sufficiency via Dual-stage Perturbation Test for Causal Explanation",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/chen24d.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "MaSS: Multi-attribute Selective Suppression for Utility-preserving Data Transformation from an Information-theoretic Perspective",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/chen24f.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Policy-conditioned Environment Models are More Generalizable",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/chen24g.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Premise Order Matters in Reasoning with Large Language Models",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/chen24i.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Robust Classification via a Single Diffusion Model",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/chen24k.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Relational Learning in Pre-Trained Models: A Theory from Hypergraph Recovery Perspective",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/chen24l.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Towards AutoAI: Optimizing a Machine Learning System with Black-box and Differentiable Components",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/chen24m.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "CogDPM: Diffusion Probabilistic Models via Cognitive Predictive Coding",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/chen24o.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "On Interpolating Experts and Multi-Armed Bandits",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/chen24p.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Bagged Deep Image Prior for Recovering Images in the Presence of Speckle Noise",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/chen24q.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Exact Conversion of In-Context Learning to Model Weights in Linearized-Attention Transformers",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/chen24r.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Accelerated Policy Gradient for s-rectangular Robust MDPs with Large State Spaces",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/chen24s.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Accelerated Policy Gradient: On the Convergence Rates of the Nesterov Momentum for Reinforcement Learning",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/chen24t.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Offline Transition Modeling via Contrastive Energy Learning",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/chen24w.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Efficient Pareto Manifold Learning with Low-Rank Structure",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/chen24x.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Toward Adaptive Reasoning in Large Language Models with Thought Rollback",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/chen24y.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Identifiability Matters: Revealing the Hidden Recoverable Condition in Unbiased Learning to Rank",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/chen24z.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "TENG: Time-Evolving Natural Gradient for Solving PDEs With Deep Neural Nets Toward Machine Precision",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/chen24ad.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "TimeMIL: Advancing Multivariate Time Series Classification via a Time-aware Multiple Instance Learning",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/chen24af.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "AegisFL: Efficient and Flexible Privacy-Preserving Byzantine-Robust Cross-silo Federated Learning",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/chen24ag.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "MAGDi: Structured Distillation of Multi-Agent Interaction Graphs Improves Reasoning in Smaller Language Models",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/chen24ah.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "CaRiNG: Learning Temporal Causal Representation under Non-Invertible Generation Process",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/chen24ai.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Unleashing the Power of Meta-tuning for Few-shot Generalization Through Sparse Interpolated Experts",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/chen24ak.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Performative Prediction with Bandit Feedback: Learning through Reparameterization",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/chen24al.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Self-Attention through Kernel-Eigen Pair Sparse Variational Gaussian Processes",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/chen24am.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Recovering Labels from Local Updates in Federated Learning",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/chen24an.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "SelfIE: Self-Interpretation of Large Language Model Embeddings",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/chen24ao.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Locally Differentially Private Decentralized Stochastic Bilevel Optimization with Guaranteed Convergence Accuracy",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/chen24ap.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Subequivariant Reinforcement Learning in 3D Multi-Entity Physical Environments",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/chen24aq.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "A General Framework for Learning from Weak Supervision",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/chen24ar.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Diffusion Model-Augmented Behavioral Cloning",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/chen24as.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "In-Context Sharpness as Alerts: An Inner Representation Perspective for Hallucination Mitigation",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/chen24av.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Split-Ensemble: Efficient OOD-aware Ensemble via Task and Model Splitting",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/chen24aw.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Deep Demonstration Tracing: Learning Generalizable Imitator Policy for Runtime Imitation from a Single Demonstration",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/chen24ax.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "DRCT: Diffusion Reconstruction Contrastive Training towards Universal Detection of Diffusion Generated Images",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/chen24ay.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "$\\rm E(3)$-Equivariant Actor-Critic Methods for Cooperative Multi-Agent Reinforcement Learning",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/chen24az.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "FedMBridge: Bridgeable Multimodal Federated Learning",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/chen24ba.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Revealing the Dark Secrets of Extremely Large Kernel ConvNets on Robustness",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/chen24bb.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "One for All: A Universal Generator for Concept Unlearnability via Multi-Modal Alignment",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/chen24bc.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Diffusive Gibbs Sampling",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/chen24be.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Provable Risk-Sensitive Distributional Reinforcement Learning with General Function Approximation",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/chen24bf.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "$\\textttMoE-RBench$: Towards Building Reliable Language Models with Sparse Mixture-of-Experts",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/chen24bg.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "LLaGA: Large Language and Graph Assistant",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/chen24bh.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Compact Optimality Verification for Optimization Proxies",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/chen24bj.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Enhancing Implicit Shape Generators Using Topological Regularizations",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/chen24bk.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Do Models Explain Themselves? Counterfactual Simulatability of Natural Language Explanations",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/chen24bl.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "On the Trajectory Regularity of ODE-based Diffusion Sampling",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/chen24bm.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "ODIN: Disentangled Reward Mitigates Hacking in RLHF",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/chen24bn.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Stacking Deep Set Networks and Pooling by Quantiles",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/chen24bo.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "What Can Transformer Learn with Varying Depth? Case Studies on Sequence Learning Tasks",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/chen24bp.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Transformers Implement Functional Gradient Descent to Learn Non-Linear Functions In Context",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/cheng24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Reference Neural Operators: Learning the Smooth Dependence of Solutions of PDEs on Geometric Deformations",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/cheng24c.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Causal Inference out of Control: Estimating Performativity without Treatment Randomization",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/cheng24d.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "GaussianPro: 3D Gaussian Splatting with Progressive Propagation",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/cheng24f.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Characterizing Overfitting in Kernel Ridgeless Regression Through the Eigenspectrum",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/cheng24g.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Can AI Assistants Know What They Don’t Know?",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/cheng24i.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "RICE: Breaking Through the Training Bottlenecks of Reinforcement Learning with Explanation",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/cheng24j.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "RIME: Robust Preference-based Reinforcement Learning with Noisy Preferences",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/cheng24k.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Kernel Semi-Implicit Variational Inference",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/cheng24l.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Creative Text-to-Audio Generation via Synthesizer Programming",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/cherep24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Leveraging (Biased) Information: Multi-armed Bandits with Offline Data",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/cheung24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Expert Proximity as Surrogate Rewards for Single Demonstration Imitation Learning",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/chiang24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Chatbot Arena: An Open Platform for Evaluating LLMs by Human Preference",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/chiang24b.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "MS-TIP: Imputation Aware Pedestrian Trajectory Prediction",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/chib24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Enhancing Trajectory Prediction through Self-Supervised Waypoint Distortion Prediction",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/chib24b.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "How Flawed Is ECE? An Analysis via Logit Smoothing",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/chidambaram24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Peeking with PEAK: Sequential, Nonparametric Composite Hypothesis Tests for Means of Multiple Data Streams",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/cho24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Parameterized Physics-informed Neural Networks for Parameterized PDEs",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/cho24b.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Kernel Debiased Plug-in Estimation: Simultaneous, Automated Debiasing without Influence Functions for Many Target Parameters",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/cho24c.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Hard Tasks First: Multi-Task Reinforcement Learning Through Task Scheduling",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/cho24d.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Neurodegenerative Brain Network Classification via Adaptive Diffusion with Temporal Regularization",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/cho24f.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Tilt and Average : Geometric Adjustment of the Last Layer for Recalibration",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/cho24g.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Scalable Wasserstein Gradient Flow for Generative Modeling through Unbalanced Optimal Transport",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/choi24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Listwise Reward Estimation for Offline Preference-based Reinforcement Learning",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/choi24b.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "BWS: Best Window Selection Based on Sample Scores for Data Pruning across Broad Ranges",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/choi24c.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Embodied CoT Distillation From LLM To Off-the-shelf Agents",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/choi24d.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "PICLe: Eliciting Diverse Behaviors from Large Language Models with Persona In-Context Learning",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/choi24e.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "PANDA: Expanded Width-Aware Message Passing Beyond Rewiring",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/choi24f.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Online bipartite matching with imperfect advice",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/choo24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "A connection between Tempering and Entropic Mirror Descent",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/chopin24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Learning Linear Block Error Correction Codes",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/choukroun24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "A Provably Effective Method for Pruning Experts in Fine-tuned Sparse Mixture-of-Experts",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/chowdhury24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "SPABA: A Single-Loop and Probabilistic Stochastic Bilevel Algorithm Achieving Optimal Sample Complexity",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/chu24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "How Private are DP-SGD Implementations?",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/chua24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Sampling-based Multi-dimensional Recalibration",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/chung24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Graph-based Time Series Clustering for End-to-End Hierarchical Forecasting",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/cini24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Studying K-FAC Heuristics by Viewing Adam through a Second-Order Lens",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/clarke24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "$\\mathttVITS$ : Variational Inference Thompson Sampling for contextual bandits",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/clavier24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "CogBench: a large language model walks into a psychology lab",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/coda-forno24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Improving Token-Based World Models with Parallel Observation Prediction",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/cohen24b.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Perturb-and-Project: Differentially Private Similarities and Marginals",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/cohen-addad24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Multi-View Stochastic Block Models",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/cohen-addad24b.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "A Near-Linear Time Approximation Algorithm for Beyond-Worst-Case Graph Clustering",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/cohen-addad24c.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "A2Q+: Improving Accumulator-Aware Weight Quantization",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/colbert24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Position: Social Choice Should Guide AI Alignment in Dealing with Diverse Human Feedback",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/conitzer24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Statistical Inference Under Constrained Selection Bias",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/cortes-gomez24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Scaling Laws for the Value of Individual Data Points in Machine Learning",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/covert24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Time Series Diffusion in the Frequency Domain",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/crabbe24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Conformal Prediction Sets Improve Human Decision Making",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/cresswell24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Scalable High-Resolution Pixel-Space Image Synthesis with Hourglass Diffusion Transformers",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/crowson24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Generalization Bounds for Causal Regression: Insights, Guarantees and Sensitivity Analysis",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/csillag24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Major-Minor Mean Field Multi-Agent Reinforcement Learning",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/cui24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Learning Latent Space Hierarchical EBM Diffusion Models",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/cui24b.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Harmonizing Generalization and Personalization in Federated Prompt Learning",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/cui24c.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Asymptotics of feature learning in two-layer networks after one gradient-step",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/cui24d.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Ameliorate Spurious Correlations in Dataset Condensation",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/cui24e.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Et Tu Certifications: Robustness Certificates Yield Better Adversarial Examples",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/cullen24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Getting the most out of your tokenizer for pre-training and domain adaptation",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/dagan24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Fault Tolerant ML: Efficient Meta-Aggregation and Synchronous Training",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/dahan24a.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Multi-View Clustering by Inter-cluster Connectivity Guided Reward",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/dai24b.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "High-Order Contrastive Learning with Fine-grained Comparative Levels for Sparse Ordinal Tensor Completion",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/dai24c.html",
+      "level": 3,
+      "author": "PMLR"
+    },
+    {
+      "title": "Safe Reinforcement Learning using Finite-Horizon Gradient-based Estimation",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/dai24d.html",
+      "level": 3,
+      "author": "PMLR"
     }
   ]
 }

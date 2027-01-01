@@ -14,12 +14,6 @@
       "level": 1
     },
     {
-      "title": "Shopify Tutorial For Beginners 2026 - Set up Your Store in 10 Minutes",
-      "type": "Video",
-      "url": "https://www.youtube.com/watch?v=fQZntbd5QGI",
-      "level": 1
-    },
-    {
       "title": "The OFFICIAL Shopify Tutorial For Beginners (Part 1)",
       "type": "Video",
       "url": "https://www.youtube.com/watch?v=RWI59fC7Z48",
@@ -2515,6 +2509,2239 @@
       "url": "https://blog.hubspot.com/marketing/content-optimization",
       "author": "HubSpot",
       "level": 2
+    },
+    {
+      "title": "How to Structure Your Website Architecture for SEO",
+      "type": "Article",
+      "url": "https://ahrefs.com/blog/website-structure/",
+      "level": 2,
+      "author": "Ahrefs"
+    },
+    {
+      "title": "Meta Tags for SEO: A Simple Guide for Beginners",
+      "type": "Article",
+      "url": "https://ahrefs.com/blog/seo-meta-tags/",
+      "level": 2,
+      "author": "Ahrefs"
+    },
+    {
+      "title": "How to create an XML sitemap?",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/how-to-create-an-xml-sitemap/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "The Ultimate Guide to Becoming an SEO Expert",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/seo-expert/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "How to build your first AI SEO agent (full walk-through)",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/seo-ai-agent/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "Changing Domain Names & SEO: Tips to Keep Your Rankings",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/changing-domain-name-seo/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "How to Add Keywords to a Google My Business Profile",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/how-to-add-keywords-to-google-my-business/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "Ecommerce SEO Checklist: 22 Tips to Grow Your Traffic & Sales",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/ecommerce-seo-checklist/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "11 ways to use AI for SEO (+best practices & challenges)",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/ai-seo/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "How to do keyword research with Claude and Semrush",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/claude-keyword-research/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "SEO for vibe-coded websites: 9 tips & best practices",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/seo-for-vibe-coded-websites/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "Franchise SEO: How to Optimize for Local Search Results",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/franchise-seo/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "How to Use Google Analytics for SEO: 6 Best Practices",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/google-analytics-seo/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "What is agentic SEO? 8 workflows run on a live site",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/agentic-seo/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "SEO Benchmarking: What It Is & How to Track 10 Key Benchmarks",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/benchmark-seo/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "What Are Entities & Why Do They Matter for SEO?",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/entity-based-seo-strategy/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "How to use Semrush with Google Search Console",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/semrush-google-search-console/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "Keyword mapping for SEO: Guide + free template",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/keyword-mapping/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "7 Ways to Compare Keywords to Choose the Right Ones",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/compare-keywords/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "Building Trust for SEO: Why It Matters & How to Do It",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/seo-trust/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "The Ultimate Keyword Research Checklist for 2025",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/keyword-research-checklist/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "Google Local Pack: The Ultimate Guide for Better Local Rankings",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/google-local-pack/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "5 Ways to Use Google Search Console for Keyword Research",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/google-search-console-keywords/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "What Are Keyword Phrases? And How They Help Your SEO",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/keyword-phrases/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "SEO Visibility: What It Is & How to Improve It",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/seo-visibility/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "How to Use the Google Search Console Links Report",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/google-search-console-links/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "How do you optimize meta tags for SEO?",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/how-do-you-optimize-meta-tags-for-seo/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "How do you use internal linking for SEO?",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/how-do-you-use-internal-linking-for-seo/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "Importance of Content in SEO: Why it Matters + How to Create it",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/importance-content-seo/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "7 Ecommerce Link Building Strategies That Work in 2025",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/ecommerce-link-building/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "On-page SEO checklist: The complete task list for 2026",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/on-page-seo-checklist/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "SEO Roadmap: How to Create One + Free Template",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/seo-roadmap/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "The Beginner’s Guide to Deep Linking for SEO",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/deep-linking-seo/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "Ecommerce AI SEO: How to optimize online stores for LLMs",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/ecommerce-ai-seo/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "SEO for Real Estate: How To Stand Out From Your Competition",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/real-estate-seo/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "Can search engines detect AI content? (And do they care?)",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/can-search-engines-detect-ai-content/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "6 Tips to Make Your Press Release SEO Friendly in 2025",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/press-release-seo/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "A Deep Dive into SEO for Ecommerce Product Pages",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/ecommerce-product-page-seo/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "SEO and CRO: How to Combine Strategies for Better Results",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/seo-and-cro/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "How to Use SEO for Business Growth Over Time",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/seo-for-business-growth/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "SEO Reputation Management: Top Strategies for Success",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/seo-reputation-management/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "How UX and SEO Are Related (& How to Optimize for Both)",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/ux-and-seo/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "7 Google Business Profile Optimization Tips to Drive Visibility",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/google-business-profile-optimization/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "7 SEO Challenges (+ How to Overcome Them)",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/seo-challenges/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "LinkedIn SEO: Optimize Your Profile for Improved Visibility",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/linkedin-seo/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "Metrics for Local SEO: How to Measure for Better Results",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/tracking-local-seo-performance/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "NLP in SEO: What It Is & How to Use It to Optimize Your Content",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/nlp-seo/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "Finding SERP Weak Spots: A Guide to Improving Your SEO Rankings",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/finding-serp-weak-spots/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "TikTok SEO: The Ultimate Guide to Boosting Your Profile Visibility",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/tiktok-seo/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "Low Hanging Fruit SEO: Quick Wins for Your Site",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/low-hanging-fruit-seo/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "Social Signals & SEO: Do Shares + Likes Help You Rank Higher?",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/social-signals-seo/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "What is SEO analysis?",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/what-is-seo-analysis/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "How do you improve SEO on Amazon?",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/how-do-you-improve-seo-on-amazon/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "Holiday ecommerce SEO for AI search: Get on AI‘s gift list",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/holiday-ecommerce-seo-for-ai-search/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "How to Find Backlinks to Your Site + Tips for More Backlinks",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/find-backlinks/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "Semantic SEO: What It Is & 10 Tips for Success",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/semantic-seo/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "How does JavaScript impact SEO?",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/how-does-javascript-impact-seo/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "XML Sitemap: What It Is And How To Generate One",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/xml-sitemap/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "What Is a 307 Redirect? An Overview & How to Use It",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/307-redirect/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "How to Set Up an HTML Redirect (+ Alternatives)",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/html-redirect/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "How to Submit a Sitemap to Google (in 3 Simple Steps)",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/submit-sitemap-to-google/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "Long-tail keywords: the ultimate guide",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/how-to-choose-long-tail-keywords/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "7 SEO Insights to Optimize Your Content Strategy in 2025",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/seo-insights/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "SEO Results: How to Track & Measure SEO Performance",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/seo-results/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "Ultimate SEO checklist: 43 tips to optimize your website",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/seo-checklist/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "12 SEO Techniques to Boost Your Visibility and Traffic [2026]",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/seo-techniques/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "Local SEO Solutions: 8 Tips to Boost Your Site on a Local Level",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/local-seo-solutions/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "SEO Testing: What It Is & How to Test SEO in 2025 (+ 6 Ideas)",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/seo-testing/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "How to Write SEO Headlines That Rank (+ 9 Powerful Templates)",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/seo-headline/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "Webflow SEO: 8 Ways to Boost Search Performance",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/webflow-seo/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "11 Tips to Improve Your Google Maps SEO",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/google-maps-seo/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "What is SEO? A complete guide to search engine optimization",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/what-is-seo/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "What is Black Hat SEO? 9 Risky Techniques to Avoid",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/black-hat-seo/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "Link building for SEO: What works in 2026",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/link-building/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "The Complete Guide to Mobile SEO: 9 Tips & Best Practices",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/mobile-seo/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "How to Use Outreach for Link Building",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/link-building-outreach/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "What is keyword intent? How to identify and use it",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/keyword-intent/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "A Step-by-Step Guide to Local Business SEO",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/local-business-seo/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "15 SEO Hacks for Better Search Engine Rankings",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/seo-hacks/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "Multilingual SEO: What It Is & How to Do It",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/multilingual-seo/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "How to Write an SEO Blog Post: 13 Key Tips",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/seo-blog-post/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "SEO for Developers: 10 Best Practices to Know",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/seo-for-developers/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "What Is Silo SEO and Is There a Better Option?",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/silo-seo/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "SEO content: A complete guide for search and AI",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/seo-content/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "How to do prompt research for AI SEO",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/prompt-research-for-ai-seo/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "Pinterest SEO: 7 Tips to Boost Your Reach & Drive More Traffic",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/pinterest-seo/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "SEO Tasks to Boost Your Site‘s Performance and Usability",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/seo-tasks/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "SEO Localization: Tactics for Targeted Global Online Visibility",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/seo-localization/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "SEO Content Brief Guide: Everything You Need to Know",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/seo-content-brief/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "Reddit Keyword Research: How to Find Hidden SEO Opportunities",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/reddit-keyword-research/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "How to do Enterprise SEO Audit with Semrush",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/enterprise-seo-audit-with-semrush/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "SEO Ecommerce Category Pages: A Complete Optimization Guide",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/seo-ecommerce-category-pages/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "How to Track Keywords: Tips, Examples & Checklist",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/how-to-track-keywords/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "What Is Organic Traffic in Google Analytics 4? (+ Analysis Tips)",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/organic-traffic-google-analytics/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "Marketplace SEO: How to Optimize Your Online Platform",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/marketplace-seo/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "SEO at scale: How to manage SEO on a large website",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/seo-at-scale/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "How to Do a Backlink Audit (5 Simple Steps)",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/backlink-audit/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "AI SEO Tips: How to Earn Citations & Mentions in AI Search",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/ai-seo-tips/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "How to find your website’s keywords in Google Analytics 4",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/google-analytics-keywords/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "What Is a SERP Analysis & How Can You Do One?",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/serp-analysis/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "Keyword cannibalization: How to find, fix, and prevent it",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/keyword-cannibalization-guide/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "Location Page SEO: How to Create Optimized Location Pages",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/location-page-seo/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "Commercial Intent Keywords: The Complete Guide for Marketers",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/commercial-intent-keywords/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "Keyword Traffic Analysis: How to Boost SEO Results",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/keyword-traffic-analysis/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "SEO for Financial Services: What It Is & How to Do It",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/seo-for-financial-services/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "Ecommerce Keyword Research: A Practical Guide",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/ecommerce-keyword-research/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "6 Important Keyword Metrics & How to Analyze Them",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/keyword-metrics/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "How to Improve Local SEO: 11 Best Practices",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/how-to-improve-local-seo/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "Airbnb SEO: How to Optimize a Listing to Get More Bookings",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/airbnb-seo/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "SEO Plagiarism: Tools to Identify & Prevent Copycat Content",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/seo-plagiarism/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "Reveal New Growth Opportunities with More SERP Feature Data",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/serp-feature-update-2023/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "What Are SEO Keywords? How to Find & Use Them",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/seo-keywords/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "Geo-Targeting SEO: A Game-Changer for Local Businesses",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/geo-targeting-seo/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "Navigating the GBP dashboard: A Simple Local SEO Guide",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/google-business-profile-dashboard/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "How to Edit Your Google Business Profile & Stand Out",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/how-to-edit-google-business-profile/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "How to rank for the words “near me” in local search",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/near-me-keywords/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "Measure Core Web Vitals with Semrush Site Audit",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/measure-core-web-vitals/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "What is SEO Copywriting?",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/what-is-seo-copywriting/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "What is schema markup? And how to add it to your site",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/schema-markup/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "How to Set Up 301 Redirects in an .htaccess File",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/301-redirect-htaccess/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "SEO Forecasting: What Is It & Why Does It Matter?",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/seo-forecasting/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "Keyword Performance: What It Is and How to Track It",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/keyword-performance/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "Primary Keywords: The Most Critical Part of Your SEO Strategy?",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/primary-keywords/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "Data Science for SEO: What It Is & How to Apply It",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/seo-data-science/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "A Simple Guide to Seed Keywords (+5 Ways to Find Them)",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/seed-keywords/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "What is keyword analysis?",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/what-is-keyword-analysis/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "HARO Link Building: How to Get Backlinks with HARO",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/haro-link-building/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "Reddit SEO: 5-Step Guide to Search Engine & AI Visibility",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/reddit-seo/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "Shopify SEO: Optimization Guide for Beginners",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/shopify-seo/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "What are backlinks in SEO & how do I get them?",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/what-are-backlinks/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "Higher Education SEO: The Ultimate Guide for 2025",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/higher-education-seo/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "Image SEO: How to Optimize Images for Search Engines & Users",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/image-seo/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "10 tactics that actually work to get backlinks to your site in 2027",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/how-to-get-backlinks/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "SEO strategy in 2026: how to build one (+ free workbook)",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/seo-strategy/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "How to Create an Effective SEO Report in 2025 (+ Free Template)",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/seo-report/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "Crawl Budget: What Is It and Why Is It Important for SEO?",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/crawl-budget/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "12 SEO writing tips to earn visibility [2026]",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/seo-writing/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "Google Search Console Errors: Identifying and Fixing Them",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/google-search-console-errors/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "The Definitive Guide: Using Guest Blogging as a Link Building Strategy",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/using-guest-blogging-as-a-link-building-strategy/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "How Keyword Monitoring Can Transform Your Online Presence",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/keyword-monitoring/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "What Is Organic SEO? And How to Get Started in 2025",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/organic-seo/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "Restaurant SEO: What It Is & 11 Tips for Better Rankings",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/restaurant-seo/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "Types of Backlinks: Which Ones Help Your Website?",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/types-of-backlinks/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "Link Building Metrics: How to Measure and Track Success",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/link-building-metrics/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "Automotive SEO: 12 SEO Tips for Car Dealers",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/automotive-seo/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "Canonical URLs: SEO Best Practices, Common Issues, and How to Fix Them",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/canonical-url-guide/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "SEO Traffic: What It Is & 6 Ways to Increase It in 2025",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/seo-traffic-generation/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "Local SEO Backlinks: How to Build High-Quality Links",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/local-seo-backlinks/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "Crawlability & Indexability: What They Are & How They Affect SEO",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/what-are-crawlability-and-indexability-of-a-website/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "What Are Related Keywords? And 6 Ways to Find Them",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/related-keywords/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "How to Do Keyword Clustering & Why It Helps SEO",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/keyword-clustering/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "Pagination and SEO: A Complete Guide to Best Practices",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/pagination-seo/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "What Is Search Intent? How to Identify It & Optimize for It",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/search-intent/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "SEO Monitoring: A Complete Guide to Tools & Key Metrics",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/seo-monitoring/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "How Long Does SEO Take to Work? [+ Tips for Quick Results]",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/how-long-does-seo-take/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "Keyword Analysis: What It Is & How to Do It",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/keyword-analysis/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "YouTube Backlinks: Why They Matter and How to Build Them for SEO",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/youtube-backlinks/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "JavaScript SEO: How to Optimize JS for Search Engines",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/javascript-seo/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "Local SEO ranking factors: Your complete guide",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/local-seo-ranking-factors/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "How to find low-competition keywords with Semrush",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/how-to-find-low-competition-keywords-with-semrush/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "How To Prove (And Improve) SEO Performance At An Enterprise Level",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/prove-enterprise-seo-performance/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "What is the difference between on-site and off-site SEO?",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/what-is-the-difference-between-on-site-and-off-site-seo/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "What is the process of SEO?",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/what-is-the-process-of-seo/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "SEO Tutorial for Beginners: What to Prioritize (and What Not to)",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/seo-tutorial/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "Video Schema: What It Is & How to Implement It",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/video-schema/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "Multi-location SEO: How to build a scalable strategy",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/multi-location-seo/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "Etsy SEO: An 8-Step Guide",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/etsy-seo/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "Law Firm SEO: Top Tactics, Average Costs, & What to Avoid",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/law-firm-seo/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "SEO for Publishers: How to Maximize Content Visibility",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/seo-for-publishers/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "8 Bad SEO Practices to Avoid & What to Do Instead",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/bad-seo-practices/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "Navigating Travel SEO: 9 Strategies for Success",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/travel-seo/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "What Is a SERP? Search Engine Results Pages Explained",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/serp/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "9 Local On-Page SEO Tips to Improve Rankings [+ Checklist]",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/local-on-page-seo/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "How to use Google Keyword Planner",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/google-keyword-planner/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "Keyword Gap Analysis: What It Is & How to Do It",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/keyword-gap-analysis/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "What Is Programmatic SEO? Examples + How to Do It",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/programmatic-seo/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "What Is Keyword Difficulty? (& How to Measure It)",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/keyword-difficulty/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "What Are Rich Snippets? & How to Get Them in 2025",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/rich-snippets/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "What is keyword research?",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/what-is-keyword-research/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "How do you get backlinks to your website?",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/how-do-you-get-backlinks-to-your-website/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "What’s a 302 Redirect? And When Should You (Actually) Use It?",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/302-redirect/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "308 Permanent Redirect: What It Means & When to Use It",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/308-permanent-redirect/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "How to Use Keywords for SEO: 7 Best Tips",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/how-to-use-keywords-for-seo/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "What is video SEO? How to optimize for YouTube, Google & AI",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/video-seo/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "Core Web Vitals: What They Are & How to Improve Them",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/core-web-vitals/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "Off-Page SEO Checklist: Our Top 8 Tips",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/off-page-seo-checklist/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "How to Optimize Your Website for SEO (Beginner’s Guide)",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/how-to-optimize-website-for-seo/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "Homepage SEO: What Makes It Unique & How to Do It",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/homepage-seo/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "How to Use Keyword Overview to Analyze Keywords",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/how-to-use-keyword-overview/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "What are keywords? Definition, types, & how to use them",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/what-are-keywords/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "How to Determine SEO Potential: A Comprehensive Guide",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/seo-potential/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "Facebook SEO: 16 Ways to Boost Your Facebook Visibility",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/facebook-seo/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "What Is Google SEO? A Beginner’s Guide to Ranking Higher",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/google-seo/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "Keyword Density: What Is It & Does It Impact SEO?",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/keyword-density/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "SEO Product Descriptions: What They Are & How to Write Them",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/seo-product-description/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "Niche Keyword Research: 5 Ways to Find Valuable Search Terms (And 7 Tools to Help)",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/niche-keyword-research/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "10 Quick SEO Tips for Better Rankings + More Traffic",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/quick-seo-wins/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "How to Merge Google Business Profiles (and When You Shouldn’t)",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/merge-google-business-profiles/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "Keyword Stuffing in SEO: What It Is & How to Avoid It",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/keyword-stuffing/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "How to Find & Use Secondary Keywords to Boost Your SEO Traffic",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/secondary-keywords/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "How to Perform SEO Analytics: A 3-Step Guide to Success",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/seo-analytics/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "How to Find Competitor Backlinks (+ Get Them for Your Site)",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/competitor-backlinks/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "How to Track Website Metrics With One Free, Privacy-Friendly Tool",
+      "type": "Article",
+      "url": "https://ahrefs.com/blog/website-metrics/",
+      "level": 2,
+      "author": "Ahrefs"
+    },
+    {
+      "title": "A Beginner's Guide to SEO Reporting",
+      "type": "Article",
+      "url": "https://ahrefs.com/blog/seo-reporting/",
+      "level": 2,
+      "author": "Ahrefs"
+    },
+    {
+      "title": "What Is Information Gain in SEO? (and How To Add It to Your Content)",
+      "type": "Article",
+      "url": "https://ahrefs.com/blog/information-gain/",
+      "level": 2,
+      "author": "Ahrefs"
+    },
+    {
+      "title": "A Complete B2B SEO Strategy Guide",
+      "type": "Article",
+      "url": "https://ahrefs.com/blog/b2b-seo-strategy/",
+      "level": 2,
+      "author": "Ahrefs"
+    },
+    {
+      "title": "How to Write Website Content That Ranks (And People Want to Read)",
+      "type": "Article",
+      "url": "https://ahrefs.com/blog/website-content/",
+      "level": 2,
+      "author": "Ahrefs"
+    },
+    {
+      "title": "How to Find Backlinks (That You Can Replicate)",
+      "type": "Article",
+      "url": "https://ahrefs.com/blog/find-backlinks/",
+      "level": 2,
+      "author": "Ahrefs"
+    },
+    {
+      "title": "A Comprehensive On-Page SEO Checklist for 2026",
+      "type": "Article",
+      "url": "https://ahrefs.com/blog/on-page-seo-checklist/",
+      "level": 2,
+      "author": "Ahrefs"
+    },
+    {
+      "title": "On-Page SEO: How to Optimize for Robots and Readers",
+      "type": "Article",
+      "url": "https://ahrefs.com/seo/on-page-seo",
+      "level": 2,
+      "author": "Ahrefs"
+    },
+    {
+      "title": "How to Do Keyword Optimization for SEO (3 Steps)",
+      "type": "Article",
+      "url": "https://ahrefs.com/blog/keyword-optimization/",
+      "level": 2,
+      "author": "Ahrefs"
+    },
+    {
+      "title": "How to Do a SERP Analysis",
+      "type": "Article",
+      "url": "https://ahrefs.com/blog/serp-analysis/",
+      "level": 2,
+      "author": "Ahrefs"
+    },
+    {
+      "title": "How to Optimize for AI Search: A Guide for You and Your AI Agent",
+      "type": "Article",
+      "url": "https://ahrefs.com/blog/how-to-optimize-for-ai-search/",
+      "level": 2,
+      "author": "Ahrefs"
+    },
+    {
+      "title": "AI Search Strategy: 4 Pillars to Show Up More (and Right) in AI Answers",
+      "type": "Article",
+      "url": "https://ahrefs.com/blog/ai-search-strategy/",
+      "level": 2,
+      "author": "Ahrefs"
+    },
+    {
+      "title": "How to Rank in AI Overviews: What Actually Works (Based on Data, Not Speculation)",
+      "type": "Article",
+      "url": "https://ahrefs.com/blog/how-to-rank-in-ai-overviews/",
+      "level": 2,
+      "author": "Ahrefs"
+    },
+    {
+      "title": "Generative Engine Optimization: Growth Strategies and Metrics For the AI Era",
+      "type": "Article",
+      "url": "https://ahrefs.com/blog/geo-generative-engine-optimization/",
+      "level": 2,
+      "author": "Ahrefs"
+    },
+    {
+      "title": "Content Optimization: The Complete Guide",
+      "type": "Article",
+      "url": "https://ahrefs.com/blog/content-optimization/",
+      "level": 2,
+      "author": "Ahrefs"
+    },
+    {
+      "title": "Evergreen Content in the Age of AI Search: What's Changed and What Hasn't",
+      "type": "Article",
+      "url": "https://ahrefs.com/blog/evergreen-content/",
+      "level": 2,
+      "author": "Ahrefs"
+    },
+    {
+      "title": "What Is Content Decay? (And How to Fix It Before It Tanks Your Traffic)",
+      "type": "Article",
+      "url": "https://ahrefs.com/blog/content-decay/",
+      "level": 2,
+      "author": "Ahrefs"
+    },
+    {
+      "title": "Fresh Content: Why Publish Dates Make or Break Rankings and AI Visibility",
+      "type": "Article",
+      "url": "https://ahrefs.com/blog/fresh-content/",
+      "level": 2,
+      "author": "Ahrefs"
+    },
+    {
+      "title": "How to Compare Your AI Visibility Against Your Competitors",
+      "type": "Article",
+      "url": "https://ahrefs.com/blog/ai-search-competitor-analysis/",
+      "level": 2,
+      "author": "Ahrefs"
+    },
+    {
+      "title": "How to Check a Competitor’s Website Traffic and See Where It Comes From",
+      "type": "Article",
+      "url": "https://ahrefs.com/blog/competitor-traffic/",
+      "level": 2,
+      "author": "Ahrefs"
+    },
+    {
+      "title": "How to Use Google Search Console to Improve SEO",
+      "type": "Article",
+      "url": "https://ahrefs.com/blog/google-search-console/",
+      "level": 2,
+      "author": "Ahrefs"
+    },
+    {
+      "title": "The Ultimate 82-Point Checklist for SEO & AI Visibility",
+      "type": "Article",
+      "url": "https://ahrefs.com/blog/seo-ai-search-checklist/",
+      "level": 2,
+      "author": "Ahrefs"
+    },
+    {
+      "title": "UX and SEO: A Guide for Winning the Searcher, Not Just the SERP",
+      "type": "Article",
+      "url": "https://ahrefs.com/blog/ux-and-seo/",
+      "level": 2,
+      "author": "Ahrefs"
+    },
+    {
+      "title": "The Only SEO Checklist You Need [Incl. Template]",
+      "type": "Article",
+      "url": "https://ahrefs.com/blog/seo-checklist/",
+      "level": 2,
+      "author": "Ahrefs"
+    },
+    {
+      "title": "Content Pruning: Why It Works, and How to Do It",
+      "type": "Article",
+      "url": "https://ahrefs.com/blog/content-pruning/",
+      "level": 2,
+      "author": "Ahrefs"
+    },
+    {
+      "title": "Competitive Analysis: The Lean Guide (With Template)",
+      "type": "Article",
+      "url": "https://ahrefs.com/blog/competitive-analysis-guide/",
+      "level": 2,
+      "author": "Ahrefs"
+    },
+    {
+      "title": "How to Do an SEO Competitor Analysis [With Template]",
+      "type": "Article",
+      "url": "https://ahrefs.com/blog/seo-competitor-analysis/",
+      "level": 2,
+      "author": "Ahrefs"
+    },
+    {
+      "title": "How to Perform a Competitor Link Analysis in 3 Steps",
+      "type": "Article",
+      "url": "https://ahrefs.com/blog/competitor-backlink-analysis/",
+      "level": 2,
+      "author": "Ahrefs"
+    },
+    {
+      "title": "5 Simple E-commerce Link Building Tactics",
+      "type": "Article",
+      "url": "https://ahrefs.com/blog/ecommerce-link-building/",
+      "level": 2,
+      "author": "Ahrefs"
+    },
+    {
+      "title": "Search Intent in SEO: What It Is & How to Optimize for It",
+      "type": "Article",
+      "url": "https://ahrefs.com/blog/search-intent/",
+      "level": 2,
+      "author": "Ahrefs"
+    },
+    {
+      "title": "How to Target Keywords With Blog Posts (& Get More Search Traffic)",
+      "type": "Article",
+      "url": "https://ahrefs.com/blog/keywords-for-blog/",
+      "level": 2,
+      "author": "Ahrefs"
+    },
+    {
+      "title": "Keyword Intent: What It Is and How to Use It in Your SEO Strategy",
+      "type": "Article",
+      "url": "https://ahrefs.com/blog/keyword-intent/",
+      "level": 2,
+      "author": "Ahrefs"
+    },
+    {
+      "title": "How to use the organic keywords report",
+      "type": "Article",
+      "url": "https://ahrefs.com/blog/how-to-use-the-organic-keywords-report/",
+      "level": 2,
+      "author": "Ahrefs"
+    },
+    {
+      "title": "How do I see my Google Search Console performance in Ahrefs? | Help Center - Ahrefs",
+      "type": "Article",
+      "url": "https://help.ahrefs.com/en/articles/5311821-how-do-i-see-my-google-search-console-performance-in-ahrefs",
+      "level": 2,
+      "author": "Ahrefs"
+    },
+    {
+      "title": "Local SEO: The Complete Guide",
+      "type": "Article",
+      "url": "https://ahrefs.com/seo/local-seo",
+      "level": 2,
+      "author": "Ahrefs"
+    },
+    {
+      "title": "10 International SEO Best Practices + Checklist",
+      "type": "Article",
+      "url": "https://ahrefs.com/blog/international-seo/",
+      "level": 2,
+      "author": "Ahrefs"
+    },
+    {
+      "title": "Ecommerce SEO: A Beginner's Guide",
+      "type": "Article",
+      "url": "https://ahrefs.com/blog/ecommerce-seo/",
+      "level": 2,
+      "author": "Ahrefs"
+    },
+    {
+      "title": "E-commerce Blogging: 7 Steps to Grow Your Traffic & Sales",
+      "type": "Article",
+      "url": "https://ahrefs.com/blog/ecommerce-blogging/",
+      "level": 2,
+      "author": "Ahrefs"
+    },
+    {
+      "title": "SEO Writing: 8 Steps to Create Search-Optimized Content",
+      "type": "Article",
+      "url": "https://ahrefs.com/blog/seo-writing/",
+      "level": 2,
+      "author": "Ahrefs"
+    },
+    {
+      "title": "What Is A Local Citation? How They Help SEO",
+      "type": "Article",
+      "url": "https://ahrefs.com/blog/local-citations/",
+      "level": 2,
+      "author": "Ahrefs"
+    },
+    {
+      "title": "International Link Building: 9 Aspects That Might Surprise You",
+      "type": "Article",
+      "url": "https://ahrefs.com/blog/international-link-building/",
+      "level": 2,
+      "author": "Ahrefs"
+    },
+    {
+      "title": "SEO for Startups: How to Grow Search Visibility on a Budget",
+      "type": "Article",
+      "url": "https://ahrefs.com/blog/seo-for-startups/",
+      "level": 2,
+      "author": "Ahrefs"
+    },
+    {
+      "title": "Shopify SEO: A Simple Guide for Beginners",
+      "type": "Article",
+      "url": "https://ahrefs.com/blog/shopify-seo/",
+      "level": 2,
+      "author": "Ahrefs"
+    },
+    {
+      "title": "How to Automate Content Creation: A Follow-Along Guide",
+      "type": "Article",
+      "url": "https://ahrefs.com/blog/automated-content-creation/",
+      "level": 2,
+      "author": "Ahrefs"
+    },
+    {
+      "title": "Content Creation: The Complete Guide for Beginners",
+      "type": "Article",
+      "url": "https://ahrefs.com/blog/content-creation/",
+      "level": 2,
+      "author": "Ahrefs"
+    },
+    {
+      "title": "How to Build a Keyword Strategy That Gets Results",
+      "type": "Article",
+      "url": "https://ahrefs.com/blog/keyword-strategy/",
+      "level": 2,
+      "author": "Ahrefs"
+    },
+    {
+      "title": "How to Do a Basic Backlink Audit (in Under 30 Minutes)",
+      "type": "Article",
+      "url": "https://ahrefs.com/blog/backlink-audit/",
+      "level": 2,
+      "author": "Ahrefs"
+    },
+    {
+      "title": "How To Get Backlinks: Add, Ask, Earn, Buy",
+      "type": "Article",
+      "url": "https://ahrefs.com/blog/how-to-get-backlinks/",
+      "level": 2,
+      "author": "Ahrefs"
+    },
+    {
+      "title": "DIY SEO: A Basic 5-Step Guide That Anyone Can Follow",
+      "type": "Article",
+      "url": "https://ahrefs.com/blog/diy-seo/",
+      "level": 2,
+      "author": "Ahrefs"
+    },
+    {
+      "title": "11 Easy-to-Follow Tips to Optimize Your Blog Posts for SEO",
+      "type": "Article",
+      "url": "https://ahrefs.com/blog/how-to-optimize-blog-posts-for-seo/",
+      "level": 2,
+      "author": "Ahrefs"
+    },
+    {
+      "title": "How to Do a Backlink Gap Analysis (With Template)",
+      "type": "Article",
+      "url": "https://ahrefs.com/blog/backlink-gap-analysis/",
+      "level": 2,
+      "author": "Ahrefs"
+    },
+    {
+      "title": "The technical SEO checklist for search engines and AI search",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/technical-seo-checklist/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "What is technical SEO? Basics and best practices",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/technical-seo/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "The ultimate guide to creating a content marketing strategy",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/content-marketing-strategy-guide/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "How to do keyword research in 2026 (6 ways + framework)",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/keyword-research/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "10 SEO best practices for Google and AI search",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/seo-best-practices/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "SEO basics: How to do SEO for beginners",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/seo-basics/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "How to Perform a Technical SEO Audit: A 10-Step Guide (2024)",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/technical-seo-audit/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "How to Analyze a Website’s SEO: Your Step-By-Step Guide",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/seo-analysis/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "The Ultimate Guide to Content Marketing Best Practices",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/content-marketing-best-practices/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "Content Marketing for Small Businesses: 10 Steps to Succeed in 2025",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/content-marketing-for-small-businesses/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "5 Content Strategy Examples + How to Create Your Strategy",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/content-strategy-examples/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "How to use Semrush for keyword research",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/how-to-use-semrush-keyword-research/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "Google's Guide to Optimizing for Generative AI Features on Google Search | Google Search Central  |  Documentation  |  Google for Developers",
+      "type": "Docs",
+      "url": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Building the main navigation for a website  |  Articles  |  web.dev",
+      "type": "Docs",
+      "url": "https://web.dev/articles/website-navigation",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "The most effective ways to improve Core Web Vitals  |  Articles  |  web.dev",
+      "type": "Docs",
+      "url": "https://web.dev/articles/top-cwv",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Debug Network and DNS Errors for Google's Crawlers | Google Crawling Infrastructure  |  Crawling infrastructure  |  Google for Developers",
+      "type": "Docs",
+      "url": "https://developers.google.com/crawling/docs/troubleshooting/dns-network-errors",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Keyword strategy in SEO: What it is & how to create one",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/keyword-strategy/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "B2B Content Marketing Explained: Tactics From Real Teams",
+      "type": "Article",
+      "url": "https://ahrefs.com/blog/b2b-content-marketing/",
+      "level": 2,
+      "author": "Ahrefs"
+    },
+    {
+      "title": "Web optimization: How to optimize your website",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/website/web-optimization",
+      "level": 2,
+      "author": "HubSpot"
+    },
+    {
+      "title": "Content Marketing Analytics, Without the Fluff",
+      "type": "Article",
+      "url": "https://ahrefs.com/blog/content-marketing-analytics/",
+      "level": 2,
+      "author": "Ahrefs"
+    },
+    {
+      "title": "How to do keyword research",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/marketing/how-to-do-keyword-research-ht",
+      "level": 2,
+      "author": "HubSpot"
+    },
+    {
+      "title": "How to Choose Keywords for SEO + AI Search (5 Ways)",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/how-to-choose-keywords-for-seo/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "AI Keyword Research: How It Works and 9 Prompts to Start",
+      "type": "Article",
+      "url": "https://ahrefs.com/blog/ai-keyword-research/",
+      "level": 2,
+      "author": "Ahrefs"
+    },
+    {
+      "title": "How to Create an SEO Strategy [Template Included]",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/marketing/seo-strategy",
+      "level": 2,
+      "author": "HubSpot"
+    },
+    {
+      "title": "How to Find Content Ideas with Semrush",
+      "type": "Article",
+      "url": "https://www.semrush.com/blog/how-to-find-content-ideas-with-semrush/",
+      "level": 2,
+      "author": "Semrush"
+    },
+    {
+      "title": "What is an Enterprise SEO Audit & How To Do One",
+      "type": "Article",
+      "url": "https://ahrefs.com/blog/enterprise-seo-audit/",
+      "level": 2,
+      "author": "Ahrefs"
+    },
+    {
+      "title": "7 Popular White Hat Link Building Techniques (That SEOs Are Still Using Today)",
+      "type": "Article",
+      "url": "https://ahrefs.com/blog/white-hat-link-building-techniques/",
+      "level": 2,
+      "author": "Ahrefs"
+    },
+    {
+      "title": "Relationship-Based Link Building: How to Earn Trust & High-Quality Links",
+      "type": "Article",
+      "url": "https://ahrefs.com/blog/relationship-link-building/",
+      "level": 2,
+      "author": "Ahrefs"
+    },
+    {
+      "title": "Site Moves and Migrations | Google Search Central  |  Documentation  |  Google for Developers",
+      "type": "Docs",
+      "url": "https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Profile Page (ProfilePage) Schema Markup | Google Search Central  |  Documentation  |  Google for Developers",
+      "type": "Docs",
+      "url": "https://developers.google.com/search/docs/appearance/structured-data/profile-page",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Changing Your Web Hosting and SEO | Google Search Central  |  Documentation  |  Google for Developers",
+      "type": "Docs",
+      "url": "https://developers.google.com/search/docs/crawling-indexing/site-move-no-url-changes",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Fix Search-Related JavaScript Problems | Google Search Central  |  Documentation  |  Google for Developers",
+      "type": "Docs",
+      "url": "https://developers.google.com/search/docs/crawling-indexing/javascript/fix-search-javascript",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Debug Your Website Pages | Google Search Central  |  Support  |  Google for Developers",
+      "type": "Docs",
+      "url": "https://developers.google.com/search/help/debug",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "The Official Ahrefs Tutorial: How to Use Ahrefs to Improve SEO",
+      "type": "Article",
+      "url": "https://ahrefs.com/blog/ahrefs-tutorial/",
+      "level": 2,
+      "author": "Ahrefs"
+    },
+    {
+      "title": "10 SEO Issues That Really Matter & How to Fix Them",
+      "type": "Article",
+      "url": "https://ahrefs.com/blog/seo-issues/",
+      "level": 2,
+      "author": "Ahrefs"
+    },
+    {
+      "title": "Google Ranking Dropped Dramatically? (Here's What to Check)",
+      "type": "Article",
+      "url": "https://ahrefs.com/blog/google-ranking-dropped-dramatically/",
+      "level": 2,
+      "author": "Ahrefs"
+    },
+    {
+      "title": "Content Writing Explained + 8 Tips to Become a Better Writer",
+      "type": "Article",
+      "url": "https://ahrefs.com/blog/content-writing/",
+      "level": 2,
+      "author": "Ahrefs"
+    },
+    {
+      "title": "Headless Content Marketing: A New (Old) Strategy for Search",
+      "type": "Article",
+      "url": "https://ahrefs.com/blog/headless-content-marketing/",
+      "level": 2,
+      "author": "Ahrefs"
+    },
+    {
+      "title": "How to Create an XML Sitemap (and Submit It to Google)",
+      "type": "Article",
+      "url": "https://ahrefs.com/blog/how-to-create-a-sitemap/",
+      "level": 2,
+      "author": "Ahrefs"
+    },
+    {
+      "title": "Hreflang: The Easy Guide for Beginners",
+      "type": "Article",
+      "url": "https://ahrefs.com/blog/hreflang-tags/",
+      "level": 2,
+      "author": "Ahrefs"
+    },
+    {
+      "title": "Schema Markup: What It Is & How to Implement It",
+      "type": "Article",
+      "url": "https://ahrefs.com/blog/schema-markup/",
+      "level": 2,
+      "author": "Ahrefs"
+    },
+    {
+      "title": "11 Types Of Redirects & Their SEO Impact",
+      "type": "Article",
+      "url": "https://ahrefs.com/blog/redirects-for-seo/",
+      "level": 2,
+      "author": "Ahrefs"
+    },
+    {
+      "title": "WordPress SEO: 20 Tips and Best Practices",
+      "type": "Article",
+      "url": "https://ahrefs.com/blog/wordpress-seo/",
+      "level": 2,
+      "author": "Ahrefs"
+    },
+    {
+      "title": "Keyword Research: The Beginner’s Guide by Ahrefs",
+      "type": "Article",
+      "url": "https://ahrefs.com/blog/keyword-research/",
+      "level": 2,
+      "author": "Ahrefs"
+    },
+    {
+      "title": "How to Rank for a Keyword (8 Steps)",
+      "type": "Article",
+      "url": "https://ahrefs.com/blog/how-to-rank-for-keywords/",
+      "level": 2,
+      "author": "Ahrefs"
+    },
+    {
+      "title": "How to Create a Winning Content Marketing Strategy (+ Template)",
+      "type": "Article",
+      "url": "https://ahrefs.com/blog/content-marketing-strategy/",
+      "level": 2,
+      "author": "Ahrefs"
+    },
+    {
+      "title": "How to Write the Perfect Meta Description",
+      "type": "Article",
+      "url": "https://ahrefs.com/blog/meta-description/",
+      "level": 2,
+      "author": "Ahrefs"
+    },
+    {
+      "title": "A Website Migration Takes More Than A Checklist To Be Successful",
+      "type": "Article",
+      "url": "https://ahrefs.com/blog/website-migration/",
+      "level": 2,
+      "author": "Ahrefs"
+    },
+    {
+      "title": "Alt Text for SEO: How to Optimize Your Images",
+      "type": "Article",
+      "url": "https://ahrefs.com/blog/alt-text",
+      "level": 2,
+      "author": "Ahrefs"
+    },
+    {
+      "title": "How to Use Keywords for SEO: The Complete Beginner’s Guide",
+      "type": "Article",
+      "url": "https://ahrefs.com/blog/how-to-use-keywords-for-seo/",
+      "level": 2,
+      "author": "Ahrefs"
+    },
+    {
+      "title": "How to Create a Content Map: Traditional Way & Ahrefs' Way",
+      "type": "Article",
+      "url": "https://ahrefs.com/blog/content-map/",
+      "level": 2,
+      "author": "Ahrefs"
+    },
+    {
+      "title": "How to Find and Choose the Right Keywords for SEO",
+      "type": "Article",
+      "url": "https://ahrefs.com/blog/how-to-choose-keywords-for-seo/",
+      "level": 2,
+      "author": "Ahrefs"
+    },
+    {
+      "title": "Robots Meta Tag & X-Robots-Tag: Everything You Need to Know",
+      "type": "Article",
+      "url": "https://ahrefs.com/blog/meta-robots/",
+      "level": 2,
+      "author": "Ahrefs"
+    },
+    {
+      "title": "When Should You Worry About Crawl Budget?",
+      "type": "Article",
+      "url": "https://ahrefs.com/blog/crawl-budget/",
+      "level": 2,
+      "author": "Ahrefs"
+    },
+    {
+      "title": "Canonical Tags Explained: Why They Matter For SEO",
+      "type": "Article",
+      "url": "https://ahrefs.com/blog/canonical-tags/",
+      "level": 2,
+      "author": "Ahrefs"
+    },
+    {
+      "title": "Internal Links for SEO: An Actionable Guide",
+      "type": "Article",
+      "url": "https://ahrefs.com/blog/internal-links-for-seo/",
+      "level": 2,
+      "author": "Ahrefs"
+    },
+    {
+      "title": "What Are Core Web Vitals (CWVs) & How To Improve Them",
+      "type": "Article",
+      "url": "https://ahrefs.com/blog/advanced-pagespeed-guide",
+      "level": 2,
+      "author": "Ahrefs"
+    },
+    {
+      "title": "How to Do an SEO Log File Analysis [Template Included]",
+      "type": "Article",
+      "url": "https://ahrefs.com/blog/log-file-analysis/",
+      "level": 2,
+      "author": "Ahrefs"
+    },
+    {
+      "title": "React SEO: Best Practices to Make It SEO-Friendly",
+      "type": "Article",
+      "url": "https://ahrefs.com/blog/react-seo/",
+      "level": 2,
+      "author": "Ahrefs"
+    },
+    {
+      "title": "Mobile SEO: 10 Optimization Tips to Build a Mobile-Friendly Site",
+      "type": "Article",
+      "url": "https://ahrefs.com/blog/mobile-seo/",
+      "level": 2,
+      "author": "Ahrefs"
+    },
+    {
+      "title": "Republishing Content for SEO & AI: How to Update Posts (Not Just Change Dates)",
+      "type": "Article",
+      "url": "https://ahrefs.com/blog/republishing-content/",
+      "level": 2,
+      "author": "Ahrefs"
+    },
+    {
+      "title": "Follow Our Content Audit Process (Template Included)",
+      "type": "Article",
+      "url": "https://ahrefs.com/blog/content-audit/",
+      "level": 2,
+      "author": "Ahrefs"
+    },
+    {
+      "title": "The SEO Process in a Nutshell (Updated for AI Search)",
+      "type": "Article",
+      "url": "https://ahrefs.com/blog/seo-process/",
+      "level": 2,
+      "author": "Ahrefs"
+    },
+    {
+      "title": "How to Find and Fix Broken Links (to Reclaim Valuable \"Link Juice\")",
+      "type": "Article",
+      "url": "https://ahrefs.com/blog/fix-broken-links/",
+      "level": 2,
+      "author": "Ahrefs"
+    },
+    {
+      "title": "Keyword Analysis for SEO: Deciding if (And How) to Target a Keyword",
+      "type": "Article",
+      "url": "https://ahrefs.com/blog/keyword-analysis-for-seo/",
+      "level": 2,
+      "author": "Ahrefs"
+    },
+    {
+      "title": "How to Combine SEO and Content Marketing (The Ahrefs’ Way)",
+      "type": "Article",
+      "url": "https://ahrefs.com/blog/seo-content-marketing/",
+      "level": 2,
+      "author": "Ahrefs"
     }
   ]
 }

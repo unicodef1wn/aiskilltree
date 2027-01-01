@@ -3145,12 +3145,6 @@
       "level": 4
     },
     {
-      "title": "AMEGA-benchmark/README.md at main · DATEXIS/AMEGA-benchmark · GitHub",
-      "type": "Repo",
-      "url": "https://github.com/DATEXIS/AMEGA-benchmark/blob/main/README.md",
-      "level": 4
-    },
-    {
       "title": "GitHub - Wisedocs-AI/medical-long-context-reasoning: MLCR (Medical Long Context Reasoning) is an open-source benchmark and evaluation harness for measuring how well large language models reason over long medical documents. · GitHub",
       "type": "Repo",
       "url": "https://github.com/Wisedocs-AI/medical-long-context-reasoning",
@@ -10544,24 +10538,10 @@
       "level": 3
     },
     {
-      "title": "Data Sources | Springer Nature Link",
-      "type": "Course",
-      "url": "https://link.springer.com/chapter/10.1007/978-3-319-99713-1_1",
-      "author": "Springer / Maastricht University",
-      "level": 3
-    },
-    {
       "title": "19 Privacy & Federated Learning - The Clinical AI Field Guide",
       "type": "Course",
       "url": "https://book.clinicalai.guide/chapters/17-privacy-federated.html",
       "author": "University of Pennsylvania",
-      "level": 3
-    },
-    {
-      "title": "Data at Scale | Springer Nature Link",
-      "type": "Course",
-      "url": "https://link.springer.com/chapter/10.1007/978-3-319-99713-1_2",
-      "author": "Springer / Maastricht University",
       "level": 3
     },
     {
@@ -10768,13 +10748,6 @@
       "level": 2
     },
     {
-      "title": "Foundations of Causal ML | Springer Nature Link",
-      "type": "Course",
-      "url": "https://link.springer.com/chapter/10.1007/978-3-031-39355-6_4",
-      "author": "Springer / University of Minnesota",
-      "level": 3
-    },
-    {
       "title": "Chapter 2: Data Transformation & Augmentation - Clinical AI Curriculum",
       "type": "Course",
       "url": "https://timothy22000.github.io/clinical-ai-curriculum/chapters/ch02-augmentation/",
@@ -10852,13 +10825,6 @@
       "level": 3
     },
     {
-      "title": "Evaluation | Springer Nature Link",
-      "type": "Course",
-      "url": "https://link.springer.com/chapter/10.1007/978-3-031-39355-6_9",
-      "author": "Springer / University of Minnesota",
-      "level": 3
-    },
-    {
       "title": "Overfitting, Underfitting and General Model Overconfidence and Under-Performance Pitfalls and Best Practices in Machine Learning and AI | Springer Nature Link",
       "type": "Course",
       "url": "https://link.springer.com/chapter/10.1007/978-3-031-39355-6_10",
@@ -10890,13 +10856,6 @@
       "title": "Considerations for Specialized Health AI & ML Modelling and Applications: Imaging—Through the Perspective of Dermatology | Springer Nature Link",
       "type": "Course",
       "url": "https://link.springer.com/chapter/10.1007/978-3-031-39355-6_15",
-      "author": "Springer / University of Minnesota",
-      "level": 3
-    },
-    {
-      "title": "Reporting Standards, Certification/Accreditation, and Reproducibility | Springer Nature Link",
-      "type": "Course",
-      "url": "https://link.springer.com/chapter/10.1007/978-3-031-39355-6_17",
       "author": "Springer / University of Minnesota",
       "level": 3
     },
@@ -10969,6 +10928,321 @@
       "url": "https://tutorial.rise-miccai.org/retina-classification-using-cnn",
       "author": "RISE-MICCAI",
       "level": 3
+    },
+    {
+      "title": "Machine Learning for Patient Stratification and Classification Part 1: Data Preparation and Analysis | Springer Nature Link",
+      "type": "Course",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-030-47994-7_9",
+      "level": 3,
+      "author": "Springer, Leveraging Data Science for Global Health"
+    },
+    {
+      "title": "Medical Image Recognition: An Explanation and Hands-On Example of Convolutional Networks | Springer Nature Link",
+      "type": "Course",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-030-47994-7_16",
+      "level": 3,
+      "author": "Springer, Leveraging Data Science for Global Health"
+    },
+    {
+      "title": "Machine Learning for Patient Stratification and Classification Part 3: Supervised Learning | Springer Nature Link",
+      "type": "Course",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-030-47994-7_11",
+      "level": 3,
+      "author": "Springer, Leveraging Data Science for Global Health"
+    },
+    {
+      "title": "Machine Learning for Clinical Predictive Analytics | Springer Nature Link",
+      "type": "Course",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-030-47994-7_12",
+      "level": 3,
+      "author": "Springer, Leveraging Data Science for Global Health"
+    },
+    {
+      "title": "Robust Predictive Models in Clinical Data—Random Forest and Support Vector Machines | Springer Nature Link",
+      "type": "Course",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-030-47994-7_13",
+      "level": 3,
+      "author": "Springer, Leveraging Data Science for Global Health"
+    },
+    {
+      "title": "Introduction to Clinical Natural Language Processing with Python | Springer Nature Link",
+      "type": "Course",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-030-47994-7_14",
+      "level": 3,
+      "author": "Springer, Leveraging Data Science for Global Health"
+    },
+    {
+      "title": "Machine Learning for Patient Stratification and Classification Part 2: Unsupervised Learning with Clustering | Springer Nature Link",
+      "type": "Course",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-030-47994-7_10",
+      "level": 3,
+      "author": "Springer, Leveraging Data Science for Global Health"
+    },
+    {
+      "title": "Build a Tabular Baseline",
+      "type": "Course",
+      "url": "https://medical-event-data-standard.github.io/docs/tutorials/build_a_model_tabular",
+      "level": 3,
+      "author": "Авторы учебного проекта"
+    },
+    {
+      "title": "Build a Neural Network",
+      "type": "Course",
+      "url": "https://medical-event-data-standard.github.io/docs/tutorials/build_a_model_NN",
+      "level": 3,
+      "author": "Авторы учебного проекта"
+    },
+    {
+      "title": "APRIL-MedSeg/docs/tutorial/07_foundation.md at main · juntaoJianggavin/APRIL-MedSeg · GitHub",
+      "type": "Course",
+      "url": "https://github.com/juntaoJianggavin/APRIL-MedSeg/blob/main/docs/tutorial/07_foundation.md",
+      "level": 3,
+      "author": "APRIL-MedSeg"
+    },
+    {
+      "title": "Extracting a Prediction Task",
+      "type": "Course",
+      "url": "https://medical-event-data-standard.github.io/docs/tutorials/extracting_prediction_tasks",
+      "level": 3,
+      "author": "Авторы учебного проекта"
+    },
+    {
+      "title": "Disease trajectories and patient fates",
+      "type": "Course",
+      "url": "https://ehrapy.readthedocs.io/en/latest/tutorials/notebooks/trajectories.html",
+      "level": 3,
+      "author": "Авторы учебного проекта"
+    },
+    {
+      "title": "Finding patient subgroups",
+      "type": "Course",
+      "url": "https://ehrapy.readthedocs.io/en/latest/tutorials/notebooks/subgroups.html",
+      "level": 3,
+      "author": "Авторы учебного проекта"
+    },
+    {
+      "title": "Getting Familiar with MEDS",
+      "type": "Course",
+      "url": "https://medical-event-data-standard.github.io/docs/tutorials/MEDS_intro",
+      "level": 3,
+      "author": "Авторы учебного проекта"
+    },
+    {
+      "title": "Training And Evaluation Basics - Medical Image Segmentation Architectures",
+      "type": "Article",
+      "url": "https://leonsilva15.github.io/medical-image-segmentation-architectures/foundations/training-and-evaluation-basics/",
+      "level": 3,
+      "author": "Medical Image Segmentation Architectures"
+    },
+    {
+      "title": "Evaluation Metrics - Medical Image Segmentation Architectures",
+      "type": "Article",
+      "url": "https://leonsilva15.github.io/medical-image-segmentation-architectures/foundations/evaluation-metrics/",
+      "level": 3,
+      "author": "Medical Image Segmentation Architectures"
+    },
+    {
+      "title": "Cookbook - Medical Image Segmentation Architectures",
+      "type": "Article",
+      "url": "https://leonsilva15.github.io/medical-image-segmentation-architectures/architectures/unet/cookbook/",
+      "level": 3,
+      "author": "Medical Image Segmentation Architectures"
+    },
+    {
+      "title": "How To Read An Architecture - Medical Image Segmentation Architectures",
+      "type": "Article",
+      "url": "https://leonsilva15.github.io/medical-image-segmentation-architectures/foundations/how-to-read-an-architecture/",
+      "level": 3,
+      "author": "Medical Image Segmentation Architectures"
+    },
+    {
+      "title": "FCN - Medical Image Segmentation Architectures",
+      "type": "Article",
+      "url": "https://leonsilva15.github.io/medical-image-segmentation-architectures/architectures/fcn/",
+      "level": 3,
+      "author": "Medical Image Segmentation Architectures"
+    },
+    {
+      "title": "5.1 Preprocessing (with modality differences in mind) | Medical Imaging Primer",
+      "type": "Article",
+      "url": "https://datawhalechina.github.io/med-imaging-primer/en/guide/ch05/01-preprocessing.html",
+      "level": 3,
+      "author": "Datawhale"
+    },
+    {
+      "title": "Capstone · End-to-End Clinical ML Pipeline",
+      "type": "Course",
+      "url": "https://zia207.github.io/Health-Analytics-with-Python/MOD04_NB08_Capstone_ML_Pipeline.html",
+      "level": 3,
+      "author": "Health Analytics with Python"
+    },
+    {
+      "title": "Capstone · End-to-End Clinical NLP Pipeline",
+      "type": "Course",
+      "url": "https://zia207.github.io/Health-Analytics-with-Python/MOD05_NB08_Capstone_Clinical_NLP.html",
+      "level": 3,
+      "author": "Health Analytics with Python"
+    },
+    {
+      "title": "Clinical Text Preprocessing",
+      "type": "Course",
+      "url": "https://zia207.github.io/Health-Analytics-with-Python/MOD05_NB01_Clinical_Text_Preprocessing.html",
+      "level": 3,
+      "author": "Health Analytics with Python"
+    },
+    {
+      "title": "FastAPI for Clinical Model Serving",
+      "type": "Course",
+      "url": "https://zia207.github.io/Health-Analytics-with-Python/MOD08_NB05_FastAPI_Serving.html",
+      "level": 3,
+      "author": "Health Analytics with Python"
+    },
+    {
+      "title": "Model Cards & Clinical AI Governance",
+      "type": "Course",
+      "url": "https://zia207.github.io/Health-Analytics-with-Python/MOD08_NB07_ModelCards_Governance.html",
+      "level": 3,
+      "author": "Health Analytics with Python"
+    },
+    {
+      "title": "Clinical Model Evaluation",
+      "type": "Course",
+      "url": "https://zia207.github.io/Health-Analytics-with-Python/MOD04_NB04_Clinical_Model_Evaluation.html",
+      "level": 3,
+      "author": "Health Analytics with Python"
+    },
+    {
+      "title": "Three Clinical Prediction Models",
+      "type": "Course",
+      "url": "https://zia207.github.io/Health-Analytics-with-Python/MOD04_NB07_Clinical_Prediction_Models.html",
+      "level": 3,
+      "author": "Health Analytics with Python"
+    },
+    {
+      "title": "Word Embeddings & Word2Vec",
+      "type": "Course",
+      "url": "https://zia207.github.io/Health-Analytics-with-Python/MOD05_NB04_Word_Embeddings.html",
+      "level": 3,
+      "author": "Health Analytics with Python"
+    },
+    {
+      "title": "Clinical Named Entity Recognition",
+      "type": "Course",
+      "url": "https://zia207.github.io/Health-Analytics-with-Python/MOD05_NB02_Clinical_NER.html",
+      "level": 3,
+      "author": "Health Analytics with Python"
+    },
+    {
+      "title": "TF-IDF & Clinical Text Classification",
+      "type": "Course",
+      "url": "https://zia207.github.io/Health-Analytics-with-Python/MOD05_NB03_TF_IDF_Classification.html",
+      "level": 3,
+      "author": "Health Analytics with Python"
+    },
+    {
+      "title": "Clinical BERT (BioBERT & ClinicalBERT)",
+      "type": "Course",
+      "url": "https://zia207.github.io/Health-Analytics-with-Python/MOD05_NB05_Clinical_BERT.html",
+      "level": 3,
+      "author": "Health Analytics with Python"
+    },
+    {
+      "title": "Bias Fairness",
+      "type": "Article",
+      "url": "https://clinical-informatics.github.io/09-ai-in-medicine/track-05-bias-fairness/",
+      "level": 3,
+      "author": "Clinical Informatics Open Curriculum"
+    },
+    {
+      "title": "De Identification",
+      "type": "Article",
+      "url": "https://clinical-informatics.github.io/10-nlp-clinical-text/track-03-de-identification/",
+      "level": 3,
+      "author": "Clinical Informatics Open Curriculum"
+    },
+    {
+      "title": "Evaluating Nlp",
+      "type": "Article",
+      "url": "https://clinical-informatics.github.io/10-nlp-clinical-text/track-05-evaluating-nlp/",
+      "level": 3,
+      "author": "Clinical Informatics Open Curriculum"
+    },
+    {
+      "title": "ML Pipeline Setup & Train/Test Splits",
+      "type": "Course",
+      "url": "https://zia207.github.io/Health-Analytics-with-Python/MOD04_NB01_Pipeline_Splits.html",
+      "level": 3,
+      "author": "Health Analytics with Python"
+    },
+    {
+      "title": "Decision Trees & Random Forest",
+      "type": "Course",
+      "url": "https://zia207.github.io/Health-Analytics-with-Python/MOD04_NB02_DecisionTree_RandomForest.html",
+      "level": 3,
+      "author": "Health Analytics with Python"
+    },
+    {
+      "title": "5.2 Segmentation: U-Net and its variants | Medical Imaging Primer",
+      "type": "Course",
+      "url": "https://datawhalechina.github.io/med-imaging-primer/en/guide/ch05/02-segmentation.html",
+      "level": 3,
+      "author": "Datawhale"
+    },
+    {
+      "title": "Session 11: Evidential Deep Learning — UQMIA",
+      "type": "Course",
+      "url": "https://benyamin-gheiji.github.io/Uncertainty-Quantification-Medical-Imaging-Analysis/session-11.html",
+      "level": 3,
+      "author": "UQMIA"
+    },
+    {
+      "title": "Session 16: Calibration — UQMIA",
+      "type": "Course",
+      "url": "https://benyamin-gheiji.github.io/Uncertainty-Quantification-Medical-Imaging-Analysis/session-16.html",
+      "level": 3,
+      "author": "UQMIA"
+    },
+    {
+      "title": "5.4 Image Augmentation and Restoration | Medical Imaging Primer",
+      "type": "Course",
+      "url": "https://datawhalechina.github.io/med-imaging-primer/en/guide/ch05/04-enhancement.html",
+      "level": 3,
+      "author": "Datawhale"
+    },
+    {
+      "title": "Session 1: Why Uncertainty Matters in Medicine — UQMIA",
+      "type": "Course",
+      "url": "https://benyamin-gheiji.github.io/Uncertainty-Quantification-Medical-Imaging-Analysis/session-1.html",
+      "level": 3,
+      "author": "UQMIA"
+    },
+    {
+      "title": "Session 5: Variational Inference — UQMIA",
+      "type": "Course",
+      "url": "https://benyamin-gheiji.github.io/Uncertainty-Quantification-Medical-Imaging-Analysis/session-5.html",
+      "level": 3,
+      "author": "UQMIA"
+    },
+    {
+      "title": "Session 9: Deep Ensembles — UQMIA",
+      "type": "Course",
+      "url": "https://benyamin-gheiji.github.io/Uncertainty-Quantification-Medical-Imaging-Analysis/session-9.html",
+      "level": 3,
+      "author": "UQMIA"
+    },
+    {
+      "title": "Session 4: The Bayesian Perspective — UQMIA",
+      "type": "Course",
+      "url": "https://benyamin-gheiji.github.io/Uncertainty-Quantification-Medical-Imaging-Analysis/session-4.html",
+      "level": 3,
+      "author": "UQMIA"
+    },
+    {
+      "title": "Session 7: MC Dropout — UQMIA",
+      "type": "Course",
+      "url": "https://benyamin-gheiji.github.io/Uncertainty-Quantification-Medical-Imaging-Analysis/session-7.html",
+      "level": 3,
+      "author": "UQMIA"
     }
   ]
 }

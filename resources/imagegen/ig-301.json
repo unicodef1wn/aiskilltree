@@ -7903,6 +7903,2113 @@
       "url": "https://docs.comfy.org/tutorials/video/wan/wan2-2-s2v",
       "author": "Comfy Org",
       "level": 3
+    },
+    {
+      "title": "Hunyuan3D 2.0 ComfyUI Workflows - Single & Multi-View Guide | ComfyUI Wiki",
+      "type": "Course",
+      "url": "https://comfyui-wiki.com/en/tutorial/advanced/3d/huanyuan3d-2",
+      "level": 2,
+      "author": "ComfyUI Wiki"
+    },
+    {
+      "title": "Wan2.2 Workflow + Guide: Turn Text Into Cinematic Video",
+      "type": "Course",
+      "url": "https://learn.thinkdiffusion.com/wan2-2-workflow-guide-turn-text-into-cinematic-video/",
+      "level": 2,
+      "author": "ThinkDiffusion"
+    },
+    {
+      "title": "FLUX.1 Kontext Dev in ComfyUI: Download, GGUF Workflows and Prompts | ComfyUI Wiki",
+      "type": "Course",
+      "url": "https://comfyui-wiki.com/en/tutorial/advanced/image/flux/flux-1-kontext",
+      "level": 2,
+      "author": "ComfyUI Wiki"
+    },
+    {
+      "title": "Transform Videos with AI: Dancing Noodles Tutorial",
+      "type": "Course",
+      "url": "https://learn.thinkdiffusion.com/transform-videos-with-ai-dancing-noodles-step-by-step-tutorial/",
+      "level": 2,
+      "author": "ThinkDiffusion"
+    },
+    {
+      "title": "ComfyUI HiDream-I1 fp8, gguf, nf4 Text-to-Image Workflow Example - Complete Guide | ComfyUI Wiki",
+      "type": "Course",
+      "url": "https://comfyui-wiki.com/en/tutorial/advanced/image/hidream/i1-t2i",
+      "level": 2,
+      "author": "ComfyUI Wiki"
+    },
+    {
+      "title": "Wan2.1 Video Generation in ComfyUI: T2V, I2V & V2V Guide | ComfyUI Wiki",
+      "type": "Course",
+      "url": "https://comfyui-wiki.com/en/tutorial/advanced/video/wan2.1/wan2-1-video-model",
+      "level": 2,
+      "author": "ComfyUI Wiki"
+    },
+    {
+      "title": "FantasyTalking: Where Every Images Tells a Moving Story",
+      "type": "Course",
+      "url": "https://learn.thinkdiffusion.com/fantasytalking-where-every-images-tells-a-moving-story/",
+      "level": 2,
+      "author": "ThinkDiffusion"
+    },
+    {
+      "title": "Pushing Boundaries in AI Video Generation with Skyreels and Hunyuan",
+      "type": "Course",
+      "url": "https://learn.thinkdiffusion.com/pushing-boundaries-in-ai-video-generation-with-skyreels-and-hunyuan/",
+      "level": 2,
+      "author": "ThinkDiffusion"
+    },
+    {
+      "title": "Qwen-Image ComfyUI: Native, GGUF and Nunchaku Workflows | ComfyUI Wiki",
+      "type": "Course",
+      "url": "https://comfyui-wiki.com/en/tutorial/advanced/image/qwen/qwen-image",
+      "level": 2,
+      "author": "ComfyUI Wiki"
+    },
+    {
+      "title": "Pika H3 Flex ComfyUI Workflows - ComfyUI",
+      "type": "Course",
+      "url": "https://docs.comfy.org/tutorials/video/pika/pika-h3-flex",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Turning Words Into Action: The Magic of CogVideoX",
+      "type": "Course",
+      "url": "https://learn.thinkdiffusion.com/turning-images-into-action-the-magic-of-cogvideox-ai/",
+      "level": 2,
+      "author": "ThinkDiffusion"
+    },
+    {
+      "title": "MiniMax H3 ComfyUI Workflow: Download T2V, I2V and R2V Guide | ComfyUI Wiki",
+      "type": "Course",
+      "url": "https://comfyui-wiki.com/en/tutorial/advanced/video/minimax/minimax-h3",
+      "level": 2,
+      "author": "ComfyUI Wiki"
+    },
+    {
+      "title": "Cosmos Predict2 Video2World in ComfyUI: Image to Video Generation - ComfyUI",
+      "type": "Course",
+      "url": "https://docs.comfy.org/tutorials/video/cosmos/cosmos-predict2-video2world",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Precision in Flux Art: Harnessing the Power of ControlNet",
+      "type": "Course",
+      "url": "https://learn.thinkdiffusion.com/flux-with-controlnet-quick-guide/",
+      "level": 2,
+      "author": "ThinkDiffusion"
+    },
+    {
+      "title": "Flux.1 Krea Dev, GGUF, Nunchaku Versions ComfyUI Complete Usage Guide Tutorial | ComfyUI Wiki",
+      "type": "Course",
+      "url": "https://comfyui-wiki.com/en/tutorial/advanced/image/flux/flux-1-krea-dev",
+      "level": 2,
+      "author": "ComfyUI Wiki"
+    },
+    {
+      "title": "HunyuanVideo 1.5 in ComfyUI: T2V and I2V on Consumer GPUs - ComfyUI",
+      "type": "Course",
+      "url": "https://docs.comfy.org/tutorials/video/hunyuan/hunyuan-video-1-5",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "OmniGen: Bring Your Vision to Life with Simple Instructions",
+      "type": "Course",
+      "url": "https://learn.thinkdiffusion.com/omnigen-bring-your-vision-to-life-with-simple-instructions/",
+      "level": 2,
+      "author": "ThinkDiffusion"
+    },
+    {
+      "title": "ComfyUI-LTXVideo: LTX Video Workflow Guide for ComfyUI | ComfyUI Wiki",
+      "type": "Course",
+      "url": "https://comfyui-wiki.com/en/tutorial/advanced/ltx-video-workflow-step-by-step-guide",
+      "level": 2,
+      "author": "ComfyUI Wiki"
+    },
+    {
+      "title": "Kandinsky 5.0 in ComfyUI: Text-to-Video and Image-to-Video - ComfyUI",
+      "type": "Course",
+      "url": "https://docs.comfy.org/tutorials/video/kandinsky/kandinsky-5",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Enhanced Video Generation with Hunyuan and LoRA",
+      "type": "Course",
+      "url": "https://learn.thinkdiffusion.com/enhanced-video-generation-with-hunyuan-and-lora/",
+      "level": 2,
+      "author": "ThinkDiffusion"
+    },
+    {
+      "title": "Wan2.1 Fun Control ComfyUI Workflows | ComfyUI Wiki",
+      "type": "Course",
+      "url": "https://comfyui-wiki.com/en/tutorial/advanced/video/wan2.1/fun-control",
+      "level": 2,
+      "author": "ComfyUI Wiki"
+    },
+    {
+      "title": "Wan ATI Native Workflow - ComfyUI",
+      "type": "Course",
+      "url": "https://docs.comfy.org/tutorials/video/wan/wan-ati",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "HunyuanVideo I2V in ComfyUI: Image-to-Video Workflow Guide | ComfyUI Wiki",
+      "type": "Course",
+      "url": "https://comfyui-wiki.com/en/tutorial/advanced/hunyuan-image-to-video-workflow-guide-and-example",
+      "level": 2,
+      "author": "ComfyUI Wiki"
+    },
+    {
+      "title": "MiniMax H3 Fun ControlNet Union: Pose, Depth, and Canny Control - ComfyUI",
+      "type": "Course",
+      "url": "https://docs.comfy.org/tutorials/video/minimax/minimax-h3-fun-controlnet",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "ComfyUI Sonic Workflow for Digital Human Video Generation | ComfyUI Wiki",
+      "type": "Course",
+      "url": "https://comfyui-wiki.com/en/tutorial/advanced/sonic-video",
+      "level": 2,
+      "author": "ComfyUI Wiki"
+    },
+    {
+      "title": "Stable Diffusion 3.5 Workflow Tutorial in ComfyUI | ComfyUI Wiki",
+      "type": "Course",
+      "url": "https://comfyui-wiki.com/en/tutorial/advanced/stable-diffusion-3-5-comfyui-workflow",
+      "level": 2,
+      "author": "ComfyUI Wiki"
+    },
+    {
+      "title": "Wan2.2 Fun Control ComfyUI: Official, Kijai and GGUF Workflows | ComfyUI Wiki",
+      "type": "Course",
+      "url": "https://comfyui-wiki.com/en/tutorial/advanced/video/wan2.2/wan2-2-fun-control",
+      "level": 2,
+      "author": "ComfyUI Wiki"
+    },
+    {
+      "title": "How to Use Multiple ControlNets in ComfyUI | ComfyUI Wiki",
+      "type": "Course",
+      "url": "https://comfyui-wiki.com/en/tutorial/advanced/how-to-use-muti-contorlnet-in-comfyui",
+      "level": 2,
+      "author": "ComfyUI Wiki"
+    },
+    {
+      "title": "Qwen-Image-Layered ComfyUI Workflow Usage Guide | ComfyUI Wiki",
+      "type": "Course",
+      "url": "https://comfyui-wiki.com/en/tutorial/advanced/image/qwen/qwen-image-layered",
+      "level": 2,
+      "author": "ComfyUI Wiki"
+    },
+    {
+      "title": "Sprite Sheet Generator Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/sprite-sheet-generator-fe5600667e2c/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Selfie + Text Prompt to Studio Photoshoot… Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/selfie-text-prompt-to-studio-photoshoot-doodle-cf405c0f714c/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Sky Replacement Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/sky-replacement-537cf7f1f745/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Squish Anything with LTX-2 I2V and LoRA Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/squish-anything-with-ltx-2-i2v-and-lora-c666b9b4014e/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Stylize Video - Frame by Frame - Flux.2… Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/stylize-video-frame-by-frame-flux-2-klein-4b-41f029c74cd4/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Shot Edit: LTX VFX Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/shot-edit-ltx-vfx/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Sharpen a product photo Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/sharpen-product-photo/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Single Image to Animated Sprite Sheet Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/single-image-to-animated-sprite-sheet-5cef286d4c51/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Single Image to Multiple Consistent Shots Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/single-image-to-multiple-consistent-shots-9717b437111c/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "VFX - Bullet Time Effect Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/vfx-bullet-time-effect-7a6ab8b6e694/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Swap Product Into a Reference AD Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/swap-product-into-a-reference-ad-57eb4f2ddb92/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Video Face Swap Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/video-face-swap-bed989744195/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Swap Product in Character’s Hand, UGC Style Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/swap-product-in-character-s-hand-ugc-style-a58c512532df/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "TripoSplat: Image to Gaussian Splat Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/triposplat-image-to-gaussian-splat/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Vidu Q3 Audio-Visual Video Generation Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/vidu-q3-audio-visual-video-generation-f6be37ba0bde/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Surface Normal Estimation: Marigold V2 Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/surface-normal-estimation-marigold-v2/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Sync 3: Talking Image Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/sync-3-talking-image/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Sync 3: Video Lip-Sync Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/sync-3-video-lip-sync/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Remove Background: Bria Transparent Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/transparent-video-background-bria/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Video Remake: Viggle Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/video-remake-viggle/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Video Remix: Viggle Transparent Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/video-remix-viggle-transparent/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Video Upscale: RelayVSR 2x Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/video-upscale-relayvsr-2x/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Video Extend: Vidu Q2 Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/vidu-video-extension-6453aedf71ef/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "VEED Remove Video Background: Matte Export Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/veed-remove-video-background-matte-export/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Profile Picture Stylized Variations Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/profile-picture-stylized-variations-6a29e6b4d64c/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Poster Scene Mockups Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/poster-scene-mockups-fb63409aebf0/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Multi-Keyframe Video Stitching Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/multi-keyframe-video-stitching-920c6926e747/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Outpaint to Any Aspect Ratio - Nano Banana… Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/outpaint-to-any-aspect-ratio-nano-banana-pro-2e37304a2fbd/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Photo to Blueprint to Model Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/photo-to-blueprint-to-model-7cfb99272578/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Portrait Relight Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/portrait-relight-9e033fb4e06a/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Layer Decomposition: Nano Banana 3 Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/nano-banana-3-layer-decomposition/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Nano Banana 3: Layered SVG Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/nano-banana-3-layered-svg/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Object Removal: Bria Eraser Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/object-removal-bria-eraser/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Patina: Image to Material Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/patina-image-to-material/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Patina: PBR Maps Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/patina-pbr-maps/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Phone Image to Product Video: Shoe Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/phone-image-to-product-video-shoe-02c118b50bc2/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Refocus LTX 2.3 IC LoRA Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/refocus-ltx-2-3-ic-lora-4ca799182440/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Remove Object from Video - LTX 2.3 Obscura… Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/remove-object-from-video-ltx-2-3-obscura-remova-lora-875410c650b8/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Restore Archival Footage - LTX 2.3… Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/restore-archival-footage-ltx-2-3-dearchive-lora-d636956bdddc/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Restore Old Photos Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/restore-old-photos-69850664cf89/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Prompt Multi Batch Generation Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/prompt-multi-batch-generation-c51538d3e644/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Realistic Poster Redesign With Character… Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/realistic-poster-redesign-with-character-transformation-d2cee11e428d/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Recast Pro: Character Replacement Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/recast-pro-character-replacement/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Relight: Beeble SwitchX Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/relight-beeble-switchx/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Image Restoration: SUPIR Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/image-restoration-supir/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Illustration to Realism Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/illustration-to-realism-15b9a8d461e5/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Image Inflation Effect with INFL8 LoRA Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/image-inflation-effect-with-infl8-lora-361cd788164e/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Image Stitch 2x2 Grid Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/image-stitch-2x2-grid-a84541c0018a/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Image to Script to Kling Video Generation Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/image-to-script-to-kling-video-generation-03ec1a367585/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Image Upscale: Nano Banana Pro Illustration Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/image-upscale-nano-banana-pro-illustration/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Kling 3.0: 1 Click Multishot Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/kling-3-0-1-click-multishot-7330608df8b7/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Image Upscale: Wan 2.2 Two-Stage Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/image-upscale-wan-2-2-two-stage/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "InfiniteTalk: Audio-Driven Full-Body Video… Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/infinitetalk-audio-driven-full-body-video-dubbing-b95499a55c9f/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Krea 2 Moodboards Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/krea-2-moodboards-825e6fb23c2c/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Isometric Miniatures from a Selfie Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/isometric-miniatures-from-a-selfie-364e72458b36/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Kling2.6: Animate Images with Audio Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/kling2-6-animate-images-with-audio-c384585f8b2c/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Image Upscale: Recraft Creative Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/image-upscale-recraft-creative/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Image Upscale: Topaz Reimagine Landscape Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/image-upscale-topaz-reimagine-landscape/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Kling 3.0: First Last Frame to Video Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/kling-3-0-first-last-frame-to-video-351e79d06ae1/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Kling 3.0: Motion Control Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/kling-3-0-motion-control-f7078f72ad4b/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Kling2.6: Storytelling Videos with Audio Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/kling2-6-storytelling-videos-with-audio-90bbb7c2ceda/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Layout to Render: LTX VFX Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/layout-to-render-ltx-vfx/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Layer Decomposition: Seedream 5.0 Pro Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/layer-decomposition-seedream-5-0-pro/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "1 Click Multiple Character Angles Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/1-click-multiple-character-angles-16f123e593db/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "1 click Multiple Scene Angles Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/1-click-multiple-scene-angles-017694778c62/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "1 Image to Car Product Shots Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/1-image-to-car-product-shots-ef8586090398/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "1 input and multiple editing model… Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/1-input-and-multiple-editing-model-comparison-7b25a77c44de/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "LED Billboard Message Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/led-billboard-message-29633c85694f/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "LTX-2.3: Image Audio to Video Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/ltx-2-3-image-audio-to-video-adca306765ce/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "3x3 Brand Icon Assets Grid Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/3x3-brand-icon-assets-grid-aeda3ae212cd/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Looped Restyler Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/looped-restyler-ad8614720882/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "LTX 2.3 - Anime2Real Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/ltx-2-3-anime2real-6fec31e40f4a/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Magazine Cover & Package Design Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/magazine-cover-package-design-330550d83e6c/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "3x3 Contact Sheet Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/3x3-contact-sheet/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Light Migration for Character Portrait Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/light-migration-for-character-portrait-4a4da321a45d/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Mask Operations, Combining & Compositing Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/mask-operations-combining-and-compositing/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Match lighting from a reference Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/match-lighting/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "LivePortrait for Facial Expression Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/liveportrait-for-facial-expression-b6c2a0bf375b/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Depth Estimation: Lotus Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/lotus-depth-439a815b15a0/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "LTX-2.3: FLF2V Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/ltx-2-3-flf2v-bb33cc433026/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Luma Ray 3.2: Video Edit Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/luma-ray-3-2-video-edit/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Relight: Magnific Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/magnific-image-relight-b893149a8671/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Portrait Enhancement: Magnific Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/magnific-skin-enhancer-81643690b5e9/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Meshy 6: Multi-Image to Model Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/meshy-6-multi-image-to-model-5f8cb3a5e8f9/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Meshy 6: Text to Model Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/meshy-6-text-to-model-40dea2f852c3/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Graphic Color Remixer Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/graphic-color-remixer-181a9571c9a0/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "3x3 Grid For Product Ads Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/3x3-grid-for-product-ads-28bef9a984ce/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "LTX-2.3 IC-LoRA: Reference Sheet Control Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/animate-reference-sheet/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Bernini-R: Video Edit Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/bernini-r-video-edit/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Change Any Objects Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/change-any-objects-cf84f066d9dd/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "LTX2.3 LoRA: Video Outpainting Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/expand-video-frame/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Graphic Design Recomposer Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/graphic-design-recomposer-4a6697085e75/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Audio-Driven Character Lip Sync Video Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/audio-driven-character-lip-sync-video-1eab7aa23f6a/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Bernini-R: Image Edit Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/bernini-r-image-edit/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Camera Control: MiniMax H3 Max Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/camera-control-minimax-h3-max/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Capybara: Image Edit Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/capybara-image-edit-6fcaf95e52b2/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Capybara: Video Edit Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/capybara-video-edit-6b3078795300/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Change a material Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/change-material/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Character × 4 Scene Explorer Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/character-4-scene-explorer-71355ee91724/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "ChronoEdit 14B: Image Edit Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/chronoedit-14b-image-edit-04bae0edf048/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Flux.1 Kontext Multiple Image Input Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/flux-1-kontext-multiple-image-input-c6a221e04f71/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Flux.1 Redux Model Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/flux-1-redux-model-52dd3f09bb59/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Image Outpainting: FLUX.2 Klein 9B Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/flux-2-klein-9b-image-extend-a8d874e28508/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "FLUX.2 [max]: Object Swap Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/flux-2-max-object-swap-7905fe6d550c/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Add Product to Character’s Hand, AI UGC Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/add-product-to-character-s-hand-ai-ugc-163ff33fc4a7/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Albedo Estimation: Marigold V2 Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/albedo-estimation-marigold-v2/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Apply Glitch And Distortion Effects Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/apply-glitch-and-distortion-effects-f3aa8cbf5c11/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Arrow 2.5: Image to SVG Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/arrow-2-5-image-to-svg/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Video Edit: Beeble SwitchX Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/beeble-switchx-video-edit-44d156cf2723/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Bria: Guided Background Removal Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/bria-guided-background-removal/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Bria: Image Outpainting Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/bria-image-outpainting-4e57a7fe516e/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Bria: Product Holding Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/bria-product-holding/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Image Upscale: Bria Upscale Exact Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/bria-upscale-exact/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Cast Swap: MiniMax H3 Max Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/cast-swap-minimax-h3-max/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Seedance2.5: Video Editing Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/change-video-background/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Character Turnaround Sheet Generator Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/character-turnaround-sheet-generator-ad315e41d8c2/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Face Detection: MediaPipe Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/face-detection-mediapipe/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Video Upscale: Real-ESRGAN Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/fast-gan-video-upscaler-b8c030205d86/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Frame Interpolation: FILM or RIFE Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/frame-interpolation-film-or-rife/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Generate 3D Model From Single Image Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/generate-3d-model-from-single-image-4fe8d97559cd/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Generate Brand Packaging from Dieline Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/generate-brand-packaging-from-dieline-3249521762e4/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Generate Multiple Angles with 3D Camera… Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/generate-multiple-angles-with-3d-camera-node-4724032fa666/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Geometry Estimation: MoGe 3 Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/geometry-estimation-moge-3/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Green Screen: Bria Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/green-screen-bria/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Remove Background: Bria Solid Color Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/bria-remove-video-background-260ed6c2147f/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "ComfyUI Text-to-Image: Default Workflow Node-by-Node Guide",
+      "type": "Course",
+      "url": "https://gaodong.ai/en/comfyui/1-start/05-first-generation",
+      "level": 2,
+      "author": "Gaodong"
+    },
+    {
+      "title": "FLUX.2 Workflow: Multi-Reference Consistency and Klein",
+      "type": "Course",
+      "url": "https://gaodong.ai/en/comfyui/2-models/08-flux-2",
+      "level": 2,
+      "author": "Gaodong"
+    },
+    {
+      "title": "LTX-2 ComfyUI Workflow: Generate Video with Sound",
+      "type": "Course",
+      "url": "https://gaodong.ai/en/comfyui/2-models/14-ltx-2-3",
+      "level": 2,
+      "author": "Gaodong"
+    },
+    {
+      "title": "FLUX.1 Fill Workflow: ComfyUI Inpainting and Outpainting",
+      "type": "Course",
+      "url": "https://gaodong.ai/en/comfyui/2-models/07-flux-1-fill",
+      "level": 2,
+      "author": "Gaodong"
+    },
+    {
+      "title": "ComfyUI Product Image Upscaling and HD Enhancement",
+      "type": "Course",
+      "url": "https://gaodong.ai/en/comfyui/3-ecommerce/02-product-upscale",
+      "level": 2,
+      "author": "Gaodong"
+    },
+    {
+      "title": "FLUX.1 Workflow: Local Deployment of dev and schnell",
+      "type": "Course",
+      "url": "https://gaodong.ai/en/comfyui/2-models/05-flux-1-text-to-image",
+      "level": 2,
+      "author": "Gaodong"
+    },
+    {
+      "title": "FLUX.3 Klein Workflow: Local Text-to-Image and Image Editing",
+      "type": "Course",
+      "url": "https://gaodong.ai/en/comfyui/2-models/09-flux-3-klein",
+      "level": 2,
+      "author": "Gaodong"
+    },
+    {
+      "title": "ComfyUI GGUF Quantized Models: Run Large Models on Low VRAM",
+      "type": "Course",
+      "url": "https://gaodong.ai/en/comfyui/4-advanced/04-gguf-quantized",
+      "level": 2,
+      "author": "Gaodong"
+    },
+    {
+      "title": "Z-Image-Turbo in ComfyUI: 8 Steps & Int8 | gaodong.ai",
+      "type": "Course",
+      "url": "https://gaodong.ai/en/comfyui/2-models/01-z-image-turbo",
+      "level": 2,
+      "author": "Gaodong"
+    },
+    {
+      "title": "Qwen-Image 20B in ComfyUI & 2512 Upgrade | gaodong.ai",
+      "type": "Course",
+      "url": "https://gaodong.ai/en/comfyui/2-models/02-qwen-image",
+      "level": 2,
+      "author": "Gaodong"
+    },
+    {
+      "title": "Qwen-Image-2.1: 2K, Transparency & 16 Reference Images",
+      "type": "Course",
+      "url": "https://gaodong.ai/en/comfyui/2-models/04-qwen-image-2-1",
+      "level": 2,
+      "author": "Gaodong"
+    },
+    {
+      "title": "FLUX.1 Kontext: Character-Consistent Multi-Round Edit",
+      "type": "Course",
+      "url": "https://gaodong.ai/en/comfyui/2-models/06-flux-1-kontext",
+      "level": 2,
+      "author": "Gaodong"
+    },
+    {
+      "title": "Wan2.2 14B First-Last-Frame-to-Video: 4-Step Acceleration",
+      "type": "Course",
+      "url": "https://gaodong.ai/en/comfyui/2-models/13-wan2-2-14b-flf2v",
+      "level": 2,
+      "author": "Gaodong"
+    },
+    {
+      "title": "ComfyUI Product Cutout: BiRefNet & Transparent BG",
+      "type": "Course",
+      "url": "https://gaodong.ai/en/comfyui/3-ecommerce/01-remove-background",
+      "level": 2,
+      "author": "Gaodong"
+    },
+    {
+      "title": "ComfyUI AI Product Videos: Bring Product Images to Life",
+      "type": "Course",
+      "url": "https://gaodong.ai/en/comfyui/3-ecommerce/05-product-video",
+      "level": 2,
+      "author": "Gaodong"
+    },
+    {
+      "title": "ComfyUI ControlNet Tutorial: Line Art, Depth, and Pose",
+      "type": "Course",
+      "url": "https://gaodong.ai/en/comfyui/4-advanced/03-controlnet",
+      "level": 2,
+      "author": "Gaodong"
+    },
+    {
+      "title": "GitHub - mattwilliamson/comfyui-ai-gamedev: Custom ComfyUI nodes for game developers. Includes Hunyuan 3D 2.1 for 3D asset generation and Ollama prompt extender for enhanced AI prompting workflows. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/mattwilliamson/comfyui-ai-gamedev",
+      "level": 2,
+      "author": "Project authors"
+    },
+    {
+      "title": "Flux Examples | ComfyUI_examples",
+      "type": "Course",
+      "url": "https://comfyanonymous.github.io/ComfyUI_examples/flux",
+      "level": 2,
+      "author": "ComfyUI"
+    },
+    {
+      "title": "GitHub - PixWizardry/ComfyUI_Sliding_Window: Custom Node for ComfyUI · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/PixWizardry/ComfyUI_Sliding_Window",
+      "level": 2,
+      "author": "Project authors"
+    },
+    {
+      "title": "GitHub - neuratech-ai/ComfyUI-MultiGPU: Rudimentary support for using multiple GPUs in a ComfyUI workflow · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/neuratech-ai/ComfyUI-MultiGPU",
+      "level": 2,
+      "author": "Project authors"
+    },
+    {
+      "title": "Wan 2.1 Models | ComfyUI_examples",
+      "type": "Course",
+      "url": "https://comfyanonymous.github.io/ComfyUI_examples/wan",
+      "level": 2,
+      "author": "ComfyUI"
+    },
+    {
+      "title": "LTX 2.3 Cameraman IC-LoRA Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/ltx-2-3-cameraman-ic-lora-460daa6b205d/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "MiniMax H3: Multiframe Reference Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/minimax-h3-multiframe-reference-e99bd5fc385c/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Minimax H3 Video Restyling Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/minimax-h3-video-restyling-58a3f7167dba/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Product Placement (Flux.2 Klein) Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/product-placement-flux-2-klein-c3e308dab99b/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Product Scene Transformation Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/product-scene-transformation-d686f64879fb/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Video Restoration Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/video-restoration-558cc012978d/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "LTX 2.3 - EditAnything - Video Editing via… Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/ltx-2-3-editanything-video-editing-via-prompt-1fb07c3b4b99/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "LTX 2.3 IC-LoRA Union Control Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/ltx-2-3-ic-lora-union-control/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "LTX-2.3 Style Transition Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/ltx-2-3-style-transition-38a5302d2c2d/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "LTX-2 Canny to Video Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/ltx-2-canny-to-video-f052abfce10e/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "LTX-2 Depth to Video Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/ltx-2-depth-to-video-011974792e13/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "LTX-2 Pose to Video Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/ltx-2-pose-to-video-3cf3c6a082ed/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "LTX Cleanplate for VFX Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/ltx-cleanplate-for-vfx-8f2cf0df5da6/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Remove Subtitles from Video - LTX 2.3 LoRA Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/remove-subtitles-from-video-ltx-2-3-lora-1785e38f230a/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Style Transfer Vid2Vid - GPT Image 2 +… Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/style-transfer-vid2vid-gpt-image-2-seedance-2-0-e1e03cafda18/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "MiniMax H3: Video Character Swap Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/minimax-h3-video-character-swap/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Composite your Product + Scene and Relight Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/product-in-scene/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Product Mockup(FLUX.2 Dev FP8) Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/product-mockup-flux-2-dev-fp8-a47d77950ec1/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Qwen Image 2512: 360 Panorama Image Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/qwen-image-2512-360-panorama-image/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Qwen Image Edit 2511 - Material Replacement Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/qwen-image-edit-2511-material-replacement-325247297bf2/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Qwen Image Edit for Illustration v 1.0 Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/qwen-image-edit-for-illustration-v-1-0-847f17f3f95c/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Qwen Image: Illustration LoRA Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/qwen-image-illustration-lora-e41b80eb587d/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Remove an object from a video Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/remove-object-from-video/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "SD3.5 Large Depth Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/sd3-5-large-depth-45a8be9c1124/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Create a video from references Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/video-from-references/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Video Restyle Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/video-restyle-5931e9bdf9db/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Wan 2.1 ID-V2V: Video Restyling Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/wan-2-1-id-v2v-video-restyling/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Wan2.1 VACE Control Video Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/wan2-1-vace-control-video-2652985596d8/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "MiniMax-H3-Image: Character Swap Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/minimax-h3-image-character-swap/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Pose Map: SDPose-OOD (Image) Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/pose-map-sdpose-ood-image/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Pose Map: SDPose-OOD (Video) Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/pose-map-sdpose-ood-video/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Product Ad Cinematic Sequence Generator Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/product-ad-cinematic-sequence-generator-17883fb20765/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Qwen Image: Gummy Animals LoRA Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/qwen-image-gummy-animals-lora-f889bba5102a/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Recraft: Color Control Image Generation Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/recraft-color-control-image-generation-f4e6a39713e4/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Recraft Style Reference Generation Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/recraft-style-reference-generation-e6af724bfa83/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Recraft: Vector Generation Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/recraft-vector-generation-9990019f0e74/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "SDXL Revision Text Prompts Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/sdxl-revision-text-prompts-a2460ab23a60/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Text Match Cut Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/text-match-cut-e0df9e9c7683/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Image Upscale: Topaz Illustration Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/upscale-illustration/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Aspect Ratio Extend: Kling O3 Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/video-aspect-ratio-extension-2a95da601676/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Lineart Map: LineArt Preprocessor Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/video-to-lineart-canny-aa1e24da3f2b/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Normal Map: NormalCrafter Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/video-to-normal-map-9cca5e2b3dde/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Pose Map: DWPose OpenPose Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/video-to-pose-map-openpose-dc73712c1842/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Wan ATI Trajectory Control Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/wan-ati-trajectory-control-daa5bce3fc54/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "ComfyUI Frame Pack Workflow Complete Step-by-Step Tutorial | ComfyUI Wiki",
+      "type": "Course",
+      "url": "https://comfyui-wiki.com/en/tutorial/advanced/video/frame-pack",
+      "level": 2,
+      "author": "ComfyUI Wiki"
+    },
+    {
+      "title": "ComfyUI VOVR Tutorial: One-Step Video Restoration and 4x Upscaling | ComfyUI Wiki",
+      "type": "Course",
+      "url": "https://comfyui-wiki.com/en/tutorial/advanced/video/vovr",
+      "level": 2,
+      "author": "ComfyUI Wiki"
+    },
+    {
+      "title": "ComfyUI LBM Relighting Workflow - Complete Step-by-Step Tutorial for Fast Image Relighting | ComfyUI Wiki",
+      "type": "Course",
+      "url": "https://comfyui-wiki.com/en/tutorial/advanced/image/relighting/lbm-relighting",
+      "level": 2,
+      "author": "ComfyUI Wiki"
+    },
+    {
+      "title": "ComfyUI Basic Outpainting Workflow and Tutorial | ComfyUI Wiki",
+      "type": "Course",
+      "url": "https://comfyui-wiki.com/en/tutorial/basic/how-to-outpaint-an-image-in-comfyui",
+      "level": 2,
+      "author": "ComfyUI Wiki"
+    },
+    {
+      "title": "Different Methods and Detailed Tutorial for Image Upscaling in ComfyUI | ComfyUI Wiki",
+      "type": "Course",
+      "url": "https://comfyui-wiki.com/en/tutorial/basic/upscale-image",
+      "level": 2,
+      "author": "ComfyUI Wiki"
+    },
+    {
+      "title": "ByteDance USO ComfyUI Workflow Guide, Image Style Transfer and Subject Identity Preservation Image Generation | ComfyUI Wiki",
+      "type": "Course",
+      "url": "https://comfyui-wiki.com/en/tutorial/advanced/image/flux/flux-1-uso",
+      "level": 2,
+      "author": "ComfyUI Wiki"
+    },
+    {
+      "title": "Using Embedding Models in ComfyUI | ComfyUI Wiki",
+      "type": "Course",
+      "url": "https://comfyui-wiki.com/en/tutorial/basic/embedding",
+      "level": 2,
+      "author": "ComfyUI Wiki"
+    },
+    {
+      "title": "Flux.1 Dev Tools: ControlNet & Advanced Workflows in ComfyUI | ComfyUI Wiki",
+      "type": "Course",
+      "url": "https://comfyui-wiki.com/en/tutorial/advanced/image/flux/flux-1-dev-tools",
+      "level": 2,
+      "author": "ComfyUI Wiki"
+    },
+    {
+      "title": "Wan2.1 Video LoRA ComfyUI Workflow - Complete Guide | ComfyUI Wiki",
+      "type": "Course",
+      "url": "https://comfyui-wiki.com/en/tutorial/advanced/video/wan2.1/lora",
+      "level": 2,
+      "author": "ComfyUI Wiki"
+    },
+    {
+      "title": "How to Inpaint an Image in ComfyUI | ComfyUI Wiki",
+      "type": "Course",
+      "url": "https://comfyui-wiki.com/en/tutorial/basic/how-to-inpaint-an-image-in-comfyui",
+      "level": 2,
+      "author": "ComfyUI Wiki"
+    },
+    {
+      "title": "Getting Started with LoRA in ComfyUI - From Basic Usage to Multiple Models | ComfyUI Wiki",
+      "type": "Course",
+      "url": "https://comfyui-wiki.com/en/tutorial/basic/lora",
+      "level": 2,
+      "author": "ComfyUI Wiki"
+    },
+    {
+      "title": "Character Portrait Relighting Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/character-portrait-relighting-a9241caf70ac/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "MiniMax H3 Fun ControlNet Union Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/minimax-h3-fun-controlnet-union/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Wan2.1 VACE First-Last Frame Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/wan2-1-vace-first-last-frame-45c0ce6bcf2e/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Add Color to Line Art Illustration Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/add-color-to-line-art-illustration-926bb8ebaa04/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Image Upscale: PiD Latent Decode Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/image-upscale-pid-latent-decode/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Video Inpainting: VOID Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/video-inpainting-void/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Wan 2.1 ControlNet Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/wan-2-1-controlnet-524727db7cac/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Wan2.1 VACE Inpainting Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/wan2-1-vace-inpainting-a1bb55d904c9/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Wan2.1 VACE Outpainting Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/wan2-1-vace-outpainting-3427fd6e0fa8/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Z-Image-Turbo Fun Union ControlNet Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/z-image-turbo-fun-union-controlnet-7553d92529e0/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "AlphaGen: LTX VFX Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/alphagen-ltx-vfx/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Video Edit: Crossfade Merge Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/blend-video-sequences-with-crossfade-transition-dc6e967c7e73/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Depth Map: Depth Anything 3 Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/depth-map-depth-anything-3/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Image Outpainting: Flux.1 Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/flux-1-image-outpainting-2007a7e69fdd/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Flux.1 Inpaint Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/flux-1-inpaint-0314e3bcf260/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Game Asset Style Transfer Sprite Generator Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/game-asset-style-transfer-sprite-generator-0b8d28f4cfa3/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Image Segmentation: SAM3 Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/image-segment-sam3/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Image Segmentation: WeVisOne-VL Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/image-segmentation-wevisone-vl/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Image Upscale: Traditional Interpolation Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/image-upscale-traditional-interpolation-a9294d9380a6/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Inpainting: Bria Generative Fill Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/inpainting-bria-generative-fill/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Qwen Image Layer Decomp for Illustration v1 Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/qwen-image-layer-decomp-for-illustration-v1-a39b591d8c3b/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Layer Decomposition: Qwen-Image-Layered… Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/qwen-image-layered-control-decomposition-e5c914d15241/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Image Upscale: Recraft Crisp Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/recraft-crisp-upscale-image-restoration-a8ef15a4ae2c/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Relight Composited Product Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/relight-composited-product-ae12a241076c/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "SAM3 - Remove Background via Prompt Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/sam3-remove-background-via-prompt-9be3d7110c75/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "SD3.5 Large Canny ControlNet Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/sd3-5-large-canny-controlnet-0bb057fd76e3/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Image Upscale: SeedVR2 Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/seedvr2-image-upscale-857e50707831/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Video Upscale: SeedVR2 Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/seedvr2-video-upscaling-aac8b0d80e73/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Style Transfer - Recraft Text-to-Image Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/style-transfer-recraft-text-to-image-947be2b6d997/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Video Segmentation: SAM3 Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/video-segmentation-sam3/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Depth Map: Depth Anything v2 Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/video-to-depth-map-b4577f326660/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Wan 2.1 Inpainting Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/wan-2-1-inpainting-4d10908bd0bc/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Wan 2.2 14B Fun Camera Control Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/wan-2-2-14b-fun-camera-control-9dac2dae8bfc/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Wan Animate 2: Motion Transfer Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/wan-animate-2-motion-transfer-9394f9968da3/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "UltraTex: Texture a 3D Model Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/ultratex-texture-a-3d-model/",
+      "level": 2,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Wan Start-End Frame with VACE and Flux Kontext - Complete Guide & Workflow",
+      "type": "Course",
+      "url": "https://learn.thinkdiffusion.com/wan-start-end-frame-with-vace-and-flux-kontext-complete-guide-workflow/",
+      "level": 2,
+      "author": "ThinkDiffusion"
+    },
+    {
+      "title": "Outpainting with ComfyUI",
+      "type": "Course",
+      "url": "https://learn.thinkdiffusion.com/outpainting-comfyui-with-stable-diffusion/",
+      "level": 2,
+      "author": "ThinkDiffusion"
+    },
+    {
+      "title": "MAGREF: Generate AI Videos with Multiple People and Objects from Images",
+      "type": "Course",
+      "url": "https://learn.thinkdiffusion.com/magref-generate-ai-videos-with-multiple-people-and-objects-from-images/",
+      "level": 2,
+      "author": "ThinkDiffusion"
+    },
+    {
+      "title": "ComfyUI Face Detailer",
+      "type": "Course",
+      "url": "https://learn.thinkdiffusion.com/comfyui-face-detailer/",
+      "level": 2,
+      "author": "ThinkDiffusion"
+    },
+    {
+      "title": "Qwen Image2Image Edit: Run in the Browser + Guide",
+      "type": "Course",
+      "url": "https://learn.thinkdiffusion.com/qwen-image2image-edit-run-in-the-browser-guide/",
+      "level": 2,
+      "author": "ThinkDiffusion"
+    },
+    {
+      "title": "How to Use Qwen Image with InstantX Union ControlNet in ComfyUI - Guide + Workflow",
+      "type": "Course",
+      "url": "https://learn.thinkdiffusion.com/how-to-use-qwen-image-with-instantx-union-controlnet-in-comfyui-guide-workflow/",
+      "level": 2,
+      "author": "ThinkDiffusion"
+    },
+    {
+      "title": "Control Video Motion with Wan ATI: Draw Your Path, Get Your Video",
+      "type": "Course",
+      "url": "https://learn.thinkdiffusion.com/control-video-motion-with-wan-ati-draw-your-path-get-your-video/",
+      "level": 2,
+      "author": "ThinkDiffusion"
+    },
+    {
+      "title": "Seamless Lip Sync: Create Stunning Videos with LatentSync",
+      "type": "Course",
+      "url": "https://learn.thinkdiffusion.com/seamless-lip-sync-create-stunning-videos-with-latentsync/",
+      "level": 2,
+      "author": "ThinkDiffusion"
+    },
+    {
+      "title": "Transform Any Portrait Into a Talking Character: Wan MultiTalk Image-to-Video Guide",
+      "type": "Course",
+      "url": "https://learn.thinkdiffusion.com/transform-any-portrait-into-a-talking-character-wan-multitalk-image-to-video-guide/",
+      "level": 2,
+      "author": "ThinkDiffusion"
+    },
+    {
+      "title": "How to Use Flux Kontext for Image-to-Panorama 3D in ComfyUI",
+      "type": "Course",
+      "url": "https://learn.thinkdiffusion.com/how-to-use-flux-kontext-for-image-to-panorama-3d-in-comfyui/",
+      "level": 2,
+      "author": "ThinkDiffusion"
+    },
+    {
+      "title": "Building Better Models: Flux LoRAs in ComfyUI",
+      "type": "Course",
+      "url": "https://learn.thinkdiffusion.com/building-better-models-flux-loras-in-comfyui/",
+      "level": 2,
+      "author": "ThinkDiffusion"
+    },
+    {
+      "title": "Old Photo Restoration with ComfyUI",
+      "type": "Course",
+      "url": "https://learn.thinkdiffusion.com/old-photo-restoration-with-comfyui/",
+      "level": 2,
+      "author": "ThinkDiffusion"
+    },
+    {
+      "title": "ComfyUI Workflow for Animating Parts of an Image: Motion Brush",
+      "type": "Course",
+      "url": "https://learn.thinkdiffusion.com/motion-brush-workflow/",
+      "level": 2,
+      "author": "ThinkDiffusion"
+    },
+    {
+      "title": "Amazing animations with AnimateDiff inside ComfyUI",
+      "type": "Course",
+      "url": "https://learn.thinkdiffusion.com/amazing-animations-with-animatediff-inside-comfyui/",
+      "level": 2,
+      "author": "ThinkDiffusion"
+    },
+    {
+      "title": "Ever Wondered What’s Beyond the Edge? Outpaint Your Videos with Wan2.1 VACE!",
+      "type": "Course",
+      "url": "https://learn.thinkdiffusion.com/ever-wondered-whats-beyond-the-edge-outpaint-your-videos-with-wan2-1-vace/",
+      "level": 2,
+      "author": "ThinkDiffusion"
+    },
+    {
+      "title": "Exploring Text2Video with Mochi in ComfyUI",
+      "type": "Course",
+      "url": "https://learn.thinkdiffusion.com/local-text2video-exploring-mochi-in-comfyui-2/",
+      "level": 2,
+      "author": "ThinkDiffusion"
+    },
+    {
+      "title": "Utilizing Flux in ComfyUI for Consistent Character Creation",
+      "type": "Course",
+      "url": "https://learn.thinkdiffusion.com/consistent-character-creation-with-flux-comfyui/",
+      "level": 2,
+      "author": "ThinkDiffusion"
+    },
+    {
+      "title": "Discover the Basics: Light Up Your Images with IC Light",
+      "type": "Course",
+      "url": "https://learn.thinkdiffusion.com/ic-light-basics/",
+      "level": 2,
+      "author": "ThinkDiffusion"
+    },
+    {
+      "title": "2.2 Creator - Diffusion Guidance Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/2-2-creator-diffusion-guidance-bfba92751be8/",
+      "level": 3,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Uni3C: Copy Camera Motion from Any Video - Full Guide + Workflow",
+      "type": "Course",
+      "url": "https://learn.thinkdiffusion.com/uni3c-copy-camera-motion-from-any-video-full-guide-workflow/",
+      "level": 2,
+      "author": "ThinkDiffusion"
+    },
+    {
+      "title": "How to Use Canny ControlNet SD1.5 Model in ComfyUI - Complete Guide | ComfyUI Wiki",
+      "type": "Course",
+      "url": "https://comfyui-wiki.com/en/tutorial/advanced/how-to-use-canny-controlnet-with-sd1.5",
+      "level": 2,
+      "author": "ComfyUI Wiki"
+    },
+    {
+      "title": "3.1 Advanced:  Multi-Shot Video Workflow - Comfy",
+      "type": "Repo",
+      "url": "https://comfy.org/hub/workflows/3-1-advanced-multi-shot-video-8357db8ead93/",
+      "level": 3,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Complete Guide - How to Use Depth ControlNet with SD1.5 in ComfyUI | ComfyUI Wiki",
+      "type": "Course",
+      "url": "https://comfyui-wiki.com/en/tutorial/advanced/how-to-use-depth-controlnet-with-sd1.5",
+      "level": 2,
+      "author": "ComfyUI Wiki"
+    },
+    {
+      "title": "How to Use OpenPose ControlNet in ComfyUI (SD1.5 Guide) | ComfyUI Wiki",
+      "type": "Course",
+      "url": "https://comfyui-wiki.com/en/tutorial/advanced/how-to-use-openpose-controlnet-with-sd1.5",
+      "level": 2,
+      "author": "ComfyUI Wiki"
+    },
+    {
+      "title": "The Inpainting Revolution: How Reference Images with Flux Fill and Flux Redux Are Changing the Game",
+      "type": "Article",
+      "url": "https://learn.thinkdiffusion.com/the-inpainting-revolution-how-reference-images-with-flux-fill-and-flux-redux-are-changing-the-game/",
+      "level": 2,
+      "author": "ThinkDiffusion"
+    },
+    {
+      "title": "GitHub - ThetaCursed/ComfyUI-HiresFix-Ultra-AllInOne: 🚀 Professional Hires Fix for ComfyUI: Integrated Model/Latent Upscaling, Tiled VAE, and Advanced Deep Histogram Color Correction in a single node. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/ThetaCursed/ComfyUI-HiresFix-Ultra-AllInOne",
+      "level": 3,
+      "author": "ThetaCursed"
+    },
+    {
+      "title": "P-H3-Image in ComfyUI: 8-Step Text to Image and Edit - ComfyUI",
+      "type": "Course",
+      "url": "https://docs.comfy.org/tutorials/image/pruna/p-h3-image",
+      "level": 3,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "MoGe in ComfyUI: Depth, Point Maps, and 3D Mesh Workflows - ComfyUI",
+      "type": "Course",
+      "url": "https://docs.comfy.org/tutorials/utility/moge",
+      "level": 3,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "ComfyUI preprocessors: depth, lineart, pose, and normals - ComfyUI",
+      "type": "Course",
+      "url": "https://docs.comfy.org/tutorials/utility/preprocessors",
+      "level": 3,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Causal Forcing in ComfyUI: Wan2.1 Image-to-Video in 1 to 4 Steps - ComfyUI",
+      "type": "Course",
+      "url": "https://docs.comfy.org/tutorials/video/wan/wan-causal-forcing",
+      "level": 3,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Marigold V2 in ComfyUI: Depth, Normal, and Albedo Maps - ComfyUI",
+      "type": "Course",
+      "url": "https://docs.comfy.org/tutorials/utility/marigold-v2",
+      "level": 3,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "SAM 3D Body: Extract 3D Human Mesh From Video in ComfyUI - ComfyUI",
+      "type": "Course",
+      "url": "https://docs.comfy.org/tutorials/utility/sam3d-body",
+      "level": 3,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Bernini-R in ComfyUI: In-Context Image and Video Editing - ComfyUI",
+      "type": "Course",
+      "url": "https://docs.comfy.org/tutorials/video/bytedance/bernini-r",
+      "level": 3,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "Wan-Alpha in ComfyUI: Transparent Video Generation - ComfyUI",
+      "type": "Course",
+      "url": "https://docs.comfy.org/tutorials/video/wan/wan-alpha",
+      "level": 3,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "SCAIL-2 in ComfyUI: Character Animation and Replacement - ComfyUI",
+      "type": "Course",
+      "url": "https://docs.comfy.org/tutorials/video/zai/scail2",
+      "level": 3,
+      "author": "Comfy Org"
+    },
+    {
+      "title": "MiniMax H3 Multiframe: Video Continuations and Multi-Shot Scenes - ComfyUI",
+      "type": "Course",
+      "url": "https://docs.comfy.org/tutorials/video/minimax/minimax-h3-multiframe",
+      "level": 3,
+      "author": "Comfy Org"
     }
   ]
 }

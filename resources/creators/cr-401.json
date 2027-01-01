@@ -134,12 +134,6 @@
       "level": 1
     },
     {
-      "title": "Avatar IV - HeyGen Documentation",
-      "type": "Docs",
-      "url": "https://developers.heygen.com/docs/avatar-iv",
-      "level": 1
-    },
-    {
       "title": "Get Avatar Look - HeyGen Documentation",
       "type": "Docs",
       "url": "https://developers.heygen.com/docs/reference/get-avatar-look",
@@ -1133,13 +1127,6 @@
       "title": "Video Translation - Speed",
       "type": "Docs",
       "url": "https://developers.heygen.com/docs/video-translate",
-      "level": 3,
-      "author": "HeyGen"
-    },
-    {
-      "title": "Video Translation - Precision",
-      "type": "Docs",
-      "url": "https://developers.heygen.com/docs/video-translation-precision",
       "level": 3,
       "author": "HeyGen"
     },
@@ -3785,6 +3772,2652 @@
       "url": "https://virtualhumans.org/article/virtual-transhuman-ruby-9100m-speaks-about-her-new-adidas-collaboration",
       "author": "VirtualHumans.org",
       "level": 2
+    },
+    {
+      "title": "Rig Along: Learn to make a Vtuber Model from Scratch!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zLfDwrVY3KA",
+      "level": 2,
+      "author": "Clover 🍀🐮"
+    },
+    {
+      "title": "How To Make Custom Clothes For a 3D VTuber Model [ EASY VRoid Tutorial ]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=e_sCswkNFgc",
+      "level": 2,
+      "author": "Syafire"
+    },
+    {
+      "title": "VRoid Studio: ARKIT Blendshapes for Face Expressions | Beginner Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=BG83cria18c",
+      "level": 2,
+      "author": "Oehrchen"
+    },
+    {
+      "title": "[Beginner Friendly] How to RIG & ANIMATE HAIR Smoothly in Live2D Cubsim",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=AMXviBbYvx8",
+      "level": 2,
+      "author": "Kazi Aidah Haque"
+    },
+    {
+      "title": "Learn Your First Live2D Rig! Step By Step Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6eSqYCVKSNQ",
+      "level": 2,
+      "author": "Noxaura Nyx"
+    },
+    {
+      "title": "【Live2D Cubism 4.0 and Facerig】How to Make Your Own Vtuber Live2D Model for Beginners Part 1",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=z4k9zKvngKY",
+      "level": 2,
+      "author": "Kira Omori Live2D"
+    },
+    {
+      "title": "How to Create a VTuber/VRChat avatar model. Step by Step!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=dkUkZuIQ6gs",
+      "level": 2,
+      "author": "Venus Variation"
+    },
+    {
+      "title": "How to Create Anime & Cartoon Avatars for Blender 5.2 (VRoid Studio to Blender Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=wUNW0jFj0z4",
+      "level": 2,
+      "author": "Freedom Arts 3D Workflow"
+    },
+    {
+      "title": "【Live2D Cubism Full Process】Head Angle XY Part 1 - VTuber Kumamori Emiko",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=pxOpqWaHOIs",
+      "level": 2,
+      "author": "Kira Omori Live2D"
+    },
+    {
+      "title": "【 Live2D Cubism Tutorial 】How to Make a Full-body 2D VTuber Model | For Beginners (3/10)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=b8RwK6txuKY",
+      "level": 2,
+      "author": "Syafire"
+    },
+    {
+      "title": "Auto generation of facial motion | Editor Manual | Live2D Manuals & Tutorials",
+      "type": "Article",
+      "url": "https://docs.live2d.com/en/cubism-editor-manual/face-auto-edit/",
+      "level": 2,
+      "author": "Live2D"
+    },
+    {
+      "title": "Expressions (a.k.a. Stickers or Emotes)",
+      "type": "Article",
+      "url": "https://github.com/DenchiSoft/VTubeStudio/wiki/Expressions-(a.k.a.-Stickers-or-Emotes)",
+      "level": 2,
+      "author": "VTube Studio"
+    },
+    {
+      "title": "Advanced Tracking Configuration",
+      "type": "Article",
+      "url": "https://www.animaze.us/manual/appmanual/advtrack",
+      "level": 2,
+      "author": "Animaze"
+    },
+    {
+      "title": "Hand Tracking",
+      "type": "Article",
+      "url": "https://github.com/DenchiSoft/VTubeStudio/wiki/Hand-Tracking",
+      "level": 2,
+      "author": "VTube Studio"
+    },
+    {
+      "title": "Optimizing Web Camera Tracking",
+      "type": "Article",
+      "url": "https://www.animaze.us/manual/appmanual/optwebcam",
+      "level": 1,
+      "author": "Animaze"
+    },
+    {
+      "title": "VTS Model Settings",
+      "type": "Article",
+      "url": "https://github.com/DenchiSoft/VTubeStudio/wiki/VTS-Model-Settings",
+      "level": 2,
+      "author": "VTube Studio"
+    },
+    {
+      "title": "Sending data to VSeeFace",
+      "type": "Article",
+      "url": "https://github.com/DenchiSoft/VTubeStudio/wiki/Sending-data-to-VSeeFace",
+      "level": 2,
+      "author": "VTube Studio"
+    },
+    {
+      "title": "Record Animations",
+      "type": "Article",
+      "url": "https://github.com/DenchiSoft/VTubeStudio/wiki/Record-Animations",
+      "level": 2,
+      "author": "VTube Studio"
+    },
+    {
+      "title": "Interaction between Animations, Tracking, Physics, etc.",
+      "type": "Article",
+      "url": "https://github.com/DenchiSoft/VTubeStudio/wiki/Interaction-between-Animations,-Tracking,-Physics,-etc.",
+      "level": 3,
+      "author": "VTube Studio"
+    },
+    {
+      "title": "Importing VRM Avatars",
+      "type": "Article",
+      "url": "https://www.animaze.us/manual/appmanual/vrmimp",
+      "level": 2,
+      "author": "Animaze"
+    },
+    {
+      "title": "Animaze Virtual Camera",
+      "type": "Article",
+      "url": "https://www.animaze.us/manual/appmanual/virtualcam",
+      "level": 1,
+      "author": "Animaze"
+    },
+    {
+      "title": "Background Types, Importing and Customization",
+      "type": "Article",
+      "url": "https://www.animaze.us/manual/appmanual/appbackgrounds",
+      "level": 2,
+      "author": "Animaze"
+    },
+    {
+      "title": "Props Types and Customization",
+      "type": "Article",
+      "url": "https://www.animaze.us/manual/appmanual/appprops",
+      "level": 2,
+      "author": "Animaze"
+    },
+    {
+      "title": "Importing 2D Avatars",
+      "type": "Article",
+      "url": "https://www.animaze.us/manual/appmanual/import2d",
+      "level": 3,
+      "author": "Animaze"
+    },
+    {
+      "title": "Make a 3D Head Say Anything in Unity (Real-Time Lip Sync)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=G4mQPk1gwzk",
+      "level": 2,
+      "author": "Tolu Aina"
+    },
+    {
+      "title": "Making custom VTuber expressions! Unity .vrm blendshape tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_L-_3IHmJUM",
+      "level": 2,
+      "author": "Beelz FlyLord"
+    },
+    {
+      "title": "Godot VRM Avatars",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=eE0UGosv7ek",
+      "level": 2,
+      "author": "Malcolm Nixon"
+    },
+    {
+      "title": "How I added eyetracking to my Godot vTuber Model",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=avM4UgUJZyA",
+      "level": 2,
+      "author": "LewdGarlic"
+    },
+    {
+      "title": "How I added webcam headtracking to my Godot vTuber Model",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=gTBa95kYEVk",
+      "level": 2,
+      "author": "LewdGarlic"
+    },
+    {
+      "title": "Unity Tutorial | Facemotion3d",
+      "type": "Article",
+      "url": "https://www.facemotion3d.net/english/tutorial/unity/",
+      "level": 2,
+      "author": "Автор материала"
+    },
+    {
+      "title": "Eye Blinking Setting | Editor Manual | Live2D Manuals & Tutorials",
+      "type": "Article",
+      "url": "https://docs.live2d.com/en/cubism-editor-manual/eye-blink-settings/",
+      "level": 2,
+      "author": "Автор материала"
+    },
+    {
+      "title": "BlendShape Setup (v0.45) | VRM",
+      "type": "Article",
+      "url": "https://vrm.dev/en/univrm/blendshape/blendshape_setup/",
+      "level": 2,
+      "author": "Автор материала"
+    },
+    {
+      "title": "Rokoko Motion Capture with Warudo for VTubing",
+      "type": "Article",
+      "url": "https://www.rokoko.com/insights/how-to-use-rokoko-motion-capture-with-warudo-for-vtubing",
+      "level": 2,
+      "author": "Rokoko"
+    },
+    {
+      "title": "Guide to Animating MetaHumans in UE4",
+      "type": "Article",
+      "url": "https://www.rokoko.com/insights/guide-to-animating-metahumans-in-ue4",
+      "level": 2,
+      "author": "Rokoko"
+    },
+    {
+      "title": "I want to edit hair bounce – VRoid FAQ",
+      "type": "Course",
+      "url": "https://vroid.pixiv.help/hc/en-us/articles/900006910023-I-want-to-edit-hair-bounce",
+      "level": 2,
+      "author": "VRoid Project"
+    },
+    {
+      "title": "Character",
+      "type": "Docs",
+      "url": "https://new-docs.warudo.app/docs/assets/character",
+      "level": 3,
+      "author": "Warudo"
+    },
+    {
+      "title": "I want to know more about Color Calibration – VRoid FAQ",
+      "type": "Course",
+      "url": "https://vroid.pixiv.help/hc/en-us/articles/4405438979225-I-want-to-know-more-about-Color-Calibration",
+      "level": 2,
+      "author": "VRoid Project"
+    },
+    {
+      "title": "Balloon Head",
+      "type": "Docs",
+      "url": "https://new-docs.warudo.app/docs/blueprints/tutorials/balloon",
+      "level": 3,
+      "author": "Warudo"
+    },
+    {
+      "title": "Squashing the Head with Props",
+      "type": "Docs",
+      "url": "https://new-docs.warudo.app/docs/blueprints/tutorials/squashing",
+      "level": 3,
+      "author": "Warudo"
+    },
+    {
+      "title": "How to use the Expression Editor – VRoid FAQ",
+      "type": "Course",
+      "url": "https://vroid.pixiv.help/hc/en-us/articles/4408150140825-How-to-use-the-Expression-Editor",
+      "level": 2,
+      "author": "VRoid Project"
+    },
+    {
+      "title": "Karaoke Time",
+      "type": "Docs",
+      "url": "https://new-docs.warudo.app/docs/blueprints/tutorials/karaoke",
+      "level": 3,
+      "author": "Warudo"
+    },
+    {
+      "title": "How to use Skin Masks – VRoid FAQ",
+      "type": "Course",
+      "url": "https://vroid.pixiv.help/hc/en-us/articles/4405516267033-How-to-use-Skin-Masks",
+      "level": 2,
+      "author": "VRoid Project"
+    },
+    {
+      "title": "Dance Dance Dance",
+      "type": "Docs",
+      "url": "https://new-docs.warudo.app/docs/blueprints/tutorials/dance",
+      "level": 3,
+      "author": "Warudo"
+    },
+    {
+      "title": "How do I overlay outfits? – VRoid FAQ",
+      "type": "Course",
+      "url": "https://vroid.pixiv.help/hc/en-us/articles/4405497325721-How-do-I-overlay-outfits",
+      "level": 2,
+      "author": "VRoid Project"
+    },
+    {
+      "title": "Taking a Nap",
+      "type": "Docs",
+      "url": "https://new-docs.warudo.app/docs/blueprints/tutorials/nap",
+      "level": 3,
+      "author": "Warudo"
+    },
+    {
+      "title": "How to use the Texture Editor – VRoid FAQ",
+      "type": "Course",
+      "url": "https://vroid.pixiv.help/hc/en-us/articles/4405430561817-How-to-use-the-Texture-Editor",
+      "level": 2,
+      "author": "VRoid Project"
+    },
+    {
+      "title": "Chair Spinning",
+      "type": "Docs",
+      "url": "https://new-docs.warudo.app/docs/blueprints/tutorials/spinning",
+      "level": 3,
+      "author": "Warudo"
+    },
+    {
+      "title": "Customizing Face Tracking",
+      "type": "Docs",
+      "url": "https://new-docs.warudo.app/docs/mocap/face-tracking",
+      "level": 3,
+      "author": "Warudo"
+    },
+    {
+      "title": "Toggling Clothing & Accessories",
+      "type": "Docs",
+      "url": "https://new-docs.warudo.app/docs/blueprints/tutorials/toggle-meshes",
+      "level": 3,
+      "author": "Warudo"
+    },
+    {
+      "title": "Launched into the Sky",
+      "type": "Docs",
+      "url": "https://new-docs.warudo.app/docs/blueprints/tutorials/ragdoll",
+      "level": 3,
+      "author": "Warudo"
+    },
+    {
+      "title": "Spark It Up",
+      "type": "Docs",
+      "url": "https://new-docs.warudo.app/docs/blueprints/tutorials/contact",
+      "level": 3,
+      "author": "Warudo"
+    },
+    {
+      "title": "Grabbing the Tail",
+      "type": "Docs",
+      "url": "https://new-docs.warudo.app/docs/blueprints/tutorials/tail",
+      "level": 3,
+      "author": "Warudo"
+    },
+    {
+      "title": "Buried by Plushies",
+      "type": "Docs",
+      "url": "https://new-docs.warudo.app/docs/blueprints/tutorials/buried",
+      "level": 3,
+      "author": "Warudo"
+    },
+    {
+      "title": "Animating the Camera",
+      "type": "Docs",
+      "url": "https://new-docs.warudo.app/docs/blueprints/tutorials/camera",
+      "level": 3,
+      "author": "Warudo"
+    },
+    {
+      "title": "MetaHuman Stylized Character - Character Geometry and Rig Creation | MetaHuman Documentation | Epic Developer Community",
+      "type": "Article",
+      "url": "https://dev.epicgames.com/documentation/metahuman/metahuman-stylized-character-character-geometry-and-rig-creation",
+      "level": 3,
+      "author": "Epic Games"
+    },
+    {
+      "title": "From Mesh | MetaHuman Documentation | Epic Developer Community",
+      "type": "Article",
+      "url": "https://dev.epicgames.com/documentation/metahuman/from-mesh?lang=en-US",
+      "level": 3,
+      "author": "Epic Games"
+    },
+    {
+      "title": "MetaHuman Animator Video Capture Guidelines in Unreal Engine  | MetaHuman Documentation | Epic Developer Community",
+      "type": "Article",
+      "url": "https://dev.epicgames.com/documentation/metahuman/metahuman-animator-video-capture-guidelines-in-unreal-engine",
+      "level": 1,
+      "author": "Epic Games"
+    },
+    {
+      "title": "Getting Started with MetaHuman Creator in Unreal Engine | MetaHuman Documentation | Epic Developer Community",
+      "type": "Article",
+      "url": "https://dev.epicgames.com/documentation/metahuman/getting-started-with-metahuman-creator-in-unreal-engine?lang=en-US",
+      "level": 1,
+      "author": "Epic Games"
+    },
+    {
+      "title": "Head Conform Controls | MetaHuman Documentation | Epic Developer Community",
+      "type": "Article",
+      "url": "https://dev.epicgames.com/documentation/metahuman/head-conform-controls?application_version=5.6",
+      "level": 3,
+      "author": "Epic Games"
+    },
+    {
+      "title": "How to create anime characters (how to create anime-style textures) – VRoid FAQ",
+      "type": "Article",
+      "url": "https://vroid.pixiv.help/hc/en-us/articles/360000424241-How-to-create-anime-characters-how-to-create-anime-style-textures",
+      "level": 1,
+      "author": "VRoid"
+    },
+    {
+      "title": "Creating a MetaHuman Character in Unreal Engine | MetaHuman Documentation | Epic Developer Community",
+      "type": "Article",
+      "url": "https://dev.epicgames.com/documentation/metahuman/creating-a-metahuman-character-in-unreal-engine",
+      "level": 1,
+      "author": "Epic Games"
+    },
+    {
+      "title": "How to import and export custom  items – VRoid FAQ",
+      "type": "Article",
+      "url": "https://vroid.pixiv.help/hc/en-us/articles/7467455312409-How-to-import-and-export-custom-items",
+      "level": 2,
+      "author": "VRoid"
+    },
+    {
+      "title": "Getting Started with MetaHuman Animator | MetaHuman Documentation | Epic Developer Community",
+      "type": "Article",
+      "url": "https://dev.epicgames.com/documentation/metahuman/getting-started-with-metahuman-animator?lang=en-US",
+      "level": 1,
+      "author": "Epic Games"
+    },
+    {
+      "title": "How to Use the Sticker Tool – VRoid FAQ",
+      "type": "Article",
+      "url": "https://vroid.pixiv.help/hc/en-us/articles/55426007561113-How-to-Use-the-Sticker-Tool",
+      "level": 1,
+      "author": "VRoid"
+    },
+    {
+      "title": "Using a MetaHuman Audio Source in Unreal Engine | MetaHuman Documentation | Epic Developer Community",
+      "type": "Article",
+      "url": "https://dev.epicgames.com/documentation/metahuman/using-a-metahuman-audio-source-in-unreal-engine",
+      "level": 2,
+      "author": "Epic Games"
+    },
+    {
+      "title": "How to dress up your character (importing clothing textures) – VRoid FAQ",
+      "type": "Article",
+      "url": "https://vroid.pixiv.help/hc/en-us/articles/360000231641-How-to-dress-up-your-character-importing-clothing-textures",
+      "level": 2,
+      "author": "VRoid"
+    },
+    {
+      "title": "How to edit the design of a belt – VRoid FAQ",
+      "type": "Article",
+      "url": "https://vroid.pixiv.help/hc/en-us/articles/360015400874-How-to-edit-the-design-of-a-belt",
+      "level": 2,
+      "author": "VRoid"
+    },
+    {
+      "title": "MetaHuman Stylized Character: Facial Rig Editing",
+      "type": "Article",
+      "url": "https://dev.epicgames.com/documentation/metahuman/metahuman-stylized-character-facial-rig-editing",
+      "level": 3,
+      "author": "Epic Games"
+    },
+    {
+      "title": "Using a MetaHuman Video Source in Unreal Engine | MetaHuman Documentation | Epic Developer Community",
+      "type": "Article",
+      "url": "https://dev.epicgames.com/documentation/metahuman/using-a-metahuman-video-source-in-unreal-engine",
+      "level": 2,
+      "author": "Epic Games"
+    },
+    {
+      "title": "Body Conform Controls | MetaHuman Documentation | Epic Developer Community",
+      "type": "Article",
+      "url": "https://dev.epicgames.com/documentation/metahuman/body-conform-controls?application_version=5.6",
+      "level": 3,
+      "author": "Epic Games"
+    },
+    {
+      "title": "Audio Driven Animation | MetaHuman Documentation | Epic Developer Community",
+      "type": "Article",
+      "url": "https://dev.epicgames.com/documentation/metahuman/audio-driven-animation?lang=en-US",
+      "level": 2,
+      "author": "Epic Games"
+    },
+    {
+      "title": "Real-Time Animation for MetaHumans in Unreal Engine | MetaHuman Documentation | Epic Developer Community",
+      "type": "Article",
+      "url": "https://dev.epicgames.com/documentation/metahuman/realtime-animation-for-metahumans-in-unreal-engine?lang=en-US",
+      "level": 2,
+      "author": "Epic Games"
+    },
+    {
+      "title": "Apply Mono Video Animation to a Character in Unreal Engine and Unreal Editor for Fortnite | MetaHuman Documentation | Epic Developer Community",
+      "type": "Article",
+      "url": "https://dev.epicgames.com/documentation/metahuman/apply-mono-video-animation-to-a-character-in-unreal-engine-and-unreal-editor-for-fortnite?lang=en-US",
+      "level": 2,
+      "author": "Epic Games"
+    },
+    {
+      "title": "Import Your Footage for Mono Video Capture in Unreal Engine and Unreal Editor for Fortnite | MetaHuman Documentation | Epic Developer Community",
+      "type": "Article",
+      "url": "https://dev.epicgames.com/documentation/metahuman/import-your-footage-for-mono-video-capture-in-unreal-engine-and-unreal-editor-for-fortnite",
+      "level": 2,
+      "author": "Epic Games"
+    },
+    {
+      "title": "Animating MetaHumans with Control Rig in Unreal Engine | MetaHuman Documentation | Epic Developer Community",
+      "type": "Article",
+      "url": "https://dev.epicgames.com/documentation/metahuman/animating-metahumans-with-control-rig-in-unreal-engine",
+      "level": 2,
+      "author": "Epic Games"
+    },
+    {
+      "title": "Character Animation from Mono Video Capture in Unreal Engine and Unreal Editor for Fortnite | MetaHuman Documentation | Epic Developer Community",
+      "type": "Article",
+      "url": "https://dev.epicgames.com/documentation/metahuman/character-animation-from-mono-video-capture-in-unreal-engine-and-unreal-editor-for-fortnite?lang=en-US",
+      "level": 3,
+      "author": "Epic Games"
+    },
+    {
+      "title": "Using a Live Link Face Source | MetaHuman Documentation | Epic Developer Community",
+      "type": "Article",
+      "url": "https://dev.epicgames.com/documentation/metahuman/using-a-live-link-face-source",
+      "level": 2,
+      "author": "Epic Games"
+    },
+    {
+      "title": "Process and Export Mono Video Animation in Unreal Engine and Unreal Editor for Fortnite | MetaHuman Documentation | Epic Developer Community",
+      "type": "Article",
+      "url": "https://dev.epicgames.com/documentation/metahuman/process-and-export-mono-video-animation-in-unreal-engine-and-unreal-editor-for-fortnite",
+      "level": 3,
+      "author": "Epic Games"
+    },
+    {
+      "title": "Frontiers | A study on the influence of virtual idol endorsers on consumer brand attitude",
+      "type": "Paper",
+      "url": "https://doi.org/10.3389/fpsyg.2026.1819749",
+      "level": 3,
+      "author": "Pushen Song, Tingting Wang, Kewei Shi, Yingchun Zhao"
+    },
+    {
+      "title": "The impact of social media virtual idols on user engagement: perspective of information dissemination | Electronic Commerce Research | Springer Nature Link",
+      "type": "Paper",
+      "url": "https://doi.org/10.1007/s10660-026-10214-4",
+      "level": 3,
+      "author": "Rongqin Liu, 孟丹, Yun Zhang, Yuyang Ling"
+    },
+    {
+      "title": "A Study on AI-Generated Influencers on Trust, Reach, and ROI among Users of Various Social Media Platforms in Ahmedabad City \n\t\t\t\t\t\t\t| International Journal of Integrated Science and Technology",
+      "type": "Paper",
+      "url": "https://doi.org/10.59890/ijist.v3i9.153",
+      "level": 3,
+      "author": "Yuvraj Singh Rathore, Sumit Chauhan, Jignesh Vidani"
+    },
+    {
+      "title": "The Rise of AI-Generated Influencers: Cybersecurity, Trust, and the Future of Social Media Marketing in Morocco\n\t\t\t\t\t\t\t| IJDAM • International Journal of Digitalization and Applied Management",
+      "type": "Paper",
+      "url": "https://doi.org/10.23882/ijdam.25212",
+      "level": 3,
+      "author": "El Mahdi Juiher, Hmad OUADDI"
+    },
+    {
+      "title": "When Following Digital Influencers On Social Media And Buying Their Products Used Shapes Consumption\n\t\t\t\t\t\t\t| Revista Interdisciplinar de Marketing",
+      "type": "Paper",
+      "url": "https://doi.org/10.4025/rimar.v15i1.69322",
+      "level": 3,
+      "author": "Valter Afonso Vieira"
+    },
+    {
+      "title": "Anatomy of the Proto-Influencer: Exploring the Pre-Digital Influencer Marketing and Sales Funnel Relationship in Yüz Numaralı Adam\n    -\n    Communicata",
+      "type": "Paper",
+      "url": "https://doi.org/10.32952/communicata.1923761",
+      "level": 3,
+      "author": "Doğan Başaran, Mehtap Odabaş Sargın"
+    },
+    {
+      "title": "Frontiers | The moderating effect of cultural restraint on the relationship between users’ motivations for following digital influencers on social media and subjective happiness",
+      "type": "Paper",
+      "url": "https://doi.org/10.3389/fcomm.2025.1644142",
+      "level": 3,
+      "author": "Islam Habis Mohammad Hatamleh, Alaa Makki Abdulhadi Akkof"
+    },
+    {
+      "title": "Doing Big Things in a Small Way: A Social Media Analytics Approach to Information Diffusion During Crisis Events in Digital Influencer Networks\n\t\t\t\t\t\t\t| Australasian Journal of Information Systems",
+      "type": "Paper",
+      "url": "https://doi.org/10.3127/ajis.v28.4429",
+      "level": 3,
+      "author": "Shohil Kishore, Amy Errmann"
+    },
+    {
+      "title": "The Mediating Role of Attitude: How Paid Communication and Source Credibility Influence the Intention to Recommend Digital Influencers\n\t\t\t\t\t\t\t| Almana : Jurnal Manajemen dan Bisnis",
+      "type": "Paper",
+      "url": "https://doi.org/10.36555/almana.v10i1.2986",
+      "level": 3,
+      "author": "Yessa Jovita Sugiharto, Auditia Setiobudi"
+    },
+    {
+      "title": "Impact of Digital Influencer, Live Streaming Shopping, and Social Media Marketing on Purchase Intention With Customer Engagement As a Mediation Variable (Study Case at PT. ABC) \n\t\t\t\t\t\t\t| Dinasti International Journal of Education Management and Social Science",
+      "type": "Paper",
+      "url": "https://doi.org/10.38035/dijemss.v6i3.3852",
+      "level": 3,
+      "author": "M. Wildan Habibi, Fansuri Munnawar"
+    },
+    {
+      "title": "Digital Influencers as Drivers of Purchase Intention and Purchase Behavior in Men’s Fashion Marketing on Instagram\n\t\t\t\t\t\t\t| Dinasti International Journal of Education Management and Social Science",
+      "type": "Paper",
+      "url": "https://doi.org/10.38035/htcg6d83",
+      "level": 3,
+      "author": "Luthfan Akbar Azizan Firdaos, Daniel Tumpal Hamonangan Aruan"
+    },
+    {
+      "title": "The Impact of Brand Awareness, Digital Influencers, and Word of Mouth on Purchase Intentions: Evidence from Jordanian SMEs\n\t\t\t\t\t\t\t| Data and Metadata",
+      "type": "Paper",
+      "url": "https://doi.org/10.56294/dm2025926",
+      "level": 3,
+      "author": "Tariq Abdelhamid Ali Mussalam, Amged Saleh Shkeer, Khalid Faris Alomari, Hazem Mohammad Al-Kaseasbeh"
+    },
+    {
+      "title": "How to Make a PNGTuber for Free in OBS and Use It on Discord",
+      "type": "Article",
+      "url": "https://kuroganeito.jp/how-to-become-a-pngtuber-en",
+      "level": 2,
+      "author": "Ito Kurogane"
+    },
+    {
+      "title": "Expressions Menu and Controls | VRChat Creation",
+      "type": "Article",
+      "url": "https://creators.vrchat.com/avatars/expression-menu-and-controls/",
+      "level": 2,
+      "author": "VRChat"
+    },
+    {
+      "title": "The mini avatar editor",
+      "type": "Article",
+      "url": "https://veado.tube/docs/usage/veado/mini/",
+      "level": 1,
+      "author": "veadotube"
+    },
+    {
+      "title": "States and state groups",
+      "type": "Article",
+      "url": "https://veado.tube/docs/usage/veado/states",
+      "level": 2,
+      "author": "veadotube"
+    },
+    {
+      "title": "Using veadotube",
+      "type": "Article",
+      "url": "https://veado.tube/docs/usage/veado/",
+      "level": 1,
+      "author": "veadotube"
+    },
+    {
+      "title": "Veadotube Free PNGTuber Avatar Software How To",
+      "type": "Article",
+      "url": "https://techtactician.com/veadotube-png-vtuber-avatar-software-tutorial/",
+      "level": 2,
+      "author": "Tech Tactician"
+    },
+    {
+      "title": "Create a PngTuber Avatar | From Concept to Animation",
+      "type": "Article",
+      "url": "https://tips.clip-studio.com/en-us/articles/10101",
+      "level": 2,
+      "author": "Terebell"
+    },
+    {
+      "title": "How to Use Your PNGTuber / GIFTuber",
+      "type": "Article",
+      "url": "https://devonazure.com/blog/how-to-use-your-pngtuber-or-giftuber/",
+      "level": 2,
+      "author": "Devonazure"
+    },
+    {
+      "title": "Avatar Optimization Tips | VRChat Creation",
+      "type": "Article",
+      "url": "https://creators.vrchat.com/avatars/avatar-optimizing-tips/",
+      "level": 2,
+      "author": "VRChat"
+    },
+    {
+      "title": "Playable Layers | VRChat Creation",
+      "type": "Article",
+      "url": "https://creators.vrchat.com/avatars/playable-layers/",
+      "level": 3,
+      "author": "VRChat"
+    },
+    {
+      "title": "Converting to dynamic",
+      "type": "Article",
+      "url": "https://veado.tube/docs/usage/veado/convert/",
+      "level": 3,
+      "author": "veadotube"
+    },
+    {
+      "title": "Between human and AI influencers: parasocial relationships, credibility, and social capital formation in a collectivist market: a study of TikTok users in the Middle East | Discover Sustainability | Springer Nature Link",
+      "type": "Paper",
+      "url": "https://doi.org/10.1007/s43621-025-00891-w",
+      "level": 3,
+      "author": "Fandi Yousef Omeish, Ahmad Yahya Moustafa Shaheen, Sager Alharthi, Salsabila Aisyah Alfaiza"
+    },
+    {
+      "title": "The Emerging Trends in Influencer Marketing and the Impact of Artificial Intelligence in shaping the landscape: An in depth exploration of AI Influencers (AVATARS)\n\t\t\t\t\t\t\t| Asian Journal of Interdisciplinary Research",
+      "type": "Paper",
+      "url": "https://doi.org/10.54392/ajir2535",
+      "level": 3,
+      "author": "Ravneet Kaur, Jitendra Singh, Rajesh Singh, Anita Gehlot"
+    },
+    {
+      "title": "Disclosure Matters: Perceived Manipulation, Perceived Ethics, and Purchase Intention Toward AI Influencers in Social Media Marketing",
+      "type": "Paper",
+      "url": "https://doi.org/10.3390/jtaer21060194",
+      "level": 3,
+      "author": "Emre Yıldırım, Faruk Dursun"
+    },
+    {
+      "title": "HRMARS - A Literature Analysis on the Relationship between AI Influencers’ Perceived Credibility and Purchase Intention: Product-Endorser Fit with the Brand as a Moderator",
+      "type": "Paper",
+      "url": "https://doi.org/10.6007/ijarbss/v14-i3/21092",
+      "level": 3,
+      "author": "Xu Yan, Huam Hon Tat, Sade Abu Bakar"
+    },
+    {
+      "title": "Frontiers | Cultural values and AI influencers: how trust and attachment drive decision confidence among consumers in the beauty and fashion market",
+      "type": "Paper",
+      "url": "https://doi.org/10.3389/fcomm.2026.1931016",
+      "level": 3,
+      "author": "Ebenezer Arthur Duncan, Winston Asiedu Inkumsah, Rockson Opare-Boateng"
+    },
+    {
+      "title": "The Rise of Virtual Influencer Marketing\n\t\t\t\t\t\t\t| HERMES - Journal of Language and Communication in Business",
+      "type": "Paper",
+      "url": "https://doi.org/10.7146/hjlcb.vi64.143879",
+      "level": 3,
+      "author": "Jeanette Landgrebe"
+    },
+    {
+      "title": "How digital influencer content and characteristics influence Generation Y persuasiveness and purchase intention\n\t\t\t\t\t\t\t| Tourism & Management Studies",
+      "type": "Paper",
+      "url": "https://doi.org/10.18089/tms.20240203",
+      "level": 3,
+      "author": "Maria Antónia Rodrigues, Maria Amélia Machado Carvalho, Luciana Gonçalves de Oliveira, Andreia Barbosa"
+    },
+    {
+      "title": "THE ROLE OF DIGITAL INFLUENCER CREDIBILITY ON PURCHASE INTENTION AND THE MEDIATING EFFECT OF CUSTOMER TRUST AND ENGAGEMENT\n\t\t\t\t\t\t\t| Global Journal for Management and Administrative Sciences",
+      "type": "Paper",
+      "url": "https://doi.org/10.46568/gjmas.v4i1.177",
+      "level": 3,
+      "author": "Sherbaz Khan"
+    },
+    {
+      "title": "Strategic Communication: Journalists’ Role Amid the Rise in Digital Influencers",
+      "type": "Paper",
+      "url": "https://doi.org/10.3390/journalmedia6030147",
+      "level": 3,
+      "author": "Paula Arriscado, Rosa María Sobreira"
+    },
+    {
+      "title": "Brands’ Green Activism: An Empirical Comparison between Posts of Digital Influencers and Brands",
+      "type": "Paper",
+      "url": "https://doi.org/10.3390/su16166863",
+      "level": 3,
+      "author": "Paulo Duarte Silveira, Fabio Shimabukuro Sandes, Duarte Xara-Brasil, Karla Menezes"
+    },
+    {
+      "title": "When Content Matters Most: Digital Influencers and Tourist Destination Choices",
+      "type": "Paper",
+      "url": "https://doi.org/10.3390/tourhosp7090280",
+      "level": 3,
+      "author": "Margarida Fernandes Meira, Lara Marisa Santos, Bruno Barbosa Sousa, Jorge Esparteiro Garcia"
+    },
+    {
+      "title": "Household Behavior in Choosing Travel Destinations: The Impact of Social Media and Digital Influencers\n\t\t\t\t\t\t\t| Almana : Jurnal Manajemen dan Bisnis",
+      "type": "Paper",
+      "url": "https://doi.org/10.36555/almana.v9i1.2758",
+      "level": 3,
+      "author": "Desy Oktaviani, Sumiyarti Sumiyarti, Nirdukita Ratnawati"
+    },
+    {
+      "title": "EXAMINING THE ROLES OF AI INFLUENCER CREDIBILITY, BRAND AUTHENTICITY, AND CONTENT PERSONALIZATION IN SHAPING PURCHASE INTENTION: EVIDENCE FROM FASHION AND BEAUTY MARKETING ON INSTAGRAM AMONG YOUNG INDONESIAN CONSUMERS\n\t\t\t\t\t\t\t| SULTANIST: Jurnal Manajemen dan Keuangan",
+      "type": "Paper",
+      "url": "https://doi.org/10.37403/sultanist.v14i2.992",
+      "level": 3,
+      "author": "Reina A. Hadikusumo, Christina Yanita Setyawati, Farida Farida, Ita Musfirowati Hanika"
+    },
+    {
+      "title": "Feminist discourses of Spanish digital influencers: An analysis of their activity on social media\n\t\t\t\t\t\t\t| Dígitos",
+      "type": "Paper",
+      "url": "https://doi.org/10.7203/drdcd.v1i8.223",
+      "level": 3,
+      "author": "Celina Navarro, Isabel Villegas-Simón"
+    },
+    {
+      "title": "THE INFLUENCE OF DIGITAL INFLUENCERS, INTERACTION AND E-WOM ON BRAND IMAGE AND CONSUMERS’ PURCHASE INTENTION\n\t\t\t\t\t\t\t| Jurnal Ilmiah Manajemen, Ekonomi, & Akuntansi (MEA)",
+      "type": "Paper",
+      "url": "https://doi.org/10.31955/mea.v10i1.7329",
+      "level": 3,
+      "author": "Nafila Nuraini Akhmad, Husna Leila Yusran, Reinal Pashya Ananta Raja"
+    },
+    {
+      "title": "Enable Fade and Loop Motion (CubismMotionController) | SDK Tutorial | Live2D Manuals & Tutorials",
+      "type": "Course",
+      "url": "https://docs.live2d.com/en/cubism-sdk-tutorials/loop-playback-with-fade-cubism/",
+      "level": 3,
+      "author": "Live2D"
+    },
+    {
+      "title": "How to Animate Natural Lip-sync for a Hip-hop Song - Reallusion Magazine",
+      "type": "Article",
+      "url": "https://magazine.reallusion.com/2022/05/13/how-to-animate-natural-lip-sync-for-a-hip-hop-song/",
+      "level": 2,
+      "author": "Reallusion"
+    },
+    {
+      "title": "How to Make Synthesia Videos: A Step-by-Step Guide",
+      "type": "Article",
+      "url": "https://www.synthesia.io/post/how-to-make-synthesia-videos?via=adtestbench",
+      "level": 1,
+      "author": "Synthesia"
+    },
+    {
+      "title": "Sustainable Storytelling by Virtual Influencers: An Experimental Study on the Role of Lifestyle Congruence and Distinctiveness in Shaping Purchase Intentions\n\t\t\t\t\t\t\t| Third Sector Social Economic Review",
+      "type": "Paper",
+      "url": "https://doi.org/10.63556/tisej.2026.1915",
+      "level": 3,
+      "author": "Mehmet Özer"
+    },
+    {
+      "title": "Brand Authenticity in the Face of Virtual Influencers and AI-Generated Content: An Integrative Conceptual Review and Research Agenda\n\t\t\t\t\t\t\t| Journal of Integrated Business Research",
+      "type": "Paper",
+      "url": "https://doi.org/10.71350/jibr.9",
+      "level": 3,
+      "author": "H. Ramazan Yılmaz"
+    },
+    {
+      "title": "DIGITAL COMMUNICATION IN THE CONTEXT OF THE UNCANNY VALLEY AND PARA-SOCIAL INTERACTION: A THEMATIC COMMENT ANALYSIS ON THE VIRTUAL INFLUENCER “SEREN AY”\n    -\n    İnönü University Faculty of Communication Electronic Journal (INIF E-Dergi)",
+      "type": "Paper",
+      "url": "https://doi.org/10.47107/inifedergi.1989290",
+      "level": 3,
+      "author": "Fatma YASA"
+    },
+    {
+      "title": "AI Influencers in Social Media Marketing a Review and Future Directions\n\t\t\t\t\t\t\t| Financial Research Review",
+      "type": "Paper",
+      "url": "https://doi.org/10.66348/frr.26.a100",
+      "level": 3,
+      "author": "Sairabi Sayeed, Mizanur Rahman"
+    },
+    {
+      "title": "The Paradox in AI Influencer Engagement: A Dual Path to Psychological Need Satisfaction and Frustration",
+      "type": "Paper",
+      "url": "https://doi.org/10.3390/bs16040610",
+      "level": 3,
+      "author": "H W Park"
+    },
+    {
+      "title": "Virtual Influencer Marketing: Examining the Impact of Perceived Authenticity and Source Attractiveness on Brand Trust with Digital Literacy as a Moderator\n\t\t\t\t\t\t\t| International Journal Administration, Business & Organization",
+      "type": "Paper",
+      "url": "https://doi.org/10.61242/ijabo.25.587",
+      "level": 3,
+      "author": "Made Pramana Putra, Jemmy Regri Ferdianto, Putu Yunartha Pradnyana Putra, Rikky Rundu Padang"
+    },
+    {
+      "title": "The Role of Artificial Intelligence, Virtual Influencers, and Chat Bots In Improving Generation Z Customer Experience on Social Media Platforms\n\t\t\t\t\t\t\t| Journal of Applied Business, Taxation and Economics Research",
+      "type": "Paper",
+      "url": "https://doi.org/10.54408/jabter.v5i6.624",
+      "level": 3,
+      "author": "Aiska Vairana, Ramad Solling Hamid, I Ketut Patra"
+    },
+    {
+      "title": "The role of anthropomorphism in human-like virtual influencers as social media endorsers on experience satisfaction and purchase intention on social media\n\t\t\t\t\t\t\t| Linkage",
+      "type": "Paper",
+      "url": "https://doi.org/10.61511/linkage.v3i1.2026.3966",
+      "level": 3,
+      "author": "Dhita Agistya, Sri Daryanti, Liyu Adhi Kasari Sulung"
+    },
+    {
+      "title": "Digital Persona vs Real Person: A Study on The Attractiveness of Human and Virtual Influencers in Social Media Advertising\n\t\t\t\t\t\t\t| Indonesian Journal of Economics, Business, Accounting, and Management (IJEBAM)",
+      "type": "Paper",
+      "url": "https://doi.org/10.63901/ijebam.v2i6.99",
+      "level": 3,
+      "author": "Reynaldi Dwi Junianta, Masyithoh Annisaush Sholihah, Binarin Tirto Andika, Dwi Martutiningrum"
+    },
+    {
+      "title": "Integrating Characteristics of Indonesian Female into Virtual Influencers for Ai-Based Marketing Strategies to Support SDG 9: Promoting Innovation in Social Media Marketing\n\t\t\t\t\t\t\t| Journal of Lifestyle and SDGs Review",
+      "type": "Paper",
+      "url": "https://doi.org/10.47172/2965-730x.sdgsreview.v4.n04.pe02536",
+      "level": 3,
+      "author": "Alyani Nurul Iffah, Virienia Puspita, Ridho Ilham Hidayatulloh"
+    },
+    {
+      "title": "Audience Interpretation of AI-Driven Product Visualization and Virtual Influencers in Culinary Marketing: S–O–R and Parasocial Approaches\n\t\t\t\t\t\t\t| Journal of Business, Social and Technology",
+      "type": "Paper",
+      "url": "https://doi.org/10.59261/bustechno.v7i4.777",
+      "level": 3,
+      "author": "Fitri Firdausi Nuzula"
+    },
+    {
+      "title": "Physical Humanlikeness as A Moderator of The Relationship Between AI Influencer Marketing and Purchase Intention\n\t\t\t\t\t\t\t| International Journal of Management Science and Information Technology",
+      "type": "Paper",
+      "url": "https://doi.org/10.35870/ijmsit.v6i1.7072",
+      "level": 3,
+      "author": "Rahyono Rahyono, Ayu Nursari, Lestari Wuryanti, Reza Hardian Pratama"
+    },
+    {
+      "title": "VRoid to VRChat [Advanced Tutorial] All Blender Fixes & More!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Qbwl9XIONuQ",
+      "level": 3,
+      "author": "The Virtual Reality Show"
+    },
+    {
+      "title": "👉 PNGTuber Drawing Tutorial for Beginners 🎨 Create an Avatar + Set Up in Veadotube Mini",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=36Dvjkzlqo4",
+      "level": 2,
+      "author": "Winged Canvas"
+    },
+    {
+      "title": "How to Make a 3D VTuber Avatar From Scratch, Part 2: Modeling",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=VV8WgcwqCzY",
+      "level": 3,
+      "author": "Mako Ray"
+    },
+    {
+      "title": "Pitch & Produce: Creating a 2D Animated Series Pilot with Cartoon Animator 5 - Reallusion Magazine",
+      "type": "Article",
+      "url": "https://magazine.reallusion.com/2023/09/13/pitch-produce-creating-a-2d-animated-series-with-cartoon-animator-5/",
+      "level": 2,
+      "author": "Reallusion"
+    },
+    {
+      "title": "How to create Professional Motion Comics with Cartoon Animator 5 - Reallusion Magazine",
+      "type": "Article",
+      "url": "https://magazine.reallusion.com/2023/04/19/how-to-create-professional-motion-comics-with-cartoon-animator-5/",
+      "level": 2,
+      "author": "Reallusion"
+    },
+    {
+      "title": "Expert tips: Making the most of AccuFace Facial Mocap - Reallusion Magazine",
+      "type": "Article",
+      "url": "https://magazine.reallusion.com/2024/02/02/expert-tips-making-the-most-of-accuface-motion-capture-profile/",
+      "level": 2,
+      "author": "Reallusion"
+    },
+    {
+      "title": "Riding the Digital Grid: David Sujono’s CC5 + Cinema 4D Workflow - Reallusion Magazine",
+      "type": "Article",
+      "url": "https://magazine.reallusion.com/2025/11/13/riding-the-digital-grid-david-sujonos-cc5-cinema-4d-workflow/672375890/",
+      "level": 3,
+      "author": "Reallusion"
+    },
+    {
+      "title": "Creating Facial and Lip-sync Animation in iClone for Blender - Reallusion Magazine",
+      "type": "Article",
+      "url": "https://magazine.reallusion.com/2021/08/24/creating-facial-and-lip-sync-animation-in-iclone-for-blender/",
+      "level": 2,
+      "author": "Reallusion"
+    },
+    {
+      "title": "Creating Believable Talking Animations for Your 3D Characters with AI Voice - Reallusion Magazine",
+      "type": "Article",
+      "url": "https://magazine.reallusion.com/2021/09/02/creating-believable-talking-animations-for-your-3d-characters-with-ai-voice/672375890/",
+      "level": 2,
+      "author": "Reallusion"
+    },
+    {
+      "title": "Character Creator 4 – Create Animated Personalities - Reallusion Magazine",
+      "type": "Article",
+      "url": "https://magazine.reallusion.com/2022/04/19/character-creator-4-create-animated-personalities/672376068/",
+      "level": 2,
+      "author": "Reallusion"
+    },
+    {
+      "title": "Fresh & Fast Blender Facial Animation Workflow - Reallusion Magazine",
+      "type": "Article",
+      "url": "https://magazine.reallusion.com/2021/08/31/fresh-fast-blender-facial-animation-workflow/",
+      "level": 2,
+      "author": "Reallusion"
+    },
+    {
+      "title": "AI Mocap Workflow: Animating 3D Characters with AccuFACE 2 - Reallusion Magazine",
+      "type": "Article",
+      "url": "https://magazine.reallusion.com/2026/11/27/ai-mocap-workflow-animating-3d-characters-with-accuface-2/",
+      "level": 3,
+      "author": "Reallusion"
+    },
+    {
+      "title": "The Korean Fashion and Textile Research Journal",
+      "type": "Paper",
+      "url": "https://doi.org/10.5805/sfti.2025.27.1.25",
+      "level": 3,
+      "author": "Hyun Ok Lee"
+    },
+    {
+      "title": "The Influence Mechanism of Virtual Influencers on Destination Brand Attachment: An Analysis Based on the Elaboration Likelihood Model (ELM) | Information Management and Business Review | AMH International",
+      "type": "Paper",
+      "url": "https://doi.org/10.22610/imbr.v17i3(i).4500",
+      "level": 3,
+      "author": "Yuan Xinying, Liu Shuzhen, Faiz Izwan Anuar"
+    },
+    {
+      "title": "Beyond engagement rates: how opinion leadership and parasocial interactions drive virtual influencer effectiveness | Review of Managerial Science | Springer Nature Link",
+      "type": "Paper",
+      "url": "https://doi.org/10.1007/s11846-026-01061-6",
+      "level": 3,
+      "author": "Paweł Korzyński, Olga Protsiuk, Fang Wang, Izabela Krzaczek"
+    },
+    {
+      "title": "From pixels to persuasion: cultural congruence, authenticity, and message framing in sustainable virtual influencer marketing | Electronic Commerce Research | Springer Nature Link",
+      "type": "Paper",
+      "url": "https://doi.org/10.1007/s10660-026-10227-z",
+      "level": 3,
+      "author": "Tahir Ahmad Wani, Falaq Mubashir Sahaf, Arkam Javed"
+    },
+    {
+      "title": "ENHANCING BRAND SALIENCE THROUGH PRODUCT PLACEMENT ON VIRTUAL INFLUENCER’S INSTAGRAM\n\t\t\t\t\t\t\t| International Journal of Application on Economics and Business",
+      "type": "Paper",
+      "url": "https://doi.org/10.24912/ijaeb.v3i1.321-332",
+      "level": 3,
+      "author": "Santrista Wijaya, Cokki Cokki"
+    },
+    {
+      "title": "Social and Emotional Drivers of Engagement with AI Virtual Influencers: A Qualitative Study in Indonesia\n\t\t\t\t\t\t\t| Milestone: Journal of Strategic Management",
+      "type": "Paper",
+      "url": "https://doi.org/10.19166/ms.v5i2.9852",
+      "level": 3,
+      "author": "Agung Stefanus Kembau, Devi Yurisca Bernanda, Arief Perdana Kumaat, Fresi Beatrix Lendo"
+    },
+    {
+      "title": "Purchase intention to virtual influencer marketing: Social presence theory highlights authenticity over influencer type\n\t\t\t\t\t\t\t| Journal of Management and Digital Business",
+      "type": "Paper",
+      "url": "https://doi.org/10.53088/jmdb.v6i1.2605",
+      "level": 3,
+      "author": "Erika Putri Wulandari, Steffen Hasta, Yolanda Masnita, Husna Leila Yusran"
+    },
+    {
+      "title": "When Pixels Persuade: Virtual Influencer Content Appeals, Credibility, and Generation Z Purchase Intention\n\t\t\t\t\t\t\t| LANCAH: Jurnal Inovasi dan Tren",
+      "type": "Paper",
+      "url": "https://doi.org/10.35870/ljit.v4i2.9125",
+      "level": 3,
+      "author": "Anggi Angellia, Retno Tanding Suryandari"
+    },
+    {
+      "title": "Influence of Virtual Influencer Credibility, AI-Generated Content Quality, Parasocial Interaction and Digital Trust on Purchase Intention | IJLTEMAS",
+      "type": "Paper",
+      "url": "https://doi.org/10.51583/ijltemas.2026.150600071",
+      "level": 3,
+      "author": "S. N. Singh, Ravindra Bhardwaj"
+    },
+    {
+      "title": "Blender 5.0 Import VRM & Export FBX with Shape Key & skeleton | Full Tutorial #blender #vrm #fbx",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ph-48Gh-Qj0",
+      "level": 3,
+      "author": "Freedom Arts 3D Workflow"
+    },
+    {
+      "title": "How To Prepare a 2D VTuber For Live 2D Cubism [How to be a 2D VTuber] [Part 0.5/8]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=bLFwsH9HeFQ&t=64s",
+      "level": 3,
+      "author": "Syafire"
+    },
+    {
+      "title": "Expressions debugging - Avatar Puppeteering",
+      "type": "Article",
+      "url": "https://www.animaze.us/manual/gettingstarted2d/expressiondebugging",
+      "level": 2,
+      "author": "Animaze"
+    },
+    {
+      "title": "Anthropomorphism And Authenticity Exploring The Dynamics Of Virtual Influencers In Contemporary Marketing\n\t\t\t\t\t\t\t| International Journal of Business and Society",
+      "type": "Paper",
+      "url": "https://doi.org/10.33736/ijbs.7631.2024",
+      "level": 3,
+      "author": "Claudya Wasti, Gabriella Ellizabeth, Muhammad Izdihar Adhyatma, Amalia E. Maulana"
+    },
+    {
+      "title": "Virtual Influencers and the Future of Brand Marketing: A Qualitative Exploration\n\t\t\t\t\t\t\t| Insights: Journal of Humanities and Media Studies Review",
+      "type": "Paper",
+      "url": "https://doi.org/10.63290/jhmsr.v2.i1.40",
+      "level": 3,
+      "author": "Muhammad Asif Raj, Naveed Iqbal, Zaid Wali Sattar"
+    },
+    {
+      "title": "PRODUCT PLACEMENT ON THE VIRTUAL INFLUENCER’S INSTAGRAM TOWARDS BRAND RECALL\n\t\t\t\t\t\t\t| International Journal of Application on Economics and Business",
+      "type": "Paper",
+      "url": "https://doi.org/10.24912/ijaeb.v3i1.367-374",
+      "level": 3,
+      "author": "Cokki Cokki, Angely Olivia Putri, Fransisca Tiffany, Santrista Wijaya"
+    },
+    {
+      "title": "Virtual Influencers in Social Media Marketing: Toward a Systematic Understanding of Their Impact\n\t\t\t\t\t\t\t| Dirasat: Human and Social Sciences",
+      "type": "Paper",
+      "url": "https://doi.org/10.35516/hum.2026.9463",
+      "level": 3,
+      "author": "Mohammed Khasawneh, Fandi Yousef Omeish, Tahreer M. Abu Hmeidan, Reem Rafiq Al-Tabakhi"
+    },
+    {
+      "title": "Live2D Full Guide and Tutorial [ Part 2/8 -Setting Up Your Rotators & Deformers ] 【VTuber/Artist】",
+      "type": "Video",
+      "url": "https://youtu.be/qfl16AhQYTk",
+      "level": 3,
+      "author": "Syafire"
+    },
+    {
+      "title": "Live2D Full Guide and Tutorial [ Part 3/8 - Deformers, Parameters, & Rigging ]【VTuber/Artist】",
+      "type": "Video",
+      "url": "https://youtu.be/ukrboPodcoU",
+      "level": 3,
+      "author": "Syafire"
+    },
+    {
+      "title": "Live2D Full Guide and Tutorial [ Part 4/8 - Rigging The Head, and Eye Movement ]【VTuber/Artist】",
+      "type": "Video",
+      "url": "https://youtu.be/XPpQfCLdNRs",
+      "level": 3,
+      "author": "Syafire"
+    },
+    {
+      "title": "Avatar Looks Explained | HeyGen Help Center",
+      "type": "Article",
+      "url": "https://help.heygen.com/en/articles/9964694-avatar-looks-explained",
+      "level": 2,
+      "author": "HeyGen"
+    },
+    {
+      "title": "How do I manage scenes in Synthesia? | Synthesia Knowledge Base",
+      "type": "Article",
+      "url": "https://help.synthesia.io/en/articles/6556948-how-do-i-manage-scenes-in-synthesia",
+      "level": 1,
+      "author": "Synthesia"
+    },
+    {
+      "title": "How to Create AI Avatar Videos for Free",
+      "type": "Article",
+      "url": "https://www.heygen.com/blog/create-ai-avatar-video-free",
+      "level": 1,
+      "author": "HeyGen"
+    },
+    {
+      "title": "How do I create Avatar B-roll clips in Synthesia? | Synthesia Knowledge Base",
+      "type": "Article",
+      "url": "https://help.synthesia.io/en/articles/13623321-how-do-i-create-avatar-b-roll-clips-in-synthesia",
+      "level": 2,
+      "author": "Synthesia"
+    },
+    {
+      "title": "Custom Avatar Creation with AI for Your Digital Identity | HeyGen",
+      "type": "Article",
+      "url": "https://www.heygen.com/blog/guide-to-creating-custom-avatars",
+      "level": 2,
+      "author": "HeyGen"
+    },
+    {
+      "title": "AI Composite Video App to Create Videos Easily | HeyGen",
+      "type": "Article",
+      "url": "https://www.heygen.com/blog/ai-composite-video?from=moviola",
+      "level": 2,
+      "author": "HeyGen"
+    },
+    {
+      "title": "How do I use an Avatar in Synthesia? | Synthesia Knowledge Base",
+      "type": "Article",
+      "url": "https://help.synthesia.io/en/articles/8224637-how-do-i-use-an-avatar-in-synthesia",
+      "level": 1,
+      "author": "Synthesia"
+    },
+    {
+      "title": "Create Your Best Digital Twin: Avatar 6 Filming Guide & Tips | HeyGen Help Center",
+      "type": "Article",
+      "url": "https://help.heygen.com/en/articles/18966997-create-your-best-digital-twin-avatar-6-filming-guide-tips",
+      "level": 2,
+      "author": "HeyGen"
+    },
+    {
+      "title": "How to use Avatar 6 (VI) in HeyGen | HeyGen Help Center",
+      "type": "Article",
+      "url": "https://help.heygen.com/en/articles/18491569-how-to-use-avatar-6-vi-in-heygen",
+      "level": 2,
+      "author": "HeyGen"
+    },
+    {
+      "title": "How to Write Scripts in the AI Studio | HeyGen Help Center",
+      "type": "Article",
+      "url": "https://help.heygen.com/en/articles/11381771-how-to-write-scripts-in-the-ai-studio",
+      "level": 1,
+      "author": "HeyGen"
+    },
+    {
+      "title": "Public Avatars and Avatar Library for Video Marketing | HeyGen",
+      "type": "Article",
+      "url": "https://www.heygen.com/blog/how-to-use-public-avatars-in-heygen",
+      "level": 1,
+      "author": "HeyGen"
+    },
+    {
+      "title": "“Threatened and empty selves following AI-based virtual influencers”: comparison between followers and non-followers of virtual influencers in AI-driven digital marketing | AI & SOCIETY | Springer Nature Link",
+      "type": "Paper",
+      "url": "https://doi.org/10.1007/s00146-023-01832-9",
+      "level": 3,
+      "author": "Seung‐A Annie Jin, Vijay Viswanathan"
+    },
+    {
+      "title": "Virtual influencer marketing: A meta-analytic review | Journal of the Academy of Marketing Science | Springer Nature Link",
+      "type": "Paper",
+      "url": "https://doi.org/10.1007/s11747-026-01186-w",
+      "level": 3,
+      "author": "Mojtaba Moji Barari, Martin Eisend, Alicia Kulczynski"
+    },
+    {
+      "title": "How to be a pngtuber || Veadotube mini Step by Step Tutorial And Setup in OBS Studio",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=x0Q0jJxt-KM",
+      "level": 3,
+      "author": "Vela"
+    },
+    {
+      "title": "How to Make a Custom VRChat Avatar in Vroid FREE | Vroid to VRChat Part 1",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=nOf4XDglUAU",
+      "level": 3,
+      "author": "Virtual Panda"
+    },
+    {
+      "title": "VRoid Studio VRM to FBX Tutorial | Export Facial Morphs, Bones & Textures to Blender",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=87tYHVyoe90",
+      "level": 3,
+      "author": "Freedom Arts 3D Workflow"
+    },
+    {
+      "title": "Blender Part 5 How to: Rigging Basics || VTuber Vrchat Avatar Tutorial 2022",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=FzRLR8SGVK0",
+      "level": 3,
+      "author": "Rainhet Chaneru 3D"
+    },
+    {
+      "title": "Ep2 Using Cubism, Deformers, Mesh, and Parameters to rig a head ✩ Live2d Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=vZMzymgDuKg",
+      "level": 3,
+      "author": "ArgamaWitch"
+    },
+    {
+      "title": "FREE 3D FACE TRACKING | VSeeFace FULL Tutorial (2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=5nLWiYjJGV8",
+      "level": 3,
+      "author": "Luna.VTuber"
+    },
+    {
+      "title": "Live2D Full Guide and Tutorial [ Part 1/8 - Setting Up The Essentials ] 【VTuber/Artist】",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=kU7csuuEozA",
+      "level": 3,
+      "author": "Syafire"
+    },
+    {
+      "title": "VROID STUDIO FULL TUTORIAL 2022 *NEW VERSION!*",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=YU-XWXsf3TA",
+      "level": 3,
+      "author": "Alzee"
+    },
+    {
+      "title": "How to Make a 3D Vtuber Model for FREE in Vroid (+ making a model for @Incinda )",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=F1kcs0nY0Aw",
+      "level": 3,
+      "author": "Squiiji"
+    },
+    {
+      "title": "Make a PNGtuber Without Drawing - OBS Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=H7ShIuimKYs",
+      "level": 3,
+      "author": "Gael LEVEL"
+    },
+    {
+      "title": "Inochi Creator Tutorial - Nodes, Meshes, Parameters and Physics (Part 1)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=p1kP-ZuEGmU",
+      "level": 3,
+      "author": "polarisbees"
+    },
+    {
+      "title": "Animate Fast with Adobe Character Animator – Beginner to Pro Full Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=BxkRcRM8VfQ",
+      "level": 1,
+      "author": "DigitalPuppets"
+    },
+    {
+      "title": "VTUBE STUDIO | A COMPLETE GUIDE TO SETTING UP YOUR VTUBER ITEMS",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=nMcy3X4l_QY",
+      "level": 3,
+      "author": "Little Mewn"
+    },
+    {
+      "title": "Rigging in Live 2D Cubism- The Quick Version",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=DXm-wgP6noc",
+      "level": 3,
+      "author": "Kyotaro0"
+    },
+    {
+      "title": "Live2D Deformers Are Simple, Actually",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=W7mrSjZWkI0",
+      "level": 1,
+      "author": "Vyris2D"
+    },
+    {
+      "title": "Frontiers | Reputation through artificial intelligence? On the effectiveness of virtual influencers as spokespersons in corporate crisis communication",
+      "type": "Paper",
+      "url": "https://doi.org/10.3389/fcomm.2025.1509682",
+      "level": 3,
+      "author": "Zoe Olbermann, Magdalena Nagl"
+    },
+    {
+      "title": "From Concept to Motion-Ready Alien Character: ZBrush and CC5 HD Step-by-step Workflow - Reallusion Magazine",
+      "type": "Article",
+      "url": "https://magazine.reallusion.com/2025/09/23/from-concept-to-motion-ready-alien-character-zbrush-and-cc5-hd-step-by-step-workflow/",
+      "level": 3,
+      "author": "Reallusion"
+    },
+    {
+      "title": "Easily Turn Yourself into an Animated Livestream Host - Reallusion Magazine",
+      "type": "Article",
+      "url": "https://magazine.reallusion.com/2024/11/18/easily-turn-yourself-into-an-animated-livestream-host/",
+      "level": 2,
+      "author": "Reallusion"
+    },
+    {
+      "title": "Animating Expressive Jack Black: CC ZBrush Face Tools & iClone - Reallusion Magazine",
+      "type": "Article",
+      "url": "https://magazine.reallusion.com/2024/10/21/animating-expressive-jack-black-cc-zbrush-face-tools-iclone/672375890/",
+      "level": 2,
+      "author": "Reallusion"
+    },
+    {
+      "title": "Creating My Digital Self into A Game Character to Use in Fortnite - Reallusion Magazine",
+      "type": "Article",
+      "url": "https://magazine.reallusion.com/2024/03/19/creating-my-digital-self-into-a-game-character-to-use-in-fortnite/",
+      "level": 2,
+      "author": "Reallusion"
+    },
+    {
+      "title": "Create Walking Talking Mario for Live Performance - Reallusion Magazine",
+      "type": "Article",
+      "url": "https://magazine.reallusion.com/2024/10/11/create-walking-talking-mario-for-live-performance/",
+      "level": 2,
+      "author": "Reallusion"
+    },
+    {
+      "title": "Character Creator Workflow with ZBrush - PART 1 | CC Content Development Guide - Reallusion Magazine",
+      "type": "Article",
+      "url": "https://magazine.reallusion.com/2023/12/13/character-creator-workflow-with-zbrush-part-1-cc-content-development-guide/",
+      "level": 2,
+      "author": "Reallusion"
+    },
+    {
+      "title": "From 2D to 3D: My First Steps with iClone and Character Creator - Reallusion Magazine",
+      "type": "Article",
+      "url": "https://magazine.reallusion.com/2025/07/11/from-2d-to-3d-my-first-steps-with-iclone-and-character-creator/264/",
+      "level": 2,
+      "author": "Reallusion"
+    },
+    {
+      "title": "Stylized Lipsync Animation using iClone AccuLIPS & Face Puppet - Reallusion Magazine",
+      "type": "Article",
+      "url": "https://magazine.reallusion.com/2024/02/16/stylized-lipsync-animation-using-iclone-acculips-face-puppet/",
+      "level": 2,
+      "author": "Reallusion"
+    },
+    {
+      "title": "Shall brands create their own virtual influencers? A comprehensive study of 33 virtual influencers on Instagram | Humanities and Social Sciences Communications",
+      "type": "Paper",
+      "url": "https://doi.org/10.1057/s41599-024-02698-y",
+      "level": 3,
+      "author": "Zheng Shen"
+    },
+    {
+      "title": "Fake human but real influencer: the interplay of authenticity and humanlikeness in Virtual Influencer communication? | Fashion and Textiles | Springer Nature Link",
+      "type": "Paper",
+      "url": "https://doi.org/10.1186/s40691-024-00380-0",
+      "level": 3,
+      "author": "Naan Ju, Terry Haekyung Kim, Hyunjoo Im"
+    },
+    {
+      "title": "How Do Virtual Influencers Affect Consumer Brand Evangelism in the Metaverse? The Effects of Virtual Influencers’ Marketing Efforts, Perceived Coolness, and Anthropomorphism",
+      "type": "Paper",
+      "url": "https://doi.org/10.3390/jtaer20010036",
+      "level": 3,
+      "author": "Maja Gulan, Yuanyue Feng, Gustave Florentin Nkoulou Mvondo, Ben Niu"
+    },
+    {
+      "title": "Predictors Affecting Effects of Virtual Influencer Advertising among College Students",
+      "type": "Paper",
+      "url": "https://doi.org/10.3390/su15086388",
+      "level": 3,
+      "author": "Nam‐Hyun Um"
+    },
+    {
+      "title": "Frontiers | The next hype in social media advertising: Examining virtual influencers’ brand endorsement effectiveness",
+      "type": "Paper",
+      "url": "https://doi.org/10.3389/fpsyg.2023.1089051",
+      "level": 3,
+      "author": "Eunjin Anna Kim, Dong-Gyu Kim, E Zihang, Heather Shoenberger"
+    },
+    {
+      "title": "Can Virtual Influencers Drive Online Consumer Behavior? An Applied Examination of ELM Model Investigating the Marketing Effects of Virtual Influencers",
+      "type": "Paper",
+      "url": "https://doi.org/10.3390/su172310721",
+      "level": 3,
+      "author": "Wei‐Kuo Tseng, Chueh-Chu Ou"
+    },
+    {
+      "title": "Frontiers | The ethics of virtuality: navigating the complexities of human-like virtual influencers in the social media marketing realm",
+      "type": "Paper",
+      "url": "https://doi.org/10.3389/fcomm.2023.1205610",
+      "level": 3,
+      "author": "Dong-Gyu Kim, Zituo Wang"
+    },
+    {
+      "title": "Configuration Path Analysis of the Virtual Influencer’s Marketing Effectiveness",
+      "type": "Paper",
+      "url": "https://doi.org/10.3390/jtaer20020095",
+      "level": 3,
+      "author": "Tian Min, Haiqiang Hu, Meimei Chen"
+    },
+    {
+      "title": "The Influence Mechanism of Narrative Strategies Used by Virtual Influencers on Consumer Product Preferences",
+      "type": "Paper",
+      "url": "https://doi.org/10.3390/jtaer19040137",
+      "level": 3,
+      "author": "Yuelong Zeng, Gefei Pu, Jingwen Liu, Wenting Feng"
+    },
+    {
+      "title": "Virtual Influencers as Brand Endorsers: Developing and Validating a Multidimensional Evaluation Scale",
+      "type": "Paper",
+      "url": "https://doi.org/10.3390/jtaer20020090",
+      "level": 3,
+      "author": "Yoon Y. Cho"
+    },
+    {
+      "title": "Virtual influencers in marketing research: trends, gaps, and future directions | Humanities and Social Sciences Communications",
+      "type": "Paper",
+      "url": "https://doi.org/10.1057/s41599-026-07820-w",
+      "level": 3,
+      "author": "Hülya Bakırtaş, Senem Hazel Baser"
+    },
+    {
+      "title": "Perceived Value, Consumer Engagement, and Purchase Intention in Virtual Influencer Marketing: The Role of Source Credibility and Generational Cohort",
+      "type": "Paper",
+      "url": "https://doi.org/10.3390/jtaer20020150",
+      "level": 3,
+      "author": "Ningyan Cao, Normalisa Md Isa, Selvan Perumal, Chuanmei Chen"
+    },
+    {
+      "title": "Virtual Influencers and Sustainable Brand Relationships: Understanding Consumer Commitment and Behavioral Intentions in Digital Marketing for Environmental Stewardship",
+      "type": "Paper",
+      "url": "https://doi.org/10.3390/su17136187",
+      "level": 3,
+      "author": "Yu Diao, Meili Liang, Chang‐Hyun Jin, HyunKyung Woo"
+    },
+    {
+      "title": "Frontiers | Speaking like a local: how virtual influencers’ dialect use shapes advertising effectiveness",
+      "type": "Paper",
+      "url": "https://doi.org/10.3389/fcomm.2026.1928294",
+      "level": 3,
+      "author": "Zihao Wang, Tonghe Tan, Lei Ke"
+    },
+    {
+      "title": "How Visual and Mental Human-Likeness of Virtual Influencers Affects Customer–Brand Relationship on E-Commerce Platform",
+      "type": "Paper",
+      "url": "https://doi.org/10.3390/jtaer20030200",
+      "level": 3,
+      "author": "Liangbo Zhang, Linlin Mo, Xiaohui Sun, Zhimin Zhou"
+    },
+    {
+      "title": "Frontiers | How emotional expression in human-like virtual influencers drives user engagement: empathy model and its antecedents",
+      "type": "Paper",
+      "url": "https://doi.org/10.3389/fpsyg.2025.1544037",
+      "level": 3,
+      "author": "Rongqin Liu, Xiaofen Li, Shaojian Liu"
+    },
+    {
+      "title": "Hyper-Realistic Virtual Influencers (HVIs): Multi-Sited Perceptions of Content Creators in Colombia, Mexico, Spain, and China",
+      "type": "Paper",
+      "url": "https://doi.org/10.3390/journalmedia7040225",
+      "level": 3,
+      "author": "Mauricio Duque Cardona, Sol Naomi Jashimoto, Julieta Campos"
+    },
+    {
+      "title": "Challenges in the Digital Marketing Realm of Human-like Virtual Influencers: What Drives Instagram Users’ Engagement Intentions?",
+      "type": "Paper",
+      "url": "https://doi.org/10.3390/admsci16080383",
+      "level": 3,
+      "author": "Warinrampai Rungruangjit, Kulachet Mongkol, Kitti Charoenpornpanichkul"
+    },
+    {
+      "title": "Frontiers | Preference for human versus virtual influencers and brand loyalty: perceived authenticity, ethical perceptions, and emotional connection as mediators",
+      "type": "Paper",
+      "url": "https://doi.org/10.3389/fcomm.2026.1996831",
+      "level": 3,
+      "author": "Wen Hui Shi, Ribka Alan, Rohaizahtulamni Radzlan"
+    },
+    {
+      "title": "Frontiers | Virtual influencers in advertising and marketing communication: mapping the intellectual landscape of research on consumer psychology and human-AI interaction",
+      "type": "Paper",
+      "url": "https://doi.org/10.3389/fcomm.2026.1894984",
+      "level": 3,
+      "author": "Donia Khalfallah"
+    },
+    {
+      "title": "Frontiers | When parasocial relationships meet food technology neophobia: understanding consumer responses to virtual influencer marketing of upcycled foods",
+      "type": "Paper",
+      "url": "https://doi.org/10.3389/fnut.2026.1933051",
+      "level": 3,
+      "author": "Youyou Li, Xiaoya Chen"
+    },
+    {
+      "title": "Frontiers | How virtual influencers on social media shape consumers’ purchase intention toward organic food: the mediating role of consumer engagement",
+      "type": "Paper",
+      "url": "https://doi.org/10.3389/fsufs.2026.1772438",
+      "level": 3,
+      "author": "Shuo Liu, Yiyu Wang, Shuya An"
+    },
+    {
+      "title": "Blender VTuber Masterclass: Create Characters, Rig Facial Expressions with Rigify, ＆Export to VRM!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4MJo9L1HlBs",
+      "level": 3,
+      "author": "ボロタンZのEnjoy3D!"
+    },
+    {
+      "title": "How to Make a 3D VTuber Avatar From Scratch, Part 4: Rigging",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=A1EIoprnrMg",
+      "level": 3,
+      "author": "Mako Ray"
+    },
+    {
+      "title": "How to start VTubing in Warudo FULL tutorial for beginners + Dark Souls Blueprint Example",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=JYO5X76znVU",
+      "level": 3,
+      "author": "Seraclin"
+    },
+    {
+      "title": "How to Make a FREE VTuber Model 2025 | Complete Beginner's Guide (VRoid Studio Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=tn1g8judl5g",
+      "level": 3,
+      "author": "Zojie Raine Plays"
+    },
+    {
+      "title": "『 Live2d Cubism』START TO FINISH Process!! Making your own Free Live2d Vtube Model for Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Mkx33rffpks",
+      "level": 3,
+      "author": "KaeOnline"
+    },
+    {
+      "title": "【Live2D Beginner vs Pro】 Setting up your VTuber Model + FREE PSD",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=h1ien9-jBYg",
+      "level": 3,
+      "author": "Cutie Dragon"
+    },
+    {
+      "title": "VSeeFace VTuber Tutorial and Full Guide 2023 【VTuber/Artist】",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-1pP9-uX8Pk",
+      "level": 3,
+      "author": "Syafire"
+    },
+    {
+      "title": "How I Made The CUTEST VTuber Model in 3D Software",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zSCHsJ7Bxok",
+      "level": 3,
+      "author": "Blep"
+    },
+    {
+      "title": "Beginner's Guide to Separating VTuber Models for Live2D☆",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=rhDTAiIcyxU",
+      "level": 3,
+      "author": "Jueri Haan Ch."
+    },
+    {
+      "title": "Digital Humans: How to Create Them (+14 Editable Examples)",
+      "type": "Article",
+      "url": "https://www.synthesia.io/post/digital-humans",
+      "level": 1,
+      "author": "Synthesia"
+    },
+    {
+      "title": "How to make your first pngtuber!",
+      "type": "Article",
+      "url": "https://theinkywarlockstudio.substack.com/p/how-to-make-your-first-pngtuber",
+      "level": 3,
+      "author": "The Inkt Warlock"
+    },
+    {
+      "title": "Quick VRM Edit in Unity - by Vinny Tells - CG Paws",
+      "type": "Article",
+      "url": "https://cgpaws.substack.com/p/quick-vrm-edit-in-unity",
+      "level": 3,
+      "author": "Vinny Tells"
+    },
+    {
+      "title": "A Step-by-Step Live2D Handoff for an AI-Generated VTuber Character - DEV Community",
+      "type": "Article",
+      "url": "https://dev.to/abiramivina/a-step-by-step-live2d-handoff-for-an-ai-generated-vtuber-character-2ilm",
+      "level": 3,
+      "author": "Abirami Vina"
+    },
+    {
+      "title": "How to Set Up a VTuber Stream: Avatar, Tracking, OBS & Platform",
+      "type": "Article",
+      "url": "https://www.itechguides.com/how-to-set-up-a-vtuber-stream/",
+      "level": 1,
+      "author": "VTuber Guide"
+    },
+    {
+      "title": "How to Become a Live2D Vtuber: A Short Guide – Eiri Sanada",
+      "type": "Article",
+      "url": "https://eirifu.wordpress.com/2020/09/23/2d-vtuber-2020/",
+      "level": 3,
+      "author": "Автор руководства"
+    },
+    {
+      "title": "VTuber Avatar Guide | Blender Modeling & Rigging Tutorial",
+      "type": "Article",
+      "url": "https://jadevanitygaming.com/codex/guides/tech/VRModel/",
+      "level": 2,
+      "author": "VTuber Guide"
+    },
+    {
+      "title": "Shapekeys | mistyskye’s 3D VTuber creation library",
+      "type": "Article",
+      "url": "https://mistyskye.github.io/docs/workflow/shapekeys.html",
+      "level": 3,
+      "author": "Автор руководства"
+    },
+    {
+      "title": "How to Become a VTuber: Beginner Setup Guide (Model, Software, Streaming)",
+      "type": "Article",
+      "url": "https://www.aicameratools.com/guides/how-to-become-a-vtuber/",
+      "level": 1,
+      "author": "VTuber Guide"
+    },
+    {
+      "title": "Avatar Export | mistyskye’s 3D VTuber creation library",
+      "type": "Article",
+      "url": "https://mistyskye.github.io/2023/01/27/avatarexport.html",
+      "level": 3,
+      "author": "Автор руководства"
+    },
+    {
+      "title": "Guide: How To Create The Best VTuber Setup",
+      "type": "Article",
+      "url": "https://www.rokoko.com/insights/guide-how-to-create-the-best-vtuber-setup",
+      "level": 2,
+      "author": "Rokoko"
+    },
+    {
+      "title": "Animaze Manual - Learn how to use Animaze by Facerig",
+      "type": "Article",
+      "url": "https://www.animaze.us/manual/hybriddoc/createhybridcomponents",
+      "level": 3,
+      "author": "Animaze"
+    },
+    {
+      "title": "Updating your Live2D model over time with PSD imports – Eiri Sanada",
+      "type": "Article",
+      "url": "https://eirifu.wordpress.com/2021/11/07/updating-your-live2d-model-over-time-with-psd-imports/",
+      "level": 3,
+      "author": "Автор руководства"
+    },
+    {
+      "title": "Animaze by FaceRig App Manual",
+      "type": "Article",
+      "url": "https://www.animaze.us/manual/appmanual/avatars",
+      "level": 1,
+      "author": "Animaze"
+    },
+    {
+      "title": "How to Become a 3D Vtuber in 2020, Abridged – Eiri Sanada",
+      "type": "Article",
+      "url": "https://eirifu.wordpress.com/2020/09/18/3d-vtuber-2020/",
+      "level": 3,
+      "author": "Автор руководства"
+    },
+    {
+      "title": "How To Set Up Tracking In Warudo!!!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=xF10rKVOrvA",
+      "level": 1,
+      "author": "Kana Fuyuko"
+    },
+    {
+      "title": "【HOW TO: Live2d Eye Rigging】Eyeball x and y + Blinking! Easy step-by-step guide! Ep2 ꕥ",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Sg1jYkBPHOU",
+      "level": 2,
+      "author": "LeelaaBee Live2D"
+    },
+    {
+      "title": "Disney 2D Animation Style Remade with Character Creator 4 - Part 2 - Reallusion Magazine",
+      "type": "Article",
+      "url": "https://magazine.reallusion.com/2022/09/16/disney-2d-animation-style-remade-with-character-creator-4-part-2/264/",
+      "level": 3,
+      "author": "Reallusion"
+    },
+    {
+      "title": "How to make avatar videos in Descript with AI",
+      "type": "Article",
+      "url": "https://www.descript.com/blog/article/how-to-make-avatar-videos-in-descript",
+      "level": 1,
+      "author": "Descript"
+    },
+    {
+      "title": "Tutorial: How to do VTuber rigging",
+      "type": "Article",
+      "url": "https://www.rokoko.com/insights/vtuber-rigging-tutorial",
+      "level": 2,
+      "author": "Rokoko"
+    },
+    {
+      "title": "Character Creator to iClone Animation Workflow: How Ali Tomineek Built a Hip-Hop Music Video Scene in a 7-Day Challenge - Reallusion Magazine",
+      "type": "Article",
+      "url": "https://magazine.reallusion.com/2026/06/05/character-creator-to-iclone-animation-workflow-how-ali-tomineek-built-a-hip-hop-music-video-scene-in-a-7-day-challenge/672375890/",
+      "level": 3,
+      "author": "Reallusion"
+    },
+    {
+      "title": "How to use Avatar 6 | HeyGen Academy",
+      "type": "Article",
+      "url": "https://www.heygen.com/academy/avatars/how-to-use-avatar-6",
+      "level": 1,
+      "author": "HeyGen"
+    },
+    {
+      "title": "PavMike CC to ZBrush Workflow Tutorial (3/3): Posing & Animation - Reallusion Magazine",
+      "type": "Article",
+      "url": "https://magazine.reallusion.com/2024/02/06/pavmike-cc-to-zbrush-workflow-tutorial-3-3-posing-animation/?noamp=mobile",
+      "level": 2,
+      "author": "Reallusion"
+    },
+    {
+      "title": "Create your first video in our Studio! | HeyGen Help Center",
+      "type": "Article",
+      "url": "https://help.heygen.com/en/articles/11049837-create-your-first-video-in-our-studio",
+      "level": 1,
+      "author": "HeyGen"
+    },
+    {
+      "title": "CC MasterClass #2: Fast Cartoon Design with Character Creator - Reallusion Magazine",
+      "type": "Article",
+      "url": "https://magazine.reallusion.com/2020/06/29/master-class-2-fast-cartoon-design-with-character-creator/",
+      "level": 2,
+      "author": "Reallusion"
+    },
+    {
+      "title": "MasterClass #5: Realtime Digital Double with Character Creator and Texturing.xyz - Reallusion Magazine",
+      "type": "Article",
+      "url": "https://magazine.reallusion.com/2020/09/18/master-class-5-realtime-digital-double-with-character-creator-and-texturing-xyz/",
+      "level": 3,
+      "author": "Reallusion"
+    },
+    {
+      "title": "Animations & Transitions | HeyGen Academy",
+      "type": "Article",
+      "url": "https://www.heygen.com/academy/ai-studio/how-to-add-transitions",
+      "level": 1,
+      "author": "HeyGen"
+    },
+    {
+      "title": "MasterClass #1: Blender Veteran Introduces a New Character Creation & Animation Pipeline - Reallusion Magazine",
+      "type": "Article",
+      "url": "https://magazine.reallusion.com/2020/10/22/master-class-1-blender-veteran-introduces-a-new-character-creation-animation-pipeline/?noamp=mobile",
+      "level": 2,
+      "author": "Reallusion"
+    },
+    {
+      "title": "MasterClass #4: Blender Veteran Introduces a New Character Creation & Animation Pipeline - Reallusion Magazine",
+      "type": "Article",
+      "url": "https://magazine.reallusion.com/2020/10/22/master-class-4-blender-veteran-introduces-a-new-character-creation-animation-pipeline/?noamp=mobile",
+      "level": 3,
+      "author": "Reallusion"
+    },
+    {
+      "title": "MasterClass #3: Blender Veteran Introduces a New Character Creation & Animation Pipeline - Reallusion Magazine",
+      "type": "Article",
+      "url": "https://magazine.reallusion.com/2020/10/22/master-class-3-blender-veteran-introduces-a-new-character-creation-animation-pipeline/",
+      "level": 2,
+      "author": "Reallusion"
+    },
+    {
+      "title": "MasterClass #2: Blender Veteran Introduces a New Character Creation & Animation Pipeline - Reallusion Magazine",
+      "type": "Article",
+      "url": "https://magazine.reallusion.com/2020/10/22/master-class-2-blender-veteran-introduces-a-new-character-creation-animation-pipeline/",
+      "level": 2,
+      "author": "Reallusion"
+    },
+    {
+      "title": "CC MasterClass #4: Fast Cartoon Design with Character Creator - Reallusion Magazine",
+      "type": "Article",
+      "url": "https://magazine.reallusion.com/2020/06/29/master-class-4-fast-cartoon-design-with-character-creator/amp/",
+      "level": 2,
+      "author": "Reallusion"
+    },
+    {
+      "title": "Character Mod",
+      "type": "Docs",
+      "url": "https://new-docs.warudo.app/docs/modding/character-mod",
+      "level": 3,
+      "author": "Warudo"
+    },
+    {
+      "title": "Using virtual influencers in Video Content",
+      "type": "Article",
+      "url": "https://dreamfarmagency.com/blog/using-virtual-influencers-in-video-content/",
+      "level": 2,
+      "author": "Agency case study"
+    },
+    {
+      "title": "Meet Virtual Influencer, Tia | The Influence Agency",
+      "type": "Article",
+      "url": "https://theinfluenceagency.com/unlocked-yearbook-2024/virtual-influencer-tia",
+      "level": 2,
+      "author": "Agency case study"
+    },
+    {
+      "title": "Amaya – Virtual Fitness Influencer | Dream Farm Agency",
+      "type": "Article",
+      "url": "https://dreamfarmagency.com/work/amaya/",
+      "level": 2,
+      "author": "Agency case study"
+    },
+    {
+      "title": "Amorepacific's Virtual Influencer Boosts Engagement By 72% With KreadoAI Talking Photo | KreadoAI",
+      "type": "Article",
+      "url": "https://www.kreadoai.com/article/amorepacific-virtual-influencer-boosts-engagement-kreadoai",
+      "level": 2,
+      "author": "Agency case study"
+    },
+    {
+      "title": "ASUS | Unfold the Incredible with Virtual influencers — Huang Lei Lucienne",
+      "type": "Article",
+      "url": "https://www.huangleilucienne.com/work/asus-unfold-the-incredible",
+      "level": 2,
+      "author": "Agency case study"
+    },
+    {
+      "title": "Warudo Setup Guide 2026/2027: Complete Beginner Tutorial (3D VTuber)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=bTi9ySoPIko",
+      "level": 1,
+      "author": "VtuberSenpai"
+    },
+    {
+      "title": "Why Storytelling Can Make or Break a Virtual Influencer — VirtualHumans.org",
+      "type": "Article",
+      "url": "https://virtualhumans.org/article/why-storytelling-can-make-or-break-a-virtual-influencer",
+      "level": 2,
+      "author": "VirtualHumans.org"
+    },
+    {
+      "title": "Why Brands Should Work With Virtual Influencers — VirtualHumans.org",
+      "type": "Article",
+      "url": "https://virtualhumans.org/article/why-brands-should-work-with-virtual-influencers",
+      "level": 2,
+      "author": "VirtualHumans.org"
+    },
+    {
+      "title": "Why Diversity and Inclusivity in Virtual Influencers Matter — VirtualHumans.org",
+      "type": "Article",
+      "url": "https://virtualhumans.org/article/why-diversity-and-inclusivity-in-virtual-influencers-matter",
+      "level": 2,
+      "author": "VirtualHumans.org"
+    },
+    {
+      "title": "Virtual Influencers are Turning to Twitch: The Inside Look — VirtualHumans.org",
+      "type": "Article",
+      "url": "https://virtualhumans.org/article/virtual-influencers-are-turning-to-twitch-inside-look",
+      "level": 2,
+      "author": "VirtualHumans.org"
+    },
+    {
+      "title": "Virtual Influencers Never Age or Die—Unless You Want Them To — VirtualHumans.org",
+      "type": "Article",
+      "url": "https://virtualhumans.org/article/virtual-influencers-never-age-or-die-unless-you-want-them-to",
+      "level": 2,
+      "author": "VirtualHumans.org"
+    },
+    {
+      "title": "Virtual Influencers Are Changing the Face of Beauty — VirtualHumans.org",
+      "type": "Article",
+      "url": "https://virtualhumans.org/article/virtual-influencers-are-changing-the-face-of-beauty",
+      "level": 2,
+      "author": "VirtualHumans.org"
+    },
+    {
+      "title": "Virtual Influencers Are Transforming the Music Industry with Virtual Concerts and More — VirtualHumans.org",
+      "type": "Article",
+      "url": "https://virtualhumans.org/article/virtual-influencers-are-transforming-the-music-industry-with-virtual-concerts-and-more",
+      "level": 2,
+      "author": "VirtualHumans.org"
+    },
+    {
+      "title": "Comparative Analysis of Virtual Influencers: On Being 'Cool' — VirtualHumans.org",
+      "type": "Article",
+      "url": "https://virtualhumans.org/article/comparative-analysis-of-virtual-influencers-on-being-cool",
+      "level": 2,
+      "author": "VirtualHumans.org"
+    },
+    {
+      "title": "The Latest From Cameron-James Wilson, Shudu Gram's Creator — VirtualHumans.org",
+      "type": "Article",
+      "url": "https://virtualhumans.org/article/the-latest-from-cameron-james-wilson-shudu-grams-creator",
+      "level": 2,
+      "author": "VirtualHumans.org"
+    },
+    {
+      "title": "Comparative Analysis of Virtual Influencers: On Calibrated Amateurism, Authenticity, and Relatability — VirtualHumans.org",
+      "type": "Article",
+      "url": "https://virtualhumans.org/article/comparative-analysis-of-virtual-influencers-on-calibrated-amateurism-authenticity-relatability",
+      "level": 2,
+      "author": "VirtualHumans.org"
+    },
+    {
+      "title": "Comparative Analysis of Virtual Influencers: On Personal Branding and Commodification of the Branded Self — VirtualHumans.org",
+      "type": "Article",
+      "url": "https://virtualhumans.org/article/comparative-analysis-of-virtual-influencers-on-personal-branding-and-commodification-of-the-branded-self",
+      "level": 2,
+      "author": "VirtualHumans.org"
+    },
+    {
+      "title": "How Virtual Influencers Create Success on TikTok — VirtualHumans.org",
+      "type": "Article",
+      "url": "https://virtualhumans.org/article/how-to-create-a-successful-virtual-influencer-on-tiktok",
+      "level": 2,
+      "author": "VirtualHumans.org"
+    },
+    {
+      "title": "Comparative Analysis of Virtual Influencers: On Selfies — VirtualHumans.org",
+      "type": "Article",
+      "url": "https://virtualhumans.org/article/comparative-analysis-of-virtual-influencers-on-selfies",
+      "level": 2,
+      "author": "VirtualHumans.org"
+    },
+    {
+      "title": "From GEICO to Gecko: How Virtual Influencers Are Killing the Brand Spokesperson — VirtualHumans.org",
+      "type": "Article",
+      "url": "https://virtualhumans.org/article/from-geico-to-gecko-how-virtual-influencers-are-killing-the-brand-spokesperson",
+      "level": 2,
+      "author": "VirtualHumans.org"
+    },
+    {
+      "title": "How to Sign a Virtual Influencer — VirtualHumans.org",
+      "type": "Article",
+      "url": "https://virtualhumans.org/article/how-to-sign-a-virtual-influencer",
+      "level": 2,
+      "author": "VirtualHumans.org"
+    },
+    {
+      "title": "How to Sponsor a Virtual Influencer — VirtualHumans.org",
+      "type": "Article",
+      "url": "https://virtualhumans.org/article/how-to-sponsor-a-virtual-influencer",
+      "level": 2,
+      "author": "VirtualHumans.org"
+    },
+    {
+      "title": "Calvin Klein Partners with Virtual Influencer Katii — VirtualHumans.org",
+      "type": "Article",
+      "url": "https://virtualhumans.org/article/calvin-klein-partners-with-virtual-influencer-katii",
+      "level": 2,
+      "author": "VirtualHumans.org"
+    },
+    {
+      "title": "How Virtual Influencers Use Twitter — VirtualHumans.org",
+      "type": "Article",
+      "url": "https://virtualhumans.org/article/how-virtual-influencers-use-twitter",
+      "level": 2,
+      "author": "VirtualHumans.org"
+    },
+    {
+      "title": "4. Adding Body Movement | Editor Tutorial | Live2D Manuals & Tutorials",
+      "type": "Course",
+      "url": "https://docs.live2d.com/en/cubism-editor-tutorials/deformer/",
+      "level": 2,
+      "author": "Live2D"
+    },
+    {
+      "title": "5. Adding XY Facial Movement | Editor Tutorial | Live2D Manuals & Tutorials",
+      "type": "Course",
+      "url": "https://docs.live2d.com/en/cubism-editor-tutorials/xy/",
+      "level": 2,
+      "author": "Live2D"
+    },
+    {
+      "title": "1. Illustration Processing | Editor Tutorial | Live2D Manuals & Tutorials",
+      "type": "Course",
+      "url": "https://docs.live2d.com/en/cubism-editor-tutorials/psd/",
+      "level": 2,
+      "author": "Live2D"
+    },
+    {
+      "title": "3. Adding Facial Expressions | Editor Tutorial | Live2D Manuals & Tutorials",
+      "type": "Course",
+      "url": "https://docs.live2d.com/en/cubism-editor-tutorials/expression/",
+      "level": 2,
+      "author": "Live2D"
+    },
+    {
+      "title": "6. Creating Animations | Editor Tutorial | Live2D Manuals & Tutorials",
+      "type": "Course",
+      "url": "https://docs.live2d.com/en/cubism-editor-tutorials/animator/",
+      "level": 2,
+      "author": "Live2D"
+    },
+    {
+      "title": "2. Preparing to Move the Illustration | Editor Tutorial | Live2D Manuals & Tutorials",
+      "type": "Course",
+      "url": "https://docs.live2d.com/en/cubism-editor-tutorials/import/",
+      "level": 2,
+      "author": "Live2D"
+    },
+    {
+      "title": "Zan | Creating Live2D Model",
+      "type": "Course",
+      "url": "https://kurover.github.io/blog/create-live2d.html",
+      "level": 2,
+      "author": "Zan"
+    },
+    {
+      "title": "Leap Motion Hand Sensors with Live2D avatars · Animaze",
+      "type": "Course",
+      "url": "https://holotecheu.github.io/AnimazeDocs/manual/gettingstarted2d/leaplive2d/index.html",
+      "level": 2,
+      "author": "Animaze"
+    },
+    {
+      "title": "Create your own 2D avatar · Animaze",
+      "type": "Course",
+      "url": "https://holotecheu.github.io/AnimazeDocs/manual/gettingstarted2d/createyourown/index.html",
+      "level": 2,
+      "author": "Animaze"
+    },
+    {
+      "title": "Configure avatar Special Actions & Special Poses · Animaze",
+      "type": "Course",
+      "url": "https://holotecheu.github.io/AnimazeDocs/manual/gettingstarted2d/specialactions/index.html",
+      "level": 2,
+      "author": "Animaze"
+    },
+    {
+      "title": "Live2D Retargeting Overrides · Animaze",
+      "type": "Course",
+      "url": "https://holotecheu.github.io/AnimazeDocs/manual/gettingstarted2d/live2dretargetingoverrides/index.html",
+      "level": 2,
+      "author": "Animaze"
+    },
+    {
+      "title": "Quickly modify a texture on your avatar · Animaze",
+      "type": "Course",
+      "url": "https://holotecheu.github.io/AnimazeDocs/manual/gettingstarted2d/modifytexture/index.html",
+      "level": 2,
+      "author": "Animaze"
+    },
+    {
+      "title": "Import Your Live2D Models in Animaze PC · Animaze",
+      "type": "Course",
+      "url": "https://holotecheu.github.io/AnimazeDocs/manual/gettingstarted2d/importlive2d/index.html",
+      "level": 2,
+      "author": "Animaze"
+    },
+    {
+      "title": "Load Models at Runtime | SDK Tutorial | Live2D Manuals & Tutorials",
+      "type": "Course",
+      "url": "https://docs.live2d.com/en/cubism-sdk-tutorials/initializemodel/",
+      "level": 3,
+      "author": "Live2D"
+    },
+    {
+      "title": "BlendShape Setting | VRM",
+      "type": "Course",
+      "url": "https://vrm.dev/en/univrm/blendshape/univrm_blendshape/",
+      "level": 2,
+      "author": "VRM Consortium"
+    },
+    {
+      "title": "Eye tracking settings | SDK Tutorial | Live2D Manuals & Tutorials",
+      "type": "Course",
+      "url": "https://docs.live2d.com/en/cubism-sdk-tutorials/lookat/",
+      "level": 2,
+      "author": "Live2D"
+    },
+    {
+      "title": "Automatic Eye-blinking Settings | SDK Tutorial | Live2D Manuals & Tutorials",
+      "type": "Course",
+      "url": "https://docs.live2d.com/en/cubism-sdk-tutorials/eyeblink/",
+      "level": 2,
+      "author": "Live2D"
+    },
+    {
+      "title": "Lip-sync Settings | SDK Tutorial | Live2D Manuals & Tutorials",
+      "type": "Course",
+      "url": "https://docs.live2d.com/en/cubism-sdk-tutorials/lipsync/",
+      "level": 2,
+      "author": "Live2D"
+    },
+    {
+      "title": "Play back motion from a script | SDK Tutorial | Live2D Manuals & Tutorials",
+      "type": "Course",
+      "url": "https://docs.live2d.com/en/cubism-sdk-tutorials/motion-unity-ow/",
+      "level": 3,
+      "author": "Live2D"
+    },
+    {
+      "title": "How to use the drawing interrupt function | SDK Tutorial | Live2D Manuals & Tutorials",
+      "type": "Course",
+      "url": "https://docs.live2d.com/en/cubism-sdk-tutorials/rendering-interrupt-unity/",
+      "level": 3,
+      "author": "Live2D"
+    },
+    {
+      "title": "Customize Materials | SDK Tutorial | Live2D Manuals & Tutorials",
+      "type": "Course",
+      "url": "https://docs.live2d.com/en/cubism-sdk-tutorials/unity-material-customization/",
+      "level": 3,
+      "author": "Live2D"
+    },
+    {
+      "title": "Create Cubism DIY Viewer | SDK Tutorial | Live2D Manuals & Tutorials",
+      "type": "Course",
+      "url": "https://docs.live2d.com/en/cubism-sdk-tutorials/use-cubismdiyviewer/",
+      "level": 3,
+      "author": "Live2D"
+    },
+    {
+      "title": "Motion-sync during motion playback (Unity) | SDK Tutorial | Live2D Manuals & Tutorials",
+      "type": "Course",
+      "url": "https://docs.live2d.com/en/cubism-sdk-tutorials/enable-motion-sync-unity/",
+      "level": 3,
+      "author": "Live2D"
+    },
+    {
+      "title": "Setting up collision detection | SDK Tutorial | Live2D Manuals & Tutorials",
+      "type": "Course",
+      "url": "https://docs.live2d.com/en/cubism-sdk-tutorials/hittest/",
+      "level": 2,
+      "author": "Live2D"
+    },
+    {
+      "title": "How to Operate Parameters Cyclically | SDK Tutorial | Live2D Manuals & Tutorials",
+      "type": "Course",
+      "url": "https://docs.live2d.com/en/cubism-sdk-tutorials/harmonicmotion/",
+      "level": 2,
+      "author": "Live2D"
+    },
+    {
+      "title": "Get Events Set in motion3.json | SDK Tutorial | Live2D Manuals & Tutorials",
+      "type": "Course",
+      "url": "https://docs.live2d.com/en/cubism-sdk-tutorials/motion-event/",
+      "level": 3,
+      "author": "Live2D"
+    },
+    {
+      "title": "Enable Motion Fade in Mecanim | SDK Tutorial | Live2D Manuals & Tutorials",
+      "type": "Course",
+      "url": "https://docs.live2d.com/en/cubism-sdk-tutorials/motionfade/",
+      "level": 3,
+      "author": "Live2D"
+    },
+    {
+      "title": "Use the Expression Function | SDK Tutorial | Live2D Manuals & Tutorials",
+      "type": "Course",
+      "url": "https://docs.live2d.com/en/cubism-sdk-tutorials/expression/",
+      "level": 2,
+      "author": "Live2D"
+    },
+    {
+      "title": "Save/Restore the Values to Be Manipulated | SDK Tutorial | Live2D Manuals & Tutorials",
+      "type": "Course",
+      "url": "https://docs.live2d.com/en/cubism-sdk-tutorials/parameterstore/",
+      "level": 3,
+      "author": "Live2D"
+    },
+    {
+      "title": "Switch Facial Expressions and Poses | SDK Tutorial | Live2D Manuals & Tutorials",
+      "type": "Course",
+      "url": "https://docs.live2d.com/en/cubism-sdk-tutorials/blendexpression/",
+      "level": 3,
+      "author": "Live2D"
+    },
+    {
+      "title": "Manage motion differently for each part (Web) | SDK Tutorial | Live2D Manuals & Tutorials",
+      "type": "Course",
+      "url": "https://docs.live2d.com/en/cubism-sdk-tutorials/multi-motion-management-web/",
+      "level": 3,
+      "author": "Live2D"
+    },
+    {
+      "title": "Add Models to Sample Projects (Native) | SDK Tutorial | Live2D Manuals & Tutorials",
+      "type": "Course",
+      "url": "https://docs.live2d.com/en/cubism-sdk-tutorials/model-add-to-sample-project/",
+      "level": 3,
+      "author": "Live2D"
+    },
+    {
+      "title": "Build Web Samples | SDK Tutorial | Live2D Manuals & Tutorials",
+      "type": "Course",
+      "url": "https://docs.live2d.com/en/cubism-sdk-tutorials/sample-build-web/",
+      "level": 2,
+      "author": "Live2D"
+    },
+    {
+      "title": "Lip-sync Based on Volume of Wav Files (Web) | SDK Tutorial | Live2D Manuals & Tutorials",
+      "type": "Course",
+      "url": "https://docs.live2d.com/en/cubism-sdk-tutorials/native-lipsync-from-wav-web/",
+      "level": 3,
+      "author": "Live2D"
+    },
+    {
+      "title": "Play Back Animation | SDK Tutorial | Live2D Manuals & Tutorials",
+      "type": "Course",
+      "url": "https://docs.live2d.com/en/cubism-sdk-tutorials/animation/",
+      "level": 2,
+      "author": "Live2D"
+    },
+    {
+      "title": "Using SDK for Web from JavaScript in Vite projects | SDK Tutorial | Live2D Manuals & Tutorials",
+      "type": "Course",
+      "url": "https://docs.live2d.com/en/cubism-sdk-tutorials/use-sdk-in-js/",
+      "level": 3,
+      "author": "Live2D"
+    },
+    {
+      "title": "how to draw & cut/separate a VTuber for Live2D - UTTER BEGINNERS [Clip Studio Paint]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=NXx8xbBYFh4",
+      "level": 2,
+      "author": "Kira Omori Live2D"
+    },
+    {
+      "title": "rigging head angle xy in live2d",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=GpywGwAd7J0",
+      "level": 3,
+      "author": "sanvo"
+    },
+    {
+      "title": "Live2D Tutorial: How Set up your Model on Vtube Studio!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=HFRiQg4K0Do",
+      "level": 2,
+      "author": "Inkugaki VT"
+    },
+    {
+      "title": "【LIVE2D TUTORIAL】HOW TO RIG SUPER FLOWY HAIR IN LIVE2D (SKINNING 2.0)【waomeoVT】",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=biYM2U5YEpc",
+      "level": 3,
+      "author": "waomeo Ch. ワオメオ 🍊"
+    },
+    {
+      "title": "VroidStudio  - How to make tails in Vroid Studio",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=LHBqyjXnFi0",
+      "level": 3,
+      "author": "Lady Aska"
+    },
+    {
+      "title": "How to Add Expressions to Hand Gestures in VRChat: VRM Edition (Full Walkthrough and Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mMhDy5gQ21g",
+      "level": 3,
+      "author": "Syafire"
+    },
+    {
+      "title": "Live2D Tutorial - Introduction to Rigging Hair",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=A6kH0kyqW08",
+      "level": 2,
+      "author": "Cutie Dragon"
+    },
+    {
+      "title": "【HOW TO: Live2d】EASY Deformer Hierarchy for BEGINNERS!  - YoshinoArt",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=G3E1ifJUvb4&list=PLAwZ1BI9J_eysjOHqUiwcV31vN5reyWl7&index=21&pp=iAQB",
+      "level": 2,
+      "author": "YoshinoArt"
+    },
+    {
+      "title": "How to upload a VRChat Avatar - Complete Guide! [PC, Quest & VRoid]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=vWr4diTDqJM",
+      "level": 2,
+      "author": "The Virtual Reality Show"
+    },
+    {
+      "title": "【Live2D Cubism Tutorial】Eye Blinking and Eye Smile for VTuber 2D Model",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=iguFDEeEjKc",
+      "level": 3,
+      "author": "Kira Omori Live2D"
+    },
+    {
+      "title": "eye and mouth rigging in live2d",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=N6HX3uMk774",
+      "level": 3,
+      "author": "sanvo"
+    },
+    {
+      "title": "Live2D Tutorial: How to animate Body XYZ parameters",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ksL3x2CPTXo",
+      "level": 3,
+      "author": "Inkugaki VT"
+    },
+    {
+      "title": "VroidStudio Unity -  How to make Multiple Eyes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=vyH_vXprRGo",
+      "level": 2,
+      "author": "Lady Aska"
+    },
+    {
+      "title": "How to Convert a VRoid Model to VRChat (Easy and Quick Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=DMud5OgTjfA",
+      "level": 2,
+      "author": "Syafire"
+    },
+    {
+      "title": "How to Rig Conditional Physics in Live2D (The EASY Way)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Dpo_e_T1Hok",
+      "level": 3,
+      "author": "Vyris2D"
+    },
+    {
+      "title": "【HOW TO: Live2d】Wings flap physics tutorial - YoshinoArt",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=aghCIe7dfTI&list=PLAwZ1BI9J_eysjOHqUiwcV31vN5reyWl7&index=30&pp=iAQB0gcJCfMIAYcqIYzv",
+      "level": 3,
+      "author": "YoshinoArt"
+    },
+    {
+      "title": "【Live2D Tutorial】The Basics #0 (FREE materials provided)【waomeoVT 】",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=MSA53w62B-k",
+      "level": 2,
+      "author": "waomeo Ch. ワオメオ 🍊"
+    },
+    {
+      "title": "【Live2D Tutorial】Simple 3D Effect Tail with JUST ONE LAYER",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=YJah3mPLwHM&pp=0gcJCfMIAYcqIYzv",
+      "level": 3,
+      "author": "Cutie Dragon"
+    },
+    {
+      "title": "Live2D Mask Transitions: Outfit Swap Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1MII6cMaMHc",
+      "level": 3,
+      "author": "YoonaBoonaVT"
+    },
+    {
+      "title": "Live 2D tutorial: Eyes, Mouth, Nose XYZ!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=wzFSJNIBf60",
+      "level": 3,
+      "author": "Inkugaki VT"
+    },
+    {
+      "title": "【LIVE2D TUTORIAL: advanced eye rig】 blend shapes, glue, and inverted clipping ✧ step-by-step guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=p-T3srQ5RZ8",
+      "level": 3,
+      "author": "chupuko"
+    },
+    {
+      "title": "Complete Guide To Eye Rigging | Live2D Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=r-qW3QxwP0U",
+      "level": 3,
+      "author": "Vyris2D"
+    },
+    {
+      "title": "【Live2D Tutorial】how to copy and reflect rigged asymmetrical layers/parts",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=iZJ1t12aFbo",
+      "level": 2,
+      "author": "Kira Omori Live2D"
+    },
+    {
+      "title": "Vroid Studio - Quicktips: How to make earrings in Vroid!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=NRnxTeXPefo",
+      "level": 2,
+      "author": "Lady Aska"
+    },
+    {
+      "title": "[10] Live2D Fundamentals: The Physics Window & Physics Pendulum",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1z1M8E9WaUg",
+      "level": 2,
+      "author": "YoonaBoonaVT"
+    },
+    {
+      "title": "how to make a blendshape ・ live2d",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=PuIgpOsspwE",
+      "level": 2,
+      "author": "sanvo"
+    },
+    {
+      "title": "Live 2D tutorial: How to Make Expressions!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7RObp896zak",
+      "level": 2,
+      "author": "Inkugaki VT"
+    },
+    {
+      "title": "how to make an outfit toggle !【live2d step-by-step guide】",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ZGofky5TYbY",
+      "level": 2,
+      "author": "chupuko"
+    },
+    {
+      "title": "How to Make Toggles in Live2D | Beginners Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=W60q-uqit6k",
+      "level": 2,
+      "author": "Vyris2D"
+    },
+    {
+      "title": "【Live2D Cubism】VTuber Model Mouth Rigging Tutorial (vowels/aeiou, frown, smile)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=tJdS1G5ybkE",
+      "level": 2,
+      "author": "Kira Omori Live2D"
+    },
+    {
+      "title": "Vroid Studio Unity - How to change your Idle pose for VSeeFace",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=NMrpUv82mjs",
+      "level": 2,
+      "author": "Lady Aska"
+    },
+    {
+      "title": "Advanced Skirt Rigging | Complex Live2D Rigging Process Explained",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=t6Ex1-RC3Yw",
+      "level": 3,
+      "author": "YoonaBoonaVT"
+    },
+    {
+      "title": "Live2D Tutorial: How to Rig / Animate Eyes! Full Process",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=pNKJZ6GbqkY",
+      "level": 3,
+      "author": "Inkugaki VT"
+    },
+    {
+      "title": "how to export from live2d into vtube studio! 【 live2d 5.0 tutorial 】",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=VitWEHSXkBs",
+      "level": 2,
+      "author": "chupuko"
+    },
+    {
+      "title": "Advanced Body Angles | Live2D Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=I-GTExhIRjQ",
+      "level": 3,
+      "author": "Vyris2D"
+    },
+    {
+      "title": "Vroid Studio Unity  - How to fix all sorts of clipping!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=n6GNhjiH6A4",
+      "level": 2,
+      "author": "Lady Aska"
+    },
+    {
+      "title": "[8] Live2D Fundamentals: How a Deformer Hierarchy Makes Your Rigging FASTER",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=xQED6KsuV0w",
+      "level": 2,
+      "author": "YoonaBoonaVT"
+    },
+    {
+      "title": "How to make a Vtuber! Character Preparation",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=xTJivXyyE-8",
+      "level": 2,
+      "author": "Inkugaki VT"
+    },
+    {
+      "title": "【 smooth hair physics for x&y ! 】live2d step-by-step guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=i8RlZr8Xd00",
+      "level": 3,
+      "author": "chupuko"
+    },
+    {
+      "title": "How To Rig BOUNCY Ear Physics In Live2D",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=3VszXHMzzYI",
+      "level": 2,
+      "author": "Vyris2D"
+    },
+    {
+      "title": "How to Rig Gravity in Live2D | Physics Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=68V2JPDeeOc",
+      "level": 3,
+      "author": "Vyris2D"
+    },
+    {
+      "title": "vtuber model separation guide !【techniques & breakdown】",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=WGpvSTThQUU",
+      "level": 2,
+      "author": "chupuko"
+    },
+    {
+      "title": "How To Rig Hair in Live2D for Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=jR5hqTeofuE&list=PLubrnkn256ifmBWlXBhIctoBrQxC1c5yA&index=6&pp=iAQB",
+      "level": 2,
+      "author": "Vyris2D"
+    },
+    {
+      "title": "Live2D Eye Rigging for Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=acG6evro_yk&list=PLubrnkn256ifmBWlXBhIctoBrQxC1c5yA&index=10&pp=iAQB",
+      "level": 2,
+      "author": "Vyris2D"
+    },
+    {
+      "title": "How To Rig Custom Mouth Forms | Live2D Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Ng7sXxDoNWY&list=PLubrnkn256ifmBWlXBhIctoBrQxC1c5yA&index=13&pp=iAQB",
+      "level": 3,
+      "author": "Vyris2D"
+    },
+    {
+      "title": "Rig With Me | Live2D Head Angles Beginners Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=58bEU-utj38&list=PLubrnkn256ifmBWlXBhIctoBrQxC1c5yA&index=4&pp=iAQB0gcJCfMIAYcqIYzv",
+      "level": 2,
+      "author": "Vyris2D"
+    },
+    {
+      "title": "How To Set Up Live2D Models In VTube Studio",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=i8KEZWF7HZ8",
+      "level": 2,
+      "author": "Vyris2D"
+    },
+    {
+      "title": "How I Rig a Simple Tail in Live2D! Skinning & Fixes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Wh8TcM9c6gI&list=PLubrnkn256ifmBWlXBhIctoBrQxC1c5yA&index=19&pp=iAQB0gcJCfMIAYcqIYzv",
+      "level": 3,
+      "author": "Vyris2D"
+    },
+    {
+      "title": "WWD Shudu Editorial — First Digital Supermodel Fashion Shoot | CLO3D Collaboration",
+      "type": "Article",
+      "url": "https://www.thediigitals.com/wwd",
+      "level": 2,
+      "author": "The Diigitals"
+    },
+    {
+      "title": "ellesse SS19 Campaign — My Style, My Rules | Digital Fashion Editorial with Shudu",
+      "type": "Article",
+      "url": "https://www.thediigitals.com/ellesse",
+      "level": 2,
+      "author": "The Diigitals"
+    },
+    {
+      "title": "Samsung's CES Showcase Validates Virtual Humans as Powerful Storytelling Devices — VirtualHumans.org",
+      "type": "Article",
+      "url": "https://virtualhumans.org/article/samsungs-ces-showcase-validates-virtual-humans-as-powerful-storytelling-devices",
+      "level": 2,
+      "author": "VirtualHumans.org"
+    },
+    {
+      "title": "Shudu at the BAFTA Awards | World's First Virtual Red Carpet Stylist",
+      "type": "Article",
+      "url": "https://www.thediigitals.com/bafta",
+      "level": 2,
+      "author": "The Diigitals"
+    },
+    {
+      "title": "Vogue Australia x Tiffany & Co. — Shudu Muse Editorial | Digital Fashion & CGI Jewellery",
+      "type": "Article",
+      "url": "https://www.thediigitals.com/vogueaus",
+      "level": 2,
+      "author": "The Diigitals"
+    },
+    {
+      "title": "Balmain Virtual Army Campaign — Shudu, Margot & Zhi | Digital Fashion 2018",
+      "type": "Article",
+      "url": "https://www.thediigitals.com/balmain",
+      "level": 2,
+      "author": "The Diigitals"
+    },
+    {
+      "title": "Inside Look: First Drafts of Now-Deceased Virtual Influencer \"Kei Wells\" aka @ThatGirlDad — VirtualHumans.org",
+      "type": "Article",
+      "url": "https://virtualhumans.org/article/inside-look-first-drafts-of-now-deceased-virtual-influencer-kei-wells-aka-thatgirldad",
+      "level": 2,
+      "author": "VirtualHumans.org"
     }
   ]
 }

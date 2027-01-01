@@ -2357,6 +2357,2099 @@
       "url": "https://platform.claude.com/cookbook/claude-agent-sdk-08-dynamic-workflows",
       "author": "Anthropic",
       "level": 3
+    },
+    {
+      "title": "WhatsApp customer support with Claude AI, Google Docs & multilingual capabilities",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/9027-whatsapp-customer-support-with-claude-ai-google-docs-and-multilingual-capabilities/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Run an AI support desk with OpenAI, Slack, Gmail and n8n Data Tables",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/26233-run-an-ai-support-desk-with-openai-slack-gmail-and-n8n-data-tables/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "learn-ai/modules/06-agents at main · starkyru/learn-ai · GitHub",
+      "type": "Course",
+      "url": "https://github.com/starkyru/learn-ai/tree/main/modules/06-agents",
+      "level": 2,
+      "author": "starkyru"
+    },
+    {
+      "title": "LangChain4j-for-Beginners/04-tools/README.md at main · microsoft/LangChain4j-for-Beginners · GitHub",
+      "type": "Course",
+      "url": "https://github.com/microsoft/LangChain4j-for-Beginners/blob/main/04-tools/README.md",
+      "level": 2,
+      "author": "microsoft"
+    },
+    {
+      "title": "06C Agent Frameworks",
+      "type": "Course",
+      "url": "https://github.com/starkyru/learn-ai/tree/main/modules/06c-agent-frameworks",
+      "level": 2,
+      "author": "starkyru"
+    },
+    {
+      "title": "ai-agent-engineering/lessons/naive_rag/02_intermediate/17_minimal_evaluation_precision_at_k at production · andrei-ionut-nita/ai-agent-engineering · GitHub",
+      "type": "Course",
+      "url": "https://github.com/andrei-ionut-nita/ai-agent-engineering/tree/production/lessons/naive_rag/02_intermediate/17_minimal_evaluation_precision_at_k",
+      "level": 2,
+      "author": "Andrei Ionut Nita"
+    },
+    {
+      "title": "Testing Agents With Testmodel",
+      "type": "Course",
+      "url": "https://github.com/andrei-ionut-nita/ai-agent-engineering/tree/production/lessons/pydantic_ai/02_intermediate/14_testing_agents_with_testmodel",
+      "level": 2,
+      "author": "Andrei Ionut Nita"
+    },
+    {
+      "title": "Reasoning Test Time Compute",
+      "type": "Course",
+      "url": "https://github.com/starkyru/learn-ai/tree/main/modules/15-reasoning-test-time-compute",
+      "level": 2,
+      "author": "starkyru"
+    },
+    {
+      "title": "21B Evaluation Reliability",
+      "type": "Course",
+      "url": "https://github.com/starkyru/learn-ai/tree/main/modules/21b-evaluation-reliability",
+      "level": 2,
+      "author": "starkyru"
+    },
+    {
+      "title": "Repointing Retrieval At Chromadb",
+      "type": "Course",
+      "url": "https://github.com/andrei-ionut-nita/ai-agent-engineering/tree/production/lessons/naive_rag/03_advanced/21_repointing_retrieval_at_chromadb",
+      "level": 2,
+      "author": "Andrei Ionut Nita"
+    },
+    {
+      "title": "ai-agent-engineering/lessons/pydantic_ai/01_beginner/07_tool_with_deps at production · andrei-ionut-nita/ai-agent-engineering · GitHub",
+      "type": "Course",
+      "url": "https://github.com/andrei-ionut-nita/ai-agent-engineering/tree/production/lessons/pydantic_ai/01_beginner/07_tool_with_deps",
+      "level": 2,
+      "author": "Andrei Ionut Nita"
+    },
+    {
+      "title": "Multi Agent Delegation",
+      "type": "Course",
+      "url": "https://github.com/andrei-ionut-nita/ai-agent-engineering/tree/production/lessons/pydantic_ai/02_intermediate/12_multi_agent_delegation",
+      "level": 2,
+      "author": "Andrei Ionut Nita"
+    },
+    {
+      "title": "ai-agent-engineering/lessons/pydantic_ai/02_intermediate/17_graph_based_agents_with_pydantic_graph at production · andrei-ionut-nita/ai-agent-engineering · GitHub",
+      "type": "Course",
+      "url": "https://github.com/andrei-ionut-nita/ai-agent-engineering/tree/production/lessons/pydantic_ai/02_intermediate/17_graph_based_agents_with_pydantic_graph",
+      "level": 2,
+      "author": "Andrei Ionut Nita"
+    },
+    {
+      "title": "ai-agent-engineering/lessons/pydantic_ai/03_advanced/20_human_in_the_loop_deferred_tools at production · andrei-ionut-nita/ai-agent-engineering · GitHub",
+      "type": "Course",
+      "url": "https://github.com/andrei-ionut-nita/ai-agent-engineering/tree/production/lessons/pydantic_ai/03_advanced/20_human_in_the_loop_deferred_tools",
+      "level": 2,
+      "author": "Andrei Ionut Nita"
+    },
+    {
+      "title": "ai-agent-engineering/lessons/pydantic_ai/03_advanced/21_pydantic_ai_as_mcp_client at production · andrei-ionut-nita/ai-agent-engineering · GitHub",
+      "type": "Course",
+      "url": "https://github.com/andrei-ionut-nita/ai-agent-engineering/tree/production/lessons/pydantic_ai/03_advanced/21_pydantic_ai_as_mcp_client",
+      "level": 2,
+      "author": "Andrei Ionut Nita"
+    },
+    {
+      "title": "Building An Agent From Scratch",
+      "type": "Course",
+      "url": "https://github.com/andrei-ionut-nita/ai-agent-engineering/tree/production/lessons/langgraph/03_advanced/23_building_an_agent_from_scratch",
+      "level": 2,
+      "author": "Andrei Ionut Nita"
+    },
+    {
+      "title": "Multi Agent Handoffs",
+      "type": "Course",
+      "url": "https://github.com/andrei-ionut-nita/ai-agent-engineering/tree/production/lessons/langgraph/03_advanced/26_multi_agent_handoffs",
+      "level": 2,
+      "author": "Andrei Ionut Nita"
+    },
+    {
+      "title": "Multi Agent Supervisor Graph",
+      "type": "Course",
+      "url": "https://github.com/andrei-ionut-nita/ai-agent-engineering/tree/production/lessons/langgraph/03_advanced/27_multi_agent_supervisor_graph",
+      "level": 2,
+      "author": "Andrei Ionut Nita"
+    },
+    {
+      "title": "ai-agent-engineering/lessons/langgraph/03_advanced/34_deploying_persistent_agent at production · andrei-ionut-nita/ai-agent-engineering · GitHub",
+      "type": "Course",
+      "url": "https://github.com/andrei-ionut-nita/ai-agent-engineering/tree/production/lessons/langgraph/03_advanced/34_deploying_persistent_agent",
+      "level": 2,
+      "author": "Andrei Ionut Nita"
+    },
+    {
+      "title": "Failure Modes Of Graph Retrieval",
+      "type": "Course",
+      "url": "https://github.com/andrei-ionut-nita/ai-agent-engineering/tree/production/lessons/graph_rag/02_intermediate/16_failure_modes_of_graph_retrieval",
+      "level": 2,
+      "author": "Andrei Ionut Nita"
+    },
+    {
+      "title": "What Is Adaptive Rag",
+      "type": "Course",
+      "url": "https://github.com/andrei-ionut-nita/ai-agent-engineering/tree/production/lessons/adaptive_rag/01_beginner/01_what_is_adaptive_rag",
+      "level": 2,
+      "author": "Andrei Ionut Nita"
+    },
+    {
+      "title": "Routing By Label",
+      "type": "Course",
+      "url": "https://github.com/andrei-ionut-nita/ai-agent-engineering/tree/production/lessons/adaptive_rag/01_beginner/04_routing_by_label",
+      "level": 2,
+      "author": "Andrei Ionut Nita"
+    },
+    {
+      "title": "Agentic Tool Based Routing",
+      "type": "Course",
+      "url": "https://github.com/andrei-ionut-nita/ai-agent-engineering/tree/production/lessons/adaptive_rag/02_intermediate/12_agentic_tool_based_routing",
+      "level": 2,
+      "author": "Andrei Ionut Nita"
+    },
+    {
+      "title": "Failure Modes Of Misrouting",
+      "type": "Course",
+      "url": "https://github.com/andrei-ionut-nita/ai-agent-engineering/tree/production/lessons/adaptive_rag/02_intermediate/16_failure_modes_of_misrouting",
+      "level": 2,
+      "author": "Andrei Ionut Nita"
+    },
+    {
+      "title": "What Is Agentic Rag",
+      "type": "Course",
+      "url": "https://github.com/andrei-ionut-nita/ai-agent-engineering/tree/production/lessons/agentic_rag/01_beginner/01_what_is_agentic_rag",
+      "level": 2,
+      "author": "Andrei Ionut Nita"
+    },
+    {
+      "title": "Gemini Function Calling Basics",
+      "type": "Course",
+      "url": "https://github.com/andrei-ionut-nita/ai-agent-engineering/tree/production/lessons/agentic_rag/01_beginner/03_gemini_function_calling_basics",
+      "level": 2,
+      "author": "Andrei Ionut Nita"
+    },
+    {
+      "title": "Retrieval As A Tool",
+      "type": "Course",
+      "url": "https://github.com/andrei-ionut-nita/ai-agent-engineering/tree/production/lessons/agentic_rag/01_beginner/04_retrieval_as_a_tool",
+      "level": 2,
+      "author": "Andrei Ionut Nita"
+    },
+    {
+      "title": "A Single Step Agent Loop",
+      "type": "Course",
+      "url": "https://github.com/andrei-ionut-nita/ai-agent-engineering/tree/production/lessons/agentic_rag/01_beginner/05_a_single_step_agent_loop",
+      "level": 2,
+      "author": "Andrei Ionut Nita"
+    },
+    {
+      "title": "Deciding Not To Retrieve",
+      "type": "Course",
+      "url": "https://github.com/andrei-ionut-nita/ai-agent-engineering/tree/production/lessons/agentic_rag/01_beginner/06_deciding_not_to_retrieve",
+      "level": 2,
+      "author": "Andrei Ionut Nita"
+    },
+    {
+      "title": "Multi Tool Agents",
+      "type": "Course",
+      "url": "https://github.com/andrei-ionut-nita/ai-agent-engineering/tree/production/lessons/agentic_rag/01_beginner/07_multi_tool_agents",
+      "level": 2,
+      "author": "Andrei Ionut Nita"
+    },
+    {
+      "title": "Query Planning And Decomposition",
+      "type": "Course",
+      "url": "https://github.com/andrei-ionut-nita/ai-agent-engineering/tree/production/lessons/agentic_rag/02_intermediate/11_query_planning_and_decomposition",
+      "level": 2,
+      "author": "Andrei Ionut Nita"
+    },
+    {
+      "title": "Passing Tool Results Back Correctly",
+      "type": "Course",
+      "url": "https://github.com/andrei-ionut-nita/ai-agent-engineering/tree/production/lessons/agentic_rag/02_intermediate/12_passing_tool_results_back_correctly",
+      "level": 2,
+      "author": "Andrei Ionut Nita"
+    },
+    {
+      "title": "Failure Modes Of Agentic Retrieval",
+      "type": "Course",
+      "url": "https://github.com/andrei-ionut-nita/ai-agent-engineering/tree/production/lessons/agentic_rag/02_intermediate/16_failure_modes_of_agentic_retrieval",
+      "level": 2,
+      "author": "Andrei Ionut Nita"
+    },
+    {
+      "title": "Minimal Evaluation Retrieve Or Not",
+      "type": "Course",
+      "url": "https://github.com/andrei-ionut-nita/ai-agent-engineering/tree/production/lessons/agentic_rag/02_intermediate/17_minimal_evaluation_retrieve_or_not",
+      "level": 2,
+      "author": "Andrei Ionut Nita"
+    },
+    {
+      "title": "ai-agent-engineering/lessons/agentic_rag/03_advanced/20_structuring_run_agent at production · andrei-ionut-nita/ai-agent-engineering · GitHub",
+      "type": "Course",
+      "url": "https://github.com/andrei-ionut-nita/ai-agent-engineering/tree/production/lessons/agentic_rag/03_advanced/20_structuring_run_agent",
+      "level": 2,
+      "author": "Andrei Ionut Nita"
+    },
+    {
+      "title": "A Tool Registry Pattern",
+      "type": "Course",
+      "url": "https://github.com/andrei-ionut-nita/ai-agent-engineering/tree/production/lessons/agentic_rag/03_advanced/21_a_tool_registry_pattern",
+      "level": 2,
+      "author": "Andrei Ionut Nita"
+    },
+    {
+      "title": "Optional Corrective Grading As A Tool",
+      "type": "Course",
+      "url": "https://github.com/andrei-ionut-nita/ai-agent-engineering/tree/production/lessons/agentic_rag/03_advanced/22_optional_corrective_grading_as_a_tool",
+      "level": 2,
+      "author": "Andrei Ionut Nita"
+    },
+    {
+      "title": "What Is Corrective Rag",
+      "type": "Course",
+      "url": "https://github.com/andrei-ionut-nita/ai-agent-engineering/tree/production/lessons/corrective_rag/01_beginner/01_what_is_corrective_rag",
+      "level": 2,
+      "author": "Andrei Ionut Nita"
+    },
+    {
+      "title": "ai-agent-engineering/lessons/corrective_rag/01_beginner/03_grading_a_retrieved_chunk at production · andrei-ionut-nita/ai-agent-engineering · GitHub",
+      "type": "Course",
+      "url": "https://github.com/andrei-ionut-nita/ai-agent-engineering/tree/production/lessons/corrective_rag/01_beginner/03_grading_a_retrieved_chunk",
+      "level": 2,
+      "author": "Andrei Ionut Nita"
+    },
+    {
+      "title": "Re Retrieval With The Rewritten Query",
+      "type": "Course",
+      "url": "https://github.com/andrei-ionut-nita/ai-agent-engineering/tree/production/lessons/corrective_rag/01_beginner/07_re_retrieval_with_the_rewritten_query",
+      "level": 2,
+      "author": "Andrei Ionut Nita"
+    },
+    {
+      "title": "What Is Graph Rag",
+      "type": "Course",
+      "url": "https://github.com/andrei-ionut-nita/ai-agent-engineering/tree/production/lessons/graph_rag/01_beginner/01_what_is_graph_rag",
+      "level": 2,
+      "author": "Andrei Ionut Nita"
+    },
+    {
+      "title": "ai-agent-engineering/lessons/graph_rag/01_beginner/02_where_naive_retrieval_fails_multi_hop at production · andrei-ionut-nita/ai-agent-engineering · GitHub",
+      "type": "Course",
+      "url": "https://github.com/andrei-ionut-nita/ai-agent-engineering/tree/production/lessons/graph_rag/01_beginner/02_where_naive_retrieval_fails_multi_hop",
+      "level": 2,
+      "author": "Andrei Ionut Nita"
+    },
+    {
+      "title": "ai-agent-engineering/lessons/graph_rag/02_intermediate/10_combining_graph_and_vector_retrieval at production · andrei-ionut-nita/ai-agent-engineering · GitHub",
+      "type": "Course",
+      "url": "https://github.com/andrei-ionut-nita/ai-agent-engineering/tree/production/lessons/graph_rag/02_intermediate/10_combining_graph_and_vector_retrieval",
+      "level": 2,
+      "author": "Andrei Ionut Nita"
+    },
+    {
+      "title": "Minimal Evaluation Chunk Vs Graph",
+      "type": "Course",
+      "url": "https://github.com/andrei-ionut-nita/ai-agent-engineering/tree/production/lessons/graph_rag/02_intermediate/17_minimal_evaluation_chunk_vs_graph",
+      "level": 2,
+      "author": "Andrei Ionut Nita"
+    },
+    {
+      "title": "ai-agent-engineering/lessons/graph_rag/03_advanced/22_graph_and_chromadb_hybrid_retrieval at production · andrei-ionut-nita/ai-agent-engineering · GitHub",
+      "type": "Course",
+      "url": "https://github.com/andrei-ionut-nita/ai-agent-engineering/tree/production/lessons/graph_rag/03_advanced/22_graph_and_chromadb_hybrid_retrieval",
+      "level": 2,
+      "author": "Andrei Ionut Nita"
+    },
+    {
+      "title": "What Is Hybrid Rag",
+      "type": "Course",
+      "url": "https://github.com/andrei-ionut-nita/ai-agent-engineering/tree/production/lessons/hybrid_rag/01_beginner/01_what_is_hybrid_rag",
+      "level": 2,
+      "author": "Andrei Ionut Nita"
+    },
+    {
+      "title": "Multiple Tools",
+      "type": "Course",
+      "url": "https://github.com/andrei-ionut-nita/ai-agent-engineering/tree/production/lessons/langchain/02_intermediate/15_multiple_tools",
+      "level": 2,
+      "author": "Andrei Ionut Nita"
+    },
+    {
+      "title": "Tool Error Handling",
+      "type": "Course",
+      "url": "https://github.com/andrei-ionut-nita/ai-agent-engineering/tree/production/lessons/langchain/02_intermediate/16_tool_error_handling",
+      "level": 2,
+      "author": "Andrei Ionut Nita"
+    },
+    {
+      "title": "ai-agent-engineering/lessons/langchain/03_advanced/23_create_agent_basics at production · andrei-ionut-nita/ai-agent-engineering · GitHub",
+      "type": "Course",
+      "url": "https://github.com/andrei-ionut-nita/ai-agent-engineering/tree/production/lessons/langchain/03_advanced/23_create_agent_basics",
+      "level": 2,
+      "author": "Andrei Ionut Nita"
+    },
+    {
+      "title": "ai-agent-engineering/lessons/langchain/03_advanced/24_agent_memory_checkpointer at production · andrei-ionut-nita/ai-agent-engineering · GitHub",
+      "type": "Course",
+      "url": "https://github.com/andrei-ionut-nita/ai-agent-engineering/tree/production/lessons/langchain/03_advanced/24_agent_memory_checkpointer",
+      "level": 2,
+      "author": "Andrei Ionut Nita"
+    },
+    {
+      "title": "ai-agent-engineering/lessons/langchain/03_advanced/28_rag_embeddings_and_vectorstore at production · andrei-ionut-nita/ai-agent-engineering · GitHub",
+      "type": "Course",
+      "url": "https://github.com/andrei-ionut-nita/ai-agent-engineering/tree/production/lessons/langchain/03_advanced/28_rag_embeddings_and_vectorstore",
+      "level": 2,
+      "author": "Andrei Ionut Nita"
+    },
+    {
+      "title": "Rag As A Tool",
+      "type": "Course",
+      "url": "https://github.com/andrei-ionut-nita/ai-agent-engineering/tree/production/lessons/langchain/03_advanced/29_rag_as_a_tool",
+      "level": 2,
+      "author": "Andrei Ionut Nita"
+    },
+    {
+      "title": "Multi Agent Supervisor",
+      "type": "Course",
+      "url": "https://github.com/andrei-ionut-nita/ai-agent-engineering/tree/production/lessons/langchain/03_advanced/31_multi_agent_supervisor",
+      "level": 2,
+      "author": "Andrei Ionut Nita"
+    },
+    {
+      "title": "ai-agent-engineering/lessons/langchain/03_advanced/33_agent_middleware_and_guardrails at production · andrei-ionut-nita/ai-agent-engineering · GitHub",
+      "type": "Course",
+      "url": "https://github.com/andrei-ionut-nita/ai-agent-engineering/tree/production/lessons/langchain/03_advanced/33_agent_middleware_and_guardrails",
+      "level": 2,
+      "author": "Andrei Ionut Nita"
+    },
+    {
+      "title": "ai-agent-engineering/lessons/mcp/01_beginner/03_tool_schemas_from_types at production · andrei-ionut-nita/ai-agent-engineering · GitHub",
+      "type": "Course",
+      "url": "https://github.com/andrei-ionut-nita/ai-agent-engineering/tree/production/lessons/mcp/01_beginner/03_tool_schemas_from_types",
+      "level": 2,
+      "author": "Andrei Ionut Nita"
+    },
+    {
+      "title": "ai-agent-engineering/lessons/mcp/01_beginner/09_inspecting_with_mcp_inspector at production · andrei-ionut-nita/ai-agent-engineering · GitHub",
+      "type": "Course",
+      "url": "https://github.com/andrei-ionut-nita/ai-agent-engineering/tree/production/lessons/mcp/01_beginner/09_inspecting_with_mcp_inspector",
+      "level": 2,
+      "author": "Andrei Ionut Nita"
+    },
+    {
+      "title": "ai-agent-engineering/lessons/mcp/02_intermediate/18_lifespan_and_app_context at production · andrei-ionut-nita/ai-agent-engineering · GitHub",
+      "type": "Course",
+      "url": "https://github.com/andrei-ionut-nita/ai-agent-engineering/tree/production/lessons/mcp/02_intermediate/18_lifespan_and_app_context",
+      "level": 2,
+      "author": "Andrei Ionut Nita"
+    },
+    {
+      "title": "What Is Multimodal Rag",
+      "type": "Course",
+      "url": "https://github.com/andrei-ionut-nita/ai-agent-engineering/tree/production/lessons/multimodal_rag/01_beginner/01_what_is_multimodal_rag",
+      "level": 2,
+      "author": "Andrei Ionut Nita"
+    },
+    {
+      "title": "The Blind Spot Of Text Only Retrieval",
+      "type": "Course",
+      "url": "https://github.com/andrei-ionut-nita/ai-agent-engineering/tree/production/lessons/multimodal_rag/01_beginner/02_the_blind_spot_of_text_only_retrieval",
+      "level": 2,
+      "author": "Andrei Ionut Nita"
+    },
+    {
+      "title": "Retrieval Across Modalities",
+      "type": "Course",
+      "url": "https://github.com/andrei-ionut-nita/ai-agent-engineering/tree/production/lessons/multimodal_rag/01_beginner/07_retrieval_across_modalities",
+      "level": 2,
+      "author": "Andrei Ionut Nita"
+    },
+    {
+      "title": "What Is Naive Rag",
+      "type": "Course",
+      "url": "https://github.com/andrei-ionut-nita/ai-agent-engineering/tree/production/lessons/naive_rag/01_beginner/01_what_is_naive_rag",
+      "level": 2,
+      "author": "Andrei Ionut Nita"
+    },
+    {
+      "title": "Retrieval Top K",
+      "type": "Course",
+      "url": "https://github.com/andrei-ionut-nita/ai-agent-engineering/tree/production/lessons/naive_rag/01_beginner/06_retrieval_top_k",
+      "level": 2,
+      "author": "Andrei Ionut Nita"
+    },
+    {
+      "title": "ai-agent-engineering/lessons/agentic_rag/01_beginner/08_end_to_end_agent_qa at production · andrei-ionut-nita/ai-agent-engineering · GitHub",
+      "type": "Course",
+      "url": "https://github.com/andrei-ionut-nita/ai-agent-engineering/tree/production/lessons/agentic_rag/01_beginner/08_end_to_end_agent_qa",
+      "level": 2,
+      "author": "Andrei Ionut Nita"
+    },
+    {
+      "title": "Where Agentic Rag Hits A Wall",
+      "type": "Course",
+      "url": "https://github.com/andrei-ionut-nita/ai-agent-engineering/tree/production/lessons/agentic_rag/03_advanced/26_where_agentic_rag_hits_a_wall",
+      "level": 2,
+      "author": "Andrei Ionut Nita"
+    },
+    {
+      "title": "Where Corrective Rag Hits A Wall",
+      "type": "Course",
+      "url": "https://github.com/andrei-ionut-nita/ai-agent-engineering/tree/production/lessons/corrective_rag/03_advanced/26_where_corrective_rag_hits_a_wall",
+      "level": 2,
+      "author": "Andrei Ionut Nita"
+    },
+    {
+      "title": "Where Graph Rag Hits A Wall",
+      "type": "Course",
+      "url": "https://github.com/andrei-ionut-nita/ai-agent-engineering/tree/production/lessons/graph_rag/03_advanced/26_where_graph_rag_hits_a_wall",
+      "level": 2,
+      "author": "Andrei Ionut Nita"
+    },
+    {
+      "title": "Dense Retrieval Recap",
+      "type": "Course",
+      "url": "https://github.com/andrei-ionut-nita/ai-agent-engineering/tree/production/lessons/hybrid_rag/01_beginner/02_dense_retrieval_recap",
+      "level": 2,
+      "author": "Andrei Ionut Nita"
+    },
+    {
+      "title": "Where Hand Rolled Retrieval Breaks Down",
+      "type": "Course",
+      "url": "https://github.com/andrei-ionut-nita/ai-agent-engineering/tree/production/lessons/hybrid_rag/03_advanced/19_where_hand_rolled_retrieval_breaks_down",
+      "level": 2,
+      "author": "Andrei Ionut Nita"
+    },
+    {
+      "title": "Calling Tools From A Client",
+      "type": "Course",
+      "url": "https://github.com/andrei-ionut-nita/ai-agent-engineering/tree/production/lessons/mcp/02_intermediate/12_calling_tools_from_a_client",
+      "level": 2,
+      "author": "Andrei Ionut Nita"
+    },
+    {
+      "title": "ai-agent-engineering/lessons/mcp/02_intermediate/15_wiring_an_llm_to_mcp_tools at production · andrei-ionut-nita/ai-agent-engineering · GitHub",
+      "type": "Course",
+      "url": "https://github.com/andrei-ionut-nita/ai-agent-engineering/tree/production/lessons/mcp/02_intermediate/15_wiring_an_llm_to_mcp_tools",
+      "level": 2,
+      "author": "Andrei Ionut Nita"
+    },
+    {
+      "title": "ai-agent-engineering/lessons/mcp/02_intermediate/16_multi_turn_tool_loop at production · andrei-ionut-nita/ai-agent-engineering · GitHub",
+      "type": "Course",
+      "url": "https://github.com/andrei-ionut-nita/ai-agent-engineering/tree/production/lessons/mcp/02_intermediate/16_multi_turn_tool_loop",
+      "level": 2,
+      "author": "Andrei Ionut Nita"
+    },
+    {
+      "title": "R-agent-protocol-landscape.md",
+      "type": "Course",
+      "url": "https://github.com/sinaghadermarzi/agentic-lab/blob/main/appendices/R-agent-protocol-landscape.md",
+      "level": 2,
+      "author": "sinaghadermarzi"
+    },
+    {
+      "title": "29-modern-patterns.md",
+      "type": "Course",
+      "url": "https://github.com/debozkurt/agent-docs/blob/main/29-modern-patterns.md",
+      "level": 2,
+      "author": "debozkurt"
+    },
+    {
+      "title": "mcpa-certification",
+      "type": "Course",
+      "url": "https://github.com/rohitg00/ai-engineering-from-scratch/blob/main/skills/mcpa-certification/SKILL.md",
+      "level": 2,
+      "author": "rohitg00"
+    },
+    {
+      "title": "04 - Testing & Evaluation",
+      "type": "Course",
+      "url": "https://github.com/agenticloops-ai/agentic-ai-engineering/blob/main/04-testing-evaluation/README.md",
+      "level": 2,
+      "author": "agenticloops-ai"
+    },
+    {
+      "title": "docs/TOOLING.md",
+      "type": "Course",
+      "url": "https://github.com/starkyru/learn-ai/blob/main/docs/TOOLING.md",
+      "level": 2,
+      "author": "starkyru"
+    },
+    {
+      "title": "MANUAL.md",
+      "type": "Course",
+      "url": "https://github.com/kshvakov/ai-agent-course/blob/main/labs/lab02-tools/MANUAL.md",
+      "level": 2,
+      "author": "kshvakov"
+    },
+    {
+      "title": "lessons/05_tools.md",
+      "type": "Course",
+      "url": "https://github.com/pguso/agents-from-scratch/blob/main/lessons/05_tools.md",
+      "level": 2,
+      "author": "pguso"
+    },
+    {
+      "title": "learn-mcp",
+      "type": "Course",
+      "url": "https://github.com/rohitg00/ai-engineering-from-scratch/blob/main/skills/learn-mcp/SKILL.md",
+      "level": 2,
+      "author": "rohitg00"
+    },
+    {
+      "title": "lessons/06_agent_loop.md",
+      "type": "Course",
+      "url": "https://github.com/pguso/agents-from-scratch/blob/main/lessons/06_agent_loop.md",
+      "level": 2,
+      "author": "pguso"
+    },
+    {
+      "title": "tool schema design",
+      "type": "Course",
+      "url": "https://github.com/rohitg00/ai-engineering-from-scratch/blob/main/phases/13-tools-and-protocols/05-tool-schema-design/docs/en.md",
+      "level": 2,
+      "author": "rohitg00"
+    },
+    {
+      "title": "lessons/08_planning.md",
+      "type": "Course",
+      "url": "https://github.com/pguso/agents-from-scratch/blob/main/lessons/08_planning.md",
+      "level": 2,
+      "author": "pguso"
+    },
+    {
+      "title": "learn-agent-skills",
+      "type": "Course",
+      "url": "https://github.com/rohitg00/ai-engineering-from-scratch/blob/main/skills/learn-agent-skills/SKILL.md",
+      "level": 2,
+      "author": "rohitg00"
+    },
+    {
+      "title": "MCPA Certification Curriculum",
+      "type": "Course",
+      "url": "https://github.com/rohitg00/ai-engineering-from-scratch/blob/main/certifications/mcpa/README.md",
+      "level": 2,
+      "author": "rohitg00"
+    },
+    {
+      "title": "04a-mcp-implementation-patterns.md",
+      "type": "Course",
+      "url": "https://github.com/debozkurt/agent-docs/blob/main/04a-mcp-implementation-patterns.md",
+      "level": 2,
+      "author": "debozkurt"
+    },
+    {
+      "title": "RAG (Retrieval-Augmented Generation)",
+      "type": "Course",
+      "url": "https://github.com/microsoft/LangChain4j-for-Beginners/blob/main/03-rag/README.md",
+      "level": 2,
+      "author": "microsoft"
+    },
+    {
+      "title": "10-long-term-memory.md",
+      "type": "Course",
+      "url": "https://github.com/debozkurt/agent-docs/blob/main/10-long-term-memory.md",
+      "level": 2,
+      "author": "debozkurt"
+    },
+    {
+      "title": "Write an MCP Server",
+      "type": "Course",
+      "url": "https://github.com/dnyxacademy/AI-Assignments/blob/main/week-4-agents-and-mcp/03-mcp-server/README.md",
+      "level": 2,
+      "author": "dnyxacademy"
+    },
+    {
+      "title": "14-routing-patterns.md",
+      "type": "Course",
+      "url": "https://github.com/debozkurt/agent-docs/blob/main/14-routing-patterns.md",
+      "level": 2,
+      "author": "debozkurt"
+    },
+    {
+      "title": "Deploy LangChain Agents to Microsoft Foundry",
+      "type": "Course",
+      "url": "https://github.com/microsoft/langchain-for-beginners/blob/main/09-deploy-to-microsoft-foundry/README.md",
+      "level": 2,
+      "author": "microsoft"
+    },
+    {
+      "title": "23-evals-and-regression-testing.md",
+      "type": "Course",
+      "url": "https://github.com/debozkurt/agent-docs/blob/main/23-evals-and-regression-testing.md",
+      "level": 2,
+      "author": "debozkurt"
+    },
+    {
+      "title": "01-what-is-an-agent.md",
+      "type": "Course",
+      "url": "https://github.com/debozkurt/agent-docs/blob/main/01-what-is-an-agent.md",
+      "level": 2,
+      "author": "debozkurt"
+    },
+    {
+      "title": "03-tools.md",
+      "type": "Course",
+      "url": "https://github.com/debozkurt/agent-docs/blob/main/03-tools.md",
+      "level": 2,
+      "author": "debozkurt"
+    },
+    {
+      "title": "24-anti-patterns.md",
+      "type": "Course",
+      "url": "https://github.com/debozkurt/agent-docs/blob/main/24-anti-patterns.md",
+      "level": 2,
+      "author": "debozkurt"
+    },
+    {
+      "title": "09-context-and-cache-engineering.md",
+      "type": "Course",
+      "url": "https://github.com/debozkurt/agent-docs/blob/main/09-context-and-cache-engineering.md",
+      "level": 2,
+      "author": "debozkurt"
+    },
+    {
+      "title": "11-retrieval-augmented-generation.md",
+      "type": "Course",
+      "url": "https://github.com/debozkurt/agent-docs/blob/main/11-retrieval-augmented-generation.md",
+      "level": 2,
+      "author": "debozkurt"
+    },
+    {
+      "title": "22-observability.md",
+      "type": "Course",
+      "url": "https://github.com/debozkurt/agent-docs/blob/main/22-observability.md",
+      "level": 2,
+      "author": "debozkurt"
+    },
+    {
+      "title": "Production Hosted Agents",
+      "type": "Course",
+      "url": "https://github.com/microsoft/Building-AI-Agents-From-Zero-To-Production/blob/main/lesson-5-hosted-agents-production/README.md",
+      "level": 2,
+      "author": "microsoft"
+    },
+    {
+      "title": "Agent Optimizer (Preview)",
+      "type": "Course",
+      "url": "https://github.com/microsoft/Building-AI-Agents-From-Zero-To-Production/blob/main/lesson-9-agent-optimizer/README.md",
+      "level": 2,
+      "author": "microsoft"
+    },
+    {
+      "title": "Voice Agents",
+      "type": "Course",
+      "url": "https://github.com/microsoft/Building-AI-Agents-From-Zero-To-Production/blob/main/lesson-11-voice-agents/README.md",
+      "level": 2,
+      "author": "microsoft"
+    },
+    {
+      "title": "Function Calling & Tools",
+      "type": "Course",
+      "url": "https://github.com/microsoft/langchain-for-beginners/blob/main/04-function-calling-tools/README.md",
+      "level": 2,
+      "author": "microsoft"
+    },
+    {
+      "title": "Getting Started with Agents",
+      "type": "Course",
+      "url": "https://github.com/microsoft/langchain-for-beginners/blob/main/05-agents/README.md",
+      "level": 2,
+      "author": "microsoft"
+    },
+    {
+      "title": "Building Agentic RAG Systems",
+      "type": "Course",
+      "url": "https://github.com/microsoft/langchain-for-beginners/blob/main/08-agentic-rag-systems/README.md",
+      "level": 2,
+      "author": "microsoft"
+    },
+    {
+      "title": "Agent Evaluations",
+      "type": "Course",
+      "url": "https://github.com/microsoft/Building-AI-Agents-From-Zero-To-Production/blob/main/lesson-3-agent-evals/README.md",
+      "level": 2,
+      "author": "microsoft"
+    },
+    {
+      "title": "Microsoft Toolbox",
+      "type": "Course",
+      "url": "https://github.com/microsoft/Building-AI-Agents-From-Zero-To-Production/blob/main/lesson-6-toolbox/README.md",
+      "level": 2,
+      "author": "microsoft"
+    },
+    {
+      "title": "Multi-Agent & A2A",
+      "type": "Course",
+      "url": "https://github.com/microsoft/Building-AI-Agents-From-Zero-To-Production/blob/main/lesson-7-multi-agent-a2a/README.md",
+      "level": 2,
+      "author": "microsoft"
+    },
+    {
+      "title": "Routines (Preview)",
+      "type": "Course",
+      "url": "https://github.com/microsoft/Building-AI-Agents-From-Zero-To-Production/blob/main/lesson-10-routines/README.md",
+      "level": 2,
+      "author": "microsoft"
+    },
+    {
+      "title": "Agent Development",
+      "type": "Course",
+      "url": "https://github.com/microsoft/Building-AI-Agents-From-Zero-To-Production/blob/main/lesson-2-agent-development/README.md",
+      "level": 2,
+      "author": "microsoft"
+    },
+    {
+      "title": "What are AI agents?",
+      "type": "Course",
+      "url": "https://github.com/addyosmani/agent-engineer/blob/main/01-what-are-ai-agents/README.md",
+      "level": 2,
+      "author": "addyosmani"
+    },
+    {
+      "title": "Agent Design",
+      "type": "Course",
+      "url": "https://github.com/microsoft/Building-AI-Agents-From-Zero-To-Production/blob/main/lesson-1-agent-design/README.md",
+      "level": 2,
+      "author": "microsoft"
+    },
+    {
+      "title": "How agents think",
+      "type": "Course",
+      "url": "https://github.com/addyosmani/agent-engineer/blob/main/02-how-agents-think/README.md",
+      "level": 2,
+      "author": "addyosmani"
+    },
+    {
+      "title": "Tools - giving agents hands",
+      "type": "Course",
+      "url": "https://github.com/addyosmani/agent-engineer/blob/main/03-tools-giving-agents-hands/README.md",
+      "level": 2,
+      "author": "addyosmani"
+    },
+    {
+      "title": "Agentic design patterns",
+      "type": "Course",
+      "url": "https://github.com/addyosmani/agent-engineer/blob/main/04-agentic-design-patterns/README.md",
+      "level": 2,
+      "author": "addyosmani"
+    },
+    {
+      "title": "Planning and reasoning",
+      "type": "Course",
+      "url": "https://github.com/addyosmani/agent-engineer/blob/main/06-planning-and-reasoning/README.md",
+      "level": 2,
+      "author": "addyosmani"
+    },
+    {
+      "title": "Multi-agent systems",
+      "type": "Course",
+      "url": "https://github.com/addyosmani/agent-engineer/blob/main/07-multi-agent-systems/README.md",
+      "level": 2,
+      "author": "addyosmani"
+    },
+    {
+      "title": "Agentic RAG",
+      "type": "Course",
+      "url": "https://github.com/addyosmani/agent-engineer/blob/main/08-agentic-rag/README.md",
+      "level": 2,
+      "author": "addyosmani"
+    },
+    {
+      "title": "Evaluating and testing agents",
+      "type": "Course",
+      "url": "https://github.com/addyosmani/agent-engineer/blob/main/09-evaluating-and-testing-agents/README.md",
+      "level": 2,
+      "author": "addyosmani"
+    },
+    {
+      "title": "Getting started with Vertex AI and ADK",
+      "type": "Course",
+      "url": "https://github.com/addyosmani/agent-engineer/blob/main/12-getting-started-with-vertex-and-adk/README.md",
+      "level": 2,
+      "author": "addyosmani"
+    },
+    {
+      "title": "Building your first agent",
+      "type": "Course",
+      "url": "https://github.com/addyosmani/agent-engineer/blob/main/13-building-your-first-agent/README.md",
+      "level": 2,
+      "author": "addyosmani"
+    },
+    {
+      "title": "Agent protocols - MCP and A2A",
+      "type": "Course",
+      "url": "https://github.com/addyosmani/agent-engineer/blob/main/14-agent-protocols-mcp-and-a2a/README.md",
+      "level": 2,
+      "author": "addyosmani"
+    },
+    {
+      "title": "Orchestrators",
+      "type": "Course",
+      "url": "https://github.com/addyosmani/agent-engineer/blob/main/18-orchestrators/README.md",
+      "level": 2,
+      "author": "addyosmani"
+    },
+    {
+      "title": "Approve shift swaps against the roster with Google Sheets, Gmail, Telegram, and GPT-4o-mini",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/18155-approve-shift-swaps-against-the-roster-with-google-sheets-gmail-telegram-and-gpt-4o-mini/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Manage email, calendar, tasks and expenses from Telegram with GPT-4o and Google",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/15672-manage-email-calendar-tasks-and-expenses-from-telegram-with-gpt-4o-and-google/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Free AI image generator - n8n automation workflow with Gemini/ChatGPT",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/5626-free-ai-image-generator-n8n-automation-workflow-with-geminichatgpt/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Dispatch and confirm field service jobs with Sheets, Gmail, Telegram, and GPT-4o",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/18195-dispatch-and-confirm-field-service-jobs-with-sheets-gmail-telegram-and-gpt-4o/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Voice appointment booking & confirmation system with Vapi, Gemini & Google Calendar",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/10905-voice-appointment-booking-and-confirmation-system-with-vapi-gemini-and-google-calendar/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Create an AI Telegram bot using Google Drive, Qdrant, and OpenAI GPT-4.1",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/12228-create-an-ai-telegram-bot-using-google-drive-qdrant-and-openai-gpt-41/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Track champion job changes with Gmail, Google Sheets, Apollo, Claude and Slack",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/21837-track-champion-job-changes-with-gmail-google-sheets-apollo-claude-and-slack/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Route ERP tasks across departments with GPT-4, Slack, Gmail and human approval",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/15573-route-erp-tasks-across-departments-with-gpt-4-slack-gmail-and-human-approval/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Generate ad image variations using GPT-4, Dumpling AI & Google Drive",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/5799-generate-ad-image-variations-using-gpt-4-dumpling-ai-and-google-drive/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Automate meeting summaries from Fireflies transcripts with Gemini & Gmail",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/6587-automate-meeting-summaries-from-fireflies-transcripts-with-gemini-and-gmail/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Monitor IP conflicts and governance with GPT-4o, Slack, Gmail and Sheets",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/14437-monitor-ip-conflicts-and-governance-with-gpt-4o-slack-gmail-and-sheets/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Analyze Zabbix infrastructure health with Gemini and PostgreSQL",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/16222-analyze-zabbix-infrastructure-health-with-gemini-and-postgresql/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Guard MCP tool calls with OpenAI, data tables and Slack",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/26254-guard-mcp-tool-calls-with-openai-data-tables-and-slack/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Build your own N8N workflows MCP server",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/3770-build-your-own-n8n-workflows-mcp-server/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Run a solo founder ops MCP server with Firecrawl, DeepSeek, Sheets and Gmail",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/26526-run-a-solo-founder-ops-mcp-server-with-firecrawl-deepseek-sheets-and-gmail/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Build your own CUSTOM API MCP server",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/3638-build-your-own-custom-api-mcp-server/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Summarize 10-K risk factor changes with SEC EDGAR MCP, OpenAI, and Google Docs",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/19401-summarize-10-k-risk-factor-changes-with-sec-edgar-mcp-openai-and-google-docs/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Enrich and deduplicate BROSH CRM leads with OpenAI and BROSH MCP",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/17639-enrich-and-deduplicate-brosh-crm-leads-with-openai-and-brosh-mcp/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Audit cron and n8n schedules with Watchgoose MCP, OpenAI, and Slack",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/24658-audit-cron-and-n8n-schedules-with-watchgoose-mcp-openai-and-slack/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Build your own PostgreSQL MCP server",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/3631-build-your-own-postgresql-mcp-server/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Run a Telegram hotel search bot with OpenAI and WinWin MCP",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/19000-run-a-telegram-hotel-search-bot-with-openai-and-winwin-mcp/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Build your own FileSystem MCP server",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/3630-build-your-own-filesystem-mcp-server/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Build your own Qdrant vector store MCP server",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/3636-build-your-own-qdrant-vector-store-mcp-server/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Build your own GitHub MCP server",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/3635-build-your-own-github-mcp-server/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Monitor workflow errors via n8n API with Gemini analysis and Telegram alerts",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/13846-monitor-workflow-errors-via-n8n-api-with-gemini-analysis-and-telegram-alerts/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Tesla news and sentiment analyst tool (Powered by DeepSeek Chat)",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/4093-tesla-news-and-sentiment-analyst-tool-powered-by-deepseek-chat/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Build your own SQLite MCP server",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/3632-build-your-own-sqlite-mcp-server/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Google calendar events with Gemini AI follow-up suggestions via WhatsApp & email",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/10270-google-calendar-events-with-gemini-ai-follow-up-suggestions-via-whatsapp-and-email/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Content farming - : AI-powered blog automation for WordPress",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/5230-content-farming-ai-powered-blog-automation-for-wordpress/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Telegram bot: extract & store TikTok and LinkedIn data to Google Sheets with Dumpling AI",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/11546-telegram-bot-extract-and-store-tiktok-and-linkedin-data-to-google-sheets-with-dumpling-ai/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Automated voice appointment booking with Vapi AI and Google Calendar",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/8972-automated-voice-appointment-booking-with-vapi-ai-and-google-calendar/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Automate weather reports with GPT-4 Mini and Open-Meteo API to Gmail and Slack",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/10681-automate-weather-reports-with-gpt-4-mini-and-open-meteo-api-to-gmail-and-slack/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Send a daily AI news digest email with Google News, OpenRouter, and Gmail",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/15997-send-a-daily-ai-news-digest-email-with-google-news-openrouter-and-gmail/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Auto-fill PDF forms with AI using Autype, OpenAI, and Google Drive",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/13902-auto-fill-pdf-forms-with-ai-using-autype-openai-and-google-drive/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "AI-powered customer feedback analysis & routing for Gmail, Zendesk, Slack & Pipedrive",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/9782-ai-powered-customer-feedback-analysis-and-routing-for-gmail-zendesk-slack-and-pipedrive/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Collect and track lien waivers with Google Sheets, Gmail, and GPT-4o-mini",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/21982-collect-and-track-lien-waivers-with-google-sheets-gmail-and-gpt-4o-mini/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Edit Google Sheets by chat using GPT-4o-mini with approval and audit log",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/18050-edit-google-sheets-by-chat-using-gpt-4o-mini-with-approval-and-audit-log/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Analyze sales calls with Whisper transcription, GPT-4o, Airtable and Slack",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/14799-analyze-sales-calls-with-whisper-transcription-gpt-4o-airtable-and-slack/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Route AI voice call webhooks to WhatsApp and Google Sheets with OpenAI",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/19351-route-ai-voice-call-webhooks-to-whatsapp-and-google-sheets-with-openai/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Automate privacy risk detection, approvals, and audit reports with GPT-4o, Slack, Gmail, and Google Sheets",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/14441-automate-privacy-risk-detection-approvals-and-audit-reports-with-gpt-4o-slack-gmail-and-google-sheets/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Create and approve social posts with Google Sheets, Slack and Gemini",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/16161-create-and-approve-social-posts-with-google-sheets-slack-and-gemini/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Create SEO-Optimized Blog Articles with GPT-4o Mini's Multi-Stage Generation",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/10813-create-seo-optimized-blog-articles-with-gpt-4o-minis-multi-stage-generation/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Query and answer questions from Excel spreadsheets with GPT-4 Mini",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/6624-query-and-answer-questions-from-excel-spreadsheets-with-gpt-4-mini/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Design UI projects 🎨🖼️ with Google Stitch via Telegram using MCP and Gemini AI",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/13269-design-ui-projects-with-google-stitch-via-telegram-using-mcp-and-gemini-ai/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Personalized email automation using Google Docs, Pinecone, GPT-4o and Gmail",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/5757-personalized-email-automation-using-google-docs-pinecone-gpt-4o-and-gmail/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Generate post-event reports with GPT-4, email delivery & database storage",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/10281-generate-post-event-reports-with-gpt-4-email-delivery-and-database-storage/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Automated meeting prep with GPT-5 & Gemini research from calendar to Slack via Attio CRM",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/8199-automated-meeting-prep-with-gpt-5-and-gemini-research-from-calendar-to-slack-via-attio-crm/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Run a RAG support copilot with Claude Sonnet and OpenAI embeddings",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/17557-run-a-rag-support-copilot-with-claude-sonnet-and-openai-embeddings/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Build a multi-functional Telegram bot with Gemini, RAG PDF search & Google Suite",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/4525-build-a-multi-functional-telegram-bot-with-gemini-rag-pdf-search-and-google-suite/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Generate n8n workflows from chat using MCP tools, Claude and Postgres",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/14990-generate-n8n-workflows-from-chat-using-mcp-tools-claude-and-postgres/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "🎓 Learn evaluate tool. Tutorial for beginners with Gemini and Google Sheets",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/8227-learn-evaluate-tool-tutorial-for-beginners-with-gemini-and-google-sheets/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "IPL cricket rules Q&A chat bot using RAG and Google Gemini API",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/7413-ipl-cricket-rules-qanda-chat-bot-using-rag-and-google-gemini-api/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Store AI-generated images in AWS S3: OpenAI image creation & cloud storage",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/7485-store-ai-generated-images-in-aws-s3-openai-image-creation-and-cloud-storage/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Build a Pipedrive MCP server with Google Gemini AI",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/4040-build-a-pipedrive-mcp-server-with-google-gemini-ai/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Analyze USD/JPY rates with AI and Tavily news search for email reporting",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/9550-analyze-usdjpy-rates-with-ai-and-tavily-news-search-for-email-reporting/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Generate structured scientific research PDF summaries with GPT-4o",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/5607-generate-structured-scientific-research-pdf-summaries-with-gpt-4o/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Build a Telegram Q&A bot with Linkup web search, GPT-4.1 & Mistral voice",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/9871-build-a-telegram-qanda-bot-with-linkup-web-search-gpt-41-and-mistral-voice/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Answer code of conduct questions in Slack with GPT-4 & RAG technology",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/7722-answer-code-of-conduct-questions-in-slack-with-gpt-4-and-rag-technology/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Automated product email support with GPT-4.1, Pinecone RAG, and Gmail",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/10194-automated-product-email-support-with-gpt-41-pinecone-rag-and-gmail/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Analyze sales calls with GPT-4, Supabase RAG, Slack and multi-CRM",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/14016-analyze-sales-calls-with-gpt-4-supabase-rag-slack-and-multi-crm/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Voice AI customer support for WooCommerce using VAPI, GPT-4o & Gemini with RAG",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/8488-voice-ai-customer-support-for-woocommerce-using-vapi-gpt-4o-and-gemini-with-rag/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Research sales contacts with Claude Sonnet, Glasser and Google Sheets",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/20807-research-sales-contacts-with-claude-sonnet-glasser-and-google-sheets/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Automate weekly Meta Ad reports with Claude AI, GoMarble MCP & Google Slides",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/7695-automate-weekly-meta-ad-reports-with-claude-ai-gomarble-mcp-and-google-slides/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Build an advanced multi-query RAG system with Supabase and GPT-5",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/7779-build-an-advanced-multi-query-rag-system-with-supabase-and-gpt-5/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Process voice, images & documents with GPT-4o, MongoDB & Gmail tools",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/6211-process-voice-images-and-documents-with-gpt-4o-mongodb-and-gmail-tools/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "🎓 How to transform unstructured email data into structured format with AI agent",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/10086-how-to-transform-unstructured-email-data-into-structured-format-with-ai-agent/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "💅 AI Agents Generate Content & Automate Posting for Beauty Salon Social Media 📲",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/12834-ai-agents-generate-content-and-automate-posting-for-beauty-salon-social-media/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Log AI voice agent call-back requests in Google Sheets with Gmail alerts",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/22161-log-ai-voice-agent-call-back-requests-in-google-sheets-with-gmail-alerts/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Create a Notion AI assistant with Google Gemini for managing tasks & content",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/4857-create-a-notion-ai-assistant-with-google-gemini-for-managing-tasks-and-content/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "WhatsApp assistant with Gemini AI for calendar management via Evolution API",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/10944-whatsapp-assistant-with-gemini-ai-for-calendar-management-via-evolution-api/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Create voice assistant interface with OpenAI GPT-4o-mini and text-to-speech",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/6399-create-voice-assistant-interface-with-openai-gpt-4o-mini-and-text-to-speech/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Query business data from Uniconta ERP with OpenAI chatbot via Peliqan",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/7391-query-business-data-from-uniconta-erp-with-openai-chatbot-via-peliqan/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Build AI-ready knowledge base from Outlook & Notion using Pinecone & GPT-4",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/9614-build-ai-ready-knowledge-base-from-outlook-and-notion-using-pinecone-and-gpt-4/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Analyze business data from Google Sheets with an OpenAI chatbot",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/15424-analyze-business-data-from-google-sheets-with-an-openai-chatbot/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Create a Slack AI chatbot with threads & thinking UI using OpenRouter & Postgres",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/5749-create-a-slack-ai-chatbot-with-threads-and-thinking-ui-using-openrouter-and-postgres/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Sales CRM chatbot with GPT-4o-mini, Google Sheets lookup & memory",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/10840-sales-crm-chatbot-with-gpt-4o-mini-google-sheets-lookup-and-memory/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Run a self-hosted multi-channel AI assistant with Claude, Gemini and Gmail",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/13717-run-a-self-hosted-multi-channel-ai-assistant-with-claude-gemini-and-gmail/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Turn any website into an AI support chatbot with OpenAI and Pinecone",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/12981-turn-any-website-into-an-ai-support-chatbot-with-openai-and-pinecone/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Log AI agent runs in hash-chained receipts with OpenAI and Data Tables",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/20696-log-ai-agent-runs-in-hash-chained-receipts-with-openai-and-data-tables/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "OpenClaw Clone 🦞: Expandable Personal Telegram AI Agent Template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/14008-openclaw-clone-expandable-personal-telegram-ai-agent-template/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Music Producer Chatbot 🎵🎤 using Gemini + Suno (via Kei AI) & Google Drive Upload",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/13542-music-producer-chatbot-using-gemini-suno-via-kei-ai-and-google-drive-upload/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "LINE assistant with Google Calendar and Gmail integration",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/2671-line-assistant-with-google-calendar-and-gmail-integration/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Build a scalable AI chatbot with GPT-4 and Pipedream: Calendly, Gmail integration",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/5821-build-a-scalable-ai-chatbot-with-gpt-4-and-pipedream-calendly-gmail-integration/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Build your first AI agent",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/6270-build-your-first-ai-agent/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Run a multi-session chat agent with OpenAI and data table memory",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/16052-run-a-multi-session-chat-agent-with-openai-and-data-table-memory/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Run a Gemini Live voice support assistant with Google Drive and Sheets",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/21705-run-a-gemini-live-voice-support-assistant-with-google-drive-and-sheets/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Email support agent w/ Gemini & GPT fallback using Gmail + Google Sheets",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/6287-email-support-agent-w-gemini-and-gpt-fallback-using-gmail-google-sheets/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "⚡📽️ Ultimate AI-powered chatbot for YouTube summarization & analysis",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/2956-ultimate-ai-powered-chatbot-for-youtube-summarization-and-analysis/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Build a voice AI chatbot with ElevenLabs and InfraNodus knowledge experts",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/4484-build-a-voice-ai-chatbot-with-elevenlabs-and-infranodus-knowledge-experts/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Guide students with an AI tutor chatbot using RAG, intent classification and GPT-4o-mini",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/14291-guide-students-with-an-ai-tutor-chatbot-using-rag-intent-classification-and-gpt-4o-mini/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Log, audit and escalate AI agent tool calls with Groq, Discord and data tables",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/18959-log-audit-and-escalate-ai-agent-tool-calls-with-groq-discord-and-data-tables/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "AI chatbot that queries Baserow database with OpenAI GPT-4 mini",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/6603-ai-chatbot-that-queries-baserow-database-with-openai-gpt-4-mini/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Create AI-generated books with GPT-4.1-mini, DALL-E, Google Drive and AWS S3",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/7482-create-ai-generated-books-with-gpt-41-mini-dall-e-google-drive-and-aws-s3/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Deploy a Google Gemini AI assistant on WhatsApp with email & calendar tools",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/8826-deploy-a-google-gemini-ai-assistant-on-whatsapp-with-email-and-calendar-tools/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "WhatsApp virtual agent with Gemini AI - handles text & voice with knowledge base",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/10033-whatsapp-virtual-agent-with-gemini-ai-handles-text-and-voice-with-knowledge-base/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Create a factual learning assistant with RAG, Gemini, Telegram & MongoDB",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/9595-create-a-factual-learning-assistant-with-rag-gemini-telegram-and-mongodb/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Email drafting & news research assistant with OpenAI, Gmail, Tavily & Perplexity",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/7679-email-drafting-and-news-research-assistant-with-openai-gmail-tavily-and-perplexity/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Build a company website RAG chatbot using Apify, Pinecone and Gemini",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/14157-build-a-company-website-rag-chatbot-using-apify-pinecone-and-gemini/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Dynamic MongoDB knowledge base chatbot with OpenAI GPT",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/6622-dynamic-mongodb-knowledge-base-chatbot-with-openai-gpt/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Build a personal assistant with Google Gemini, Gmail and Calendar using MCP",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/3905-build-a-personal-assistant-with-google-gemini-gmail-and-calendar-using-mcp/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Documentation Lookup AI Agent using Context7 and Gemini",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/4547-documentation-lookup-ai-agent-using-context7-and-gemini/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Run a Telegram voice calendar assistant with Google Calendar and Gmail",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/17357-run-a-telegram-voice-calendar-assistant-with-google-calendar-and-gmail/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Manage KlickTipp contacts via Telegram Bot with GPT-5 mini agent",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/5747-manage-klicktipp-contacts-via-telegram-bot-with-gpt-5-mini-agent/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Generate business requirement documents with Multi-agent GPT & Google Workspace",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/7486-generate-business-requirement-documents-with-multi-agent-gpt-and-google-workspace/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Govern AI agent spend and PII policy with OpenAI, Slack and Gmail",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/25981-govern-ai-agent-spend-and-pii-policy-with-openai-slack-and-gmail/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Line chatbot with Google Sheets memory and Gemini AI",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/3600-line-chatbot-with-google-sheets-memory-and-gemini-ai/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Microsoft Outlook AI email assistant with contact support from Monday and Airtable",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/2809-microsoft-outlook-ai-email-assistant-with-contact-support-from-monday-and-airtable/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Run an AI voice receptionist with Vapi, Google Calendar and Twilio SMS",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/21189-run-an-ai-voice-receptionist-with-vapi-google-calendar-and-twilio-sms/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Create a Fish Audio voice agent with OpenAI, Qdrant RAG and Google Drive",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/22765-create-a-fish-audio-voice-agent-with-openai-qdrant-rag-and-google-drive/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Slack AI chatbot for business team with RAG, Claude Sonnet 5.5 and Google Drive",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/3414-slack-ai-chatbot-for-business-team-with-rag-claude-sonnet-55-and-google-drive/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Telegram AI chatbot with document-based answers using OpenAI and PGVector RAG",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/4799-telegram-ai-chatbot-with-document-based-answers-using-openai-and-pgvector-rag/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Voice-driven AI assistant using VAPI and GPT-4.1-mini with memory",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/8866-voice-driven-ai-assistant-using-vapi-and-gpt-41-mini-with-memory/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "AI-powered research assistant for platform questions with GPT-4o and MCP",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/3303-ai-powered-research-assistant-for-platform-questions-with-gpt-4o-and-mcp/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Claude Sonnet 5.5 AI chatbot agent with Anthropic web search and think functions",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/4036-claude-sonnet-55-ai-chatbot-agent-with-anthropic-web-search-and-think-functions/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Anthropic AI agent: Claude Sonnet 5.5 and Opus 4 with Think and Web Search tool",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/4399-anthropic-ai-agent-claude-sonnet-55-and-opus-4-with-think-and-web-search-tool/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "🤖 Build an interactive AI agent with chat interface and multiple tools",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/5819-build-an-interactive-ai-agent-with-chat-interface-and-multiple-tools/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "AI chatbot with OpenAI GPT-4.1-Mini and Supabase database knowledge base",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/6604-ai-chatbot-with-openai-gpt-41-mini-and-supabase-database-knowledge-base/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Integrate Google Workspace with ChatGPT & OpenAI Agent Builder using MCP Bridge",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/9635-integrate-google-workspace-with-chatgpt-and-openai-agent-builder-using-mcp-bridge/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Build a dual-stage RAG chat assistant with Google Drive, Ollama, Pinecone and Gemini",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/18563-build-a-dual-stage-rag-chat-assistant-with-google-drive-ollama-pinecone-and-gemini/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Personal shopper chatbot for WooCommerce with RAG using Google Drive and openAI",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/2784-personal-shopper-chatbot-for-woocommerce-with-rag-using-google-drive-and-openai/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Expose workflows as an MCP server for Claude and OpenAI agents",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/17314-expose-workflows-as-an-mcp-server-for-claude-and-openai-agents/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Local document question answering with Ollama AI, Agentic RAG & PGVector",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/10157-local-document-question-answering-with-ollama-ai-agentic-rag-and-pgvector/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Turn Telegram into an AI assistant with OpenAI voice, memory and tools",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/13748-turn-telegram-into-an-ai-assistant-with-openai-voice-memory-and-tools/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "News research and sentiment analysis AI agent with Gemini and SearXNG",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/5286-news-research-and-sentiment-analysis-ai-agent-with-gemini-and-searxng/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Multi-tool personal assistant with Telegram, Grok-4, Gmail, Calendar & Memory",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/7452-multi-tool-personal-assistant-with-telegram-grok-4-gmail-calendar-and-memory/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Create a Voice & Text Telegram Assistant with Lookio RAG and GPT-4.1",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/9870-create-a-voice-and-text-telegram-assistant-with-lookio-rag-and-gpt-41/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Analyze images, videos, documents & audio with Gemini Tools and Qwen LLM Agent",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/7026-analyze-images-videos-documents-and-audio-with-gemini-tools-and-qwen-llm-agent/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Telegram AI chatbot agent with InfraNodus GraphRAG knowledge base",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/4485-telegram-ai-chatbot-agent-with-infranodus-graphrag-knowledge-base/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "AI-powered sales assistant with Airtable CRM, Gmail and web research",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/8322-ai-powered-sales-assistant-with-airtable-crm-gmail-and-web-research/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Create a smart chatbot using OpenAI GPT and Airtable knowledge base",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/6470-create-a-smart-chatbot-using-openai-gpt-and-airtable-knowledge-base/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Telegram AI assistant with Gmail, Google Calendar, Google Sheets & MCP tools",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/4902-telegram-ai-assistant-with-gmail-google-calendar-google-sheets-and-mcp-tools/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Handle clinic appointments via MCP tools for Vapi and Retell voice agents",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/16638-handle-clinic-appointments-via-mcp-tools-for-vapi-and-retell-voice-agents/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Personal Google Calendar & reminder bot on Telegram using Gemini & Whisper",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/5784-personal-google-calendar-and-reminder-bot-on-telegram-using-gemini-and-whisper/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Access CO2 measurement data with CarbonDoomsDay API for AI agents",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/5550-access-co2-measurement-data-with-carbondoomsday-api-for-ai-agents/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Firewall SaaS renewals with Gmail, Google Sheets, Slack and OpenAI GPT-4o",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/24677-firewall-saas-renewals-with-gmail-google-sheets-slack-and-openai-gpt-4o/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "AI Customer Support Chat for Web Hosting with Google Gemini & WHMCS",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/7631-ai-customer-support-chat-for-web-hosting-with-google-gemini-and-whmcs/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Build enterprise RAG system with Google Gemini file search & retell AI voice",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/11269-build-enterprise-rag-system-with-google-gemini-file-search-and-retell-ai-voice/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Hubspot AI Manager - Automate your CRM!",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/13461-hubspot-ai-manager-automate-your-crm/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "AI-powered RAG workflow for stock earnings report analysis",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/2741-ai-powered-rag-workflow-for-stock-earnings-report-analysis/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Review Google Docs content against brand guidelines with Gemini and MCP",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/21086-review-google-docs-content-against-brand-guidelines-with-gemini-and-mcp/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Create personalized news digests with GPT-5.1, SerpAPI, and Telegram delivery",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/11425-create-personalized-news-digests-with-gpt-51-serpapi-and-telegram-delivery/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Scout crop fields from Telegram with Claude, Open-Meteo and Google Sheets",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/25377-scout-crop-fields-from-telegram-with-claude-open-meteo-and-google-sheets/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Manage Google Calendar and Gmail from Telegram with a Claude AI assistant",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/14666-manage-google-calendar-and-gmail-from-telegram-with-a-claude-ai-assistant/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Generate Daily E-Commerce Order Reports with Supabase, GPT-4.1 and Gmail",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/4406-generate-daily-e-commerce-order-reports-with-supabase-gpt-41-and-gmail/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Automate WooCommerce customer support with Gemini & GPT via Telegram & Gmail",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/7037-automate-woocommerce-customer-support-with-gemini-and-gpt-via-telegram-and-gmail/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Query business data with OpenAI chatbot using RAG and text-to-SQL via Peliqan",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/6706-query-business-data-with-openai-chatbot-using-rag-and-text-to-sql-via-peliqan/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Create an AI shopping assistant on Telegram with GPT-4.1, voice recognition & Google Sheets",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/11238-create-an-ai-shopping-assistant-on-telegram-with-gpt-41-voice-recognition-and-google-sheets/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Build RAG-powered support agent for Jira issues using Pinecone and OpenAI",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/8720-build-rag-powered-support-agent-for-jira-issues-using-pinecone-and-openai/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Triage and dispatch NDAs with Google Gemini, HFDCE DOCX, Sheets and Gmail",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/25511-triage-and-dispatch-ndas-with-google-gemini-hfdce-docx-sheets-and-gmail/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "RAG chatbot for company documents using Google Drive and Gemini",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/2753-rag-chatbot-for-company-documents-using-google-drive-and-gemini/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "E-commerce assistant for Shopify & WooCommerce with GPT-4o, Gemini & RAG",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/6100-e-commerce-assistant-for-shopify-and-woocommerce-with-gpt-4o-gemini-and-rag/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Beginner manager agent with sub-agent tools",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/7158-beginner-manager-agent-with-sub-agent-tools/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "AI website chatbot with CRM lead collection using GPT and Google Sheets",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/7227-ai-website-chatbot-with-crm-lead-collection-using-gpt-and-google-sheets/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Multi-language Telegram RAG chatbot with supervisor AI & automated Google Drive pipeline",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/6158-multi-language-telegram-rag-chatbot-with-supervisor-ai-and-automated-google-drive-pipeline/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "My solution for the \"Agentic Arena Community Contest\" (RAG, Qdrant, Mistral OCR)",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/8944-my-solution-for-the-agentic-arena-community-contest-rag-qdrant-mistral-ocr/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Run a Telegram voice and chat assistant with OpenAI, Gmail, Calendar, and Notion",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/17015-run-a-telegram-voice-and-chat-assistant-with-openai-gmail-calendar-and-notion/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Govern and verify AI agent responses with Azure OpenAI, Gmail and data tables",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/25878-govern-and-verify-ai-agent-responses-with-azure-openai-gmail-and-data-tables/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Run a RAG Messenger chatbot with Facebook, Google Drive, Supabase, OpenAI and OpenRouter",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/20349-run-a-rag-messenger-chatbot-with-facebook-google-drive-supabase-openai-and-openrouter/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Monitor quantum fabrication QA with multi-agent OpenAI GPT-5 and alerts",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/16151-monitor-quantum-fabrication-qa-with-multi-agent-openai-gpt-5-and-alerts/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Find step-by-step recipes from API Ninjas Recipe API in an n8n AI agent",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/7837-find-step-by-step-recipes-from-api-ninjas-recipe-api-in-an-n8n-ai-agent/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Run a restaurant concierge chatbot on Telegram with OpenAI and Google Sheets",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/17768-run-a-restaurant-concierge-chatbot-on-telegram-with-openai-and-google-sheets/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Manage Google Calendar & Gmail with a Gemini/GPT powered AI assistant",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/8159-manage-google-calendar-and-gmail-with-a-geminigpt-powered-ai-assistant/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Document-based AI chatbot with RAG, OpenAI and Cohere reranker",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/6401-document-based-ai-chatbot-with-rag-openai-and-cohere-reranker/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Binance spot market quant AI agent | GPT-4o + Telegram  (Main interface)",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/4739-binance-spot-market-quant-ai-agent-or-gpt-4o-telegram-main-interface/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Run a voice assistant for Gmail, Google Calendar and Contacts with ElevenLabs and Claude",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/21180-run-a-voice-assistant-for-gmail-google-calendar-and-contacts-with-elevenlabs-and-claude/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Extract Clean Web Content with Anti-Bot Fallback for AI Agents & Workflows",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/5392-extract-clean-web-content-with-anti-bot-fallback-for-ai-agents-and-workflows/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "AI Assistant which answers questions with a RAG MCP and a Search Engine MCP",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/5398-ai-assistant-which-answers-questions-with-a-rag-mcp-and-a-search-engine-mcp/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Flag unsupported AI agent actions with Slack alerts and Google Sheets logs",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/22987-flag-unsupported-ai-agent-actions-with-slack-alerts-and-google-sheets-logs/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Build a cost-efficient Lookio RAG chatbot with GPT-4.1 models for knowledge Q&A",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/12521-build-a-cost-efficient-lookio-rag-chatbot-with-gpt-41-models-for-knowledge-qanda/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Build a RAG chatbot using Google Gemini and a Supabase vector store",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/15738-build-a-rag-chatbot-using-google-gemini-and-a-supabase-vector-store/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Turn your portfolio into an AI assistant with OpenAI, Claude, Pinecone and Gmail",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/13408-turn-your-portfolio-into-an-ai-assistant-with-openai-claude-pinecone-and-gmail/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Gmail assistant with full Gmail history RAG using OpenAI",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/6169-gmail-assistant-with-full-gmail-history-rag-using-openai/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Grok Imagine Video Chatbot 🤖📺: Generate & Modify Videos via Natural Language",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/13182-grok-imagine-video-chatbot-generate-and-modify-videos-via-natural-language/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "AI Restaurant Virtual Waiter Chatbot 🤖🍕 for WhatsApp & Website",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/15479-ai-restaurant-virtual-waiter-chatbot-for-whatsapp-and-website/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Run a WhatsApp customer support chatbot with OpenWA, OpenAI and Qdrant",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/17328-run-a-whatsapp-customer-support-chatbot-with-openwa-openai-and-qdrant/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Manage AWS S3 with GPT-4 agent and Google Sheets audit logging via Slack",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/8586-manage-aws-s3-with-gpt-4-agent-and-google-sheets-audit-logging-via-slack/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "AI-Powered WhatsApp Chatbot 🤖📅: Complete Booking Assistant with Gemini & Google",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/13984-ai-powered-whatsapp-chatbot-complete-booking-assistant-with-gemini-and-google/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "How to Build an AI Video Agent — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/how-to-build-an-ai-video-agent/",
+      "level": 2,
+      "author": "Shotstack"
     }
   ]
 }

@@ -2675,13 +2675,6 @@
       "level": 2
     },
     {
-      "title": "Building iOS Apps with Xamarin and Visual Studio | Kodeco",
-      "type": "Course",
-      "url": "https://www.raywenderlich.com/134049/building-ios-apps-with-xamarin-and-visual-studio",
-      "author": "kodeco.com",
-      "level": 2
-    },
-    {
       "title": "How to build Chrome extensions with React + Parcel",
       "type": "Course",
       "url": "https://medium.freecodecamp.org/building-chrome-extensions-in-react-parcel-79d0240dd58f",
@@ -2890,6 +2883,5004 @@
       "url": "https://codelabs.developers.google.com/codelabs/gemini-games-firebase",
       "author": "Google",
       "level": 2
+    },
+    {
+      "title": "How to Build a Web App Without a Developer",
+      "type": "Course",
+      "url": "https://bolt.new/blog/how-to-build-a-web-app-without-hiring-a-developer",
+      "level": 2,
+      "author": "bolt.new"
+    },
+    {
+      "title": "claude-workshop-starter/GUIDE.md at main · liamellison02/claude-workshop-starter · GitHub",
+      "type": "Course",
+      "url": "https://github.com/liamellison02/claude-workshop-starter/blob/main/GUIDE.md",
+      "level": 2,
+      "author": "github.com"
+    },
+    {
+      "title": "Build a Sudoku Solver with a Visual UI | ASU RC Docs",
+      "type": "Course",
+      "url": "https://docs.rc.asu.edu/tutorials/sudoku-solver",
+      "level": 1,
+      "author": "Arizona State University Research Computing"
+    },
+    {
+      "title": "Week 1 — Hello, Vibe Coding · Building Apps with AI",
+      "type": "Course",
+      "url": "https://boyu-zhang-uoi.github.io/building-apps-with-ai/weeks/01-hello-vibe-coding/",
+      "level": 1,
+      "author": "University of Idaho"
+    },
+    {
+      "title": "UI with v0",
+      "type": "Course",
+      "url": "https://blog.vercel.com/academy/ai-sdk/ui-with-v0",
+      "level": 2,
+      "author": "blog.vercel.com"
+    },
+    {
+      "title": "Your Website Brief",
+      "type": "Course",
+      "url": "https://vercel.com/academy/build-and-launch-with-ai/your-website-brief",
+      "level": 2,
+      "author": "vercel.com"
+    },
+    {
+      "title": "Build with Replit",
+      "type": "Course",
+      "url": "https://docs.replit.com/learn/build-with-agent",
+      "level": 2,
+      "author": "docs.replit.com"
+    },
+    {
+      "title": "Create a Basic Lab Web Portal | ASU RC Docs",
+      "type": "Course",
+      "url": "https://docs.rc.asu.edu/tutorials/lab-web-portal",
+      "level": 1,
+      "author": "Arizona State University Research Computing"
+    },
+    {
+      "title": "Week 3 — Prompting & Save Points · Building Apps with AI",
+      "type": "Course",
+      "url": "https://boyu-zhang-uoi.github.io/building-apps-with-ai/weeks/03-prompting-and-save-points/",
+      "level": 1,
+      "author": "University of Idaho"
+    },
+    {
+      "title": "Getting Started in Replit (How To)",
+      "type": "Course",
+      "url": "https://lib-auth.teamtreehouse.com/library/build-a-todo-list-app-with-replit-agent/getting-started-in-replit",
+      "level": 2,
+      "author": "lib-auth.teamtreehouse.com"
+    },
+    {
+      "title": "Deploy from AI Studio to Cloud Run  |  Google Codelabs",
+      "type": "Course",
+      "url": "https://codelabs.developers.google.com/deploy-from-aistudio-to-run?hl=en",
+      "level": 2,
+      "author": "codelabs.developers.google.com"
+    },
+    {
+      "title": "Build Your App One Feature at a Time (Bolt.new Guide)",
+      "type": "Course",
+      "url": "https://bolt.new/blog/build-app-one-feature-at-a-time",
+      "level": 2,
+      "author": "bolt.new"
+    },
+    {
+      "title": "claude-chicago-workshop/guides/03-build-an-app.md at main · travcjohnson/claude-chicago-workshop · GitHub",
+      "type": "Course",
+      "url": "https://github.com/travcjohnson/claude-chicago-workshop/blob/main/guides/03-build-an-app.md",
+      "level": 2,
+      "author": "github.com"
+    },
+    {
+      "title": "Create a CSV Dataset Explorer | ASU RC Docs",
+      "type": "Course",
+      "url": "https://docs.rc.asu.edu/tutorials/csv-dataset-explorer",
+      "level": 1,
+      "author": "Arizona State University Research Computing"
+    },
+    {
+      "title": "Week 6 — From Spec to App · Building Apps with AI",
+      "type": "Course",
+      "url": "https://boyu-zhang-uoi.github.io/building-apps-with-ai/weeks/06-spec-to-app/",
+      "level": 2,
+      "author": "University of Idaho"
+    },
+    {
+      "title": "Rebuilding Our App from Scratch Using Replit Agent V2 (How To)",
+      "type": "Course",
+      "url": "https://lib-auth.teamtreehouse.com/library/build-a-todo-list-app-with-replit-agent/rebuilding-our-app-from-scratch-using-replit-agent-v2",
+      "level": 2,
+      "author": "lib-auth.teamtreehouse.com"
+    },
+    {
+      "title": "Week 9 — APIs & Secrets · Building Apps with AI",
+      "type": "Course",
+      "url": "https://boyu-zhang-uoi.github.io/building-apps-with-ai/weeks/09-apis-and-secrets/",
+      "level": 2,
+      "author": "University of Idaho"
+    },
+    {
+      "title": "Deploying Your Replit App (How To)",
+      "type": "Course",
+      "url": "https://lib-auth.teamtreehouse.com/library/build-a-todo-list-app-with-replit-agent/deploying-your-replit-app",
+      "level": 2,
+      "author": "lib-auth.teamtreehouse.com"
+    },
+    {
+      "title": "Week 10 — Servers & Deployment · Building Apps with AI",
+      "type": "Course",
+      "url": "https://boyu-zhang-uoi.github.io/building-apps-with-ai/weeks/10-servers-and-deployment/",
+      "level": 2,
+      "author": "University of Idaho"
+    },
+    {
+      "title": "Chris Hoge - Building an Expert Q&A Bot with Open Source Tools and LLMs | PyData NYC 2023",
+      "type": "Video",
+      "url": "https://youtu.be/LnBiE0fLVvk",
+      "level": 2,
+      "author": "PyData"
+    },
+    {
+      "title": "GitHub - tonykipkemboi/streamlit_pycon24_tutorial: Streamlit tutorial presentation for PyCon 2024 · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/tonykipkemboi/streamlit_pycon24_tutorial",
+      "level": 2,
+      "author": "PyCon US"
+    },
+    {
+      "title": "Building LLM-Powered Applications for Data Scientists and Software Engineers – Oren Bochman’s Blog",
+      "type": "Course",
+      "url": "https://orenbochman.github.io/blog/posts/2025/2025-12-09-pydata-building-llm-powered-apps-for-ds/index.html",
+      "level": 2,
+      "author": "Oren Bochman, PyData"
+    },
+    {
+      "title": "Building A Visual Interface for Your ML Model with Gradio - Abubakar Abid | PyData Riyadh",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=dCbTi5ZKA9s",
+      "level": 2,
+      "author": "PyData"
+    },
+    {
+      "title": "GitHub - hugobowne/first-multimodal-genAI-app · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/hugobowne/first-multimodal-genAI-app",
+      "level": 2,
+      "author": "Hugo Bowne-Anderson, PyData NYC"
+    },
+    {
+      "title": "Google Gemini - Build Your Own AI Chatbot - Dr. Martin Luther King, Jr. Library at San José State University Library",
+      "type": "Course",
+      "url": "https://library.sjsu.edu/c.php?g=1445984&p=10752613",
+      "level": 2,
+      "author": "San José State University Library"
+    },
+    {
+      "title": "GitHub - kupsas/learn-cursor-s1.1-portfolio: Boilerplate code for project in my Cursor workshop. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/kupsas/learn-cursor-s1.1-portfolio",
+      "level": 1,
+      "author": "kupsas"
+    },
+    {
+      "title": "GitHub - bishnubista/taskflow-workshop: Progressive hands-on workshop teaching when and how to use AI coding tools (ChatGPT, Cursor, Claude Code) · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/bishnubista/taskflow-workshop",
+      "level": 1,
+      "author": "bishnubista"
+    },
+    {
+      "title": "GitHub - BrettReifs/ai-portfolio-workshop: 1-hour workshop: define, design, develop, and deploy a personal portfolio with generative AI (Lovable, Copilot CLI, Claude, ChatGPT Canvas, Gemini). Slides + master prompt + reusable skills + examples. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/BrettReifs/ai-portfolio-workshop",
+      "level": 1,
+      "author": "BrettReifs"
+    },
+    {
+      "title": "GitHub - kupsas/learn-cursor-s1.3-api: Boilerplate code for project in my Cursor workshop. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/kupsas/learn-cursor-s1.3-api",
+      "level": 1,
+      "author": "kupsas"
+    },
+    {
+      "title": "GitHub - kupsas/learn-cursor-s1.4-script: Boilerplate code for project in my Cursor workshop. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/kupsas/learn-cursor-s1.4-script",
+      "level": 1,
+      "author": "kupsas"
+    },
+    {
+      "title": "GitHub - kupsas/learn-cursor-s1.5-llm: Boilerplate code for project in my Cursor workshop. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/kupsas/learn-cursor-s1.5-llm",
+      "level": 1,
+      "author": "kupsas"
+    },
+    {
+      "title": "How to Build an AI Chatbot: 6 Steps, Built in 6 Minutes",
+      "type": "Article",
+      "url": "https://emergent.sh/learn/how-to-build-an-ai-chatbot",
+      "level": 2,
+      "author": "Emergent"
+    },
+    {
+      "title": "How to Build a SaaS MVP Without Coding (2026 Guide)",
+      "type": "Article",
+      "url": "https://emergent.sh/learn/how-to-build-a-saas-mvp-without-coding",
+      "level": 2,
+      "author": "Emergent"
+    },
+    {
+      "title": "Project Tutorial: Build a Web Interface for Your Chatbot with Streamlit (Step-by-Step)",
+      "type": "Course",
+      "url": "https://www.dataquest.io/blog/build-a-web-interface-for-your-chatbot-with-streamlit/",
+      "level": 2,
+      "author": "Dataquest"
+    },
+    {
+      "title": "Llama 3.3: Step-by-Step Tutorial With Demo Project | DataCamp",
+      "type": "Course",
+      "url": "https://www.datacamp.com/tutorial/llama-3-3-tutorial",
+      "level": 2,
+      "author": "DataCamp"
+    },
+    {
+      "title": "Validate and edit chat responses - Streamlit Docs",
+      "type": "Course",
+      "url": "https://docs.streamlit.io/develop/tutorials/chat-and-llm-apps/validate-and-edit-chat-responses",
+      "level": 2,
+      "author": "Streamlit"
+    },
+    {
+      "title": "How to Build a RAG App From Scratch with Streamlit and OpenAI | Zero To Mastery",
+      "type": "Course",
+      "url": "https://zerotomastery.io/blog/how-to-build-a-rag-app-from-scratch/",
+      "level": 2,
+      "author": "Zero To Mastery"
+    },
+    {
+      "title": "Build a RAG App with Streamlit and Snowflake Cortex",
+      "type": "Course",
+      "url": "https://www.snowflake.com/en/developers/guides/build-rag-app-with-streamlit-and-snowflake-cortex/",
+      "level": 2,
+      "author": "Snowflake"
+    },
+    {
+      "title": "Gradio tutorial (Build machine learning applications)",
+      "type": "Course",
+      "url": "https://blog.mwiti.com/gradio-tutorial/",
+      "level": 2,
+      "author": "Mwiti"
+    },
+    {
+      "title": "Hands-On: Build an Agent Activity Dashboard with Gradio · Hugging Face",
+      "type": "Course",
+      "url": "https://huggingface.co/learn/context-course/unit5/hands-on",
+      "level": 2,
+      "author": "Hugging Face"
+    },
+    {
+      "title": "GitHub - ByteGrad/lovable-ai-video-editor-tutorial: Follow-along prompts and demo recording for the ByteGrad Lovable AI video editor and MCP tutorial · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/ByteGrad/lovable-ai-video-editor-tutorial",
+      "level": 2,
+      "author": "ByteGrad"
+    },
+    {
+      "title": "GitHub - danicat/gcuk26: Workshop materials for GopherCon UK 2026: Vibe Code a 2D Game with Go and Gemini · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/danicat/gcuk26",
+      "level": 2,
+      "author": "GopherCon UK"
+    },
+    {
+      "title": "Gemma 4 Tutorial: Build an AI Agent with Gradio and Ollama | DataCamp",
+      "type": "Course",
+      "url": "https://www.datacamp.com/tutorial/gemma-4-tutorial",
+      "level": 2,
+      "author": "DataCamp"
+    },
+    {
+      "title": "Frosty: Build an LLM Chatbot in Streamlit on your Snowflake Data",
+      "type": "Course",
+      "url": "https://www.snowflake.com/en/developers/guides/frosty-llm-chatbot-on-streamlit-snowflake/",
+      "level": 2,
+      "author": "Snowflake"
+    },
+    {
+      "title": "Building Gradio app with Mistral OCR to extract text and images from PDFs | Mistral documentation",
+      "type": "Course",
+      "url": "https://docs.mistral.ai/resources/cookbooks/third_party-gradio-mistralocr",
+      "level": 2,
+      "author": "Mistral AI"
+    },
+    {
+      "title": "AI Deploy - Tutorial - Deploy a Gradio app for sketch recognition - OVHcloud Documentation",
+      "type": "Course",
+      "url": "https://docs.ovhcloud.com/en/guides/public-cloud/ai-machine-learning/ai-deploy-gradio-sketch-recognition",
+      "level": 2,
+      "author": "OVHcloud"
+    },
+    {
+      "title": "Gradio: your first web application - Dataiku Developer Guide",
+      "type": "Course",
+      "url": "https://developer.dataiku.com/13/tutorials/webapps/gradio/first-webapp/index.html",
+      "level": 2,
+      "author": "Dataiku"
+    },
+    {
+      "title": "Collect user feedback about LLM responses - Streamlit Docs",
+      "type": "Course",
+      "url": "https://docs.streamlit.io/develop/tutorials/chat-and-llm-apps/chat-response-feedback",
+      "level": 2,
+      "author": "Streamlit"
+    },
+    {
+      "title": "Qwen Image 2.1 Tutorial: Build an Image Editor and GIF | DataCamp",
+      "type": "Course",
+      "url": "https://www.datacamp.com/tutorial/qwen-image-2-1-tutorial",
+      "level": 2,
+      "author": "DataCamp"
+    },
+    {
+      "title": "Build a Multi-Tool AI Agent App with Streamlit and Snowflake Cortex",
+      "type": "Course",
+      "url": "https://www.snowflake.com/en/developers/guides/build-multi-tool-ai-agent-app-with-streamlit-and-snowflake-cortex/",
+      "level": 2,
+      "author": "Snowflake"
+    },
+    {
+      "title": "AI Apps in a Flash with Gradio's Reload Mode",
+      "type": "Course",
+      "url": "https://huggingface.co/blog/gradio-reload",
+      "level": 2,
+      "author": "Hugging Face"
+    },
+    {
+      "title": "Streamlit Python Tutorial: Build and Deploy ML Apps | DataCamp",
+      "type": "Course",
+      "url": "https://www.datacamp.com/tutorial/streamlit",
+      "level": 2,
+      "author": "DataCamp"
+    },
+    {
+      "title": "Using Snowflake Cortex And Streamlit With Geospatial Data",
+      "type": "Course",
+      "url": "https://www.snowflake.com/en/developers/guides/using-snowflake-cortex-and-streamlit-with-geospatial-data/",
+      "level": 2,
+      "author": "Snowflake"
+    },
+    {
+      "title": "Gradio MCP Server Guide: Build, Test, Deploy & Integrate | DataCamp",
+      "type": "Course",
+      "url": "https://www.datacamp.com/tutorial/gradio-mcp-server-guide",
+      "level": 2,
+      "author": "DataCamp"
+    },
+    {
+      "title": "Build a RAG-based, GenAI chatbot using Structured Data with Snowflake and Fivetran",
+      "type": "Course",
+      "url": "https://www.snowflake.com/en/developers/guides/fivetran-vineyard-assistant-chatbot/",
+      "level": 2,
+      "author": "Snowflake"
+    },
+    {
+      "title": "SAM3 Tutorial (Segment Everything Model 3): Build a Privacy Filter | DataCamp",
+      "type": "Course",
+      "url": "https://www.datacamp.com/tutorial/sam3-tutorial-segment-everything-3-build-a-privacy-filter",
+      "level": 2,
+      "author": "DataCamp"
+    },
+    {
+      "title": "Build a Voice Assistant App with Streamlit and Snowflake Cortex",
+      "type": "Course",
+      "url": "https://www.snowflake.com/en/developers/guides/build-voice-assistant-app-with-streamlit-and-snowflake-cortex/",
+      "level": 2,
+      "author": "Snowflake"
+    },
+    {
+      "title": "DeepSeek OCR-2 Tutorial: Building an Ask-While-Indexing PDF Q&A App with Gradio | DataCamp",
+      "type": "Course",
+      "url": "https://www.datacamp.com/tutorial/deep-seek-ocr-2-tutorial",
+      "level": 2,
+      "author": "DataCamp"
+    },
+    {
+      "title": "Build a Customer Review Analytics Dashboard with Snowflake Cortex and Streamlit",
+      "type": "Course",
+      "url": "https://www.snowflake.com/en/developers/guides/avalanche-customer-review-data-analytics/",
+      "level": 2,
+      "author": "Snowflake"
+    },
+    {
+      "title": "Qwen-Image-Edit-2509 Tutorial: Generate Studio-Ready Product Angles | DataCamp",
+      "type": "Course",
+      "url": "https://www.datacamp.com/tutorial/qwen-image-edit-2509-tutorial",
+      "level": 2,
+      "author": "DataCamp"
+    },
+    {
+      "title": "Build AI Apps with LangChain, Streamlit and Snowflake Cortex",
+      "type": "Course",
+      "url": "https://www.snowflake.com/en/developers/guides/build-ai-apps-with-langchain-streamlit-and-snowflake-cortex/",
+      "level": 2,
+      "author": "Snowflake"
+    },
+    {
+      "title": "Qwen 3.5 Small Models Tutorial: Build a Video-to-Game Generator with Ollama | DataCamp",
+      "type": "Course",
+      "url": "https://www.datacamp.com/tutorial/qwen-3-5-small-models-tutorial",
+      "level": 2,
+      "author": "DataCamp"
+    },
+    {
+      "title": "Tasty Bytes - RAG Chatbot Using Cortex and Streamlit",
+      "type": "Course",
+      "url": "https://www.snowflake.com/en/developers/guides/tasty-bytes-rag-chatbot-using-cortex-and-streamlit/",
+      "level": 2,
+      "author": "Snowflake"
+    },
+    {
+      "title": "DeepSeek-V3.2-Speciale Tutorial: Build a Data Analyst Agent | DataCamp",
+      "type": "Course",
+      "url": "https://www.datacamp.com/tutorial/deepseek-v3-2-speciale-tutorial",
+      "level": 2,
+      "author": "DataCamp"
+    },
+    {
+      "title": "Build AI Apps with Structured Output using Pydantic, Langchain, Streamlit and Snowflake Cortex",
+      "type": "Course",
+      "url": "https://www.snowflake.com/en/developers/guides/build-ai-apps-with-pydantic-langchain-streamlit-and-snowflake-cortex/",
+      "level": 2,
+      "author": "Snowflake"
+    },
+    {
+      "title": "DeepSeek-R1 Demo Project With Gradio and EasyOCR | DataCamp",
+      "type": "Course",
+      "url": "https://www.datacamp.com/tutorial/deepseek-r1-project",
+      "level": 2,
+      "author": "DataCamp"
+    },
+    {
+      "title": "DeepSeek-R1 RAG Chatbot With Chroma, Ollama, and Gradio | DataCamp",
+      "type": "Course",
+      "url": "https://www.datacamp.com/tutorial/deepseek-r1-rag",
+      "level": 2,
+      "author": "DataCamp"
+    },
+    {
+      "title": "Llama 3.2 90B Tutorial: Image Captioning App With Streamlit & Groq | DataCamp",
+      "type": "Course",
+      "url": "https://www.datacamp.com/tutorial/llama-3-2-90b",
+      "level": 2,
+      "author": "DataCamp"
+    },
+    {
+      "title": "Lovable AI: A Guide With Demo Project | DataCamp",
+      "type": "Course",
+      "url": "https://www.datacamp.com/tutorial/lovable-ai",
+      "level": 1,
+      "author": "DataCamp"
+    },
+    {
+      "title": "Lesson 9.2: Creating Tools with Lovable and Bolt.new · VISION",
+      "type": "Course",
+      "url": "https://inematds.github.io/VISION/en/curso/nivel-2-desenvolvimento/mod9-vibe-coding/aula-9.2-lovable-bolt.html",
+      "level": 1,
+      "author": "VISION"
+    },
+    {
+      "title": "Lesson 9.3: Cursor and Claude Code for Automations · VISION",
+      "type": "Course",
+      "url": "https://inematds.github.io/VISION/en/curso/nivel-2-desenvolvimento/mod9-vibe-coding/aula-9.3-cursor-claude-code.html",
+      "level": 1,
+      "author": "VISION"
+    },
+    {
+      "title": "Lesson 9.4: v0, Replit Agent, and No-Code Apps · VISION",
+      "type": "Course",
+      "url": "https://inematds.github.io/VISION/en/curso/nivel-2-desenvolvimento/mod9-vibe-coding/aula-9.4-v0-replit-apps.html",
+      "level": 1,
+      "author": "VISION"
+    },
+    {
+      "title": "Build an App with Lovable: Free Tutorial (2027)",
+      "type": "Course",
+      "url": "https://vibecoding.app/blog/build-app-with-lovable-tutorial",
+      "level": 1,
+      "author": "VibeCoding.app"
+    },
+    {
+      "title": "Bolt.new: A Practical Guide on How to Create Apps Without Coding | DataCamp",
+      "type": "Course",
+      "url": "https://www.datacamp.com/tutorial/bolt-new-guide-create-apps-without-coding",
+      "level": 1,
+      "author": "DataCamp"
+    },
+    {
+      "title": "Lovable | Figma Tutorial",
+      "type": "Course",
+      "url": "https://martinsolent.github.io/figma/docs/vide_coding/prototype-with-lovable.html",
+      "level": 1,
+      "author": "Martin Solent"
+    },
+    {
+      "title": "Getting Started with Lovable, Start To Finish | The Lazy Viber",
+      "type": "Course",
+      "url": "https://www.thelazyviber.com/learn/lovable/getting-started",
+      "level": 1,
+      "author": "The Lazy Viber"
+    },
+    {
+      "title": "Taking Bolt.new for a spin",
+      "type": "Course",
+      "url": "https://alanhemmings.com/posts/2025-01-23-taking-bolt-for-a-drive",
+      "level": 1,
+      "author": "Alan Hemmings"
+    },
+    {
+      "title": "30 Days of AI: Conversational RAG",
+      "type": "Course",
+      "url": "https://github.com/streamlit/30DaysOfAI/blob/main/md/day22.md",
+      "level": 2,
+      "author": "Streamlit"
+    },
+    {
+      "title": "30 Days of AI: RAG evaluation",
+      "type": "Course",
+      "url": "https://github.com/streamlit/30DaysOfAI/blob/main/md/day23.md",
+      "level": 2,
+      "author": "Streamlit"
+    },
+    {
+      "title": "30 Days of AI: Chat history controls",
+      "type": "Course",
+      "url": "https://github.com/streamlit/30DaysOfAI/blob/main/md/day11.md",
+      "level": 2,
+      "author": "Streamlit"
+    },
+    {
+      "title": "30 Days of AI: Compare language models",
+      "type": "Course",
+      "url": "https://github.com/streamlit/30DaysOfAI/blob/main/md/day15.md",
+      "level": 2,
+      "author": "Streamlit"
+    },
+    {
+      "title": "30 Days of AI: Document question answering",
+      "type": "Course",
+      "url": "https://github.com/streamlit/30DaysOfAI/blob/main/md/day21.md",
+      "level": 2,
+      "author": "Streamlit"
+    },
+    {
+      "title": "30 Days of AI: Image analysis",
+      "type": "Course",
+      "url": "https://github.com/streamlit/30DaysOfAI/blob/main/md/day24.md",
+      "level": 2,
+      "author": "Streamlit"
+    },
+    {
+      "title": "30 Days of AI: Composable prompt chains",
+      "type": "Course",
+      "url": "https://github.com/streamlit/30DaysOfAI/blob/main/md/day29.md",
+      "level": 2,
+      "author": "Streamlit"
+    },
+    {
+      "title": "30 Days of AI: Structured model output",
+      "type": "Course",
+      "url": "https://github.com/streamlit/30DaysOfAI/blob/main/md/day30.md",
+      "level": 2,
+      "author": "Streamlit"
+    },
+    {
+      "title": "30 Days of AI: Streaming chatbot",
+      "type": "Course",
+      "url": "https://github.com/streamlit/30DaysOfAI/blob/main/md/day12.md",
+      "level": 2,
+      "author": "Streamlit"
+    },
+    {
+      "title": "30 Days of AI: Chat error handling",
+      "type": "Course",
+      "url": "https://github.com/streamlit/30DaysOfAI/blob/main/md/day14.md",
+      "level": 2,
+      "author": "Streamlit"
+    },
+    {
+      "title": "30 Days of AI: Cortex prompt interface",
+      "type": "Course",
+      "url": "https://github.com/streamlit/30DaysOfAI/blob/main/md/day2.md",
+      "level": 2,
+      "author": "Streamlit"
+    },
+    {
+      "title": "30 Days of AI: Voice assistant",
+      "type": "Course",
+      "url": "https://github.com/streamlit/30DaysOfAI/blob/main/md/day25.md",
+      "level": 2,
+      "author": "Streamlit"
+    },
+    {
+      "title": "30 Days of AI: Social post generator",
+      "type": "Course",
+      "url": "https://github.com/streamlit/30DaysOfAI/blob/main/md/day5.md",
+      "level": 2,
+      "author": "Streamlit"
+    },
+    {
+      "title": "30 Days of AI: Chat with session history",
+      "type": "Course",
+      "url": "https://github.com/streamlit/30DaysOfAI/blob/main/md/day10.md",
+      "level": 2,
+      "author": "Streamlit"
+    },
+    {
+      "title": "30 Days of AI: Chat personas",
+      "type": "Course",
+      "url": "https://github.com/streamlit/30DaysOfAI/blob/main/md/day13.md",
+      "level": 2,
+      "author": "Streamlit"
+    },
+    {
+      "title": "30 Days of AI: Streaming Cortex responses",
+      "type": "Course",
+      "url": "https://github.com/streamlit/30DaysOfAI/blob/main/md/day3.md",
+      "level": 2,
+      "author": "Streamlit"
+    },
+    {
+      "title": "How to Build a Production-Ready Feature Flag System with Next.js and Supabase",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/how-to-build-a-production-ready-feature-flag-system-with-nextjs-and-supabase/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "How to Build a CRUD App with TanStack Start and TanStackDB (with RxDB Integration)",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/how-to-build-a-crud-app-with-tanstack-start-and-tanstackdb-with-rxdb-integration/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "How to Build a Social Learning Platform using Next.js, Stream, and Supabase",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/how-to-build-a-social-learning-platform-using-nextjs-stream-and-supabase/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "How to Code a Crossy Road Game Clone with React Three Fiber",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/how-to-code-a-crossy-road-game-clone-with-react-three-fiber/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "How to Build a Santa Tracker App with Next.js and React Leaflet",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/how-to-build-a-santa-tracker-app-with-next-js-react-leaflet/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "How to Build a Full-Stack Single Page Application with Laravel 9, MySQL, Vue.js, Inertia, Jetstream and Docker",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/how-to-build-a-full-stack-single-page-application-with-laravel-mysql-vue-and-docker/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "How to Build Your First Web App in Julia with Genie.jl 🧞‍♂️",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/how-to-build-web-apps-in-julia/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "How to Build a Full Stack Application With Supabase, React, and Tailwind CSS in Nextjs",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/how-to-build-a-full-stack-application-with-tailwind-css-and-supabase-in-nextjs/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "How to Create a Static Markdown Blog with Deno and Deploy It",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/how-to-create-a-blog-with-deno/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "How to Build a Dropbox-like Distributed File Storage System Using MinIO and gRPC",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/how-to-build-a-dropbox-like-distributed-file-storage-system-using-minio-and-grpc/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "How to Build an Android App with Firebase and Kotlin",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/how-to-build-an-android-app-with-firebase-and-kotlin/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "Rust Programming Language Tutorial – How to Build a To-Do List App",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/how-to-build-a-to-do-app-with-rust/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "How to Build a Blog with Gatsby and Netlify CMS – A Complete Guide",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/how-to-build-a-blog-with-gatsby-and-netlify-cms/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "How to build a distributed Game of Life in Elixir",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/how-to-build-a-distributed-game-of-life-in-elixir-9152588100cd/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "How to build a collaborative text editor using Swift",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/how-to-build-a-collaborative-text-editor-using-swift-df7402c82510/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "How to Create a Camera App with Expo and React Native",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/how-to-create-a-camera-app-with-expo-and-react-native/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "How to Build a Multiplayer Tabletop Game Simulator with Vue, Phaser, Node, Express, and Socket.IO",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/how-to-build-a-multiplayer-tabletop-game-simulator/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "How to Build an E-commerce Website with Django and Python",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/how-to-build-an-e-commerce-website-with-django-and-python/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "GPT-4 Chatbot with Bubble - OpenAI chat and text generation | Bubble.io Tutorials | Planetnocode.com",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=WfkNKbz32XY",
+      "level": 2,
+      "author": "PlanetNoCode"
+    },
+    {
+      "title": "Build a Customer List Management App Using Nest.JS, MongoDB and Vue.js (intermediate level) | TechSavvy Coders at Mount Pleasant DC",
+      "type": "Course",
+      "url": "https://myhsts.org/tutorial-customer-list-management-app-using-nest-mongodb-and-vue.php",
+      "level": 1,
+      "author": "HSTS"
+    },
+    {
+      "title": "Build a Link in Bio Page with HTML and CSS (Free Tutorial)",
+      "type": "Course",
+      "url": "https://sigmaschool.co/learn/build-a-link-in-bio-page-html-css",
+      "level": 1,
+      "author": "Sigma School"
+    },
+    {
+      "title": "Flutterflow Tutorial For Expense Tracker App In Flutter Without Code | Full Ui Design + Back-end",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Rr-W9uBsPpk",
+      "level": 2,
+      "author": "No Code Academy"
+    },
+    {
+      "title": "How to Build a Client Portal App on Bubble (Completely Custom)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=dfKVwCbuyWo",
+      "level": 2,
+      "author": "Coaching No Code Apps"
+    },
+    {
+      "title": "Build simple Medium.com like website on Node.js and React.js | TechSavvy Coders at Mount Pleasant DC",
+      "type": "Course",
+      "url": "https://myhsts.org/tutorial-develop-medium-dot-com-site-with-js-node-and-react.php",
+      "level": 1,
+      "author": "HSTS"
+    },
+    {
+      "title": "Build a BMI Calculator with JavaScript (Free Tutorial)",
+      "type": "Course",
+      "url": "https://sigmaschool.co/learn/build-a-bmi-calculator-javascript",
+      "level": 1,
+      "author": "Sigma School"
+    },
+    {
+      "title": "Learn and build advance single page application with Angular and Bootstrap | Web development guide",
+      "type": "Course",
+      "url": "https://myhsts.org/tutorial-build-advance-single-page-application-with-angular-and-bootstrap.php",
+      "level": 1,
+      "author": "HSTS"
+    },
+    {
+      "title": "Build a Resume Website with HTML and CSS (Free Tutorial)",
+      "type": "Course",
+      "url": "https://sigmaschool.co/learn/build-a-resume-website-html-css",
+      "level": 1,
+      "author": "Sigma School"
+    },
+    {
+      "title": "Build advance webcam site using Peer.JS and Peerserver with Express.JS | Web development guide",
+      "type": "Course",
+      "url": "https://myhsts.org/tutorial-develop-advance-webcam-site-using-peerjs-and-peerserver-with-express-js.php",
+      "level": 1,
+      "author": "HSTS"
+    },
+    {
+      "title": "Build a Random Quote Generator with JavaScript (Free Tutorial)",
+      "type": "Course",
+      "url": "https://sigmaschool.co/learn/build-a-random-quote-generator-javascript",
+      "level": 1,
+      "author": "Sigma School"
+    },
+    {
+      "title": "Build bidirectional communication site with Websockets and Express.JS  | Web development guide",
+      "type": "Course",
+      "url": "https://myhsts.org/tutorial-develop-advance-bidirectional-communication-site-with-websockets-and-express-js.php",
+      "level": 1,
+      "author": "HSTS"
+    },
+    {
+      "title": "Build a Quiz App with JavaScript (Free Tutorial)",
+      "type": "Course",
+      "url": "https://sigmaschool.co/learn/build-a-quiz-app-javascript",
+      "level": 1,
+      "author": "Sigma School"
+    },
+    {
+      "title": "How to Build a Simple Blog API with Express, ES6+ and MongoDB (intermediate level) | TechSavvy Coders at Mount Pleasant DC",
+      "type": "Course",
+      "url": "https://myhsts.org/tutorial-intermediate-blog-API-with-Express-ES6-and-MongoDB.php",
+      "level": 1,
+      "author": "HSTS"
+    },
+    {
+      "title": "Build One Page Dynamic Blog using Node.js (Beginner level) | TechSavvy Coders at Mount Pleasant DC",
+      "type": "Course",
+      "url": "https://myhsts.org/tutorial-build-simple-dynamic-blog-using-js-node.php",
+      "level": 1,
+      "author": "HSTS"
+    },
+    {
+      "title": "Build a Simple Blog Using React and GraphQL (Beginner to intermediate level) | TechSavvy Coders at Mount Pleasant DC",
+      "type": "Course",
+      "url": "https://myhsts.org/tutorial-learn-how-to-build-blogs-using-react-and-graphql-in-js-lanaguage.php",
+      "level": 1,
+      "author": "HSTS"
+    },
+    {
+      "title": "Learn Angular 6 by building a full-stack application",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/learn-angular-6-by-building-a-full-stack-application-186659f51a27/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "Learn CRUD Operations in JavaScript by Building TODO APP",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/learn-crud-operations-in-javascript-by-building-todo-app/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "Learn React Hooks by Building a Paint App",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/learn-react-hooks-by-building-a-paint-app/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "Learn React by Building a Meme Generator",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/learn-react-by-building-a-meme-generator/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "Learn how to manipulate the DOM by building a simple JavaScript color game",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/learn-how-to-manipulate-the-dom-by-building-a-simple-javascript-color-game-1a3aec1d109a/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "Learn React in 1 Hour by Building a Movie Search App",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/learn-react-in-1-hour-by-building-a-movie-search-app/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "Learn Game Development by Building Your First Platformer with Godot",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/learn-game-development-by-building-your-first-platformer-with-godot/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "Learn the MERN Stack by Building a Store",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/learn-the-mern-stack-by-building-a-store/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "Learn the Basics of Go by Building a Full Stack Web App with React and Go",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/learn-the-basics-of-go-by-building-a-full-stack-web-app-with-react-and-go/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "Master ASP.NET Core by Building Three Projects",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/master-asp-net-core-by-building-three-projects/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "Learn SvelteKit and Tailwind CSS by Building a Web Portfolio",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/learn-sveltekit-and-tailwind-css-by-building-a-web-portfolio/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "Learn Blazor WebAssembly and Web API on .NET 6 by Building a Shopping Cart App",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/learn-blazor-webassembly-and-web-api-on-net-6-by-building-a-shopping-cart-app/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "Learn iOS Development by Building a Netflix Clone",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/learn-ios-development-by-building-a-netflix-clone/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "Learn React by Building an eCommerce Site",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/learn-react-by-building-an-ecommerce-site/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "Learn Modern C++ by Building an Audio Plugin",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/learn-modern-cpp-by-building-an-audio-plugin/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "Learn JavaScript by creating a Tetris game",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/learn-javascript-by-creating-a-tetris-game/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "Master React by Building 25 Projects",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/master-react-by-building-25-projects/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "Learn Docker by Building a Node / Express App",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/learn-docker-by-building-a-node-express-app/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "Learn the Flask Python Web Development Framework by Building an Ecommerce Platform",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/learn-the-flask-python-web-framework-by-building-a-market-platform/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "Learn Unreal Engine 4 by Coding 3 Games - A Free 5-hour Game Dev Video Course",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/learn-unreal-engine-by-creating-three-games/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "Python Maze Workshop - JV Design Studio",
+      "type": "Course",
+      "url": "https://jvdesignstudio.co.uk/workshops/python-maze-workshop.html",
+      "level": 1,
+      "author": "JVDesignStudio"
+    },
+    {
+      "title": "Build a Beautiful Job Board with NoCode (Bubble.io) - Full Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mpvWoELSVs4",
+      "level": 2,
+      "author": "DocuPotion"
+    },
+    {
+      "title": "JavaScript Flappy Workshop - JV Design Studio",
+      "type": "Course",
+      "url": "https://jvdesignstudio.co.uk/workshops/js-flappy-workshop.html",
+      "level": 1,
+      "author": "JVDesignStudio"
+    },
+    {
+      "title": "Python Catch Workshop - JV Design Studio",
+      "type": "Course",
+      "url": "https://jvdesignstudio.co.uk/workshops/python-catch-workshop.html",
+      "level": 1,
+      "author": "JVDesignStudio"
+    },
+    {
+      "title": "Python Dodge Workshop - JV Design Studio",
+      "type": "Course",
+      "url": "https://jvdesignstudio.co.uk/workshops/python-dodge-workshop.html",
+      "level": 1,
+      "author": "JVDesignStudio"
+    },
+    {
+      "title": "Python Breakout Workshop - JV Design Studio",
+      "type": "Course",
+      "url": "https://jvdesignstudio.co.uk/workshops/python-breakout-workshop.html",
+      "level": 1,
+      "author": "JVDesignStudio"
+    },
+    {
+      "title": "Python Platformer Workshop - JV Design Studio",
+      "type": "Course",
+      "url": "https://jvdesignstudio.co.uk/workshops/python-platformer-workshop.html",
+      "level": 1,
+      "author": "JVDesignStudio"
+    },
+    {
+      "title": "JavaScript Snake Workshop - JV Design Studio",
+      "type": "Course",
+      "url": "https://jvdesignstudio.co.uk/workshops/js-snake-workshop.html",
+      "level": 1,
+      "author": "JVDesignStudio"
+    },
+    {
+      "title": "Godot 2D Platformer Workshop | JVDesignStudio",
+      "type": "Course",
+      "url": "https://jvdesignstudio.co.uk/workshops/godot-platformer-workshop.html",
+      "level": 1,
+      "author": "JVDesignStudio"
+    },
+    {
+      "title": "Bubble.io Tutorial for Beginners - Build a Marketplace Web App without Code",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=llIJJagQk88",
+      "level": 2,
+      "author": "Matt Neary"
+    },
+    {
+      "title": "How to Build User Interfaces For AI Applications Using Streamlit And LangChain | DataCamp",
+      "type": "Course",
+      "url": "https://www.datacamp.com/tutorial/how-to-build-user-interfaces-for-ai-applications-using-streamlit-and-langchain",
+      "level": 2,
+      "author": "DataCamp"
+    },
+    {
+      "title": "How to Build a Multimodal RAG App with TwelveLabs & Milvus",
+      "type": "Course",
+      "url": "https://www.twelvelabs.io/blog/fashion-chat-assistant",
+      "level": 2,
+      "author": "Twelve Labs"
+    },
+    {
+      "title": "Build your own \"Bargaining Shopkeeper\" Agent with Gemini 3 and ADK  |  Google Codelabs",
+      "type": "Course",
+      "url": "https://codelabs.developers.google.com/agentic-app-gemini-3-adk?hl=en",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Build a Chatbot App with Streamlit and Snowflake Cortex",
+      "type": "Course",
+      "url": "https://www.snowflake.com/en/developers/guides/build-chatbot-app-with-streamlit-and-snowflake-cortex/",
+      "level": 2,
+      "author": "Snowflake"
+    },
+    {
+      "title": "Build a Streamlit AI Chatbot | ASU RC Docs",
+      "type": "Course",
+      "url": "https://docs.rc.asu.edu/tutorials/streamlit-chatbot/",
+      "level": 2,
+      "author": "Arizona State University"
+    },
+    {
+      "title": "Build a Racing Game in Godot: Free Beginner Tutorial | JVDesignStudio",
+      "type": "Course",
+      "url": "https://jvdesignstudio.co.uk/workshops/godot-racing-workshop.html",
+      "level": 1,
+      "author": "JVDesignStudio"
+    },
+    {
+      "title": "Build an LLM app using LangChain - Streamlit Docs",
+      "type": "Course",
+      "url": "https://docs.streamlit.io/develop/tutorials/chat-and-llm-apps/llm-quickstart",
+      "level": 2,
+      "author": "Streamlit"
+    },
+    {
+      "title": "Deploy a RAG AI Agent with Claude in Streamlit using Google ADK, Firestore, and Cloud Run  |  Google Codelabs",
+      "type": "Course",
+      "url": "https://codelabs.developers.google.com/codelabs/cloud-run/build-streamlit-rag-agent-claude-adk-cloud-run?hl=en",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Memory Match: Godot Puzzle Workshop | JVDesignStudio",
+      "type": "Course",
+      "url": "https://jvdesignstudio.co.uk/workshops/godot-puzzle-workshop.html",
+      "level": 1,
+      "author": "JVDesignStudio"
+    },
+    {
+      "title": "Biscuit Tycoon! Build an Auto Clicker in Godot | JVDesignStudio",
+      "type": "Course",
+      "url": "https://jvdesignstudio.co.uk/workshops/godot-autoclicker-workshop.html",
+      "level": 1,
+      "author": "JVDesignStudio"
+    },
+    {
+      "title": "Build Tower Defense in JavaScript, step by step | Learn by Building",
+      "type": "Course",
+      "url": "https://learnbybuilding.dev/games/tower-defense/01-road",
+      "level": 2,
+      "author": "Learn by Building"
+    },
+    {
+      "title": "Build Candy Crush-style Match 3 in JavaScript, step by step | Learn by Building",
+      "type": "Course",
+      "url": "https://learnbybuilding.dev/games/match3/01-board",
+      "level": 2,
+      "author": "Learn by Building"
+    },
+    {
+      "title": "Build Hangman in JavaScript, step by step | Learn by Building",
+      "type": "Course",
+      "url": "https://learnbybuilding.dev/games/hangman/01-word",
+      "level": 2,
+      "author": "Learn by Building"
+    },
+    {
+      "title": "Build Klondike Solitaire in JavaScript, step by step | Learn by Building",
+      "type": "Course",
+      "url": "https://learnbybuilding.dev/games/solitaire/01-deal",
+      "level": 2,
+      "author": "Learn by Building"
+    },
+    {
+      "title": "Build Battleship in JavaScript, step by step | Learn by Building",
+      "type": "Course",
+      "url": "https://learnbybuilding.dev/games/battleship/01-sea",
+      "level": 2,
+      "author": "Learn by Building"
+    },
+    {
+      "title": "Build Pac-Man-style Maze Chase in JavaScript, step by step | Learn by Building",
+      "type": "Course",
+      "url": "https://learnbybuilding.dev/games/maze-chase/01-maze",
+      "level": 2,
+      "author": "Learn by Building"
+    },
+    {
+      "title": "Build Chess in JavaScript, step by step | Learn by Building",
+      "type": "Course",
+      "url": "https://learnbybuilding.dev/games/chess/01-board",
+      "level": 2,
+      "author": "Learn by Building"
+    },
+    {
+      "title": "Build OutRun-style Racer in JavaScript, step by step | Learn by Building",
+      "type": "Course",
+      "url": "https://learnbybuilding.dev/games/racer/01-road",
+      "level": 2,
+      "author": "Learn by Building"
+    },
+    {
+      "title": "Full Stack Project Tutorial – Create A Notes App Using React and Node.js",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/full-stack-project-tutorial-create-a-notes-app-using-react-and-node-js/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "Tech Foundations - Technovation Challenge",
+      "type": "Course",
+      "url": "https://technovationchallenge.org/courses/ai-ventures-accelerator/lessons/tech-foundations/",
+      "level": 2,
+      "author": "Technovation"
+    },
+    {
+      "title": "Google AI Studio: your first app in Polish | Pixel",
+      "type": "Course",
+      "url": "https://eng.studio-pixel.pl/knowledge/google-ai-studio/",
+      "level": 2,
+      "author": "Pixel"
+    },
+    {
+      "title": "From prompt to deployed app in less than 2 minutes - DEV Community",
+      "type": "Course",
+      "url": "https://dev.to/googleai/from-prompt-to-deployed-app-in-less-than-2-minutes-dh3/",
+      "level": 2,
+      "author": "Google AI"
+    },
+    {
+      "title": "Make a Gemini Canvas Game Multiplayer | Edgegap",
+      "type": "Course",
+      "url": "https://edgegap.com/integration/gemini-canvas",
+      "level": 2,
+      "author": "Edgegap"
+    },
+    {
+      "title": "Deploying a multimodal RAG application with Gemma 3 and CircleCI on GKE - CircleCI",
+      "type": "Course",
+      "url": "https://circleci.com/blog/deploy-a-multimodal-rag-application-with-gemma-3/",
+      "level": 2,
+      "author": "CircleCI"
+    },
+    {
+      "title": "Build an Agentic Analytics Dashboard App with Streamlit and Snowflake Postgres",
+      "type": "Course",
+      "url": "https://www.snowflake.com/en/developers/guides/build-an-agentic-analytics-dashboard-app/",
+      "level": 2,
+      "author": "Snowflake"
+    },
+    {
+      "title": "Building a Virtual Try-On App in React with Google AI Studio",
+      "type": "Course",
+      "url": "https://medium.com/%40iliaspapastratis/building-a-virtual-try-on-app-in-react-with-google-ai-studio-2a18c6fa80aa",
+      "level": 2,
+      "author": "Ilias Papastratis"
+    },
+    {
+      "title": "How to Build an LSM Tree Storage Engine from Scratch – Full Handbook",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/build-an-lsm-tree-storage-engine-from-scratch-handbook/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "Build a Multi-Tenant AI Chat App with Snowflake Cortex REST API",
+      "type": "Course",
+      "url": "https://www.snowflake.com/en/developers/guides/build-multi-tenant-ai-chat-application-with-cortex-rest-api/",
+      "level": 2,
+      "author": "Snowflake"
+    },
+    {
+      "title": "React Tutorial – Build a Movie List Generator with React and HarperDB",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/react-tutorial-build-a-movie-list-generator-with-react-and-harperdb/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "Build Bomberman-style Arena in JavaScript, step by step | Learn by Building",
+      "type": "Course",
+      "url": "https://learnbybuilding.dev/games/bomber/01-grid",
+      "level": 2,
+      "author": "Learn by Building"
+    },
+    {
+      "title": "Call the Cortex Agents API from Streamlit on the Container Runtime",
+      "type": "Course",
+      "url": "https://www.snowflake.com/en/developers/guides/getting-started-with-cortex-agents-api-and-streamlit-on-container-runtime/",
+      "level": 2,
+      "author": "Snowflake"
+    },
+    {
+      "title": "PyGame Tutorial – How to Build a Bouncing Ball Game",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/pygame-tutorial-build-a-bouncing-game/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "Rust Tutorial – Learn Advanced Iterators & Pattern Matching by Building a JSON Parser",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/rust-tutorial-build-a-json-parser/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "Tasty Bytes - Enhance Customer Experience Using Unstructured Data",
+      "type": "Course",
+      "url": "https://www.snowflake.com/en/developers/guides/tasty-bytes-customer-experience-app/",
+      "level": 2,
+      "author": "Snowflake"
+    },
+    {
+      "title": "How to Build a Task Manager CLI Tool with Node.js",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/nodejs-tutorial-build-a-task-manager-cli-tool/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "Build Zelda-style Dungeon in JavaScript, step by step | Learn by Building",
+      "type": "Course",
+      "url": "https://learnbybuilding.dev/games/dungeon/01-room",
+      "level": 2,
+      "author": "Learn by Building"
+    },
+    {
+      "title": "JavaScript Tutorial –  Code Two Word Games",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/javascript-tutorial-code-two-word-games/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "Build Angry Birds-style Slingshot in JavaScript, step by step | Learn by Building",
+      "type": "Course",
+      "url": "https://learnbybuilding.dev/games/birds/01-sling",
+      "level": 2,
+      "author": "Learn by Building"
+    },
+    {
+      "title": "Build your Developer Portfolio and Blog from Scratch with Svelte and GraphCMS – A Complete Guide",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/build-your-developer-portfolio-from-scratch-with-sveltekit-and-graphcms/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "HTML / CSS Tutorial - Build a Recipe Website",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/html-css-tutorial-build-a-recipe-website/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "Spring Boot Tutorial – How to Build Fast and Modern Java Apps",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/spring-boot-tutorial-build-fast-modern-java-app/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "React CRUD App Tutorial – How to Build a Book Management App in React from Scratch",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/react-crud-app-how-to-create-a-book-management-app-from-scratch/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "Free Course: Build an  expense organizer with ES6 and Dropbox",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/free-course-build-an-expense-organizer-with-es6-and-dropbox-4ec7cd1048ef/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "How to Build a Calculator App Using React Native – A Step-by-Step Tutorial",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/how-to-build-a-calculator-app-using-react-native-a-step-by-step-tutorial/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "Node.js and Cloud Firestore Tutorial – How to Build a Home Inventory System",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/nodejs-and-cloud-firestore-tutorial-build-a-home-inventory-system/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "Beginner Web Dev Tutorial – Build a Weather App with Next.js & TypeScript",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/beginner-web-dev-tutorial-build-a-weather-app-with-next-js-typescript/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "Frontend Web Development: In-Depth Project Tutorial",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/frontend-web-development-in-depth-project-tutorial/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "Godot 4 Roguelike Course – Build a Complete Top-Down Action Game",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/godot-4-roguelike-course-build-a-complete-top-down-action-game/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "Master Low-Level Graphics in C: Build a Software Renderer from Scratch",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/master-low-level-graphics-in-c-build-a-software-renderer-from-scratch/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "Mobile App Development Course with React Native, Supabase, Next.js",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/mobile-app-development-course-with-react-native-supabase-nextjs/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "Build Your Own MVC Framework from Scratch with PHP [Free 6-hour Course]",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/create-an-mvc-framework-from-scratch-with-php/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "Unreal Engine Course: Create a 2D Snake Game",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/unreal-engine-course-create-a-2d-snake-game/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "Learn SwiftUI and Create an iOS App From Scratch",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/learn-swiftui-and-create-an-ios-app-from-scratch/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "Bubble.io, no-code, classified ads platform, online marketplace, web app tutorial",
+      "type": "Article",
+      "url": "https://www.inceptmvp.com/bubble-io/how-to-build-a-classified-ads-platform-with-bubble-no-code",
+      "level": 2,
+      "author": "www.inceptmvp.com"
+    },
+    {
+      "title": "bubble.io, no-code development, restaurant app, food ordering system, no-code tutorial",
+      "type": "Article",
+      "url": "https://www.inceptmvp.com/bubble-io/how-to-build-a-restaurant-ordering-app-in-bubble-io",
+      "level": 2,
+      "author": "www.inceptmvp.com"
+    },
+    {
+      "title": "subscription box business, bubble.io tutorial, no-code app builder, ecommerce development, recurring revenue",
+      "type": "Article",
+      "url": "https://www.inceptmvp.com/bubble-io/how-to-build-a-subscription-box-business-app-in-bubble-io",
+      "level": 2,
+      "author": "www.inceptmvp.com"
+    },
+    {
+      "title": "Bubble.io, no-code development, travel tech, online travel agency, app builder",
+      "type": "Article",
+      "url": "https://www.inceptmvp.com/bubble-io/how-to-build-a-travel-booking-platform-with-bubble-io",
+      "level": 2,
+      "author": "www.inceptmvp.com"
+    },
+    {
+      "title": "Bubble.io, no-code app builder, peer-to-peer marketplace, sharing economy, MVP development",
+      "type": "Article",
+      "url": "https://www.inceptmvp.com/bubble-io/how-to-build-peer-to-peer-rental-app-bubble-io",
+      "level": 2,
+      "author": "www.inceptmvp.com"
+    },
+    {
+      "title": "Bubble.io, healthcare app, no-code development, patient scheduling, HIPAA",
+      "type": "Article",
+      "url": "https://www.inceptmvp.com/bubble-io/how-to-create-a-healthcare-appointment-app-with-bubble-io",
+      "level": 2,
+      "author": "www.inceptmvp.com"
+    },
+    {
+      "title": "bubble.io, no-code, fintech, digital wallet, stripe integration",
+      "type": "Article",
+      "url": "https://www.inceptmvp.com/bubble-io/how-to-create-digital-wallet-app-bubble-io",
+      "level": 2,
+      "author": "www.inceptmvp.com"
+    },
+    {
+      "title": "Bubble.io, e-commerce, loyalty program, no-code, customer retention",
+      "type": "Article",
+      "url": "https://www.inceptmvp.com/bubble-io/how-to-build-ecommerce-loyalty-apps-in-bubble-io",
+      "level": 2,
+      "author": "www.inceptmvp.com"
+    },
+    {
+      "title": "How to build your own React boilerplate",
+      "type": "Course",
+      "url": "https://medium.freecodecamp.org/how-to-build-your-own-react-boilerplate-2f8cbbeb9b3f",
+      "level": 2,
+      "author": "medium.freecodecamp.org"
+    },
+    {
+      "title": "Let’s Build A Simple Interpreter. Part 1. - Ruslan's Blog",
+      "type": "Course",
+      "url": "https://ruslanspivak.com/lsbasi-part1/",
+      "level": 2,
+      "author": "ruslanspivak.com"
+    },
+    {
+      "title": "How to Use Godog for Behavior-driven Development in Go - Semaphore",
+      "type": "Course",
+      "url": "https://semaphoreci.com/community/tutorials/how-to-use-godog-for-behavior-driven-development-in-go",
+      "level": 2,
+      "author": "semaphoreci.com"
+    },
+    {
+      "title": "Making Movie Monad by David Lettier",
+      "type": "Course",
+      "url": "https://lettier.github.io/posts/2016-08-15-making-movie-monad.html",
+      "level": 2,
+      "author": "lettier.github.io"
+    },
+    {
+      "title": "AI Deploy - Tutorial - Deploy a brain tumor segmentation app using Streamlit - OVHcloud Documentation",
+      "type": "Course",
+      "url": "https://docs.ovhcloud.com/en/guides/public-cloud/ai-machine-learning/ai-deploy-streamlit-image-segmentation-unet-brain-tumors",
+      "level": 2,
+      "author": "OVHcloud"
+    },
+    {
+      "title": "Chat with Your CSV: Natural-Language Data Q&A | ASU RC Docs",
+      "type": "Course",
+      "url": "https://docs.rc.asu.edu/tutorials/csv-nl-qa/",
+      "level": 2,
+      "author": "Arizona State University"
+    },
+    {
+      "title": "Tutorial 2: Consumer interfaces with a CKE in a Streamlit chatbot | Snowflake Documentation",
+      "type": "Course",
+      "url": "https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-knowledge-extensions/tutorials/query-cortex-search-service-tutorial",
+      "level": 2,
+      "author": "Snowflake"
+    },
+    {
+      "title": "Part 1 - Initial Setup | TutorialEdge.net",
+      "type": "Course",
+      "url": "https://tutorialedge.net/projects/chat-system-in-go-and-react/part-1-initial-setup/",
+      "level": 2,
+      "author": "tutorialedge.net"
+    },
+    {
+      "title": "AI Deploy - Tutorial - Deploy LLaMA 2 in a Streamlit application - OVHcloud Documentation",
+      "type": "Course",
+      "url": "https://docs.ovhcloud.com/en/guides/public-cloud/ai-machine-learning/ai-deploy-streamlit-llama2-chatbot-app",
+      "level": 2,
+      "author": "OVHcloud"
+    },
+    {
+      "title": "Learn to build your own desktop chat app with React and Electron, one step at a time",
+      "type": "Course",
+      "url": "https://medium.freecodecamp.org/build-a-desktop-chat-app-with-react-electron-and-chatkit-744d168e6f2f",
+      "level": 2,
+      "author": "medium.freecodecamp.org"
+    },
+    {
+      "title": "How to Create a Fitness App with AI (Walk-through)",
+      "type": "Article",
+      "url": "https://bubble.io/blog/build-fitness-app/",
+      "level": 2,
+      "author": "bubble.io"
+    },
+    {
+      "title": "How to Build a Cash-Back App With No Code",
+      "type": "Article",
+      "url": "https://bubble.io/blog/how-to-build-cashback-app/",
+      "level": 2,
+      "author": "bubble.io"
+    },
+    {
+      "title": "How To Build A WhatsApp Clone Without Code",
+      "type": "Article",
+      "url": "https://bubble.io/blog/build-whatsapp-clone-no-code/",
+      "level": 2,
+      "author": "bubble.io"
+    },
+    {
+      "title": "How to Build a No-code News App",
+      "type": "Article",
+      "url": "https://bubble.io/blog/build-news-app-no-code/",
+      "level": 2,
+      "author": "bubble.io"
+    },
+    {
+      "title": "How to Build a To-Do List App in 10 Minutes, With Bubble Co-founder Josh Haas",
+      "type": "Article",
+      "url": "https://bubble.io/blog/build-to-do-list-app/",
+      "level": 2,
+      "author": "bubble.io"
+    },
+    {
+      "title": "How To Build a Trivia App Without Code",
+      "type": "Article",
+      "url": "https://bubble.io/blog/how-to-build-trivia-app/",
+      "level": 2,
+      "author": "bubble.io"
+    },
+    {
+      "title": "Tutorial - Write a Shell in C • Stephen Brennan",
+      "type": "Course",
+      "url": "https://brennan.io/2015/01/16/write-a-shell-in-c/",
+      "level": 2,
+      "author": "brennan.io"
+    },
+    {
+      "title": "Dart Frog full stack tutorial",
+      "type": "Course",
+      "url": "https://verygood.ventures/blog/dart-frog-full-stack-tutorial",
+      "level": 2,
+      "author": "verygood.ventures"
+    },
+    {
+      "title": "Flutter Tutorial: Building An Offline-First Chat App With Supabase And PowerSync",
+      "type": "Course",
+      "url": "https://www.powersync.com/blog/flutter-tutorial-building-an-offline-first-chat-app-with-supabase-and-powersync",
+      "level": 2,
+      "author": "www.powersync.com"
+    },
+    {
+      "title": "Build Real-Time Chat Apps with React, Express & Socket.IO",
+      "type": "Course",
+      "url": "https://www.fullstack.com/labs/resources/blog/develop-a-chat-application-using-react-express-and-socket-io",
+      "level": 2,
+      "author": "www.fullstack.com"
+    },
+    {
+      "title": "How to Build a Blog Using PHP: A Step-by-Step Tutorial - Mountain Techno System",
+      "type": "Course",
+      "url": "https://mountaintechno.com/how-to-build-a-blog-using-php-a-step-by-step-tutorial/",
+      "level": 2,
+      "author": "mountaintechno.com"
+    },
+    {
+      "title": "Step-by-Step Guide to Building an Amazon Clone with ReactJS",
+      "type": "Course",
+      "url": "https://prasadtech.hashnode.dev/step-by-step-guide-to-building-an-amazon-clone-with-reactjs",
+      "level": 2,
+      "author": "prasadtech.hashnode.dev"
+    },
+    {
+      "title": "AI Deploy - Tutorial - Deploy an interactive app for EDA and prediction using Streamlit - OVHcloud Documentation",
+      "type": "Course",
+      "url": "https://support.us.ovhcloud.com/hc/en-us/articles/37232672183187-AI-Deploy-Tutorial-Deploy-an-interactive-app-for-EDA-and-prediction-using-Streamlit",
+      "level": 2,
+      "author": "OVHcloud"
+    },
+    {
+      "title": "How to Build a Sentiment Analysis App in Hugging Face Spaces with Interchangeable Models and AI Model Feature Flags. | LaunchDarkly",
+      "type": "Course",
+      "url": "https://launchdarkly.com/blog/build-sentiment-analysis-app-hugging-face-spaces-with-ai-model-feature-flags/",
+      "level": 2,
+      "author": "LaunchDarkly"
+    },
+    {
+      "title": "Build a Q&A Assistant over Your Notes | ASU RC Docs",
+      "type": "Course",
+      "url": "https://docs.rc.asu.edu/tutorials/notes-qa-rag/",
+      "level": 2,
+      "author": "Arizona State University"
+    },
+    {
+      "title": "GitHub - cfenollosa/os-tutorial: How to create an OS from scratch · GitHub",
+      "type": "Course",
+      "url": "https://github.com/cfenollosa/os-tutorial",
+      "level": 2,
+      "author": "github.com"
+    },
+    {
+      "title": "Building a Live Chat App with Phoenix LiveView - DEV Community",
+      "type": "Course",
+      "url": "https://dev.to/hexshift/building-a-live-chat-app-with-phoenix-liveview-4kgp",
+      "level": 2,
+      "author": "dev.to"
+    },
+    {
+      "title": "AI Deploy - Tutorial - Create and deploy a Speech to Text application using Streamlit - OVHcloud Documentation",
+      "type": "Course",
+      "url": "https://support.us.ovhcloud.com/hc/en-us/articles/37306727494163-AI-Deploy-Tutorial-Create-and-deploy-a-Speech-to-Text-application-using-Streamlit",
+      "level": 2,
+      "author": "OVHcloud"
+    },
+    {
+      "title": "How to Build an AI-Generated Recipe App With No Code",
+      "type": "Article",
+      "url": "https://bubble.io/blog/build-gen-ai-recipe-app/",
+      "level": 2,
+      "author": "bubble.io"
+    },
+    {
+      "title": "app-ideas/Projects/3-Advanced/MyPodcast-Library-app.md at master · florinpop17/app-ideas · GitHub",
+      "type": "Course",
+      "url": "https://github.com/florinpop17/app-ideas/blob/master/Projects/3-Advanced/MyPodcast-Library-app.md",
+      "level": 1,
+      "author": "Florin Pop / App Ideas"
+    },
+    {
+      "title": "Any Custom Frontend with Gradio's Backend",
+      "type": "Course",
+      "url": "https://huggingface.co/blog/introducing-gradio-server",
+      "level": 2,
+      "author": "Hugging Face"
+    },
+    {
+      "title": "app-ideas/Projects/3-Advanced/Contribution-Tracker-App.md at master · florinpop17/app-ideas · GitHub",
+      "type": "Course",
+      "url": "https://github.com/florinpop17/app-ideas/blob/master/Projects/3-Advanced/Contribution-Tracker-App.md",
+      "level": 1,
+      "author": "Florin Pop / App Ideas"
+    },
+    {
+      "title": "app-ideas/Projects/3-Advanced/Elevator-App.md at master · florinpop17/app-ideas · GitHub",
+      "type": "Course",
+      "url": "https://github.com/florinpop17/app-ideas/blob/master/Projects/3-Advanced/Elevator-App.md",
+      "level": 1,
+      "author": "Florin Pop / App Ideas"
+    },
+    {
+      "title": "app-ideas/Projects/3-Advanced/FastFood-App.md at master · florinpop17/app-ideas · GitHub",
+      "type": "Course",
+      "url": "https://github.com/florinpop17/app-ideas/blob/master/Projects/3-Advanced/FastFood-App.md",
+      "level": 1,
+      "author": "Florin Pop / App Ideas"
+    },
+    {
+      "title": "app-ideas/Projects/2-Intermediate/QRCode-Badge-App.md at master · florinpop17/app-ideas · GitHub",
+      "type": "Course",
+      "url": "https://github.com/florinpop17/app-ideas/blob/master/Projects/2-Intermediate/QRCode-Badge-App.md",
+      "level": 1,
+      "author": "Florin Pop / App Ideas"
+    },
+    {
+      "title": "app-ideas/Projects/2-Intermediate/Sales-DB-App.md at master · florinpop17/app-ideas · GitHub",
+      "type": "Course",
+      "url": "https://github.com/florinpop17/app-ideas/blob/master/Projects/2-Intermediate/Sales-DB-App.md",
+      "level": 1,
+      "author": "Florin Pop / App Ideas"
+    },
+    {
+      "title": "app-ideas/Projects/2-Intermediate/Simple-Online-Store.md at master · florinpop17/app-ideas · GitHub",
+      "type": "Course",
+      "url": "https://github.com/florinpop17/app-ideas/blob/master/Projects/2-Intermediate/Simple-Online-Store.md",
+      "level": 1,
+      "author": "Florin Pop / App Ideas"
+    },
+    {
+      "title": "app-ideas/Projects/2-Intermediate/Typing-Practice-App.md at master · florinpop17/app-ideas · GitHub",
+      "type": "Course",
+      "url": "https://github.com/florinpop17/app-ideas/blob/master/Projects/2-Intermediate/Typing-Practice-App.md",
+      "level": 1,
+      "author": "Florin Pop / App Ideas"
+    },
+    {
+      "title": "How to Build a Custom Inventory Management System with Softr and Airtable",
+      "type": "Article",
+      "url": "https://www.softr.io/blog/create-inventory-management-system",
+      "level": 2,
+      "author": "softr.io"
+    },
+    {
+      "title": "How to build a content management portal",
+      "type": "Article",
+      "url": "https://www.softr.io/blog/how-to-build-a-content-management-portal",
+      "level": 2,
+      "author": "softr.io"
+    },
+    {
+      "title": "Creating A Realtime Dashboard From Google Sheets",
+      "type": "Course",
+      "url": "https://gradio.app/guides/creating-a-realtime-dashboard-from-google-sheets/",
+      "level": 2,
+      "author": "Gradio"
+    },
+    {
+      "title": "app-ideas/Projects/2-Intermediate/Charity-Finder-App.md at master · florinpop17/app-ideas · GitHub",
+      "type": "Course",
+      "url": "https://github.com/florinpop17/app-ideas/blob/master/Projects/2-Intermediate/Charity-Finder-App.md",
+      "level": 1,
+      "author": "Florin Pop / App Ideas"
+    },
+    {
+      "title": "app-ideas/Projects/2-Intermediate/Flip-Art-App.md at master · florinpop17/app-ideas · GitHub",
+      "type": "Course",
+      "url": "https://github.com/florinpop17/app-ideas/blob/master/Projects/2-Intermediate/Flip-Art-App.md",
+      "level": 1,
+      "author": "Florin Pop / App Ideas"
+    },
+    {
+      "title": "Creating A Dashboard From Supabase Data",
+      "type": "Course",
+      "url": "https://gradio.app/guides/creating-a-dashboard-from-supabase-data/",
+      "level": 2,
+      "author": "Gradio"
+    },
+    {
+      "title": "app-ideas/Projects/2-Intermediate/Podcast-Directory-App.md at master · florinpop17/app-ideas · GitHub",
+      "type": "Course",
+      "url": "https://github.com/florinpop17/app-ideas/blob/master/Projects/2-Intermediate/Podcast-Directory-App.md",
+      "level": 1,
+      "author": "Florin Pop / App Ideas"
+    },
+    {
+      "title": "Creating A Dashboard From Bigquery Data",
+      "type": "Course",
+      "url": "https://gradio.app/guides/creating-a-dashboard-from-bigquery-data/",
+      "level": 2,
+      "author": "Gradio"
+    },
+    {
+      "title": "app-ideas/Projects/1-Beginner/JSON2CSV-App.md at master · florinpop17/app-ideas · GitHub",
+      "type": "Course",
+      "url": "https://github.com/florinpop17/app-ideas/blob/master/Projects/1-Beginner/JSON2CSV-App.md",
+      "level": 1,
+      "author": "Florin Pop / App Ideas"
+    },
+    {
+      "title": "app-ideas/Projects/2-Intermediate/FlashCards-App.md at master · florinpop17/app-ideas · GitHub",
+      "type": "Course",
+      "url": "https://github.com/florinpop17/app-ideas/blob/master/Projects/2-Intermediate/FlashCards-App.md",
+      "level": 1,
+      "author": "Florin Pop / App Ideas"
+    },
+    {
+      "title": "How to Build an AI Agent for Backlink Analysis",
+      "type": "Course",
+      "url": "https://emergent.sh/learn/how-to-build-an-ai-agent-for-backlink-analysis",
+      "level": 2,
+      "author": "Emergent"
+    },
+    {
+      "title": "How to build a free SQL GUI",
+      "type": "Course",
+      "url": "https://www.softr.io/blog/build-free-sql-gui",
+      "level": 2,
+      "author": "Softr"
+    },
+    {
+      "title": "How to Build AI Agents for Banking: A Practical Guide",
+      "type": "Course",
+      "url": "https://emergent.sh/learn/how-to-build-ai-agents-for-banking",
+      "level": 2,
+      "author": "Emergent"
+    },
+    {
+      "title": "How to build a vendor management portal (guide + free template)",
+      "type": "Course",
+      "url": "https://www.softr.io/blog/build-vendor-portal",
+      "level": 2,
+      "author": "Softr"
+    },
+    {
+      "title": "How to Use AI to Build a Power BI Dashboard",
+      "type": "Course",
+      "url": "https://emergent.sh/learn/how-to-use-ai-to-build-a-power-bi-dashboard",
+      "level": 2,
+      "author": "Emergent"
+    },
+    {
+      "title": "How to build a custom company intranet app for your business",
+      "type": "Course",
+      "url": "https://www.softr.io/blog/how-to-build-a-custom-company-intranet",
+      "level": 2,
+      "author": "Softr"
+    },
+    {
+      "title": "app-ideas/Projects/1-Beginner/Recipe-App.md at master · florinpop17/app-ideas · GitHub",
+      "type": "Course",
+      "url": "https://github.com/florinpop17/app-ideas/blob/master/Projects/1-Beginner/Recipe-App.md",
+      "level": 1,
+      "author": "Florin Pop / App Ideas"
+    },
+    {
+      "title": "How to Make an Employee Scheduling App in 8 Steps",
+      "type": "Course",
+      "url": "https://emergent.sh/learn/how-to-make-an-employee-scheduling-app",
+      "level": 2,
+      "author": "Emergent"
+    },
+    {
+      "title": "How to build an app with Claude Code and run it on Softr",
+      "type": "Course",
+      "url": "https://www.softr.io/blog/build-app-claude-code-softr",
+      "level": 2,
+      "author": "Softr"
+    },
+    {
+      "title": "How to Create an Interview Scheduling Tool (Step by Step)",
+      "type": "Course",
+      "url": "https://emergent.sh/learn/how-to-create-an-interview-scheduling-tool",
+      "level": 2,
+      "author": "Emergent"
+    },
+    {
+      "title": "How to Create a Construction Schedule App with AI",
+      "type": "Course",
+      "url": "https://emergent.sh/learn/how-to-create-a-construction-schedule-app",
+      "level": 2,
+      "author": "Emergent"
+    },
+    {
+      "title": "How to Build a Photography Website: 7 Tested Steps",
+      "type": "Course",
+      "url": "https://emergent.sh/learn/how-to-make-a-photography-website",
+      "level": 2,
+      "author": "Emergent"
+    },
+    {
+      "title": "How to Create a Food Delivery App in 10 Steps (2026)",
+      "type": "Course",
+      "url": "https://emergent.sh/learn/how-to-create-food-delivery-app",
+      "level": 2,
+      "author": "Emergent"
+    },
+    {
+      "title": "How to create a client portal",
+      "type": "Article",
+      "url": "https://www.softr.io/blog/how-to-create-client-portal",
+      "level": 2,
+      "author": "softr.io"
+    },
+    {
+      "title": "How to Build a Church Website in 10 Steps (2026)",
+      "type": "Course",
+      "url": "https://emergent.sh/learn/how-to-build-a-church-website",
+      "level": 2,
+      "author": "Emergent"
+    },
+    {
+      "title": "How to Build a Knowledge Base in 7 Steps (2026)",
+      "type": "Course",
+      "url": "https://emergent.sh/learn/how-to-build-a-knowledge-base",
+      "level": 2,
+      "author": "Emergent"
+    },
+    {
+      "title": "app-ideas/Projects/1-Beginner/First-DB-App.md at master · florinpop17/app-ideas · GitHub",
+      "type": "Course",
+      "url": "https://github.com/florinpop17/app-ideas/blob/master/Projects/1-Beginner/First-DB-App.md",
+      "level": 1,
+      "author": "Florin Pop / App Ideas"
+    },
+    {
+      "title": "L5.1: The Full Spec-Driven Simulation",
+      "type": "Course",
+      "url": "https://tanure.github.io/spec-driven-learning-workshop/module5/L5-1-full-workflow.html",
+      "level": 2,
+      "author": "Spec-Driven Development Workshop"
+    },
+    {
+      "title": "How to Build AI Agents for Healthcare (Step-by-Step)",
+      "type": "Course",
+      "url": "https://emergent.sh/learn/how-to-build-ai-agents-for-healthcare",
+      "level": 2,
+      "author": "Emergent"
+    },
+    {
+      "title": "app-ideas/Projects/1-Beginner/CSV2JSON-App.md at master · florinpop17/app-ideas · GitHub",
+      "type": "Course",
+      "url": "https://github.com/florinpop17/app-ideas/blob/master/Projects/1-Beginner/CSV2JSON-App.md",
+      "level": 1,
+      "author": "Florin Pop / App Ideas"
+    },
+    {
+      "title": "How to Build a Cross-Platform App in 10 Steps (2026)",
+      "type": "Course",
+      "url": "https://emergent.sh/learn/how-to-build-a-cross-platform-app",
+      "level": 2,
+      "author": "Emergent"
+    },
+    {
+      "title": "app-ideas/Projects/1-Beginner/IOT-Mailbox-App.md at master · florinpop17/app-ideas · GitHub",
+      "type": "Course",
+      "url": "https://github.com/florinpop17/app-ideas/blob/master/Projects/1-Beginner/IOT-Mailbox-App.md",
+      "level": 1,
+      "author": "Florin Pop / App Ideas"
+    },
+    {
+      "title": "How to Build a Marketplace Website in 10 Steps (2026)",
+      "type": "Course",
+      "url": "https://emergent.sh/learn/how-to-build-a-marketplace-website",
+      "level": 2,
+      "author": "Emergent"
+    },
+    {
+      "title": "app-ideas/Projects/1-Beginner/Calculator-App.md at master · florinpop17/app-ideas · GitHub",
+      "type": "Course",
+      "url": "https://github.com/florinpop17/app-ideas/blob/master/Projects/1-Beginner/Calculator-App.md",
+      "level": 1,
+      "author": "Florin Pop / App Ideas"
+    },
+    {
+      "title": "How to Build an AI Sales Agent in 6 Steps for 2026",
+      "type": "Course",
+      "url": "https://emergent.sh/learn/how-to-build-an-ai-sales-agent",
+      "level": 2,
+      "author": "Emergent"
+    },
+    {
+      "title": "app-ideas/Projects/1-Beginner/Countdown-Timer-App.md at master · florinpop17/app-ideas · GitHub",
+      "type": "Course",
+      "url": "https://github.com/florinpop17/app-ideas/blob/master/Projects/1-Beginner/Countdown-Timer-App.md",
+      "level": 1,
+      "author": "Florin Pop / App Ideas"
+    },
+    {
+      "title": "How to Build an iOS App With AI in 2026: What Works",
+      "type": "Course",
+      "url": "https://emergent.sh/learn/how-to-build-an-ios-app-with-ai",
+      "level": 2,
+      "author": "Emergent"
+    },
+    {
+      "title": "app-ideas/Projects/1-Beginner/GitHub-Status-App.md at master · florinpop17/app-ideas · GitHub",
+      "type": "Course",
+      "url": "https://github.com/florinpop17/app-ideas/blob/master/Projects/1-Beginner/GitHub-Status-App.md",
+      "level": 1,
+      "author": "Florin Pop / App Ideas"
+    },
+    {
+      "title": "How to Build an Android App With AI (Step-by-Step)",
+      "type": "Course",
+      "url": "https://emergent.sh/learn/how-to-build-an-android-app-with-ai",
+      "level": 2,
+      "author": "Emergent"
+    },
+    {
+      "title": "How to Build a Portfolio Website With AI in 19 Minutes",
+      "type": "Course",
+      "url": "https://emergent.sh/learn/how-to-build-a-portfolio-website-with-ai",
+      "level": 2,
+      "author": "Emergent"
+    },
+    {
+      "title": "How to Build a Marketplace App Without Code",
+      "type": "Article",
+      "url": "https://bubble.io/blog/build-marketplace-app/",
+      "level": 2,
+      "author": "bubble.io"
+    },
+    {
+      "title": "How to build a CRM (step-by-step guide + free template)",
+      "type": "Course",
+      "url": "https://www.softr.io/blog/build-free-crm",
+      "level": 2,
+      "author": "Softr"
+    },
+    {
+      "title": "How to build an app with AI in 6 steps",
+      "type": "Course",
+      "url": "https://base44.com/guides/how-to-build-an-app-with-ai",
+      "level": 2,
+      "author": "Base44"
+    },
+    {
+      "title": "How 7 AI Agents Worked Together to Build an App in One Hour",
+      "type": "Course",
+      "url": "https://ghenghis.github.io/Super-Goose/blog/2025/08/10/vibe-coding-with-goose-building-apps-with-ai-agents/",
+      "level": 2,
+      "author": "Super-Goose"
+    },
+    {
+      "title": "How to Build an MVP Without an Engineering Team",
+      "type": "Course",
+      "url": "https://bolt.new/blog/how-to-build-an-mvp-without-an-engineering-team",
+      "level": 2,
+      "author": "Bolt"
+    },
+    {
+      "title": "How to use a CRUD application builder",
+      "type": "Course",
+      "url": "https://www.softr.io/blog/crud-application-builder",
+      "level": 2,
+      "author": "Softr"
+    },
+    {
+      "title": "How to build a therapist site with AI: complete guide",
+      "type": "Course",
+      "url": "https://base44.com/guides/how-to-build-a-therapist-website",
+      "level": 2,
+      "author": "Base44"
+    },
+    {
+      "title": "Build your MVP in a weekend with AI: a founder playbook",
+      "type": "Course",
+      "url": "https://bolt.new/blog/build-mvp-weekend-ai",
+      "level": 2,
+      "author": "Bolt"
+    },
+    {
+      "title": "How to build a business app with AI in under 10 minutes",
+      "type": "Course",
+      "url": "https://www.softr.io/blog/how-to-build-a-business-app-with-ai",
+      "level": 2,
+      "author": "Softr"
+    },
+    {
+      "title": "How to build a recruitment website with AI quickly and easily",
+      "type": "Course",
+      "url": "https://base44.com/guides/how-to-build-a-recruitment-website",
+      "level": 2,
+      "author": "Base44"
+    },
+    {
+      "title": "How to build an AI content review app in Softr",
+      "type": "Course",
+      "url": "https://www.softr.io/blog/how-to-build-ai-content-review-app",
+      "level": 2,
+      "author": "Softr"
+    },
+    {
+      "title": "How to build a real estate website with AI in 9 steps",
+      "type": "Course",
+      "url": "https://base44.com/guides/how-to-build-a-real-estate-website",
+      "level": 2,
+      "author": "Base44"
+    },
+    {
+      "title": "How to build an AI employee advocacy app",
+      "type": "Course",
+      "url": "https://www.softr.io/blog/how-to-build-an-ai-employee-advocacy-app",
+      "level": 2,
+      "author": "Softr"
+    },
+    {
+      "title": "How to build a law firm website with AI in 9 steps",
+      "type": "Course",
+      "url": "https://base44.com/guides/how-to-build-a-law-firm-website",
+      "level": 2,
+      "author": "Base44"
+    },
+    {
+      "title": "How to build an AI meeting task manager with Softr",
+      "type": "Course",
+      "url": "https://www.softr.io/blog/how-to-build-an-ai-meeting-task-manager-with-softr",
+      "level": 2,
+      "author": "Softr"
+    },
+    {
+      "title": "How to create an app easily and quickly",
+      "type": "Course",
+      "url": "https://base44.com/guides/how-to-create-an-app",
+      "level": 2,
+      "author": "Base44"
+    },
+    {
+      "title": "How to build a monday.com app using Softr",
+      "type": "Course",
+      "url": "https://www.softr.io/blog/how-to-build-monday-com-apps",
+      "level": 2,
+      "author": "Softr"
+    },
+    {
+      "title": "How to build an AI content repurposing app",
+      "type": "Course",
+      "url": "https://www.softr.io/blog/how-to-build-an-ai-content-repurposing-app",
+      "level": 2,
+      "author": "Softr"
+    },
+    {
+      "title": "GitHub - microsoft/LAB500-Terminal-to-Party-Live-Coding-with-Copilot-CLI-and-Hydra · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/microsoft/LAB500-Terminal-to-Party-Live-Coding-with-Copilot-CLI-and-Hydra",
+      "level": 2,
+      "author": "Microsoft"
+    },
+    {
+      "title": "How to Build a Project Management Dashboard (Step by Step)",
+      "type": "Course",
+      "url": "https://emergent.sh/learn/how-to-build-a-project-management-dashboard",
+      "level": 2,
+      "author": "Emergent"
+    },
+    {
+      "title": "How to Create a Small Business Website Step by Step",
+      "type": "Course",
+      "url": "https://lovable.dev/guides/how-to-create-small-business-website-step-by-step",
+      "level": 2,
+      "author": "Lovable"
+    },
+    {
+      "title": "GitHub - microsoft/Building-intelligent-multi-agent-Apps-with-Github-and-Agent-Framework · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/microsoft/Building-intelligent-multi-agent-Apps-with-Github-and-Agent-Framework",
+      "level": 2,
+      "author": "Microsoft"
+    },
+    {
+      "title": "GitHub - Coveros-GitHub-Training/sel-copilot-advanced-workshop · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/Coveros-GitHub-Training/sel-copilot-advanced-workshop",
+      "level": 2,
+      "author": "Coveros"
+    },
+    {
+      "title": "GitHub - benchvue/vibe-coding · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/benchvue/vibe-coding",
+      "level": 2,
+      "author": "Vibe Coding"
+    },
+    {
+      "title": "GitHub - gu-dsan6725/ai-assisted-coding: Lab for AI-assisted coding with Claude Code and Google Antigravity -- build ML pipelines using hooks, skills, subagents, rules, and workflows · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/gu-dsan6725/ai-assisted-coding",
+      "level": 2,
+      "author": "Georgetown University"
+    },
+    {
+      "title": "GitHub - insight-apac-demo/copilot-lab-music-store-csharp: A hands-on lab to introduce people to working with GitHub Copilot in Visual Studio 2022 · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/insight-apac-demo/copilot-lab-music-store-csharp",
+      "level": 2,
+      "author": "Insight"
+    },
+    {
+      "title": "How to Build an AI Coding Agent (Step-by-Step)",
+      "type": "Course",
+      "url": "https://emergent.sh/learn/how-to-build-an-ai-coding-agent",
+      "level": 2,
+      "author": "Emergent"
+    },
+    {
+      "title": "How to Build an AI Code Generator (Fast)",
+      "type": "Course",
+      "url": "https://lovable.dev/guides/how-to-build-an-ai-code-generator",
+      "level": 2,
+      "author": "Lovable"
+    },
+    {
+      "title": "GitHub - jimmychoong/greenlight-academy: Build your own AI app with Claude — the exact workshop-in-a-box behind GreenLight AI · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/jimmychoong/greenlight-academy",
+      "level": 2,
+      "author": "GreenLight Academy"
+    },
+    {
+      "title": "Agents And Tool Usage",
+      "type": "Course",
+      "url": "https://gradio.app/guides/agents-and-tool-usage/",
+      "level": 2,
+      "author": "Gradio"
+    },
+    {
+      "title": "How to Build an AI SEO Agent (Step-by-Step)",
+      "type": "Course",
+      "url": "https://emergent.sh/learn/how-to-build-an-ai-seo-agent",
+      "level": 2,
+      "author": "Emergent"
+    },
+    {
+      "title": "How to Build a Marketplace App Without a Dev Team",
+      "type": "Course",
+      "url": "https://lovable.dev/guides/how-to-build-a-marketplace-app",
+      "level": 2,
+      "author": "Lovable"
+    },
+    {
+      "title": "Building An Mcp Client With Gradio",
+      "type": "Course",
+      "url": "https://gradio.app/guides/building-an-mcp-client-with-gradio/",
+      "level": 2,
+      "author": "Gradio"
+    },
+    {
+      "title": "GitHub - microsoft/Build26-LAB501-from-zero-to-deployed-on-azure-with-ai-agents · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/microsoft/Build26-LAB501-from-zero-to-deployed-on-azure-with-ai-agents",
+      "level": 2,
+      "author": "Microsoft"
+    },
+    {
+      "title": "How to Build a Progressive Web App (PWA) in 2026",
+      "type": "Course",
+      "url": "https://emergent.sh/learn/how-to-build-a-progressive-web-app",
+      "level": 2,
+      "author": "Emergent"
+    },
+    {
+      "title": "Building Chatgpt Apps With Gradio",
+      "type": "Course",
+      "url": "https://gradio.app/guides/building-chatgpt-apps-with-gradio/",
+      "level": 2,
+      "author": "Gradio"
+    },
+    {
+      "title": "GitHub - microsoft/Build26-LAB514-ship-ai-apps-fast-with-a-managed-backend-in-microsoft-fabric · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/microsoft/Build26-LAB514-ship-ai-apps-fast-with-a-managed-backend-in-microsoft-fabric",
+      "level": 2,
+      "author": "Microsoft"
+    },
+    {
+      "title": "How to Build an Internal Tool: Step-by-Step Guide (2026)",
+      "type": "Course",
+      "url": "https://emergent.sh/learn/how-to-build-internal-tool",
+      "level": 2,
+      "author": "Emergent"
+    },
+    {
+      "title": "Create Your Own Friends With A Gan",
+      "type": "Course",
+      "url": "https://gradio.app/guides/create-your-own-friends-with-a-gan/",
+      "level": 2,
+      "author": "Gradio"
+    },
+    {
+      "title": "GitHub - microsoft/ignite26-PREL36 · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/microsoft/ignite26-PREL36",
+      "level": 2,
+      "author": "Microsoft"
+    },
+    {
+      "title": "How to Build AI Agents for Lead Enrichment",
+      "type": "Course",
+      "url": "https://emergent.sh/learn/how-to-build-ai-agents-for-lead-enrichment",
+      "level": 2,
+      "author": "Emergent"
+    },
+    {
+      "title": "How to Build AI Agents for Email Marketing in 6 Steps",
+      "type": "Course",
+      "url": "https://emergent.sh/learn/how-to-build-ai-agents-for-email-marketing",
+      "level": 2,
+      "author": "Emergent"
+    },
+    {
+      "title": "Chatinterface Examples",
+      "type": "Course",
+      "url": "https://gradio.app/guides/chatinterface-examples/",
+      "level": 2,
+      "author": "Gradio"
+    },
+    {
+      "title": "How to Build a Salon Appointment Scheduler",
+      "type": "Course",
+      "url": "https://emergent.sh/learn/how-to-build-a-salon-appointment-scheduler",
+      "level": 2,
+      "author": "Emergent"
+    },
+    {
+      "title": "Creating A Custom Chatbot With Blocks",
+      "type": "Course",
+      "url": "https://gradio.app/guides/creating-a-custom-chatbot-with-blocks/",
+      "level": 2,
+      "author": "Gradio"
+    },
+    {
+      "title": "How to Build AI Agents for Logistics: A Practical Guide",
+      "type": "Course",
+      "url": "https://emergent.sh/learn/how-to-build-ai-agents-for-logistics",
+      "level": 2,
+      "author": "Emergent"
+    },
+    {
+      "title": "Automatic Voice Detection",
+      "type": "Course",
+      "url": "https://gradio.app/guides/automatic-voice-detection/",
+      "level": 2,
+      "author": "Gradio"
+    },
+    {
+      "title": "How to Build AI Agents for Ecommerce in 8 Steps",
+      "type": "Course",
+      "url": "https://emergent.sh/learn/how-to-build-ai-agents-for-ecommerce",
+      "level": 2,
+      "author": "Emergent"
+    },
+    {
+      "title": "Multimodal Chatbot Part1",
+      "type": "Course",
+      "url": "https://gradio.app/guides/multimodal-chatbot-part1/",
+      "level": 2,
+      "author": "Gradio"
+    },
+    {
+      "title": "How to Build a Sales Performance Dashboard (No Code)",
+      "type": "Course",
+      "url": "https://emergent.sh/learn/how-to-build-a-sales-performance-dashboard",
+      "level": 2,
+      "author": "Emergent"
+    },
+    {
+      "title": "Gradio And ONNX On Hugging Face",
+      "type": "Course",
+      "url": "https://gradio.app/guides/Gradio-and-ONNX-on-Hugging-Face/",
+      "level": 2,
+      "author": "Gradio"
+    },
+    {
+      "title": "How to Build an AI Agent For Content Creation (Step-by-Step)",
+      "type": "Course",
+      "url": "https://emergent.sh/learn/how-to-build-an-ai-agent-for-content-creation",
+      "level": 2,
+      "author": "Emergent"
+    },
+    {
+      "title": "How to Build a Loyalty App: 4 Different Methods Tested in Practice",
+      "type": "Course",
+      "url": "https://emergent.sh/learn/how-to-build-a-loyalty-app",
+      "level": 2,
+      "author": "Emergent"
+    },
+    {
+      "title": "Streaming Ai Generated Audio",
+      "type": "Course",
+      "url": "https://gradio.app/guides/streaming-ai-generated-audio/",
+      "level": 2,
+      "author": "Gradio"
+    },
+    {
+      "title": "How to Build a Forum Website in 2026 With One AI Prompt",
+      "type": "Course",
+      "url": "https://emergent.sh/learn/how-to-build-a-forum-website",
+      "level": 2,
+      "author": "Emergent"
+    },
+    {
+      "title": "Object Detection From Webcam With Webrtc",
+      "type": "Course",
+      "url": "https://gradio.app/guides/object-detection-from-webcam-with-webrtc/",
+      "level": 2,
+      "author": "Gradio"
+    },
+    {
+      "title": "How to Build an AI Appointment Scheduling Agent (No Code)",
+      "type": "Course",
+      "url": "https://emergent.sh/learn/how-to-build-ai-appointment-scheduling-agent",
+      "level": 2,
+      "author": "Emergent"
+    },
+    {
+      "title": "Conversational Chatbot",
+      "type": "Course",
+      "url": "https://gradio.app/guides/conversational-chatbot/",
+      "level": 2,
+      "author": "Gradio"
+    },
+    {
+      "title": "How to Build a Direct Booking Website and Cut OTA Fees",
+      "type": "Course",
+      "url": "https://emergent.sh/learn/how-to-build-a-direct-booking-website",
+      "level": 2,
+      "author": "Emergent"
+    },
+    {
+      "title": "Real Time Speech Recognition",
+      "type": "Course",
+      "url": "https://gradio.app/guides/real-time-speech-recognition/",
+      "level": 2,
+      "author": "Gradio"
+    },
+    {
+      "title": "How to Build an AI Voice Agent in 2026",
+      "type": "Course",
+      "url": "https://emergent.sh/learn/how-to-build-an-ai-voice-agent",
+      "level": 2,
+      "author": "Emergent"
+    },
+    {
+      "title": "Create Immersive Demo",
+      "type": "Course",
+      "url": "https://gradio.app/guides/create-immersive-demo/",
+      "level": 2,
+      "author": "Gradio"
+    },
+    {
+      "title": "How to Build a Restaurant Website With AI in 23 Minutes",
+      "type": "Course",
+      "url": "https://emergent.sh/learn/how-to-build-a-restaurant-website-with-ai",
+      "level": 2,
+      "author": "Emergent"
+    },
+    {
+      "title": "Chatbot Specific Events",
+      "type": "Course",
+      "url": "https://gradio.app/guides/chatbot-specific-events/",
+      "level": 2,
+      "author": "Gradio"
+    },
+    {
+      "title": "How to Build an Ecommerce Website With AI in 6 Steps",
+      "type": "Course",
+      "url": "https://emergent.sh/learn/how-to-build-an-ecommerce-website-with-ai",
+      "level": 2,
+      "author": "Emergent"
+    },
+    {
+      "title": "Using Hugging Face Integrations",
+      "type": "Course",
+      "url": "https://gradio.app/guides/using-hugging-face-integrations/",
+      "level": 2,
+      "author": "Gradio"
+    },
+    {
+      "title": "How to Build a Lead Generation Website in 13 Steps",
+      "type": "Course",
+      "url": "https://emergent.sh/learn/how-to-build-a-lead-generation-website",
+      "level": 2,
+      "author": "Emergent"
+    },
+    {
+      "title": "How to Build a Donation Website in 2026 (Step by Step)",
+      "type": "Course",
+      "url": "https://emergent.sh/learn/how-to-build-a-donation-website",
+      "level": 2,
+      "author": "Emergent"
+    },
+    {
+      "title": "How to Build an Online Course Platform (No Sales Cut)",
+      "type": "Course",
+      "url": "https://emergent.sh/learn/how-to-build-an-online-course-platform",
+      "level": 2,
+      "author": "Emergent"
+    },
+    {
+      "title": "How to Build an Event Management Dashboard With AI",
+      "type": "Course",
+      "url": "https://emergent.sh/learn/how-to-build-an-event-management-dashboard-with-ai",
+      "level": 2,
+      "author": "Emergent"
+    },
+    {
+      "title": "How to Build an Admin Dashboard With AI (Step by Step)",
+      "type": "Course",
+      "url": "https://emergent.sh/learn/how-to-build-an-admin-dashboard-with-ai",
+      "level": 2,
+      "author": "Emergent"
+    },
+    {
+      "title": "How to Build a Budget Dashboard With AI (Step by Step)",
+      "type": "Course",
+      "url": "https://emergent.sh/learn/how-to-build-a-budget-dashboard-with-ai",
+      "level": 2,
+      "author": "Emergent"
+    },
+    {
+      "title": "How to Build a Membership Website (Tested on 3 Platforms)",
+      "type": "Course",
+      "url": "https://emergent.sh/learn/how-to-build-a-membership-website",
+      "level": 2,
+      "author": "Emergent"
+    },
+    {
+      "title": "How to Build an Analytics Dashboard with AI (Step by Step)",
+      "type": "Course",
+      "url": "https://emergent.sh/learn/how-to-build-an-analytics-dashboard-with-ai",
+      "level": 2,
+      "author": "Emergent"
+    },
+    {
+      "title": "Project 1: A Tool I'd Actually Use (weeks 5–8) · Building Apps with AI",
+      "type": "Course",
+      "url": "https://boyu-zhang-uoi.github.io/building-apps-with-ai/projects/project-1-useful-tool.html",
+      "level": 2,
+      "author": "University of Idaho"
+    },
+    {
+      "title": "Colored Dots",
+      "type": "Course",
+      "url": "https://appinventor.mit.edu/explore/ai2/colored-dots",
+      "level": 1,
+      "author": "MIT App Inventor"
+    },
+    {
+      "title": "Build an Android App Without Coding in 2026",
+      "type": "Course",
+      "url": "https://lovable.dev/guides/build-android-app-without-coding",
+      "level": 2,
+      "author": "Lovable"
+    },
+    {
+      "title": "Agents CLI in Agent Platform: From Development to Production  |  Google Codelabs",
+      "type": "Course",
+      "url": "https://codelabs.developers.google.com/agents-cli-agent-platform/agents-cli-agent-platform",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Building a website - Base44 Support Documentation",
+      "type": "Course",
+      "url": "https://docs.base44.com/Getting-Started/building-a-website",
+      "level": 2,
+      "author": "Base44"
+    },
+    {
+      "title": "Capstone (weeks 11–16) · Building Apps with AI",
+      "type": "Course",
+      "url": "https://boyu-zhang-uoi.github.io/building-apps-with-ai/projects/capstone.html",
+      "level": 2,
+      "author": "University of Idaho"
+    },
+    {
+      "title": "Mini Golf: Fling, TouchUp, TouchDown Gestures",
+      "type": "Course",
+      "url": "https://appinventor.mit.edu/explore/ai2/minigolf",
+      "level": 1,
+      "author": "MIT App Inventor"
+    },
+    {
+      "title": "How to Build a BI Dashboard (Without a Data Team)",
+      "type": "Course",
+      "url": "https://lovable.dev/guides/how-to-build-a-business-intelligence-dashboard",
+      "level": 2,
+      "author": "Lovable"
+    },
+    {
+      "title": "Lab 2 · Mona Mayhem — GitHub Copilot CLI",
+      "type": "Course",
+      "url": "https://jamesmontemagno.github.io/vslive-github-copilot-workshop/labs/cli/",
+      "level": 2,
+      "author": "VS Live"
+    },
+    {
+      "title": "Building a game - Base44 Support Documentation",
+      "type": "Course",
+      "url": "https://docs.base44.com/Getting-Started/building-a-game",
+      "level": 2,
+      "author": "Base44"
+    },
+    {
+      "title": "Build an Admin Panel Without Code: A Full Guide",
+      "type": "Course",
+      "url": "https://lovable.dev/guides/how-to-build-admin-panel-without-code",
+      "level": 2,
+      "author": "Lovable"
+    },
+    {
+      "title": "Project 2: An AI Micro-App (weeks 9–10) · Building Apps with AI",
+      "type": "Course",
+      "url": "https://boyu-zhang-uoi.github.io/building-apps-with-ai/projects/ai-micro-app.html",
+      "level": 2,
+      "author": "University of Idaho"
+    },
+    {
+      "title": "Image Classification In Pytorch",
+      "type": "Course",
+      "url": "https://gradio.app/guides/image-classification-in-pytorch/",
+      "level": 2,
+      "author": "Gradio"
+    },
+    {
+      "title": "Magic 8 Ball",
+      "type": "Course",
+      "url": "https://appinventor.mit.edu/explore/ai2/magic-8-ball",
+      "level": 1,
+      "author": "MIT App Inventor"
+    },
+    {
+      "title": "Build an AI Chatbot for Your Website (No Code Required)",
+      "type": "Course",
+      "url": "https://lovable.dev/guides/how-to-build-ai-chatbot-for-website",
+      "level": 2,
+      "author": "Lovable"
+    },
+    {
+      "title": "Building an online store - Base44 Support Documentation",
+      "type": "Course",
+      "url": "https://docs.base44.com/Getting-Started/building-an-online-store",
+      "level": 2,
+      "author": "Base44"
+    },
+    {
+      "title": "Named Entity Recognition",
+      "type": "Course",
+      "url": "https://gradio.app/guides/named-entity-recognition/",
+      "level": 2,
+      "author": "Gradio"
+    },
+    {
+      "title": "PaintPot (Part 1)",
+      "type": "Course",
+      "url": "https://appinventor.mit.edu/explore/ai2/paintpot-part1",
+      "level": 1,
+      "author": "MIT App Inventor"
+    },
+    {
+      "title": "Home Page (weeks 1–4) · Building Apps with AI",
+      "type": "Course",
+      "url": "https://boyu-zhang-uoi.github.io/building-apps-with-ai/projects/home-page.html",
+      "level": 2,
+      "author": "University of Idaho"
+    },
+    {
+      "title": "Build a Database App Without Coding in 2026",
+      "type": "Course",
+      "url": "https://lovable.dev/guides/build-database-app-without-coding",
+      "level": 2,
+      "author": "Lovable"
+    },
+    {
+      "title": "Mole Mash",
+      "type": "Course",
+      "url": "https://appinventor.mit.edu/explore/ai2/molemash",
+      "level": 1,
+      "author": "MIT App Inventor"
+    },
+    {
+      "title": "Image Classification With Vision Transformers",
+      "type": "Course",
+      "url": "https://gradio.app/guides/image-classification-with-vision-transformers/",
+      "level": 2,
+      "author": "Gradio"
+    },
+    {
+      "title": "How to Build an Employee Onboarding App",
+      "type": "Course",
+      "url": "https://lovable.dev/guides/how-to-build-employee-onboarding-app",
+      "level": 2,
+      "author": "Lovable"
+    },
+    {
+      "title": "Mole Mash V2 with Sprite Layering",
+      "type": "Course",
+      "url": "https://appinventor.mit.edu/explore/ai2/molemash-2",
+      "level": 1,
+      "author": "MIT App Inventor"
+    },
+    {
+      "title": "Build a Finance Tracker App (No Coding Required)",
+      "type": "Course",
+      "url": "https://lovable.dev/guides/build-finance-tracker-app-no-coding",
+      "level": 2,
+      "author": "Lovable"
+    },
+    {
+      "title": "Get the Gold",
+      "type": "Course",
+      "url": "https://appinventor.mit.edu/explore/ai2/get-gold",
+      "level": 1,
+      "author": "MIT App Inventor"
+    },
+    {
+      "title": "How to Build a Chatbot UI: Design Guide",
+      "type": "Course",
+      "url": "https://lovable.dev/guides/how-to-build-a-chatbot-ui",
+      "level": 2,
+      "author": "Lovable"
+    },
+    {
+      "title": "Hello Codi!",
+      "type": "Course",
+      "url": "https://appinventor.mit.edu/explore/ai2/hello-codi",
+      "level": 1,
+      "author": "MIT App Inventor"
+    },
+    {
+      "title": "How to Build a Task Management App in Hours",
+      "type": "Course",
+      "url": "https://lovable.dev/guides/how-to-build-a-task-management-app",
+      "level": 2,
+      "author": "Lovable"
+    },
+    {
+      "title": "PaintPot (Part 2)",
+      "type": "Course",
+      "url": "https://appinventor.mit.edu/explore/ai2/paintpot-part2",
+      "level": 1,
+      "author": "MIT App Inventor"
+    },
+    {
+      "title": "How to Build a Weather App with an API (2026)",
+      "type": "Course",
+      "url": "https://lovable.dev/guides/how-to-build-a-weather-app-api-tutorial",
+      "level": 2,
+      "author": "Lovable"
+    },
+    {
+      "title": "CloudDB Chat App",
+      "type": "Course",
+      "url": "https://appinventor.mit.edu/explore/ai2/clouddb-chat",
+      "level": 1,
+      "author": "MIT App Inventor"
+    },
+    {
+      "title": "How to Build a Habit Tracker App: Idea to Launch",
+      "type": "Course",
+      "url": "https://lovable.dev/guides/how-to-build-a-habit-tracker-app",
+      "level": 2,
+      "author": "Lovable"
+    },
+    {
+      "title": "How to Make a Social Media Website in 2026",
+      "type": "Course",
+      "url": "https://lovable.dev/guides/how-to-make-a-social-media-website",
+      "level": 2,
+      "author": "Lovable"
+    },
+    {
+      "title": "How to Build a Multilingual Website in 2026",
+      "type": "Course",
+      "url": "https://lovable.dev/guides/how-to-build-multilingual-website",
+      "level": 2,
+      "author": "Lovable"
+    },
+    {
+      "title": "How to Build a Fitness App in 6 Steps",
+      "type": "Course",
+      "url": "https://lovable.dev/guides/how-to-build-a-fitness-app-6-steps",
+      "level": 2,
+      "author": "Lovable"
+    },
+    {
+      "title": "How to Create a Budget App That Actually Works",
+      "type": "Course",
+      "url": "https://lovable.dev/guides/how-to-create-a-budget-app",
+      "level": 2,
+      "author": "Lovable"
+    },
+    {
+      "title": "How to build an AI-powered digital journal?",
+      "type": "Course",
+      "url": "https://emergent.sh/tutorials/how-to-build-an-ai-powered-digital-journal",
+      "level": 2,
+      "author": "Emergent"
+    },
+    {
+      "title": "Building Mcp Server With Gradio",
+      "type": "Course",
+      "url": "https://gradio.app/guides/building-mcp-server-with-gradio/",
+      "level": 2,
+      "author": "Gradio"
+    },
+    {
+      "title": "Build Your Own QR Code Generator",
+      "type": "Course",
+      "url": "https://codingchallenges.fyi/challenges/challenge-qr-generator",
+      "level": 2,
+      "author": "Coding Challenges"
+    },
+    {
+      "title": "How to Build a GitHub-Connected Documentation Generator with No Code",
+      "type": "Course",
+      "url": "https://emergent.sh/tutorials/how-to-build-github-connected-documentation-generator-no-code",
+      "level": 2,
+      "author": "Emergent"
+    },
+    {
+      "title": "Build Your Own Ebook Reader",
+      "type": "Course",
+      "url": "https://codingchallenges.fyi/challenges/challenge-ebook-reader",
+      "level": 2,
+      "author": "Coding Challenges"
+    },
+    {
+      "title": "Build a Gmail Subscription Tracker Chrome Extension, Then Monetize It",
+      "type": "Course",
+      "url": "https://emergent.sh/tutorials/build-chrome-extension-gmail-subscription-tracker-monetize",
+      "level": 2,
+      "author": "Emergent"
+    },
+    {
+      "title": "How to Build a Visually Stunning 3D Website with Spline Animations",
+      "type": "Course",
+      "url": "https://emergent.sh/tutorials/build-3d-website-spline-animations",
+      "level": 2,
+      "author": "Emergent"
+    },
+    {
+      "title": "Build Your Own URL Shortener",
+      "type": "Course",
+      "url": "https://codingchallenges.fyi/challenges/challenge-url-shortener",
+      "level": 2,
+      "author": "Coding Challenges"
+    },
+    {
+      "title": "How to Build an AI-Powered Meeting Research Assistant in Emergent",
+      "type": "Course",
+      "url": "https://emergent.sh/tutorials/how-to-build-an-ai-powered-meeting-research-assistant-in-emergent",
+      "level": 2,
+      "author": "Emergent"
+    },
+    {
+      "title": "Build Your Own Google Keep",
+      "type": "Course",
+      "url": "https://codingchallenges.fyi/challenges/challenge-keep",
+      "level": 2,
+      "author": "Coding Challenges"
+    },
+    {
+      "title": "How to Build a Discord Bot using Emergent",
+      "type": "Course",
+      "url": "https://emergent.sh/tutorials/how-to-build-a-discord-bot-using-emergent",
+      "level": 2,
+      "author": "Emergent"
+    },
+    {
+      "title": "Build Your Own Blogging Software",
+      "type": "Course",
+      "url": "https://codingchallenges.fyi/challenges/challenge-blog",
+      "level": 2,
+      "author": "Coding Challenges"
+    },
+    {
+      "title": "How to Make a Dropshipping Website That Tracks Every Order",
+      "type": "Course",
+      "url": "https://emergent.sh/tutorials/how-to-make-a-dropshipping-website",
+      "level": 2,
+      "author": "Emergent"
+    },
+    {
+      "title": "Build Your Own Duplicate File Finder",
+      "type": "Course",
+      "url": "https://codingchallenges.fyi/challenges/challenge-duplicate-files",
+      "level": 2,
+      "author": "Coding Challenges"
+    },
+    {
+      "title": "How to Build a Car Rental Website With Online Booking",
+      "type": "Course",
+      "url": "https://emergent.sh/tutorials/how-to-build-a-car-rental-website",
+      "level": 2,
+      "author": "Emergent"
+    },
+    {
+      "title": "Build Your Own Top Programming Stories Dashboard",
+      "type": "Course",
+      "url": "https://codingchallenges.fyi/challenges/challenge-top-stories",
+      "level": 2,
+      "author": "Coding Challenges"
+    },
+    {
+      "title": "How to Build a Law Firm Website With a Consultation Form",
+      "type": "Course",
+      "url": "https://emergent.sh/tutorials/how-to-build-a-law-firm-website",
+      "level": 2,
+      "author": "Emergent"
+    },
+    {
+      "title": "Build Your Own Calculator",
+      "type": "Course",
+      "url": "https://codingchallenges.fyi/challenges/challenge-calculator",
+      "level": 2,
+      "author": "Coding Challenges"
+    },
+    {
+      "title": "How to Build an Artist Website With a Works Gallery",
+      "type": "Course",
+      "url": "https://emergent.sh/tutorials/how-to-build-an-artist-website",
+      "level": 2,
+      "author": "Emergent"
+    },
+    {
+      "title": "Build Your Own Realtime Chat Client and Server",
+      "type": "Course",
+      "url": "https://codingchallenges.fyi/challenges/challenge-realtime-chat",
+      "level": 2,
+      "author": "Coding Challenges"
+    },
+    {
+      "title": "How to Build a Cargo Website With Shipment Tracking",
+      "type": "Course",
+      "url": "https://emergent.sh/tutorials/how-to-build-a-cargo-website",
+      "level": 2,
+      "author": "Emergent"
+    },
+    {
+      "title": "Build Your Own Scheduling Automation App",
+      "type": "Course",
+      "url": "https://codingchallenges.fyi/challenges/challenge-scheduler",
+      "level": 2,
+      "author": "Coding Challenges"
+    },
+    {
+      "title": "How to Build a Real Estate Website: Step-by-Step Guide",
+      "type": "Course",
+      "url": "https://emergent.sh/tutorials/how-to-build-a-real-estate-website",
+      "level": 2,
+      "author": "Emergent"
+    },
+    {
+      "title": "Build Your Own Pong",
+      "type": "Course",
+      "url": "https://codingchallenges.fyi/challenges/challenge-pong",
+      "level": 2,
+      "author": "Coding Challenges"
+    },
+    {
+      "title": "How to Create a Wedding Website",
+      "type": "Course",
+      "url": "https://emergent.sh/tutorials/how-to-create-a-wedding-website-using-emergent",
+      "level": 2,
+      "author": "Emergent"
+    },
+    {
+      "title": "Build Your Own Social Media Tool",
+      "type": "Course",
+      "url": "https://codingchallenges.fyi/challenges/challenge-sm-tool",
+      "level": 2,
+      "author": "Coding Challenges"
+    },
+    {
+      "title": "How to Build a Dental Website for Nervous Patients",
+      "type": "Course",
+      "url": "https://emergent.sh/tutorials/how-to-build-a-dental-website",
+      "level": 2,
+      "author": "Emergent"
+    },
+    {
+      "title": "Build Your Own Tetris",
+      "type": "Course",
+      "url": "https://codingchallenges.fyi/challenges/challenge-tetris",
+      "level": 2,
+      "author": "Coding Challenges"
+    },
+    {
+      "title": "How to Make a Travel Website and Answer Every Trip Inquiry",
+      "type": "Course",
+      "url": "https://emergent.sh/tutorials/how-to-make-a-travel-website",
+      "level": 2,
+      "author": "Emergent"
+    },
+    {
+      "title": "Build Your Own Chrome Extension",
+      "type": "Course",
+      "url": "https://codingchallenges.fyi/challenges/challenge-chrome-extension",
+      "level": 2,
+      "author": "Coding Challenges"
+    },
+    {
+      "title": "How to Create an Insurance Website in Plain Language",
+      "type": "Course",
+      "url": "https://emergent.sh/tutorials/how-to-create-an-insurance-website",
+      "level": 2,
+      "author": "Emergent"
+    },
+    {
+      "title": "Build Your Own Chess Game",
+      "type": "Course",
+      "url": "https://codingchallenges.fyi/challenges/challenge-chess",
+      "level": 2,
+      "author": "Coding Challenges"
+    },
+    {
+      "title": "How to Create a Musician Website for Releases and Bookings",
+      "type": "Course",
+      "url": "https://emergent.sh/tutorials/how-to-create-a-musician-website",
+      "level": 2,
+      "author": "Emergent"
+    },
+    {
+      "title": "Build Your Own Snake Game",
+      "type": "Course",
+      "url": "https://codingchallenges.fyi/challenges/challenge-snake",
+      "level": 2,
+      "author": "Coding Challenges"
+    },
+    {
+      "title": "How to Build an Electrician Website With Quote Requests",
+      "type": "Course",
+      "url": "https://emergent.sh/tutorials/how-to-build-an-electrician-website",
+      "level": 2,
+      "author": "Emergent"
+    },
+    {
+      "title": "Build Your Own Pastebin",
+      "type": "Course",
+      "url": "https://codingchallenges.fyi/challenges/challenge-pastebin",
+      "level": 2,
+      "author": "Coding Challenges"
+    },
+    {
+      "title": "How to Build an AI Pixel-Art Monster Generator?",
+      "type": "Course",
+      "url": "https://emergent.sh/tutorials/emergent-monster-forge",
+      "level": 2,
+      "author": "Emergent"
+    },
+    {
+      "title": "Build Your Own Notion",
+      "type": "Course",
+      "url": "https://codingchallenges.fyi/challenges/challenge-notion",
+      "level": 2,
+      "author": "Coding Challenges"
+    },
+    {
+      "title": "How to Build a Mobile App That Generates Daily Content Ideas",
+      "type": "Course",
+      "url": "https://emergent.sh/tutorials/ai-content-ideas-mobile-app",
+      "level": 2,
+      "author": "Emergent"
+    },
+    {
+      "title": "Build Your Own Wheel of Names",
+      "type": "Course",
+      "url": "https://codingchallenges.fyi/challenges/challenge-wheel",
+      "level": 2,
+      "author": "Coding Challenges"
+    },
+    {
+      "title": "Build a Real-Time Equity Dashboard With Kite MCP and Yahoo Finance",
+      "type": "Course",
+      "url": "https://emergent.sh/tutorials/kite-mcp-and-yahoo-finance-integration-on-emergent",
+      "level": 2,
+      "author": "Emergent"
+    },
+    {
+      "title": "Build Your Own Sudoku",
+      "type": "Course",
+      "url": "https://codingchallenges.fyi/challenges/challenge-sudoku",
+      "level": 2,
+      "author": "Coding Challenges"
+    },
+    {
+      "title": "How to Build a Reddit Social Listening Tool With Sentiment Analysis",
+      "type": "Course",
+      "url": "https://emergent.sh/tutorials/how-to-build-a-reddit-social-listening-tool-with-sentiment-analysis-on-emergent",
+      "level": 2,
+      "author": "Emergent"
+    },
+    {
+      "title": "Build Your Own Text Editor",
+      "type": "Course",
+      "url": "https://codingchallenges.fyi/challenges/challenge-text-editor",
+      "level": 2,
+      "author": "Coding Challenges"
+    },
+    {
+      "title": "How to Build an AI Data Analyst for Excel & Google Sheets",
+      "type": "Course",
+      "url": "https://emergent.sh/tutorials/build-ai-data-analyst-for-excel-and-google-sheets",
+      "level": 2,
+      "author": "Emergent"
+    },
+    {
+      "title": "Build Your Own Video Chat Application",
+      "type": "Course",
+      "url": "https://codingchallenges.fyi/challenges/challenge-video-chat",
+      "level": 2,
+      "author": "Coding Challenges"
+    },
+    {
+      "title": "How to Build a Gmail Summariser and Sentiment Analyser",
+      "type": "Course",
+      "url": "https://emergent.sh/tutorials/how-to-build-an-email-summariser-and-sentiment-analyser-using-gmail-api",
+      "level": 2,
+      "author": "Emergent"
+    },
+    {
+      "title": "Build Your Own Static Site Generator",
+      "type": "Course",
+      "url": "https://codingchallenges.fyi/challenges/challenge-ssg",
+      "level": 2,
+      "author": "Coding Challenges"
+    },
+    {
+      "title": "How to Build and Integrate an Emergent App into ChatGPT",
+      "type": "Course",
+      "url": "https://emergent.sh/tutorials/build-and-integrate-emergent-app-with-chatgpt",
+      "level": 2,
+      "author": "Emergent"
+    },
+    {
+      "title": "Build Your Own Markdown To PDF Editor",
+      "type": "Course",
+      "url": "https://codingchallenges.fyi/challenges/challenge-md-to-pdf",
+      "level": 2,
+      "author": "Coding Challenges"
+    },
+    {
+      "title": "How to Build a Slack Bot using Emergent?",
+      "type": "Course",
+      "url": "https://emergent.sh/tutorials/how-to-build-a-slack-bot-using-emergent",
+      "level": 2,
+      "author": "Emergent"
+    },
+    {
+      "title": "Build Your Own Markdown Presentation Tool",
+      "type": "Course",
+      "url": "https://codingchallenges.fyi/challenges/challenge-md-to-slides",
+      "level": 2,
+      "author": "Coding Challenges"
+    },
+    {
+      "title": "How to Build a Financial News-to-Notion Dashboard With Emergent",
+      "type": "Course",
+      "url": "https://emergent.sh/tutorials/financial-news-notion-dashboard-emergent",
+      "level": 2,
+      "author": "Emergent"
+    },
+    {
+      "title": "Build Your Own Mandelbrot Set Explorer",
+      "type": "Course",
+      "url": "https://codingchallenges.fyi/challenges/challenge-mandelbrot",
+      "level": 2,
+      "author": "Coding Challenges"
+    },
+    {
+      "title": "How to Build a Real Estate CRM With the E-3 Agent on Emergent",
+      "type": "Course",
+      "url": "https://emergent.sh/tutorials/how-to-build-a-real-estate-crm-with-the-e-3-agent-on-emergent",
+      "level": 2,
+      "author": "Emergent"
+    },
+    {
+      "title": "Build Your Own Time Zone Converter",
+      "type": "Course",
+      "url": "https://codingchallenges.fyi/challenges/timezone-converter",
+      "level": 2,
+      "author": "Coding Challenges"
+    },
+    {
+      "title": "How to Build a Multi-LLM Application on Emergent?",
+      "type": "Course",
+      "url": "https://emergent.sh/tutorials/how-to-build-a-multi-llm-application-on-emergent",
+      "level": 2,
+      "author": "Emergent"
+    },
+    {
+      "title": "Build Your Own Software Teleprompter",
+      "type": "Course",
+      "url": "https://codingchallenges.fyi/challenges/challenge-teleprompter",
+      "level": 2,
+      "author": "Coding Challenges"
+    },
+    {
+      "title": "How to Build an App From ChatGPT Using Emergent MCP",
+      "type": "Course",
+      "url": "https://emergent.sh/tutorials/how-to-build-an-app-from-chatgpt-using-emergent-mcp",
+      "level": 2,
+      "author": "Emergent"
+    },
+    {
+      "title": "Building an Enterprise Field Force Management Platform",
+      "type": "Course",
+      "url": "https://emergent.sh/tutorials/enterprise-field-force-management-platform-with-emergent",
+      "level": 2,
+      "author": "Emergent"
+    },
+    {
+      "title": "How to Vibecode a Calendly-Style Scheduling App",
+      "type": "Course",
+      "url": "https://emergent.sh/tutorials/calendly-style-scheduling-app-with-emergent",
+      "level": 2,
+      "author": "Emergent"
+    },
+    {
+      "title": "How to Vibecode a Mindbody-style gym booking platform",
+      "type": "Course",
+      "url": "https://emergent.sh/tutorials/vibecode-a-mindbody-style-gym-booking-platform",
+      "level": 2,
+      "author": "Emergent"
+    },
+    {
+      "title": "How To Vibecode a Real Estate Marketplace?",
+      "type": "Course",
+      "url": "https://emergent.sh/tutorials/create-real-estate-marketplace-with-emergent",
+      "level": 2,
+      "author": "Emergent"
+    },
+    {
+      "title": "Vibe-coding a Community-Based App To Find Things To Do",
+      "type": "Course",
+      "url": "https://emergent.sh/tutorials/vibe-coding-a-crowdsourced-ideas-app-with-reddit-like-features",
+      "level": 2,
+      "author": "Emergent"
+    },
+    {
+      "title": "How to Build Spotify Wrapped using Spotify API on Emergent",
+      "type": "Course",
+      "url": "https://emergent.sh/tutorials/how-to-build-spotify-wrapped-using-spotify-api",
+      "level": 2,
+      "author": "Emergent"
+    },
+    {
+      "title": "How to Build a Chrome Extension using Emergent",
+      "type": "Course",
+      "url": "https://emergent.sh/tutorials/how-to-build-a-chrome-extension-using-emergent",
+      "level": 2,
+      "author": "Emergent"
+    },
+    {
+      "title": "How to Build an App From Claude Using Emergent MCP",
+      "type": "Course",
+      "url": "https://emergent.sh/tutorials/how-to-build-an-app-from-claude-using-emergent-mcp",
+      "level": 2,
+      "author": "Emergent"
+    },
+    {
+      "title": "How to Vibecode a PRD Generator with Emergent?",
+      "type": "Course",
+      "url": "https://emergent.sh/tutorials/build-a-prd-generator-for-product-management",
+      "level": 2,
+      "author": "Emergent"
+    },
+    {
+      "title": "How to Build a Cryptocurrency Tracker + Learning Tool",
+      "type": "Course",
+      "url": "https://emergent.sh/tutorials/cryptocurrency-tracker-with-emergent-ai",
+      "level": 2,
+      "author": "Emergent"
+    },
+    {
+      "title": "Vibe-Coding a Nostalgic Digital Whiteboard With the Giphy API",
+      "type": "Course",
+      "url": "https://emergent.sh/tutorials/creating-a-digital-whiteboard-with-giphy-api-and-emergent",
+      "level": 2,
+      "author": "Emergent"
+    },
+    {
+      "title": "How to Build a Voice - Based Feedback Collection Tool?",
+      "type": "Course",
+      "url": "https://emergent.sh/tutorials/create-a-voice-based-feedback-collection-tool",
+      "level": 2,
+      "author": "Emergent"
+    },
+    {
+      "title": "How to Build a Browser-Based, Smart Captions Enabled Video Editor",
+      "type": "Course",
+      "url": "https://emergent.sh/tutorials/build-a-free-browser-based-video-editor",
+      "level": 2,
+      "author": "Emergent"
+    },
+    {
+      "title": "Build a Cross Platform Air Quality and Carbon Tracking App",
+      "type": "Course",
+      "url": "https://emergent.sh/tutorials/how-to-make-an-air-quality-monitoring-app-with-ai",
+      "level": 2,
+      "author": "Emergent"
+    },
+    {
+      "title": "How to Build a Full-Stack Restaurant Ranking App",
+      "type": "Course",
+      "url": "https://emergent.sh/tutorials/build-a-social-ranking-based-restaurant-finder",
+      "level": 2,
+      "author": "Emergent"
+    },
+    {
+      "title": "Build a Natural Language to Diagram Generator App",
+      "type": "Course",
+      "url": "https://emergent.sh/tutorials/how-to-convert-text-to-diagrams-with-ai",
+      "level": 2,
+      "author": "Emergent"
+    },
+    {
+      "title": "Build a Social Media Design Tool (A Mini Canva)",
+      "type": "Course",
+      "url": "https://emergent.sh/tutorials/create-a-mini-canva-with-logo-api",
+      "level": 2,
+      "author": "Emergent"
+    },
+    {
+      "title": "How to Build an AI Resume Builder on Emergent",
+      "type": "Course",
+      "url": "https://emergent.sh/tutorials/how-to-make-a-resume-builder-with-ai",
+      "level": 2,
+      "author": "Emergent"
+    },
+    {
+      "title": "Build an RSS Feed Reader | JavaScript Coding Project",
+      "type": "Course",
+      "url": "https://www.frontendmentor.io/challenges/rss-feed-reader",
+      "level": 1,
+      "author": "Frontend Mentor"
+    },
+    {
+      "title": "Build a Weather App | API Integration Project",
+      "type": "Course",
+      "url": "https://www.frontendmentor.io/challenges/weather-app-K1FhddVm49",
+      "level": 1,
+      "author": "Frontend Mentor"
+    },
+    {
+      "title": "Build an Advice Generator App | API Integration Project",
+      "type": "Course",
+      "url": "https://www.frontendmentor.io/challenges/advice-generator-app-QdUG-13db",
+      "level": 1,
+      "author": "Frontend Mentor"
+    },
+    {
+      "title": "Build a Space Tourism Website | Multi-Page Frontend Project",
+      "type": "Course",
+      "url": "https://www.frontendmentor.io/challenges/space-tourism-multipage-website-gRWj1URZ3",
+      "level": 1,
+      "author": "Frontend Mentor"
+    },
+    {
+      "title": "Build a Countries App | API Integration & Theme Switching",
+      "type": "Course",
+      "url": "https://www.frontendmentor.io/challenges/rest-countries-api-with-color-theme-switcher-5cacc469fec04111f7b848ca",
+      "level": 1,
+      "author": "Frontend Mentor"
+    },
+    {
+      "title": "Build a Todo App | JavaScript & Drag-Drop Project",
+      "type": "Course",
+      "url": "https://www.frontendmentor.io/challenges/todo-app-Su1_KokOW",
+      "level": 1,
+      "author": "Frontend Mentor"
+    },
+    {
+      "title": "GitHub - mrhinkle/Vibe-Coding-for-Non-Technical-Professionals: A six-hour hands-on class for non-technical professionals: simplified SDLC, GitHub and Vercel, a website, a browser game, and reusable chatbot skills. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/mrhinkle/Vibe-Coding-for-Non-Technical-Professionals",
+      "level": 2,
+      "author": "All Things AI"
+    },
+    {
+      "title": "Project: Blog API | The Odin Project",
+      "type": "Course",
+      "url": "https://www.theodinproject.com/lessons/node-path-nodejs-blog-api",
+      "level": 1,
+      "author": "The Odin Project"
+    },
+    {
+      "title": "GitHub - nwadmark/vibe-coding-for-beginners: A 60-75 minute hands-on workshop where beginners build their first AI-powered tool using Claude or ChatGPT. No coding experience required. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/nwadmark/vibe-coding-for-beginners",
+      "level": 2,
+      "author": "Vibe Coding for Beginners"
+    },
+    {
+      "title": "Project: Shopping Cart | The Odin Project",
+      "type": "Course",
+      "url": "https://www.theodinproject.com/lessons/node-path-react-new-shopping-cart",
+      "level": 1,
+      "author": "The Odin Project"
+    },
+    {
+      "title": "Project: Weather App | The Odin Project",
+      "type": "Course",
+      "url": "https://www.theodinproject.com/lessons/node-path-javascript-weather-app",
+      "level": 1,
+      "author": "The Odin Project"
+    },
+    {
+      "title": "Project: Inventory Application | The Odin Project",
+      "type": "Course",
+      "url": "https://www.theodinproject.com/lessons/node-path-nodejs-inventory-application",
+      "level": 1,
+      "author": "The Odin Project"
+    },
+    {
+      "title": "Project: Messaging App | The Odin Project",
+      "type": "Course",
+      "url": "https://www.theodinproject.com/lessons/nodejs-messaging-app",
+      "level": 1,
+      "author": "The Odin Project"
+    },
+    {
+      "title": "How to create a Rails project with a React and Redux front-end",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/how-to-create-a-rails-project-with-a-react-and-redux-front-end-8b01e17a1db/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "Build Your First Database-Backed Web App with Google AI Studio and Cloud SQL  |  Google Codelabs",
+      "type": "Course",
+      "url": "https://codelabs.developers.google.com/build-ai-studio-csql",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Build with Google Maps Platform and AI  |  Google Codelabs",
+      "type": "Course",
+      "url": "https://codelabs.developers.google.com/codelabs/cloud-run/build-with-google-maps-platform-and-ai",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Build a Personal Diary With Django and Python – Real Python",
+      "type": "Course",
+      "url": "https://realpython.com/django-diary-project-python/",
+      "level": 2,
+      "author": "Real Python"
+    },
+    {
+      "title": "PHP Laravel Tutorial – How to Build a Keyword Density Tool from Scratch",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/how-to-build-a-keyword-density-tool-with-laravel/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "Build a Flashcards App With Django – Real Python",
+      "type": "Course",
+      "url": "https://realpython.com/django-flashcards-app/",
+      "level": 2,
+      "author": "Real Python"
+    },
+    {
+      "title": "How to build a movie search app using React Hooks",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/how-to-build-a-movie-search-app-using-react-hooks-24eb72ddfaf7/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "Build and publish your first Android app with AI Studio  |  Google Codelabs",
+      "type": "Course",
+      "url": "https://codelabs.developers.google.com/build-with-ai/build-and-publish-android-app-with-ai-studio",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "How to build a simple game in the browser with Phaser 3 and TypeScript",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/how-to-build-a-simple-game-in-the-browser-with-phaser-3-and-typescript-bdc94719135/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "How to build a Single Page Application using Vue.js, Vuex, Vuetify, and Firebase",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/how-to-build-a-single-page-application-using-vue-js-vuex-vuetify-and-firebase-838b40721a07/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "How to build an Android messenger app with online presence using Kotlin",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/how-to-build-an-android-messenger-app-with-online-presence-using-kotlin-fdcb3ea9e73b/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "How to create a two-player game with Python and Vue",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/how-to-create-a-two-player-game-with-python-and-vue-4220c5592d53/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "How to create an application using Blazor and Entity Framework Core",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/how-to-create-an-application-using-blazor-and-entity-framework-core-1c1679d87c7e/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "How to create a realtime prototype feedback app using Vue.js and Pusher",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/how-to-create-a-realtime-prototype-feedback-app-using-vuejs-and-pusher-daeddae0e055/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "How to build a real-time todo app with React Native",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/how-to-build-a-real-time-todo-app-with-react-native-19a1ce15b0b3/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "Building a Simple CRUD Application with Express and MongoDB",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/building-a-simple-crud-application-with-express-and-mongodb-63f80f3eb1cd/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "How to create a progressive web app featuring Angular and headless CMS",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/how-to-create-a-progressive-web-app-featuring-angular-and-headless-cms-b8ee4f7a5ea3/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "Build a Blog From Scratch With Django – Real Python",
+      "type": "Course",
+      "url": "https://realpython.com/build-a-blog-from-scratch-django/",
+      "level": 2,
+      "author": "Real Python"
+    },
+    {
+      "title": "How to build a Project Management Application in PHP & MySQL from scratch",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/build-a-simple-project-management-application-from-scratch-in-php-5c0f886d8560/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "How to Build a Browser-Based PDF Reverse Tool Using JavaScript",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/how-to-build-a-browser-based-pdf-reverse-tool-javascript/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "How to Build an Admin Dashboard with shadcn/ui and TanStack Start",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/build-an-admin-dashboard-with-shadcnui-and-tanstack-start/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "How to Build a TodoApp using ReactJS and Firebase",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/how-to-build-a-todo-application-using-reactjs-and-firebase/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "How to Build a Quiz App using NextJS, Chakra UI, and Firebase",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/how-to-build-a-quizapp-using-nextjs-chakra-ui-and-firebase/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "How to Build an Advice Generator Chrome Extension with Manifest V3",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/how-to-build-an-advice-generator-chrome-extension-with-manifest-v3/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "How to Build a Website from Scratch – Start to Finish Walkthrough",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/how-to-build-a-website-from-scratch-start-to-finish-walkthrough/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "How to Build a Multilingual Social Recipe Application with Flutter and Strapi",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/build-a-multilingual-social-recipe-app-with-flutter-and-strapi/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "How to Build an Application With Node.js",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/how-to-build-an-event-app-with-node-js/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "How to Build a Weather App with R Shiny",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/how-to-build-a-weather-app-with-r-shiny/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "Create an Android App With Kotlin and Jetpack Compose",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/create-an-android-app/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "How to Build a Todo App with React, TypeScript, NodeJS, and MongoDB",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/how-to-build-a-todo-app-with-react-typescript-nodejs-and-mongodb/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "How to build a web-based dashboard with Django, MongoDB, and Pivot Table",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/how-to-build-a-web-based-dashboard-with-django-mongodb-and-pivot-table/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "How to Build a Multiplayer Card Game with Phaser 3, Express, and Socket.IO",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/how-to-build-a-multiplayer-card-game-with-phaser-3-express-and-socket-io/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "How to Create a Summer Road Trip Mapping App with Gatsby and Leaflet",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/how-to-create-a-summer-road-trip-mapping-app-with-gatsby-and-leaflet/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "How to build a web app with Go, Gin, and React",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/how-to-build-a-web-app-with-go-gin-and-react-cffdc473576/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "How to build a food delivery app with push notifications using Swift",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/how-to-build-a-food-delivery-app-with-push-notifications-using-swift-2aa259ffea58/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "How to build a realtime design feedback app using Vue.js",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/how-to-build-a-realtime-design-feedback-app-using-vue-js-19a16053c87d/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "How to Build Your First Desktop App with JavaScript Using Electron",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/how-to-build-your-first-app-with-electron-41ebdb796930/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "How to Build a Browser-Based PDF Watermark Tool Using JavaScript",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/build-a-pdf-watermark-tool-in-javascript/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "Build a Real-Time Multiplayer Tic-Tac-Toe Game Using WebSockets and Microservices",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/build-a-real-time-multiplayer-tic-tac-toe-game-using-websockets-and-microservices/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "How to Build an Event Booking App Using HTML, CSS, JavaScript, and Firebase",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/how-to-build-an-event-booking-app-using-html-css-javascript-and-firebase/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "How to Build a Browser-Based PDF Metadata Editor Using JavaScript – A Step-by-Step Guide",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/how-to-build-a-browser-based-pdf-metadata-editor-using-javascript/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "How to Build a Barcode Generator Using JavaScript (Step-by-Step)",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/how-to-build-a-barcode-generator/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "Learn Django by Building a Calculator App",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/how-to-create-a-calculator-app-in-django/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "Create a 2D Pixel Art Game in Unity",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/create-a-2d-pixel-art-game-in-unity/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "How to Build an ASP.NET Core MVC Web App",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/how-to-build-an-aspnet-core-mvc-web-app/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "How to Build A 2.5D Platformer Game With Unreal Engine – a Free 3-hour Course",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/create-a-2-5d-platformer-game-with-unreal-engine/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "Create a full-stack website with Strapi and GatsbyJS",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/create-a-full-stack-website-with-strapi-and-gatsbyjs/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "Java Webapps Tutorial",
+      "type": "Course",
+      "url": "https://cs.lmu.edu/~ray/notes/jw/",
+      "level": 2,
+      "author": "cs.lmu.edu"
+    },
+    {
+      "title": "How to Port a Jekyll Blog Theme to Python: Lessons From Actually Doing It",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/how-to-build-a-reading-focused-blog-with-python-markdown-and-github-pages-for-free/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "How to Build a Flashcard Study App with Next.js and MongoDB",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/how-to-build-a-flashcard-study-app-with-next-js-and-mongodb/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "How to Build a Calculator with Tkinter in Python",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/build-a-calculator-with-tkinter-in-python/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "Build a Website Screenshot Generator with Python and Flask",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/build-a-website-screenshot-generator-with-python-and-flask/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "How To Build A Simple Portfolio Blog With Next.js",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/how-to-build-a-simple-portfolio-blog-with-nextjs/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "How to Build a Whiteboard App with Python and Tkinter",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/build-a-whiteboard-app/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "How to Build a Vue E-commerce App Using MSW",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/build-a-vue-ecommerce-app-using-msw/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "How to Build an Image Search App Using React – An In-Depth Tutorial",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/how-to-build-an-image-search-app-using-react/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "How to Build a Blog with the Ghost API and Next.js",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/build-a-blog-website-with-ghost-api-and-nextjs/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "How to Build a Cross-Platform Application with Next.js and Tauri",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/build-a-cross-platform-app-with-next-and-tauri/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "Create a Drum Machine with Python and Pygame",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/create-a-drum-machine-with-python-and-pygame/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "How to Build a GUI Quiz App Using Tkinter and Open Trivia DB",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/how-to-create-a-gui-quiz-application-using-tkinter-and-open-trivia-db/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "How to Build a React Application with Load More Functionality using React Hooks",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/build-a-react-application-with-load-more-functionality-react-hooks/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "How to Build a Multi-Step Registration App with Animated Transitions Using the MERN Stack",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/build-a-multi-step-registration-app-with-animated-transitions-using-mern-stack/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "How to Build a Browser-Based PDF Organizer Tool Using JavaScript",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/how-to-build-a-browser-based-pdf-organizer-tool-using-javascript/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "How to Build a Tic Tac Toe Game with Phaser.js",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/how-to-build-a-tic-tac-toe-game-with-phaserjs/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "How to Build a Camera App on the Web – No Plugins Required",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/build-a-camera-app-on-the-web/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "How to Build a Contact Book Application in Python using Rich, Typer, and TinyDB",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/how-to-build-a-contact-book-application-in-python-using-rich-typer-and-tinydb/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "How to Build a Word Search Game Using HTML, CSS, and JavaScript",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/build-a-word-search-game-using-html-css-and-javascript/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "How to Build a Dynamic Wordpress Site with Advanced Custom Fields and Custom Post Types",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/build-a-dynamic-wordpress-website/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "How to Create a Real-time Chat Application with Nuxt",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/create-a-real-time-chat-application-with-nuxt/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "How to Build a Logging Web App with Server-Sent Events, RxJS, and Express",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/build-a-logging-web-app-with-server-sent-events-rxjs-and-express/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "How to Build a Command-Line Weather App with Python",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/how-to-build-a-command-line-weather-app-with-python/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "Build a Full Stack App with Next.js and Strapi",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/build-a-full-stack-app-with-nextjs-and-strapi/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "Build a Full Stack Book Store App Using React, Node, MongoDB",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/build-a-full-stack-book-store-app-using-react-node-mongodb/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "Create a MacOS App with React Native",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/create-a-macos-app-with-react-native/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "Build a Sticky Notes App with React and Appwrite",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/build-a-sticky-notes-app-with-react-and-appwrite/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "Create a Developer Portfolio as a 2D Game",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/create-a-developer-portfolio-as-a-2d-game/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "Create a platformer game with Python",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/create-a-platformer-game-with-python/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "Create a Social Media App with Django",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/create-a-social-media-app-with-django/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "Create a MERN Stack App with a Serverless Backend",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/create-a-mern-stack-app-with-a-serverless-backend/",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "GitHub - databricks-solutions/vibe-coding-workshop-app · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/databricks-solutions/vibe-coding-workshop-app",
+      "level": 2,
+      "author": "Databricks"
+    },
+    {
+      "title": "GitHub - roryp/vibecoding: A hands-on workshop project that demonstrates how to use GitHub Copilot effectively — beyond the hype. Built as a simple Task Tracker app. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/roryp/vibecoding",
+      "level": 2,
+      "author": "GitHub Community"
+    },
+    {
+      "title": "GitHub - microsoft/github-copilot-migrating-languages: Use GitHub Copilot to migrate an application from one programming language to another · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/microsoft/github-copilot-migrating-languages",
+      "level": 2,
+      "author": "Microsoft"
+    },
+    {
+      "title": "GitHub - provectus/ccw-agentic-system-lab: Claude Code Workshops: Track 02 Module 02 - Agentic Systems · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/provectus/ccw-agentic-system-lab",
+      "level": 2,
+      "author": "Provectus"
+    },
+    {
+      "title": "GitHub - sajeetharan/vibecoding-workshop · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/sajeetharan/vibecoding-workshop",
+      "level": 2,
+      "author": "GitHub Community"
+    },
+    {
+      "title": "GitHub - primaprashant/alduin: Self-guided workshop to build your own CLI coding agent like Claude Code from scratch in Python. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/primaprashant/alduin",
+      "level": 2,
+      "author": "GitHub Community"
+    },
+    {
+      "title": "vibe-coding-workshop-template/README.md at main · databricks-solutions/vibe-coding-workshop-template · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/databricks-solutions/vibe-coding-workshop-template/blob/main/README.md",
+      "level": 2,
+      "author": "Databricks"
+    },
+    {
+      "title": "Lecture 0 - CS50's Introduction to 2D Game Development",
+      "type": "Course",
+      "url": "https://cs50.harvard.edu/games/notes/0/",
+      "level": 2,
+      "author": "Harvard CS50"
+    },
+    {
+      "title": "GitHub - hackersandwizards/agentic-game-factory: Build a small browser game with Claude Code or Codex: example game, skills and studio. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/hackersandwizards/agentic-game-factory",
+      "level": 2,
+      "author": "Hackers and Wizards"
+    },
+    {
+      "title": "Lecture 2 - CS50's Introduction to 2D Game Development",
+      "type": "Course",
+      "url": "https://cs50.harvard.edu/games/notes/2/",
+      "level": 2,
+      "author": "Harvard CS50"
+    },
+    {
+      "title": "Lecture 3 - CS50's Introduction to 2D Game Development",
+      "type": "Course",
+      "url": "https://cs50.harvard.edu/games/notes/3/",
+      "level": 2,
+      "author": "Harvard CS50"
+    },
+    {
+      "title": "GitHub - jovaneyck/ai-coding-agent: Build a real working AI coding agent. Learn about LLM's and agentic AI. For educational purposes only. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/jovaneyck/ai-coding-agent",
+      "level": 2,
+      "author": "GitHub Community"
+    },
+    {
+      "title": "Lecture 7 - CS50's Introduction to 2D Game Development",
+      "type": "Course",
+      "url": "https://cs50.harvard.edu/games/notes/7/",
+      "level": 2,
+      "author": "Harvard CS50"
+    },
+    {
+      "title": "GitHub - ebenfc/vibe-coding-workshop · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/ebenfc/vibe-coding-workshop",
+      "level": 2,
+      "author": "GitHub Community"
+    },
+    {
+      "title": "How I Built My Site With Claude Code - DEV Community",
+      "type": "Article",
+      "url": "https://dev.to/imisic/how-i-built-my-site-with-claude-code-2ojh",
+      "level": 2,
+      "author": "DEV Community"
+    },
+    {
+      "title": "How I Vibe-Coded a Full-Stack AI Word Game — With Zero Web Dev Experience - DEV Community",
+      "type": "Article",
+      "url": "https://dev.to/tao_huang_ce7efd2f0a90636/how-i-vibe-coded-a-full-stack-ai-word-game-with-zero-web-dev-experience-3p9c",
+      "level": 2,
+      "author": "DEV Community"
+    },
+    {
+      "title": "How I built a production-ready landing page using only Claude and vibes - DEV Community",
+      "type": "Article",
+      "url": "https://dev.to/monsterpi13/how-i-built-a-production-ready-landing-page-using-only-claude-and-vibes-4clb",
+      "level": 2,
+      "author": "DEV Community"
+    },
+    {
+      "title": "Building an AI Travel Planner with Claude: and Using Claude Code to Build It - DEV Community",
+      "type": "Article",
+      "url": "https://dev.to/kelson_qu/building-an-ai-travel-planner-with-claude-and-using-claude-code-to-build-it-1nfh",
+      "level": 2,
+      "author": "DEV Community"
+    },
+    {
+      "title": "Building a Modern Blog with Claude Code: From Concept to Deployment - DEV Community",
+      "type": "Article",
+      "url": "https://dev.to/aziar/building-a-modern-blog-with-claude-code-from-concept-to-deployment-11jl",
+      "level": 2,
+      "author": "DEV Community"
+    },
+    {
+      "title": "I Built a Soulver Clone for Android Using Only Claude — Here's the Stack and the Lessons - DEV Community",
+      "type": "Article",
+      "url": "https://dev.to/rupesh_sappata_1d51b0ef24/i-built-a-soulver-clone-for-android-using-only-claude-heres-the-stack-and-the-lessons-46pl",
+      "level": 2,
+      "author": "DEV Community"
+    },
+    {
+      "title": "AI App Starter: A Custom Step-by-Step Process for Apps With Claude Code - DEV Community",
+      "type": "Article",
+      "url": "https://dev.to/technomadcode/ai-app-starter-a-custom-step-by-step-process-for-apps-with-claude-code-ph4",
+      "level": 2,
+      "author": "DEV Community"
+    },
+    {
+      "title": "How to Build & Publish an App With Cursor AI (Beginner Guide)",
+      "type": "Article",
+      "url": "https://tiiny.host/blog/build-web-app-with-cursor/",
+      "level": 2,
+      "author": "Tiiny Host"
+    },
+    {
+      "title": "Build Your First Power Apps Code App | Tim Hanewich",
+      "type": "Article",
+      "url": "https://timh.ai/posts/first-power-apps-code-app/",
+      "level": 2,
+      "author": "Tim Hanewich"
+    },
+    {
+      "title": "How to Build a CRM App with Claude Code in Next.js (Full Tutorial 2026) | AyyazTech",
+      "type": "Article",
+      "url": "https://www.ayyaztech.com/blog/how-to-build-crm-app-claude-code-nextjs-tutorial-2026",
+      "level": 2,
+      "author": "AyyazTech"
+    },
+    {
+      "title": "Vibe code using Cursor and Logto to quickly build your app and handle login flows",
+      "type": "Article",
+      "url": "https://blog.logto.io/cursor-logto-auth",
+      "level": 2,
+      "author": "Logto"
+    },
+    {
+      "title": "How to Build a Booking Website on Lovable | The Lovable Club",
+      "type": "Article",
+      "url": "https://www.lovable.club/tutorials/build-booking-website-with-lovable",
+      "level": 2,
+      "author": "Lovable Club"
+    },
+    {
+      "title": "Build and Deploy a Website Fast with GitHub Copilot and Tiiny Host",
+      "type": "Article",
+      "url": "https://tiiny.host/blog/built-a-web-app-with-github-copilot/",
+      "level": 2,
+      "author": "Tiiny Host"
+    },
+    {
+      "title": "Lecture 11: Building a Website with Claude Code – BMMB554",
+      "type": "Article",
+      "url": "https://nekrut.github.io/bda/lectures/lecture11.html",
+      "level": 2,
+      "author": "BDA course"
+    },
+    {
+      "title": "Creating A Chatbot Fast",
+      "type": "Course",
+      "url": "https://gradio.app/guides/creating-a-chatbot-fast",
+      "level": 2,
+      "author": "Gradio"
+    },
+    {
+      "title": "Build a Flutter Web App from Scratch: A Complete Guide — Pieces",
+      "type": "Course",
+      "url": "https://pieces.app/blog/building-a-flutter-web-app-from-scratch-a-complete-guide",
+      "level": 2,
+      "author": "pieces.app"
+    },
+    {
+      "title": "Build a live blog in Kotlin with push notifications | Pusher tutorials",
+      "type": "Course",
+      "url": "https://pusher.com/tutorials/live-blog-kotlin-push-notifications/",
+      "level": 2,
+      "author": "pusher.com"
+    },
+    {
+      "title": "How to Build a Cross-Platform Blog App with Kotlin | ButterCMS",
+      "type": "Course",
+      "url": "https://buttercms.com/blog/how-to-build-a-cross-platform-blog-app-with-kotlin/",
+      "level": 2,
+      "author": "buttercms.com"
+    },
+    {
+      "title": "How to Build a ZIO Full-Stack Web Application | Rock the JVM",
+      "type": "Course",
+      "url": "https://rockthejvm.com/articles/zio-full-stack-webapp",
+      "level": 2,
+      "author": "rockthejvm.com"
+    },
+    {
+      "title": "Build face & hand tracking effects with Bolt x MediaPipe",
+      "type": "Docs",
+      "url": "https://bolt.new/blog/how-to-use-mediapipe-to-build-interactive-apps-in-bolt",
+      "level": 2,
+      "author": "Bolt"
+    },
+    {
+      "title": "Build an approval and bulk-review queue - Streamlit Docs",
+      "type": "Course",
+      "url": "https://docs.streamlit.io/develop/tutorials/elements/dataframe-approval-queue",
+      "level": 2,
+      "author": "Streamlit"
+    },
+    {
+      "title": "Go WebAssembly Tutorial - Building a Calculator Tutorial | TutorialEdge.net",
+      "type": "Course",
+      "url": "https://tutorialedge.net/golang/go-webassembly-tutorial/",
+      "level": 2,
+      "author": "tutorialedge.net"
+    },
+    {
+      "title": "Using Rust to Build a Blog Site - Pat Shaughnessy",
+      "type": "Course",
+      "url": "https://patshaughnessy.net/2019/9/4/using-rust-to-build-a-blog-site",
+      "level": 2,
+      "author": "patshaughnessy.net"
+    },
+    {
+      "title": "Building a Node.js App with TypeScript Tutorial - RisingStack Engineering",
+      "type": "Course",
+      "url": "https://blog.risingstack.com/building-a-node-js-app-with-typescript-tutorial/",
+      "level": 2,
+      "author": "blog.risingstack.com"
+    },
+    {
+      "title": "Tutorial: Create ASP.NET Core web services in F# - Visual Studio (Windows) | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/visualstudio/get-started/tutorial-fsharp-web-app?view=vs-2022",
+      "level": 2,
+      "author": "learn.microsoft.com"
+    },
+    {
+      "title": "Build a Blog with Rails 7 | GoRails",
+      "type": "Course",
+      "url": "https://gorails.com/series/build-a-blog-with-rails-7",
+      "level": 2,
+      "author": "gorails.com"
+    },
+    {
+      "title": "Build a cross-filtered dashboard with ECharts - Streamlit Docs",
+      "type": "Course",
+      "url": "https://docs.streamlit.io/develop/tutorials/elements/cross-filtered-echarts-dashboard",
+      "level": 2,
+      "author": "Streamlit"
+    },
+    {
+      "title": "Building a simple Calendly clone with Phoenix LiveView (pt. 1) · bigardone.dev",
+      "type": "Course",
+      "url": "https://bigardone.dev/blog/2021/11/06/building-a-simple-calendly-clone-with-phoenix-live-view-pt-1",
+      "level": 2,
+      "author": "bigardone.dev"
+    },
+    {
+      "title": "How to Build a Real Estate Website With Bolt.new",
+      "type": "Docs",
+      "url": "https://bolt.new/blog/how-to-build-real-estate-website-bolt",
+      "level": 2,
+      "author": "Bolt"
+    },
+    {
+      "title": "ASP.NET Core Blog tutorial: MVC - DEV Community",
+      "type": "Course",
+      "url": "https://dev.to/dayvster/coding-a-blog-with-asp-net-core-and-c-part-2-2khf",
+      "level": 2,
+      "author": "dev.to"
+    },
+    {
+      "title": "Make your landing page feel alive (without becoming a motion designer)",
+      "type": "Docs",
+      "url": "https://bolt.new/blog/how-to-make-interactive-background-landing-pages",
+      "level": 2,
+      "author": "Bolt"
+    },
+    {
+      "title": "How to build a full stack blog application using NodeJS MongoDB ExpressJS - DEV Community",
+      "type": "Course",
+      "url": "https://dev.to/codewithsadee/how-to-build-a-full-stack-blog-application-using-nodejs-mongodb-expressjs-4mkj",
+      "level": 2,
+      "author": "dev.to"
+    },
+    {
+      "title": "Bolt x Gmail: Connect Bolt to Gmail to send emails automatically",
+      "type": "Docs",
+      "url": "https://bolt.new/blog/bolt-gmail-integration",
+      "level": 2,
+      "author": "Bolt"
+    },
+    {
+      "title": "How to Test Your AI-Built App Before Launch | Bolt.new",
+      "type": "Docs",
+      "url": "https://bolt.new/blog/test-ai-built-app-before-launch",
+      "level": 2,
+      "author": "Bolt"
+    },
+    {
+      "title": "Connect your Bolt app to QuickBooks using Pica AuthKit",
+      "type": "Docs",
+      "url": "https://bolt.new/blog/bolt-quickbooks-integration",
+      "level": 2,
+      "author": "Bolt"
+    },
+    {
+      "title": "How to Write the Perfect Bolt.new Prompt (5 Steps)",
+      "type": "Docs",
+      "url": "https://bolt.new/blog/how-to-write-the-perfect-bolt-prompt-step-by-step",
+      "level": 2,
+      "author": "Bolt"
+    },
+    {
+      "title": "Programming Projects for Advanced Beginners #2: Game of Life | Robert Heaton",
+      "type": "Course",
+      "url": "https://robertheaton.com/2018/07/20/project-2-game-of-life/",
+      "level": 2,
+      "author": "robertheaton.com"
+    },
+    {
+      "title": "How to Vibe Code a Small Business Website in an Afternoon",
+      "type": "Course",
+      "url": "https://bolt.new/blog/how-to-vibe-code-a-small-business-website-in-one-afternoon",
+      "level": 2,
+      "author": "Bolt"
+    },
+    {
+      "title": "Building a Hosted Agent with GitHub Copilot and Microsoft Foundry",
+      "type": "Course",
+      "url": "https://code.visualstudio.com/learn/foundry-toolkit-extension/4-building-hosted-agent",
+      "level": 2,
+      "author": "Microsoft"
+    },
+    {
+      "title": "How to use AI Agent Skills (with Gemini CLI and Agent Skills for Firebase)  |  Google Codelabs",
+      "type": "Course",
+      "url": "https://codelabs.developers.google.com/gemini-cli/how-to-create-agent-skills-for-gemini-cli?hl=en",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "How to build native desktop apps with JavaScript (Proton Native)",
+      "type": "Course",
+      "url": "https://medium.freecodecamp.org/build-native-desktop-apps-with-javascript-a49ede90d8e9",
+      "level": 2,
+      "author": "medium.freecodecamp.org"
+    },
+    {
+      "title": "Bolt x Twilio: Send SMS with Twilio from Bolt",
+      "type": "Course",
+      "url": "https://bolt.new/blog/bolt-twilio-integration",
+      "level": 2,
+      "author": "Bolt"
+    },
+    {
+      "title": "How To Build A Web Application with TypeScript and Remix | CoderPad",
+      "type": "Course",
+      "url": "https://coderpad.io/blog/development/how-to-build-a-web-application-with-typescript-and-remix/",
+      "level": 2,
+      "author": "coderpad.io"
+    },
+    {
+      "title": "Building a Full-Stack App with React and Aspire: A Step-by-Step Guide - .NET Blog",
+      "type": "Course",
+      "url": "https://devblogs.microsoft.com/dotnet/new-aspire-app-with-react/",
+      "level": 2,
+      "author": "devblogs.microsoft.com"
+    },
+    {
+      "title": "Learn to build a Clojure web app - a step-by-step tutorial",
+      "type": "Course",
+      "url": "https://ericnormand.me/guide/clojure-web-tutorial",
+      "level": 2,
+      "author": "ericnormand.me"
+    },
+    {
+      "title": "Build a Flutter Chat Messaging App",
+      "type": "Course",
+      "url": "https://getstream.io/chat/flutter/tutorial/",
+      "level": 2,
+      "author": "getstream.io"
+    },
+    {
+      "title": "Create a Figma Clone app with Flutter and Supabase Realtime",
+      "type": "Course",
+      "url": "https://supabase.com/blog/flutter-figma-clone",
+      "level": 2,
+      "author": "supabase.com"
+    },
+    {
+      "title": "How to Build a Chat App UI With Flutter and Dart",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/build-a-chat-app-ui-with-flutter/",
+      "level": 2,
+      "author": "www.freecodecamp.org"
+    },
+    {
+      "title": "Building a Chat App with LiveView Streams",
+      "type": "Course",
+      "url": "https://fly.io/phoenix-files/building-a-chat-app-with-liveview-streams/",
+      "level": 2,
+      "author": "fly.io"
+    },
+    {
+      "title": "Building a chat app with Socket.io and React 🚀 - DEV Community",
+      "type": "Course",
+      "url": "https://dev.to/novu/building-a-chat-app-with-socketio-and-react-2edj",
+      "level": 2,
+      "author": "dev.to"
+    },
+    {
+      "title": "Full-stack app tutorial with NestJS and React - LogRocket Blog",
+      "type": "Course",
+      "url": "https://blog.logrocket.com/full-stack-app-tutorial-nestjs-react/",
+      "level": 2,
+      "author": "blog.logrocket.com"
+    },
+    {
+      "title": "Learning Rust by creating your own blog",
+      "type": "Course",
+      "url": "https://mortenvistisen.com/posts/how-to-build-a-simple-blog-using-rust",
+      "level": 2,
+      "author": "mortenvistisen.com"
+    },
+    {
+      "title": "The Flask Mega-Tutorial, Part I: Hello, World! - miguelgrinberg.com",
+      "type": "Course",
+      "url": "https://blog.miguelgrinberg.com/post/the-flask-mega-tutorial-part-i-hello-world",
+      "level": 2,
+      "author": "blog.miguelgrinberg.com"
+    },
+    {
+      "title": "Writing a Rust Roguelike for the Desktop and the Web — Aimlessly Going Forward",
+      "type": "Course",
+      "url": "https://aimlesslygoingforward.com/blog/2019/02/09/writing-a-rust-roguelike-for-the-desktop-and-the-web/",
+      "level": 2,
+      "author": "aimlesslygoingforward.com"
+    },
+    {
+      "title": "First steps in Elixir and Phoenix - Create a blog prototype",
+      "type": "Course",
+      "url": "https://graffino.com/web-development/first-steps-in-elixir-and-phoenix-create-a-blog-prototype",
+      "level": 2,
+      "author": "graffino.com"
+    },
+    {
+      "title": "How to Build a Fullstack Webapp with F# - HAMY",
+      "type": "Course",
+      "url": "https://hamy.xyz/blog/2024-06_build-fsharp-webapp",
+      "level": 2,
+      "author": "hamy.xyz"
+    },
+    {
+      "title": "Build a single-page application with ClojureScript and re-frame",
+      "type": "Course",
+      "url": "https://www.exoscale.com/syslog/single-page-application-with-clojurescript-and-reframe/",
+      "level": 2,
+      "author": "www.exoscale.com"
+    },
+    {
+      "title": "Build Real-time Chat With Phoenix and LiveView in Fewer Than 50 Lines of Code",
+      "type": "Course",
+      "url": "https://blixtdev.com/real-time-chat-with-phoenix-and-liveview/",
+      "level": 2,
+      "author": "blixtdev.com"
+    },
+    {
+      "title": "Creating a Chat App",
+      "type": "Course",
+      "url": "https://elixirbridge.org/03_Intro_to_Phoenix/01-creating-a-chat-app.html",
+      "level": 2,
+      "author": "elixirbridge.org"
+    },
+    {
+      "title": "Building a Blog in Go: Rendering Raw Markdown - Calhoun.io",
+      "type": "Course",
+      "url": "https://www.calhoun.io/building-a-blog-part-1/",
+      "level": 2,
+      "author": "www.calhoun.io"
+    },
+    {
+      "title": "Flutter Tutorial: building a Flutter chat app",
+      "type": "Course",
+      "url": "https://supabase.com/blog/flutter-tutorial-building-a-chat-app",
+      "level": 2,
+      "author": "supabase.com"
+    },
+    {
+      "title": "Build a chat app with React, TypeScript and Socket.io",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/build-a-chat-app-with-react-typescript-and-socket-io-d7e1192d288/",
+      "level": 2,
+      "author": "www.freecodecamp.org"
+    },
+    {
+      "title": "Building a blog with Rust in 2023",
+      "type": "Course",
+      "url": "https://louissven.xyz/article/building_a_blog_with_rust_in_2023.md",
+      "level": 2,
+      "author": "louissven.xyz"
+    },
+    {
+      "title": "“Offline First” with Service Worker (Building a PWA, Part 1) | bitsofcode",
+      "type": "Course",
+      "url": "https://bitsofco.de/bitsofcode-pwa-part-1-offline-first-with-service-worker/",
+      "level": 2,
+      "author": "bitsofco.de"
+    },
+    {
+      "title": "Let's build a URL shortener in Go - Part I",
+      "type": "Course",
+      "url": "https://www.eddywm.com/lets-build-a-url-shortener-in-go/",
+      "level": 2,
+      "author": "www.eddywm.com"
+    },
+    {
+      "title": "Building a Chat Application in Go with ReactJS | TutorialEdge.net",
+      "type": "Course",
+      "url": "https://tutorialedge.net/projects/chat-system-in-go-and-react/",
+      "level": 2,
+      "author": "tutorialedge.net"
+    },
+    {
+      "title": "How to build a blog from scratch using Golang",
+      "type": "Course",
+      "url": "https://mortenvistisen.com/posts/how-to-create-a-blog-using-golang",
+      "level": 2,
+      "author": "mortenvistisen.com"
+    },
+    {
+      "title": "PHP for Beginners: Building Your First Database-Driven Web App - DEV Community",
+      "type": "Course",
+      "url": "https://dev.to/aslisachin/php-for-beginners-building-your-first-database-driven-web-app-3lmp",
+      "level": 2,
+      "author": "dev.to"
+    },
+    {
+      "title": "How to build a simple, extensible blog with Elixir and Phoenix",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/simple-extensible-blog-built-with-elixir-and-phoenix-61d4dfafabb1/",
+      "level": 2,
+      "author": "www.freecodecamp.org"
+    },
+    {
+      "title": "Building a TypeScript Blog API: A Beginner's Guide - DEV Community",
+      "type": "Course",
+      "url": "https://dev.to/arbythecoder/building-a-typescript-blog-api-a-beginners-guide-259",
+      "level": 2,
+      "author": "dev.to"
+    },
+    {
+      "title": "Learn How AI Agents Are Changing Software Development by Building a Flutter App Using Antigravity and Stitch",
+      "type": "Article",
+      "url": "https://www.freecodecamp.org/news/learn-how-ai-agents-are-changing-development-by-building-a-flutter-app",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "How to build: a v0.dev clone (Next.js, GPT4 & CopilotKit) - DEV Community",
+      "type": "Article",
+      "url": "https://dev.to/copilotkit/i-created-a-v0-clone-with-nextjs-gpt4-copilotkit-3cmb",
+      "level": 2,
+      "author": "DEV Community"
+    },
+    {
+      "title": "How to Build Your Own AI App Builder Like Lovable with Next.js, AWS and Sandboxes",
+      "type": "Article",
+      "url": "https://www.freecodecamp.org/news/build-your-own-ai-app-builder-with-next-js-aws-and-sandboxes",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "Build an F1 Dashboard with Real-Time Collaboration Using v0 and Velt🔥 - DEV Community",
+      "type": "Article",
+      "url": "https://dev.to/astrodevil/build-an-f1-dashboard-with-real-time-collaboration-using-v0-and-velt-1g36",
+      "level": 2,
+      "author": "DEV Community"
+    },
+    {
+      "title": "How to Build an AI Coding Agent with Python and Gemini",
+      "type": "Article",
+      "url": "https://www.freecodecamp.org/news/build-an-ai-coding-agent-with-python-and-gemini",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "Build a Real-Time Social Media App with InsForge, MiniMax, and Next.js - DEV Community",
+      "type": "Article",
+      "url": "https://dev.to/astrodevil/build-a-real-time-social-media-app-with-insforge-minimax-and-nextjs-3jb8",
+      "level": 2,
+      "author": "DEV Community"
+    },
+    {
+      "title": "How to Build an Apollo Style Collaborative CRM with v0 and Velt🔥 - DEV Community",
+      "type": "Article",
+      "url": "https://dev.to/astrodevil/how-to-build-an-apollo-style-collaborative-crm-with-v0-and-velt-2apk",
+      "level": 2,
+      "author": "DEV Community"
+    },
+    {
+      "title": "How to Use Claude AI Agent + Dynamic Web TWAIN to Build a Web Document Scanning App in 10 Minutes - DEV Community",
+      "type": "Article",
+      "url": "https://dev.to/yushulx/how-to-use-claude-ai-agent-dynamic-web-twain-to-build-a-web-document-scanning-app-in-10-minutes-1hec",
+      "level": 2,
+      "author": "DEV Community"
+    },
+    {
+      "title": "The Complete Claude Code Tutorial: Build and Deploy an AI App in an Afternoon - DEV Community",
+      "type": "Article",
+      "url": "https://dev.to/sali_ac161a1b71406354896c/the-complete-claude-code-tutorial-build-and-deploy-an-ai-app-in-an-afternoon-4ij",
+      "level": 2,
+      "author": "DEV Community"
+    },
+    {
+      "title": "Building an Arabic Student Project Platform with Replit Agent - DEV Community",
+      "type": "Article",
+      "url": "https://dev.to/engyounesasaad/building-an-arabic-student-project-platform-with-replit-agent-434f",
+      "level": 2,
+      "author": "DEV Community"
+    },
+    {
+      "title": "How I Used Gemini CLI to Scrape Data and Build a Startup Directory Website - DEV Community",
+      "type": "Article",
+      "url": "https://dev.to/timmydee/how-i-used-gemini-cli-to-scrape-data-and-build-a-startup-directory-website-2hmo",
+      "level": 2,
+      "author": "DEV Community"
+    },
+    {
+      "title": "Building an interactive map with Replit Agent: A software engineer tests vibe-coding efficiency - DEV Community",
+      "type": "Article",
+      "url": "https://dev.to/kenakingkong/building-an-interactive-map-with-replit-agent-a-software-engineer-tests-vibe-coding-efficiency-3068",
+      "level": 2,
+      "author": "DEV Community"
+    },
+    {
+      "title": "Developing Games with React, Redux, and SVG - Part 1 | Auth0",
+      "type": "Course",
+      "url": "https://auth0.com/blog/developing-games-with-react-redux-and-svg-part-1/",
+      "level": 2,
+      "author": "auth0.com"
+    },
+    {
+      "title": "How to Make Your First Roguelike | Envato Tuts+",
+      "type": "Course",
+      "url": "https://gamedevelopment.tutsplus.com/tutorials/how-to-make-your-first-roguelike--gamedev-13677",
+      "level": 2,
+      "author": "gamedevelopment.tutsplus.com"
+    },
+    {
+      "title": "This Is How to Build a Collaborative Text Editor Using Rails",
+      "type": "Course",
+      "url": "https://blog.aha.io/text-editor/",
+      "level": 2,
+      "author": "blog.aha.io"
+    },
+    {
+      "title": "Web application from scratch, Part I — defn.io",
+      "type": "Course",
+      "url": "https://defn.io/2018/02/25/web-app-from-scratch-01/",
+      "level": 2,
+      "author": "defn.io"
+    },
+    {
+      "title": "Build a ride hailing app with React Native | Pusher tutorials",
+      "type": "Course",
+      "url": "https://pusher.com/tutorials/ride-hailing-react-native",
+      "level": 2,
+      "author": "pusher.com"
+    },
+    {
+      "title": "Rust in Detail: Writing Scalable Chat Service from Scratch",
+      "type": "Course",
+      "url": "https://nbaksalyar.github.io/2015/07/10/writing-chat-in-rust.html",
+      "level": 2,
+      "author": "nbaksalyar.github.io"
+    },
+    {
+      "title": "Building with Google Antigravity  |  Google Codelabs",
+      "type": "Course",
+      "url": "https://codelabs.developers.google.com/building-with-google-antigravity?hl=en",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Blogging Platform API Project Idea",
+      "type": "Course",
+      "url": "https://roadmap.sh/projects/blogging-platform-api",
+      "level": 1,
+      "author": "roadmap.sh"
+    },
+    {
+      "title": "Customize Open Source React Components in Bolt",
+      "type": "Course",
+      "url": "https://bolt.new/blog/how-to-customize-open-source-react-components",
+      "level": 2,
+      "author": "Bolt"
+    },
+    {
+      "title": "How to Develop an App with AI: Step-by-Step Guide | Lovable",
+      "type": "Course",
+      "url": "https://lovable.dev/blog/how-to-develop-an-app-with-ai",
+      "level": 2,
+      "author": "Lovable"
+    },
+    {
+      "title": "Todo List API Project Idea",
+      "type": "Course",
+      "url": "https://roadmap.sh/projects/todo-list-api",
+      "level": 1,
+      "author": "roadmap.sh"
+    },
+    {
+      "title": "URL Shortening Service Project Idea",
+      "type": "Course",
+      "url": "https://roadmap.sh/projects/url-shortening-service",
+      "level": 1,
+      "author": "roadmap.sh"
+    },
+    {
+      "title": "Movie Reservation System Project Idea",
+      "type": "Course",
+      "url": "https://roadmap.sh/projects/movie-reservation-system",
+      "level": 1,
+      "author": "roadmap.sh"
+    },
+    {
+      "title": "How to Build an AI-Powered Flutter App with Google Antigravity: A Hands-On Tutorial",
+      "type": "Article",
+      "url": "https://www.freecodecamp.org/news/build-an-ai-powered-flutter-app-with-google-antigravity",
+      "level": 2,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "Building a React Task Manager with Gemini CLI: A Developer''s Story - DEV Community",
+      "type": "Article",
+      "url": "https://dev.to/blamsa0mine/building-a-react-task-manager-with-gemini-cli-a-developers-story-1i37",
+      "level": 2,
+      "author": "DEV Community"
+    },
+    {
+      "title": "Build A Simple Medium Clone using React.js and Node.js",
+      "type": "Course",
+      "url": "https://medium.com/@kris101/clone-medium-on-node-js-and-react-js-731cdfbb6878",
+      "level": 2,
+      "author": "kris101.medium.com"
+    },
+    {
+      "title": "Build a Bookmark Manager App",
+      "type": "Course",
+      "url": "https://github.com/freeCodeCamp/freeCodeCamp/blob/main/curriculum/challenges/english/blocks/lab-bookmark-manager-app/66def5467aee701733aaf8cc.md",
+      "level": 1,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "Write your Own Virtual Machine",
+      "type": "Course",
+      "url": "https://justinmeiners.github.io/lc3-vm/",
+      "level": 2,
+      "author": "jmeiners.com"
+    },
+    {
+      "title": "Clojure hands-on tutorial for beginners: building a spell-checker",
+      "type": "Course",
+      "url": "https://bernhardwenzel.com/articles/clojure-spellchecker/",
+      "level": 2,
+      "author": "bernhardwenzel.com"
+    },
+    {
+      "title": "Tutorial: Fullstack React Native with GraphQL and Authentication",
+      "type": "Course",
+      "url": "https://blog.hasura.io/tutorial-fullstack-react-native-with-graphql-and-authentication-18183d13373a",
+      "level": 2,
+      "author": "hasura.io"
+    },
+    {
+      "title": "ChatBus: build your first multi-user chat room app with Erlang/OTP",
+      "type": "Course",
+      "url": "https://medium.com/@kansi/chatbus-build-your-first-multi-user-chat-room-app-with-erlang-otp-b55f72064901",
+      "level": 2,
+      "author": "medium.com"
+    },
+    {
+      "title": "How to Build a Chat Application using React, Redux, Redux-Saga, and Web Sockets",
+      "type": "Course",
+      "url": "https://medium.freecodecamp.org/how-to-build-a-chat-application-using-react-redux-redux-saga-and-web-sockets-47423e4bc21a",
+      "level": 2,
+      "author": "freecodecamp.org"
+    },
+    {
+      "title": "Build Rebuilds: Interactive particle effects with hand tracking",
+      "type": "Course",
+      "url": "https://bolt.new/blog/how-to-build-a-particle-cloud-system-in-bolt",
+      "level": 2,
+      "author": "Bolt"
+    },
+    {
+      "title": "Build a Digital Pet Game",
+      "type": "Course",
+      "url": "https://github.com/freeCodeCamp/freeCodeCamp/blob/main/curriculum/challenges/english/blocks/lab-digital-pet-game/68c362b379059c388d3874f2.md",
+      "level": 1,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "Build your first app with agent mode",
+      "type": "Course",
+      "url": "https://code.visualstudio.com/learn/foundations/build-your-first-app-with-agent-mode",
+      "level": 2,
+      "author": "Microsoft"
+    },
+    {
+      "title": "Task Tracker CLI",
+      "type": "Course",
+      "url": "https://roadmap.sh/projects/task-tracker",
+      "level": 1,
+      "author": "roadmap.sh"
+    },
+    {
+      "title": "Build a Sorting Visualizer",
+      "type": "Course",
+      "url": "https://github.com/freeCodeCamp/freeCodeCamp/blob/main/curriculum/challenges/english/blocks/lab-sorting-visualizer/6716249b5405164036fd0b0d.md",
+      "level": 1,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "Build a Markdown to HTML Converter",
+      "type": "Course",
+      "url": "https://github.com/freeCodeCamp/freeCodeCamp/blob/main/curriculum/challenges/english/blocks/lab-markdown-to-html-converter/66f55eac933ff64ce654ca74.md",
+      "level": 1,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "Build a RegEx Sandbox",
+      "type": "Course",
+      "url": "https://github.com/freeCodeCamp/freeCodeCamp/blob/main/curriculum/challenges/english/blocks/lab-regex-sandbox/66e028680eca7d21db7e1aee.md",
+      "level": 1,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "🪐 Build & Ship an AI App with Antigravity  |  Google Codelabs",
+      "type": "Course",
+      "url": "https://codelabs.developers.google.com/codelabs/coding-jam/instructions?hl=en",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Build a Book Inventory App",
+      "type": "Course",
+      "url": "https://github.com/freeCodeCamp/freeCodeCamp/blob/main/curriculum/challenges/english/blocks/lab-book-inventory-app/66a207974c806a19d6607073.md",
+      "level": 1,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "Plan and Build Apps with Gemini CLI Conductor  |  Google Codelabs",
+      "type": "Course",
+      "url": "https://codelabs.developers.google.com/next26/advanced-planning",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Build a Flashcard Quiz App",
+      "type": "Course",
+      "url": "https://github.com/freeCodeCamp/freeCodeCamp/blob/main/curriculum/challenges/english/blocks/lab-flashcard-quiz-app/69b868127999e97f1903f8e1.md",
+      "level": 1,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "Build a Survey Form",
+      "type": "Course",
+      "url": "https://github.com/freeCodeCamp/freeCodeCamp/blob/main/curriculum/challenges/english/blocks/lab-survey-form/587d78af367417b2b2512b03.md",
+      "level": 1,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "Build a Theme Switcher",
+      "type": "Course",
+      "url": "https://github.com/freeCodeCamp/freeCodeCamp/blob/main/curriculum/challenges/english/blocks/lab-theme-switcher/687ad7be1ff45032ccf1d92f.md",
+      "level": 1,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "Build a Tic-Tac-Toe Game",
+      "type": "Course",
+      "url": "https://github.com/freeCodeCamp/freeCodeCamp/blob/main/curriculum/challenges/english/blocks/lab-tic-tac-toe/67e3a6b7f60b4085588189e6.md",
+      "level": 1,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "Build a Drum Machine",
+      "type": "Course",
+      "url": "https://github.com/freeCodeCamp/freeCodeCamp/blob/main/curriculum/challenges/english/blocks/lab-drum-machine/6762ec275cef87635acc4fe3.md",
+      "level": 1,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "Deploy an Application with Gemini CLI and CI/CD Skills  |  Google Codelabs",
+      "type": "Course",
+      "url": "https://codelabs.developers.google.com/next26/cicd-skills",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Build a Multimedia Player",
+      "type": "Course",
+      "url": "https://github.com/freeCodeCamp/freeCodeCamp/blob/main/curriculum/challenges/english/blocks/lab-multimedia-player/67fccc2463253b213a000142.md",
+      "level": 1,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "Build a Quiz Game",
+      "type": "Course",
+      "url": "https://github.com/freeCodeCamp/freeCodeCamp/blob/main/curriculum/challenges/english/blocks/lab-quiz-game/66f17db06803d11a1bd19a20.md",
+      "level": 1,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "Build a Stylized To-Do list",
+      "type": "Course",
+      "url": "https://github.com/freeCodeCamp/freeCodeCamp/blob/main/curriculum/challenges/english/blocks/lab-stylized-to-do-list/66c051d13a6a20255a963695.md",
+      "level": 1,
+      "author": "freeCodeCamp"
+    },
+    {
+      "title": "Build a Record Collection",
+      "type": "Course",
+      "url": "https://github.com/freeCodeCamp/freeCodeCamp/blob/main/curriculum/challenges/english/blocks/lab-record-collection/56533eb9ac21ba0edf2244cf.md",
+      "level": 1,
+      "author": "freeCodeCamp"
     }
   ]
 }

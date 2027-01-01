@@ -2162,12 +2162,6 @@
       "author": "Godot"
     },
     {
-      "title": "Reducing stutter from shader (pipeline) compilations",
-      "type": "Docs",
-      "url": "https://docs.godotengine.org/en/stable/tutorials/performance/pipeline_compilations.html",
-      "author": "Godot"
-    },
-    {
       "title": "Upgrading from Godot 4.1 to Godot 4.2",
       "type": "Docs",
       "url": "https://docs.godotengine.org/en/stable/tutorials/migrating/upgrading_to_godot_4.2.html",
@@ -2225,12 +2219,6 @@
       "title": "Mobile VR",
       "type": "Docs",
       "url": "https://docs.godotengine.org/en/stable/tutorials/xr/mobilevr_intro.html",
-      "author": "Godot"
-    },
-    {
-      "title": "Your first 2D shader",
-      "type": "Docs",
-      "url": "https://docs.godotengine.org/en/stable/tutorials/shaders/your_first_shader/your_first_2d_shader.html",
       "author": "Godot"
     },
     {
@@ -3539,6 +3527,279 @@
       "url": "https://arcade.makecode.com/tutorials/chase-the-pizza",
       "author": "Microsoft MakeCode",
       "level": 1
+    },
+    {
+      "title": "Your First Shader from ZERO in Godot 4 | GDQuest Library",
+      "type": "Article",
+      "url": "https://www.gdquest.com/library/first_shader_godot4_portal/",
+      "level": 2,
+      "author": "www.gdquest.com"
+    },
+    {
+      "title": "Character Customization · GDQuest",
+      "type": "Article",
+      "url": "https://www.gdquest.com/tutorial/godot/2d/character-customization/",
+      "level": 2,
+      "author": "www.gdquest.com"
+    },
+    {
+      "title": "Dance Party",
+      "type": "Course",
+      "url": "https://arcade.makecode.com/lessons/dance-party",
+      "level": 1,
+      "author": "Microsoft MakeCode"
+    },
+    {
+      "title": "Introducing World3D · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/world3d/introducing-world3d",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Cherry Pickr",
+      "type": "Course",
+      "url": "https://arcade.makecode.com/lessons/cherry-pickr",
+      "level": 1,
+      "author": "Microsoft MakeCode"
+    },
+    {
+      "title": "Tiled Lighting for Hundreds of Lights · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/world3d/tiled-lights",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Tilemap First-Person Dungeon · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/world3d/tilemap-dungeon",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "High-Resolution Multi-Room Dungeon · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/world3d/high-resolution-dungeon",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "3D Primitives and Shapes · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/world3d/shapes",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Texture Repeat, Scroll, and Animated Frames · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/world3d/texture-repeat-and-scroll",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Alpha-Tested and Sorted Transparency · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/world3d/transparency",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Low-Resolution Retro Rendering · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/world3d/low-resolution",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Per-Face Box Frames · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/world3d/box-frames",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Orthographic Camera and Isometric Picking · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/world3d/orthographic-camera",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Create HUD meters | Documentation - Roblox Creator Hub",
+      "type": "Course",
+      "url": "https://create.roblox.com/docs/tutorials/use-case-tutorials/ui/create-hud-meters",
+      "level": 2,
+      "author": "Roblox"
+    },
+    {
+      "title": "Create interactive UI | Documentation - Roblox Creator Hub",
+      "type": "Course",
+      "url": "https://create.roblox.com/docs/tutorials/use-case-tutorials/ui/interactive-ui",
+      "level": 2,
+      "author": "Roblox"
+    },
+    {
+      "title": "Add 2D audio | Documentation - Roblox Creator Hub",
+      "type": "Course",
+      "url": "https://create.roblox.com/docs/tutorials/use-case-tutorials/audio/add-2D-audio",
+      "level": 2,
+      "author": "Roblox"
+    },
+    {
+      "title": "Enhance indoor environments with realistic lighting | Documentation - Roblox Creator Hub",
+      "type": "Course",
+      "url": "https://create.roblox.com/docs/tutorials/use-case-tutorials/lighting/enhance-indoor-environments",
+      "level": 2,
+      "author": "Roblox"
+    },
+    {
+      "title": "Create waterfalls with VFX | Documentation - Roblox Creator Hub",
+      "type": "Course",
+      "url": "https://create.roblox.com/docs/tutorials/use-case-tutorials/vfx/create-waterfalls",
+      "level": 2,
+      "author": "Roblox"
+    },
+    {
+      "title": "Create volcanic eruptions with VFX | Documentation - Roblox Creator Hub",
+      "type": "Course",
+      "url": "https://create.roblox.com/docs/tutorials/use-case-tutorials/vfx/create-volcanoes",
+      "level": 2,
+      "author": "Roblox"
+    },
+    {
+      "title": "Create moving objects | Documentation - Roblox Creator Hub",
+      "type": "Course",
+      "url": "https://create.roblox.com/docs/tutorials/use-case-tutorials/physics/create-moving-objects",
+      "level": 2,
+      "author": "Roblox"
+    },
+    {
+      "title": "Create spinning objects | Documentation - Roblox Creator Hub",
+      "type": "Course",
+      "url": "https://create.roblox.com/docs/tutorials/use-case-tutorials/physics/create-spinning-objects",
+      "level": 2,
+      "author": "Roblox"
+    },
+    {
+      "title": "Create character animations | Documentation - Roblox Creator Hub",
+      "type": "Course",
+      "url": "https://create.roblox.com/docs/tutorials/use-case-tutorials/animation/create-an-animation",
+      "level": 2,
+      "author": "Roblox"
+    },
+    {
+      "title": "Create a custom leaderboard with ordered data stores | Documentation - Roblox Creator Hub",
+      "type": "Course",
+      "url": "https://create.roblox.com/docs/tutorials/use-case-tutorials/data-storage/create-leaderboard",
+      "level": 2,
+      "author": "Roblox"
+    },
+    {
+      "title": "Add 3D audio | Documentation - Roblox Creator Hub",
+      "type": "Course",
+      "url": "https://create.roblox.com/docs/tutorials/use-case-tutorials/audio/add-3D-audio",
+      "level": 2,
+      "author": "Roblox"
+    },
+    {
+      "title": "Enhance outdoor environments with realistic lighting | Documentation - Roblox Creator Hub",
+      "type": "Course",
+      "url": "https://create.roblox.com/docs/tutorials/use-case-tutorials/lighting/enhance-outdoor-environments",
+      "level": 2,
+      "author": "Roblox"
+    },
+    {
+      "title": "Save player data with standard data stores | Documentation - Roblox Creator Hub",
+      "type": "Course",
+      "url": "https://create.roblox.com/docs/tutorials/use-case-tutorials/data-storage/save-player-data",
+      "level": 2,
+      "author": "Roblox"
+    },
+    {
+      "title": "Assemble modular environments | Documentation - Roblox Creator Hub",
+      "type": "Course",
+      "url": "https://create.roblox.com/docs/tutorials/use-case-tutorials/modeling/assemble-modular-environments",
+      "level": 2,
+      "author": "Roblox"
+    },
+    {
+      "title": "Play character animations | Documentation - Roblox Creator Hub",
+      "type": "Course",
+      "url": "https://create.roblox.com/docs/tutorials/use-case-tutorials/animation/play-character-animations",
+      "level": 2,
+      "author": "Roblox"
+    },
+    {
+      "title": "Create neon signs | Documentation - Roblox Creator Hub",
+      "type": "Course",
+      "url": "https://create.roblox.com/docs/tutorials/use-case-tutorials/modeling/create-neon-signs",
+      "level": 2,
+      "author": "Roblox"
+    },
+    {
+      "title": "Proximity prompts | Documentation - Roblox Creator Hub",
+      "type": "Course",
+      "url": "https://create.roblox.com/docs/tutorials/use-case-tutorials/ui/proximity-prompts",
+      "level": 2,
+      "author": "Roblox"
+    },
+    {
+      "title": "Create score bars | Documentation - Roblox Creator Hub",
+      "type": "Course",
+      "url": "https://create.roblox.com/docs/tutorials/use-case-tutorials/ui/create-a-score-bar",
+      "level": 2,
+      "author": "Roblox"
+    },
+    {
+      "title": "Detect user input | Documentation - Roblox Creator Hub",
+      "type": "Course",
+      "url": "https://create.roblox.com/docs/tutorials/use-case-tutorials/input-and-camera/detect-user-input",
+      "level": 2,
+      "author": "Roblox"
+    },
+    {
+      "title": "Collect the Clovers",
+      "type": "Course",
+      "url": "https://arcade.makecode.com/tutorials/collect-the-clovers",
+      "level": 1,
+      "author": "Microsoft MakeCode"
+    },
+    {
+      "title": "Let it Snow",
+      "type": "Course",
+      "url": "https://arcade.makecode.com/tutorials/snow",
+      "level": 1,
+      "author": "Microsoft MakeCode"
+    },
+    {
+      "title": "Flee My Valentine",
+      "type": "Course",
+      "url": "https://arcade.makecode.com/tutorials/valentine",
+      "level": 1,
+      "author": "Microsoft MakeCode"
+    },
+    {
+      "title": "Stack'em Smurfs",
+      "type": "Course",
+      "url": "https://arcade.makecode.com/tutorials/stackem-smurfs",
+      "level": 1,
+      "author": "Microsoft MakeCode"
+    },
+    {
+      "title": "Winter Wonderland",
+      "type": "Course",
+      "url": "https://arcade.makecode.com/tutorials/winter",
+      "level": 1,
+      "author": "Microsoft MakeCode"
+    },
+    {
+      "title": "Bubble Stacking with Joy",
+      "type": "Course",
+      "url": "https://arcade.makecode.com/tutorials/bubbles",
+      "level": 1,
+      "author": "Microsoft MakeCode"
     }
   ]
 }

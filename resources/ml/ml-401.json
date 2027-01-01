@@ -1706,6 +1706,3597 @@
       "url": "https://training.galaxyproject.org/training-material/topics/data-science/tutorials/python-plotting/tutorial.html",
       "author": "Galaxy Training Network",
       "level": 2
+    },
+    {
+      "title": "Symbolic Learning in Python and Julia",
+      "type": "Repo",
+      "url": "https://github.com/MilesCranmer/PySR",
+      "level": 3,
+      "author": "MilesCranmer"
+    },
+    {
+      "title": "NeuralPLexer:  State-specific protein-ligand complex structure prediction with a multi-scale deep generative model",
+      "type": "Repo",
+      "url": "https://github.com/zrqiao/NeuralPLexer",
+      "level": 3,
+      "author": "zrqiao"
+    },
+    {
+      "title": "Finite elements for simulation intelligence: a GPU finite element engine in JAX, differentiable by the adjoint, batched by vmap, callable as a Tesseract",
+      "type": "Repo",
+      "url": "https://github.com/Naruki-Ichihara/feax",
+      "level": 3,
+      "author": "Naruki-Ichihara"
+    },
+    {
+      "title": "TorchLean is the first unified Lean 4 framework for neural-network specification, execution, and verification.",
+      "type": "Repo",
+      "url": "https://github.com/lean-dojo/TorchLean",
+      "level": 3,
+      "author": "lean-dojo"
+    },
+    {
+      "title": "Learning tailored iterative algorithms for AC power flow - from Newton-Raphson and Krylov subspaces to learned solvers, one notebook at a time.",
+      "type": "Repo",
+      "url": "https://github.com/panas-bhattarai/learned-iterative-solvers-acpf",
+      "level": 3,
+      "author": "panas-bhattarai"
+    },
+    {
+      "title": "Graph Neural Networks for Irregular Time Series",
+      "type": "Repo",
+      "url": "https://github.com/mims-harvard/Raindrop",
+      "level": 3,
+      "author": "mims-harvard"
+    },
+    {
+      "title": "pyWATTS: Python Workflow Automation Tool for Time-Series",
+      "type": "Repo",
+      "url": "https://github.com/KIT-IAI/pyWATTS",
+      "level": 3,
+      "author": "KIT-IAI"
+    },
+    {
+      "title": "Deep and online learning with spiking neural networks in Python",
+      "type": "Repo",
+      "url": "https://github.com/jeshraghian/snntorch",
+      "level": 3,
+      "author": "jeshraghian"
+    },
+    {
+      "title": "[AAAI-23 Oral] Official implementation of the paper \"Are Transformers Effective for Time Series Forecasting?\"",
+      "type": "Repo",
+      "url": "https://github.com/cure-lab/LTSF-Linear",
+      "level": 3,
+      "author": "cure-lab"
+    },
+    {
+      "title": "Time series forecasting with PyTorch",
+      "type": "Repo",
+      "url": "https://github.com/jdb78/pytorch-forecasting",
+      "level": 3,
+      "author": "jdb78"
+    },
+    {
+      "title": "tfts: Time Series Deep Learning Models in TensorFlow",
+      "type": "Repo",
+      "url": "https://github.com/LongxingTan/Time-series-prediction",
+      "level": 3,
+      "author": "LongxingTan"
+    },
+    {
+      "title": "A Full-Pipeline Automated Time Series (AutoTS) Analysis Toolkit.",
+      "type": "Repo",
+      "url": "https://github.com/DataCanvasIO/HyperTS",
+      "level": 3,
+      "author": "DataCanvasIO"
+    },
+    {
+      "title": "An offical implementation of PatchTST: \"A Time Series is Worth 64 Words: Long-term Forecasting with Transformers.\" (ICLR 2023) https://arxiv.org/abs/2211.14730",
+      "type": "Repo",
+      "url": "https://github.com/yuqinie98/PatchTST",
+      "level": 3,
+      "author": "yuqinie98"
+    },
+    {
+      "title": "A statistical library designed to fill the void in Python's time series analysis capabilities, including the equivalent of R's auto.arima function.",
+      "type": "Repo",
+      "url": "https://github.com/alkaline-ml/pmdarima",
+      "level": 3,
+      "author": "alkaline-ml"
+    },
+    {
+      "title": "Semantic Image Clustering",
+      "type": "Course",
+      "url": "https://keras.io/examples/vision/semantic_image_clustering",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "An AI-powered field boundary delineation toolkit combining satellite foundation models, embeddings, and global training data for accurate agricultural parcel/field boundary mapping.",
+      "type": "Repo",
+      "url": "https://github.com/montimaj/agribound",
+      "level": 3,
+      "author": "montimaj"
+    },
+    {
+      "title": "AI-powered ab initio biomolecular dynamics simulation",
+      "type": "Repo",
+      "url": "https://github.com/microsoft/AI2BMD",
+      "level": 3,
+      "author": "microsoft"
+    },
+    {
+      "title": "Physics-informed neural networks from the derivatives up -- exact autograd PDE residuals in PyTorch, every problem measured against a closed-form or independently computed ground truth",
+      "type": "Repo",
+      "url": "https://github.com/porth-bot/pinn-from-scratch",
+      "level": 3,
+      "author": "porth-bot"
+    },
+    {
+      "title": "Physics-Informed Neural Network workbench for transient heat-transfer simulation, temperature prediction, and GPU-accelerated scientific computing.",
+      "type": "Repo",
+      "url": "https://github.com/Subodh-17/THERMOSIM-AI",
+      "level": 3,
+      "author": "Subodh-17"
+    },
+    {
+      "title": "SILVA Networks is a Python package for extended deep equilibrium layers, fixed-point solvers, implicit differentiation, structured operators, diagnostics, and reproducible research notebooks.",
+      "type": "Repo",
+      "url": "https://github.com/jseluis/silva-networks",
+      "level": 3,
+      "author": "jseluis"
+    },
+    {
+      "title": "This is the official code and supplementary materials for our AAAI-2024 paper: MASTER: Market-Guided Stock Transformer for Stock Price Forecasting. MASTER is a stock transformer for stock price forecasting, which models the momentary and cross-time stock correlation and guide feature selection with market information.",
+      "type": "Repo",
+      "url": "https://github.com/SJTU-DMTai/MASTER",
+      "level": 3,
+      "author": "SJTU-DMTai"
+    },
+    {
+      "title": "The GitHub repository for the paper: “Time Series is a Special Sequence: Forecasting with Sample Convolution and Interaction“. (NeurIPS 2022)",
+      "type": "Repo",
+      "url": "https://github.com/cure-lab/SCINet",
+      "level": 3,
+      "author": "cure-lab"
+    },
+    {
+      "title": "TensorFlow code and pre-trained models for BERT",
+      "type": "Repo",
+      "url": "https://github.com/google-research/bert",
+      "level": 3,
+      "author": "google-research"
+    },
+    {
+      "title": "A Python toolkit/library for real-world machine/deep learning & data mining on partially-observed time series, with 50+ SOTA neural network models for scientific analysis tasks (imputation, classification, clustering, forecasting, anomaly detection, cleaning) on incomplete industrial irregularly-sampled multivariate TS with NaN missing values",
+      "type": "Repo",
+      "url": "https://github.com/WenjieDu/PyPOTS",
+      "level": 3,
+      "author": "WenjieDu"
+    },
+    {
+      "title": "A library for solving differential equations using neural networks based on PyTorch, used by multiple research groups around the world, including at Harvard IACS.",
+      "type": "Repo",
+      "url": "https://github.com/NeuroDiffGym/neurodiffeq",
+      "level": 3,
+      "author": "NeuroDiffGym"
+    },
+    {
+      "title": "PDEBench: An Extensive Benchmark for Scientific Machine Learning",
+      "type": "Repo",
+      "url": "https://github.com/pdebench/PDEBench",
+      "level": 3,
+      "author": "pdebench"
+    },
+    {
+      "title": "Lightweight and scalable framework for Reinforcement Learning",
+      "type": "Repo",
+      "url": "https://github.com/cselab/smarties",
+      "level": 3,
+      "author": "cselab"
+    },
+    {
+      "title": "Pinneaple is an open-source Physics AI toolkit for Physics-Informed Neural Networks (PINNs), scientific ML, geometry processing, solvers, and reproducible training pipelines.",
+      "type": "Repo",
+      "url": "https://github.com/PINNeAPPle-Labs/PINNeAPPle",
+      "level": 3,
+      "author": "PINNeAPPle-Labs"
+    },
+    {
+      "title": "Search 2.3M ML and AI papers (arXiv, OpenReview), benchmark leaderboards, linked GitHub code and Hugging Face datasets/models, research directions, authors, and conference schedules.",
+      "type": "Repo",
+      "url": "https://github.com/tiptreesystems/lacuna-research-mcp",
+      "level": 3,
+      "author": "tiptreesystems"
+    },
+    {
+      "title": "Neural networks for cryo-EM reconstruction",
+      "type": "Repo",
+      "url": "https://github.com/ml-struct-bio/cryodrgn",
+      "level": 3,
+      "author": "ml-struct-bio"
+    },
+    {
+      "title": "Pipeline for particle picking in cryo-electron microscopy images using convolutional neural networks trained from positive and unlabeled examples. Also featuring micrograph and tomogram denoising with DNNs.",
+      "type": "Repo",
+      "url": "https://github.com/tbepler/topaz",
+      "level": 3,
+      "author": "tbepler"
+    },
+    {
+      "title": "A deep learning framework for molecular docking",
+      "type": "Repo",
+      "url": "https://github.com/gnina/gnina",
+      "level": 3,
+      "author": "gnina"
+    },
+    {
+      "title": "EQTransformer, a python package for earthquake signal detection and phase picking using AI.",
+      "type": "Repo",
+      "url": "https://github.com/smousavi05/EQTransformer",
+      "level": 3,
+      "author": "smousavi05"
+    },
+    {
+      "title": "A 13 module course on neural operators, from the convolution theorem to a physics foundation model. HTML lessons, notebooks, and three labs whose numbers all come from real runs.",
+      "type": "Repo",
+      "url": "https://github.com/az9713/neural-operator-tutorial",
+      "level": 3,
+      "author": "az9713"
+    },
+    {
+      "title": "Multi-paradigm PyTorch framework for MRI reconstruction and generative modelling: GAN, diffusion, VAE, flow, Mamba/SSM and physics-driven paradigms behind one audited, frozen-config training interface.",
+      "type": "Repo",
+      "url": "https://github.com/adnaneGdihi/spectraMR",
+      "level": 3,
+      "author": "adnaneGdihi"
+    },
+    {
+      "title": "Physics-informed neural networks from scratch: PDEs, spectral bias and an inverse problem (Burgers' viscosity) with a multi-seed noise study",
+      "type": "Repo",
+      "url": "https://github.com/Pankaj837/SOC_PINNs",
+      "level": 3,
+      "author": "Pankaj837"
+    },
+    {
+      "title": "Differentiable controlled differential equation solvers for PyTorch with GPU support and memory-efficient adjoint backpropagation.",
+      "type": "Repo",
+      "url": "https://github.com/patrick-kidger/torchcde",
+      "level": 3,
+      "author": "patrick-kidger"
+    },
+    {
+      "title": "Dimensionless learning",
+      "type": "Repo",
+      "url": "https://github.com/xiaoyuxie-vico/PyDimension",
+      "level": 3,
+      "author": "xiaoyuxie-vico"
+    },
+    {
+      "title": "Toolkit for linearizing PDFs for LLM datasets/training",
+      "type": "Repo",
+      "url": "https://github.com/allenai/olmocr",
+      "level": 3,
+      "author": "allenai"
+    },
+    {
+      "title": "A machine learning software for extracting information from scholarly documents",
+      "type": "Repo",
+      "url": "https://github.com/kermitt2/grobid",
+      "level": 3,
+      "author": "kermitt2"
+    },
+    {
+      "title": "PLACER is graph neural network for local prediction of protein-ligand conformational ensembles.",
+      "type": "Repo",
+      "url": "https://github.com/baker-laboratory/PLACER",
+      "level": 3,
+      "author": "baker-laboratory"
+    },
+    {
+      "title": "DeepSphere: a graph-based spherical CNN (PyTorch)",
+      "type": "Repo",
+      "url": "https://github.com/deepsphere/deepsphere-pytorch",
+      "level": 3,
+      "author": "deepsphere"
+    },
+    {
+      "title": "[ICML 2025] OneForecast: A Universal Framework for Global and Regional Weather Forecasting",
+      "type": "Repo",
+      "url": "https://github.com/YuanGao-YG/OneForecast",
+      "level": 3,
+      "author": "YuanGao-YG"
+    },
+    {
+      "title": "TorchGeo: datasets, samplers, transforms, and pre-trained models for geospatial data",
+      "type": "Repo",
+      "url": "https://github.com/torchgeo/torchgeo",
+      "level": 3,
+      "author": "torchgeo"
+    },
+    {
+      "title": "GitHub - aayushacharya/climatekg",
+      "type": "Repo",
+      "url": "https://github.com/aayushacharya/climatekg",
+      "level": 3,
+      "author": "aayushacharya"
+    },
+    {
+      "title": "AgML is a centralized framework for agricultural machine learning. AgML provides access to public agricultural datasets for common agricultural deep learning tasks, with standard benchmarks and pretrained models, as well the ability to generate synthetic data and annotations.",
+      "type": "Repo",
+      "url": "https://github.com/Project-AgML/AgML",
+      "level": 3,
+      "author": "Project-AgML"
+    },
+    {
+      "title": "BirdNET analyzer for scientific audio data processing.",
+      "type": "Repo",
+      "url": "https://github.com/birdnet-team/BirdNET-Analyzer",
+      "level": 3,
+      "author": "birdnet-team"
+    },
+    {
+      "title": "PaddleScience is SDK and library for developing AI-driven scientific computing applications based on PaddlePaddle.",
+      "type": "Repo",
+      "url": "https://github.com/PaddlePaddle/PaddleScience",
+      "level": 3,
+      "author": "PaddlePaddle"
+    },
+    {
+      "title": "Solve forward and inverse problems related to partial differential equations using finite basis physics-informed neural networks (FBPINNs)",
+      "type": "Repo",
+      "url": "https://github.com/benmoseley/FBPINNs",
+      "level": 3,
+      "author": "benmoseley"
+    },
+    {
+      "title": "Scientific machine learning for JAX/Flax NNX: neural operators (FNO family, DeepONet, PINO, UNO), physics-informed networks (PINN, FBPINN, XPINN), E(3)-equivariant atomistic potentials (SchNet, PaiNN, NequIP), differentiable Kohn-Sham DFT, SINDy equation discovery, uncertainty quantification (conformal, GPs, SBI), PDEBench benchmarking.",
+      "type": "Repo",
+      "url": "https://github.com/avitai/opifex",
+      "level": 3,
+      "author": "avitai"
+    },
+    {
+      "title": "Surrogate modeling and optimization for scientific machine learning (SciML)",
+      "type": "Repo",
+      "url": "https://github.com/SciML/Surrogates.jl",
+      "level": 3,
+      "author": "SciML"
+    },
+    {
+      "title": "Notebook-first Fourier Neural Operator study for real NOAA OISST forecasting",
+      "type": "Repo",
+      "url": "https://github.com/DiogoRibeiro7/oisst-fourier-neural-operator",
+      "level": 3,
+      "author": "DiogoRibeiro7"
+    },
+    {
+      "title": "Reproducible KENO-Krylov neural operator for zero-shot cross-topology DC power flow, with executable notebooks and benchmark results.",
+      "type": "Repo",
+      "url": "https://github.com/Guldek1987/keno-krylov-zero-shot-dc",
+      "level": 3,
+      "author": "Guldek1987"
+    },
+    {
+      "title": "OroFlow-3km: 73.3M pure-PyTorch Terrain-Aware Residual Rectified Flow for 25 km -> 3 km ERA5-to-HRRR weather downscaling (41 ms, ~2 GB VRAM)",
+      "type": "Repo",
+      "url": "https://github.com/Divi19/Oro_Flow",
+      "level": 3,
+      "author": "Divi19"
+    },
+    {
+      "title": "[NeurIPS 2021] Galerkin Transformer: Neural Operator built on Attention for PDEs",
+      "type": "Repo",
+      "url": "https://github.com/scaomath/galerkin-transformer",
+      "level": 3,
+      "author": "scaomath"
+    },
+    {
+      "title": "A package for computing data-driven approximations to the Koopman operator.",
+      "type": "Repo",
+      "url": "https://github.com/dynamicslab/pykoopman",
+      "level": 3,
+      "author": "dynamicslab"
+    },
+    {
+      "title": "Validate scientific claims en masse.",
+      "type": "Repo",
+      "url": "https://github.com/bricee98/Valsci",
+      "level": 3,
+      "author": "bricee98"
+    },
+    {
+      "title": "Kolmogorov Arnold Networks",
+      "type": "Repo",
+      "url": "https://github.com/KindXiaoming/pykan",
+      "level": 3,
+      "author": "KindXiaoming"
+    },
+    {
+      "title": "A fast, differentiable, JIT-free, debugging-friendly finite element library for PyTorch.",
+      "type": "Repo",
+      "url": "https://github.com/camlab-ethz/TensorMesh",
+      "level": 3,
+      "author": "camlab-ethz"
+    },
+    {
+      "title": "sbi is a Python package for simulation-based inference, designed to meet the needs of both researchers and practitioners. Whether you need fine-grained control or an easy-to-use interface, sbi has you covered.",
+      "type": "Repo",
+      "url": "https://github.com/sbi-dev/sbi",
+      "level": 3,
+      "author": "sbi-dev"
+    },
+    {
+      "title": "Pretrained universal neural network potential for  charge-informed atomistic modeling https://chgnet.lbl.gov",
+      "type": "Repo",
+      "url": "https://github.com/CederGroupHub/chgnet",
+      "level": 3,
+      "author": "CederGroupHub"
+    },
+    {
+      "title": "Deep-Learning framework for Engineering AI. Built on transformer building blocks, it delivers the full engineering stack, allowing teams to build,  train, and operate industrial simulation models across engineering verticals.",
+      "type": "Repo",
+      "url": "https://github.com/Emmi-AI/noether",
+      "level": 3,
+      "author": "Emmi-AI"
+    },
+    {
+      "title": "LOGOS (Language Of Generative Objects in Science) is the first multi-domain generative foundation model for the natural sciences built on a unified scientific grammar, enabling unified generative modeling across scientific domains under a purely autoregressive paradigm.",
+      "type": "Repo",
+      "url": "https://github.com/LOGOS-Hub/LOGOS",
+      "level": 3,
+      "author": "LOGOS-Hub"
+    },
+    {
+      "title": "A PyTorch-based framework for Quantum Classical Simulation, Quantum Machine Learning, Quantum Neural Networks, Parameterized Quantum Circuits with support for easy deployments on real quantum computers.",
+      "type": "Repo",
+      "url": "https://github.com/mit-han-lab/torchquantum",
+      "level": 3,
+      "author": "mit-han-lab"
+    },
+    {
+      "title": "Physics-Informed Neural networks for Advanced modeling",
+      "type": "Repo",
+      "url": "https://github.com/PINA-org/PINA",
+      "level": 3,
+      "author": "PINA-org"
+    },
+    {
+      "title": "UFF CAPES/DAAD minicourse: finite elements, FEniCS, machine learning, and neural PDE solvers. Slides, experiments, and an interactive notebook.",
+      "type": "Repo",
+      "url": "https://github.com/danielfdzm/minicourse-uff-capes-daad",
+      "level": 3,
+      "author": "danielfdzm"
+    },
+    {
+      "title": "Physics-informed Graph Neural Network (ARHCFGraphNet) for modal analysis and FEM eigensolver warm-starting of Anti-Resonant Hollow-Core Fibers: 20 parametric designs, graph PDFs, optimization logs, and code.",
+      "type": "Repo",
+      "url": "https://github.com/dgarcia2025/GNN-for-AR-HCF-FEM-warmstart",
+      "level": 3,
+      "author": "dgarcia2025"
+    },
+    {
+      "title": "Automated single-GPU experiments in training physics-informed neural networks to solve partial differential equations.",
+      "type": "Repo",
+      "url": "https://github.com/gokayfem/autopinn",
+      "level": 3,
+      "author": "gokayfem"
+    },
+    {
+      "title": "Spectrum-Matched Circuit Design (SMCD) for quantum-assisted physics-informed neural networks, tested with 12 pre-registered, mechanically adjudicated predictions. WISER 2026 BQP Challenge finalist.",
+      "type": "Repo",
+      "url": "https://github.com/Mannava-Daasaradhi/QAPINN_Spectra",
+      "level": 3,
+      "author": "Mannava-Daasaradhi"
+    },
+    {
+      "title": "Elegant and Performant Deep Learning",
+      "type": "Repo",
+      "url": "https://github.com/LuxDL/Lux.jl",
+      "level": 3,
+      "author": "LuxDL"
+    },
+    {
+      "title": "A library for Koopman Neural Operator with Pytorch.",
+      "type": "Repo",
+      "url": "https://github.com/Koopman-Laboratory/KoopmanLab",
+      "level": 3,
+      "author": "Koopman-Laboratory"
+    },
+    {
+      "title": "Official implementation of our ICLR 2023 paper \"Crossformer: Transformer Utilizing Cross-Dimension Dependency for Multivariate Time Series Forecasting\"",
+      "type": "Repo",
+      "url": "https://github.com/Thinklab-SJTU/Crossformer",
+      "level": 3,
+      "author": "Thinklab-SJTU"
+    },
+    {
+      "title": "A unified framework for machine learning with time series",
+      "type": "Repo",
+      "url": "https://github.com/alan-turing-institute/sktime",
+      "level": 3,
+      "author": "alan-turing-institute"
+    },
+    {
+      "title": "Large-scale Time-series Dataset Towards Next-Generation Global Station Weather Forecasting Benchmark",
+      "type": "Repo",
+      "url": "https://github.com/taohan10200/WEATHER-5K",
+      "level": 3,
+      "author": "taohan10200"
+    },
+    {
+      "title": "Recipes for reproducing Analysis-Ready & Cloud Optimized (ARCO) ERA5 datasets.",
+      "type": "Repo",
+      "url": "https://github.com/google-research/arco-era5",
+      "level": 3,
+      "author": "google-research"
+    },
+    {
+      "title": "Run AI-based weather forecasting models with ECMWF data",
+      "type": "Repo",
+      "url": "https://github.com/ecmwf-lab/ai-models",
+      "level": 3,
+      "author": "ecmwf-lab"
+    },
+    {
+      "title": "A 15TB Collection of Physics Simulation Datasets",
+      "type": "Repo",
+      "url": "https://github.com/PolymathicAI/the_well",
+      "level": 3,
+      "author": "PolymathicAI"
+    },
+    {
+      "title": "[Neurips 2024] A benchmark suite for autoregressive neural emulation of PDEs. (≥46 PDEs in 1D, 2D, 3D; Differentiable Physics; Unrolled Training; Rollout Metrics)",
+      "type": "Repo",
+      "url": "https://github.com/tum-pbs/apebench",
+      "level": 3,
+      "author": "tum-pbs"
+    },
+    {
+      "title": "repo for paper: Adaptive Checkpoint Adjoint (ACA) method for gradient estimation in neural ODE",
+      "type": "Repo",
+      "url": "https://github.com/juntang-zhuang/torch_ACA",
+      "level": 3,
+      "author": "juntang-zhuang"
+    },
+    {
+      "title": "A framework for fluid flow (Reynolds-averaged Navier Stokes) predictions with deep learning",
+      "type": "Repo",
+      "url": "https://github.com/thunil/Deep-Flow-Prediction",
+      "level": 3,
+      "author": "thunil"
+    },
+    {
+      "title": "A Python toolkit for Reservoir Computing and Echo State Network experimentation based on pyTorch. EchoTorch is the only Python module available to easily create Deep Reservoir Computing models.",
+      "type": "Repo",
+      "url": "https://github.com/nschaetti/EchoTorch",
+      "level": 3,
+      "author": "nschaetti"
+    },
+    {
+      "title": "Examples of how to use machine learning algorithms in computational fluid dynamics.",
+      "type": "Repo",
+      "url": "https://github.com/AndreWeiner/machine-learning-applied-to-cfd",
+      "level": 3,
+      "author": "AndreWeiner"
+    },
+    {
+      "title": "Automatic Video Generation from Scientific Papers",
+      "type": "Repo",
+      "url": "https://github.com/showlab/Paper2Video",
+      "level": 3,
+      "author": "showlab"
+    },
+    {
+      "title": "This repository includes the official implementation of OpenScholar: Synthesizing Scientific Literature with Retrieval-augmented LMs.",
+      "type": "Repo",
+      "url": "https://github.com/AkariAsai/OpenScholar",
+      "level": 3,
+      "author": "AkariAsai"
+    },
+    {
+      "title": "Zero-dependency 50-digit Decimal verifier, preflight CI hook & 19-tool MCP for scientific data · 100,000-record observatory",
+      "type": "Repo",
+      "url": "https://github.com/Ziqi/truthlens-openaudit",
+      "level": 3,
+      "author": "Ziqi"
+    },
+    {
+      "title": "A physics-grounded benchmark for embodied AI in autonomous scientific experimentation — 45 experiments across 8 disciplines and 10 robots.",
+      "type": "Repo",
+      "url": "https://github.com/CSU-JPG/LabAtlas",
+      "level": 3,
+      "author": "CSU-JPG"
+    },
+    {
+      "title": "JEPA-Anything: Learning Predictive Models across Different Worlds",
+      "type": "Repo",
+      "url": "https://github.com/Gen-Verse/JEPA-Anything",
+      "level": 3,
+      "author": "Gen-Verse"
+    },
+    {
+      "title": "Deep learning quantum Monte Carlo for electrons in real space",
+      "type": "Repo",
+      "url": "https://github.com/deepqmc/deepqmc",
+      "level": 3,
+      "author": "deepqmc"
+    },
+    {
+      "title": "TORAX: Tokamak transport simulation in JAX",
+      "type": "Repo",
+      "url": "https://github.com/google-deepmind/torax",
+      "level": 3,
+      "author": "google-deepmind"
+    },
+    {
+      "title": "Dingo: Deep inference for gravitational-wave observations",
+      "type": "Repo",
+      "url": "https://github.com/dingo-gw/dingo",
+      "level": 3,
+      "author": "dingo-gw"
+    },
+    {
+      "title": "[ICML 2026] U-Cast: A Surprisingly Simple and Efficient Frontier Probabilistic AI Weather Forecaster",
+      "type": "Repo",
+      "url": "https://github.com/Rose-STL-Lab/u-cast",
+      "level": 3,
+      "author": "Rose-STL-Lab"
+    },
+    {
+      "title": "Open-source deep-learning framework for exploring, building and deploying AI weather/climate workflows.",
+      "type": "Repo",
+      "url": "https://github.com/NVIDIA/earth2studio",
+      "level": 3,
+      "author": "NVIDIA"
+    },
+    {
+      "title": "The icenet library is a pip installable python package containing the commands and code you need to produce forecasts",
+      "type": "Repo",
+      "url": "https://github.com/icenet-ai/icenet",
+      "level": 3,
+      "author": "icenet-ai"
+    },
+    {
+      "title": "SeisBench - A toolbox for machine learning in seismology",
+      "type": "Repo",
+      "url": "https://github.com/seisbench/seisbench",
+      "level": 3,
+      "author": "seisbench"
+    },
+    {
+      "title": "PhaseNet: A Deep-Neural-Network-Based Seismic Arrival Time Picking Method",
+      "type": "Repo",
+      "url": "https://github.com/AI4EPS/PhaseNet",
+      "level": 3,
+      "author": "AI4EPS"
+    },
+    {
+      "title": "The Clay Foundation Model - An open source AI model and interface for Earth",
+      "type": "Repo",
+      "url": "https://github.com/Clay-foundation/model",
+      "level": 3,
+      "author": "Clay-foundation"
+    },
+    {
+      "title": "Python Package for Airborne RGB machine learning",
+      "type": "Repo",
+      "url": "https://github.com/weecology/DeepForest",
+      "level": 3,
+      "author": "weecology"
+    },
+    {
+      "title": "Universal components for differentiable scientific computing. :package:",
+      "type": "Repo",
+      "url": "https://github.com/pasteurlabs/tesseract-core",
+      "level": 3,
+      "author": "pasteurlabs"
+    },
+    {
+      "title": "MDAnalysis is a Python library to analyze molecular dynamics simulations.",
+      "type": "Repo",
+      "url": "https://github.com/MDAnalysis/mdanalysis",
+      "level": 3,
+      "author": "MDAnalysis"
+    },
+    {
+      "title": "Torch-native, batchable, atomistic simulations.",
+      "type": "Repo",
+      "url": "https://github.com/TorchSim/torch-sim",
+      "level": 3,
+      "author": "TorchSim"
+    },
+    {
+      "title": "PINNs-Torch, Physics-informed Neural Networks (PINNs) implemented in PyTorch.",
+      "type": "Repo",
+      "url": "https://github.com/rezaakb/pinns-torch",
+      "level": 3,
+      "author": "rezaakb"
+    },
+    {
+      "title": "A JAX-based research framework for differentiable and parallelizable acoustic simulations, on CPU, GPUs and TPUs",
+      "type": "Repo",
+      "url": "https://github.com/ucl-bug/jwave",
+      "level": 3,
+      "author": "ucl-bug"
+    },
+    {
+      "title": "A Physics-Informed Neural Network to solve 2D steady-state heat equations.",
+      "type": "Repo",
+      "url": "https://github.com/314arhaam/heat-pinn",
+      "level": 3,
+      "author": "314arhaam"
+    },
+    {
+      "title": "A Framework for Remaining Useful Life Prediction Based on Self-Attention and Physics-Informed Neural Networks",
+      "type": "Repo",
+      "url": "https://github.com/XinyuanLiao/AttnPINN-for-RUL-Estimation",
+      "level": 3,
+      "author": "XinyuanLiao"
+    },
+    {
+      "title": "Generative Pre-Trained Physics-Informed Neural Networks Implementation",
+      "type": "Repo",
+      "url": "https://github.com/skoohy/GPT-PINN",
+      "level": 3,
+      "author": "skoohy"
+    },
+    {
+      "title": "GitHub - clegaard/deep_learning_for_dynamical_systems",
+      "type": "Repo",
+      "url": "https://github.com/clegaard/deep_learning_for_dynamical_systems",
+      "level": 3,
+      "author": "clegaard"
+    },
+    {
+      "title": "Physics Informed Neural Networks (PINNs) + SPINNs + HyperPINNs + Adaptative Loss Weights with JAX 📓 Check out our various notebooks to get started ⚠️ Mirror repository of jinns (development happens on Gitlab)",
+      "type": "Repo",
+      "url": "https://github.com/mia-jinns/jinns",
+      "level": 3,
+      "author": "mia-jinns"
+    },
+    {
+      "title": "Differential equations for modern ML, from first principles — Neural ODEs, PINNs, diffusion models, optimal control & neural operators. 8 weeks, NumPy + JAX, fully executed notebooks.",
+      "type": "Repo",
+      "url": "https://github.com/HAYDARKILIC/differential_equations_for_ai",
+      "level": 3,
+      "author": "HAYDARKILIC"
+    },
+    {
+      "title": "A physics-informed neural network experiment on recovering heat-equation Fourier modes across sampling schemes, seeds and training budgets.",
+      "type": "Repo",
+      "url": "https://github.com/adeelbhatti-1/pinn-mode-recovery",
+      "level": 3,
+      "author": "adeelbhatti-1"
+    },
+    {
+      "title": "Encoding physics to learn reaction-diffusion processes",
+      "type": "Repo",
+      "url": "https://github.com/isds-neu/PeRCNN",
+      "level": 3,
+      "author": "isds-neu"
+    },
+    {
+      "title": "[KDD 2025 Most Influential Paper] DUET: Dual Clustering Enhanced Multivariate Time Series Forecasting",
+      "type": "Repo",
+      "url": "https://github.com/decisionintelligence/DUET",
+      "level": 3,
+      "author": "decisionintelligence"
+    },
+    {
+      "title": "Official implementation for \"iTransformer: Inverted Transformers Are Effective for Time Series Forecasting\" (ICLR 2024 Spotlight)",
+      "type": "Repo",
+      "url": "https://github.com/thuml/iTransformer",
+      "level": 3,
+      "author": "thuml"
+    },
+    {
+      "title": "PyTorch Implementation of \"FinMamba: Market-Aware Graph Enhanced Multi-Level Mamba for Stock Movement Prediction\" (KDD 2026 Workshop Oral)",
+      "type": "Repo",
+      "url": "https://github.com/TROUBADOUR000/FinMamba",
+      "level": 3,
+      "author": "TROUBADOUR000"
+    },
+    {
+      "title": "Temporal and Heterogeneous Graph Neural Network for Financial Time Series Prediction",
+      "type": "Repo",
+      "url": "https://github.com/TongjiFinLab/THGNN",
+      "level": 3,
+      "author": "TongjiFinLab"
+    },
+    {
+      "title": "Code release for DeepEDM (ICML 2025)",
+      "type": "Repo",
+      "url": "https://github.com/abrarmajeedi/DeepEDM",
+      "level": 3,
+      "author": "abrarmajeedi"
+    },
+    {
+      "title": "A unified multi-task time series model.",
+      "type": "Repo",
+      "url": "https://github.com/mims-harvard/units",
+      "level": 3,
+      "author": "mims-harvard"
+    },
+    {
+      "title": "Official implementation of \"Time Evidence Fusion Network: Multi-source View in Long-Term Time Series Forecasting\" (https://arxiv.org/abs/2405.06419)",
+      "type": "Repo",
+      "url": "https://github.com/ztxtech/Time-Evidence-Fusion-Network",
+      "level": 3,
+      "author": "ztxtech"
+    },
+    {
+      "title": "This repository contains the implementation of paper Temporal Fusion Transformers for Interpretable  Multi-horizon Time Series Forecasting with different loss functions in Tensorflow.  We have compared 14 regression loss functions performance on 4 different datasets.",
+      "type": "Repo",
+      "url": "https://github.com/aryan-jadon/Regression-Loss-Functions-in-Time-Series-Forecasting-Tensorflow",
+      "level": 3,
+      "author": "aryan-jadon"
+    },
+    {
+      "title": "Implementation of Transformer model (originally from Attention is All You Need) applied to Time Series.",
+      "type": "Repo",
+      "url": "https://github.com/maxjcohen/transformer",
+      "level": 3,
+      "author": "maxjcohen"
+    },
+    {
+      "title": "RNN based Time-series Anomaly detector model implemented in Pytorch.",
+      "type": "Repo",
+      "url": "https://github.com/chickenbestlover/RNN-Time-series-Anomaly-Detection",
+      "level": 3,
+      "author": "chickenbestlover"
+    },
+    {
+      "title": "Deep learning PyTorch library for time series forecasting, classification, and anomaly detection (originally for flood forecasting).",
+      "type": "Repo",
+      "url": "https://github.com/AIStream-Peelout/flow-forecast",
+      "level": 3,
+      "author": "AIStream-Peelout"
+    },
+    {
+      "title": "[ICLR2026] Task-Adaptive Parameter-Efficient Fine-Tuning for Weather Foundation Models",
+      "type": "Repo",
+      "url": "https://github.com/ShileiCao/WeatherPEFT",
+      "level": 3,
+      "author": "ShileiCao"
+    },
+    {
+      "title": "Ai2 Climate Emulator: fast machine learning models for weather and climate prediction",
+      "type": "Repo",
+      "url": "https://github.com/ai2cm/ace",
+      "level": 3,
+      "author": "ai2cm"
+    },
+    {
+      "title": "Official implement for IJCAI'24 paper ''Federated Prompt Learning for Weather Foundation Models on Devices''.",
+      "type": "Repo",
+      "url": "https://github.com/shengchaochen82/FedPoD",
+      "level": 3,
+      "author": "shengchaochen82"
+    },
+    {
+      "title": "GitHub - OpenEarthLab/FengWu",
+      "type": "Repo",
+      "url": "https://github.com/OpenEarthLab/FengWu",
+      "level": 3,
+      "author": "OpenEarthLab"
+    },
+    {
+      "title": "In this repository, you will find the different python scripts to train the available models on the AirfRANS dataset proposed at the NeurIPS 2022 Datasets and Benchmarks Track conference.",
+      "type": "Repo",
+      "url": "https://github.com/Extrality/AirfRANS",
+      "level": 3,
+      "author": "Extrality"
+    },
+    {
+      "title": "Accelerating Physics Informed Neural Networks (PINNs) using Meshless Discretizations",
+      "type": "Repo",
+      "url": "https://github.com/ShankarLab/dt-pinn",
+      "level": 3,
+      "author": "ShankarLab"
+    },
+    {
+      "title": "Characterizing possible failure modes in physics-informed neural networks.",
+      "type": "Repo",
+      "url": "https://github.com/a1k12/characterizing-pinns-failure-modes",
+      "level": 3,
+      "author": "a1k12"
+    },
+    {
+      "title": "Learning in infinite dimension with neural operators.",
+      "type": "Repo",
+      "url": "https://github.com/neuraloperator/neuraloperator",
+      "level": 3,
+      "author": "neuraloperator"
+    },
+    {
+      "title": "GitHub - L-I-M-I-T/LatentNeuralOperator",
+      "type": "Repo",
+      "url": "https://github.com/L-I-M-I-T/LatentNeuralOperator",
+      "level": 3,
+      "author": "L-I-M-I-T"
+    },
+    {
+      "title": "Code for \"Symplectic Adjoint Method for Exact Gradient of Neural ODE with Minimal Memory,\" NeurIPS, 2021.",
+      "type": "Repo",
+      "url": "https://github.com/tksmatsubara/symplectic-adjoint-method",
+      "level": 3,
+      "author": "tksmatsubara"
+    },
+    {
+      "title": "neural networks to learn Koopman eigenfunctions",
+      "type": "Repo",
+      "url": "https://github.com/BethanyL/DeepKoopman",
+      "level": 3,
+      "author": "BethanyL"
+    },
+    {
+      "title": "GitHub - PhIMaL/DeePyMoD",
+      "type": "Repo",
+      "url": "https://github.com/PhIMaL/DeePyMoD",
+      "level": 3,
+      "author": "PhIMaL"
+    },
+    {
+      "title": "This code implements the Tensor Basis Neural Network (TBNN) as described in Ling et al. (Journal of Fluid Mechanics, 2016).",
+      "type": "Repo",
+      "url": "https://github.com/sandialabs/tbnn",
+      "level": 3,
+      "author": "sandialabs"
+    },
+    {
+      "title": "Code for \"DPOT: Auto-Regressive Denoising Operator Transformer for Large-Scale PDE Pre-Training\"",
+      "type": "Repo",
+      "url": "https://github.com/HaoZhongkai/DPOT",
+      "level": 3,
+      "author": "HaoZhongkai"
+    },
+    {
+      "title": "This repo contains some tutorial type programs showing some basic ways machine learning can be applied to CFD.",
+      "type": "Repo",
+      "url": "https://github.com/loliverhennigh/Computational-Fluid-Dynamics-Machine-Learning-Examples",
+      "level": 3,
+      "author": "loliverhennigh"
+    },
+    {
+      "title": "turbESN is an echo state network implementation, used in my PhD research as part of the DeepTurb project of the Carl-Zeiss Stiftung. See https://pypi.org/project/turbESN/",
+      "type": "Repo",
+      "url": "https://github.com/flohey/turbESN",
+      "level": 3,
+      "author": "flohey"
+    },
+    {
+      "title": "Official Code for \"GeoPT: Scaling Physics Simulation via Lifted Geometric Pre-Training\" (ICML 2026) https://arxiv.org/pdf/2602.20399",
+      "type": "Repo",
+      "url": "https://github.com/Physics-Scaling/GeoPT",
+      "level": 3,
+      "author": "Physics-Scaling"
+    },
+    {
+      "title": "Learning Turbulent Flows with Generative Models: Super-resolution, Forecasting, and Sparse Flow Reconstruction",
+      "type": "Repo",
+      "url": "https://github.com/vivekoommen/Gen4Turbulence",
+      "level": 3,
+      "author": "vivekoommen"
+    },
+    {
+      "title": "[ICML 2026] Plug-and-Play Benchmarking of Reinforcement Learning Algorithms for Large-Scale Flow Control",
+      "type": "Repo",
+      "url": "https://github.com/safe-autonomous-systems/fluidgym",
+      "level": 3,
+      "author": "safe-autonomous-systems"
+    },
+    {
+      "title": "The MegaFlow2D dataset package",
+      "type": "Repo",
+      "url": "https://github.com/cmudrc/MegaFlow2D",
+      "level": 3,
+      "author": "cmudrc"
+    },
+    {
+      "title": "Integrating the TensorFlow 1.15 C-API into OpenFOAM 5.0 for data-driven CFD algorithm development",
+      "type": "Repo",
+      "url": "https://github.com/argonne-lcf/TensorFlowFoam",
+      "level": 3,
+      "author": "argonne-lcf"
+    },
+    {
+      "title": "A full spaCy pipeline and models for scientific/biomedical documents.",
+      "type": "Repo",
+      "url": "https://github.com/allenai/scispacy",
+      "level": 3,
+      "author": "allenai"
+    },
+    {
+      "title": "UniScientist is designed to advance universal scientific research intelligence through a unified paradigm",
+      "type": "Repo",
+      "url": "https://github.com/UniPat-AI/UniScientist",
+      "level": 3,
+      "author": "UniPat-AI"
+    },
+    {
+      "title": "A benchmark that challenges language models to code solutions for scientific problems",
+      "type": "Repo",
+      "url": "https://github.com/scicode-bench/SciCode",
+      "level": 3,
+      "author": "scicode-bench"
+    },
+    {
+      "title": "[ICLR 2025 Oral] This is the official repo for the paper \"LLM-SR\" on Scientific Equation Discovery and Symbolic Regression with Large Language Models",
+      "type": "Repo",
+      "url": "https://github.com/deep-symbolic-mathematics/LLM-SR",
+      "level": 3,
+      "author": "deep-symbolic-mathematics"
+    },
+    {
+      "title": "Trainable, memory-efficient, and GPU-friendly PyTorch reproduction of AlphaFold 2",
+      "type": "Repo",
+      "url": "https://github.com/aqlaboratory/openfold",
+      "level": 3,
+      "author": "aqlaboratory"
+    },
+    {
+      "title": "Machine learning algorithms for many-body quantum systems",
+      "type": "Repo",
+      "url": "https://github.com/netket/netket",
+      "level": 3,
+      "author": "netket"
+    },
+    {
+      "title": "Published on Nature Machine Intelligence! The first real robot(quadrotor) based on differentiable physics training.",
+      "type": "Repo",
+      "url": "https://github.com/HenryHuYu/DiffPhysDrone",
+      "level": 3,
+      "author": "HenryHuYu"
+    },
+    {
+      "title": "Implementation of the Aurora model for Earth system forecasting",
+      "type": "Repo",
+      "url": "https://github.com/microsoft/aurora",
+      "level": 3,
+      "author": "microsoft"
+    },
+    {
+      "title": "Python library to train neural networks with a strong focus on hydrological applications.",
+      "type": "Repo",
+      "url": "https://github.com/neuralhydrology/neuralhydrology",
+      "level": 3,
+      "author": "neuralhydrology"
+    },
+    {
+      "title": "Using Physics-Informed Deep Learning (PIDL) techniques (W-PINNs-DE & W-PINNs) to solve forward and inverse hydrodynamic shock-tube problems and plane stress linear elasticity boundary value problems",
+      "type": "Repo",
+      "url": "https://github.com/alexpapados/Physics-Informed-Deep-Learning-Solid-and-Fluid-Mechanics",
+      "level": 3,
+      "author": "alexpapados"
+    },
+    {
+      "title": "Implementation of AAAI-24 CI-STHPAN: Pre-Trained Attention Network for Stock Selection with Channel-Independent Spatio-Temporal Hypergraph",
+      "type": "Repo",
+      "url": "https://github.com/Harryx2019/CI-STHPAN",
+      "level": 3,
+      "author": "Harryx2019"
+    },
+    {
+      "title": "Financial time series forecasting with multi-modality graph neural network",
+      "type": "Repo",
+      "url": "https://github.com/finint/MAGNN",
+      "level": 3,
+      "author": "finint"
+    },
+    {
+      "title": "TimeMachine: A Time Series is Worth 4 Mambas for Long-term Forecasting",
+      "type": "Repo",
+      "url": "https://github.com/Atik-Ahamed/TimeMachine",
+      "level": 3,
+      "author": "Atik-Ahamed"
+    },
+    {
+      "title": "Code release of paper \"MICN: Multi-scale Local and Global Context Modeling for Long-term Series Forecasting\" (ICLR 2023)",
+      "type": "Repo",
+      "url": "https://github.com/wanghq21/MICN",
+      "level": 3,
+      "author": "wanghq21"
+    },
+    {
+      "title": "Code for \"Whittle Networks: A Deep Likelihood Model for Time Series\" @ICML2021",
+      "type": "Repo",
+      "url": "https://github.com/ml-research/WhittleNetworks",
+      "level": 3,
+      "author": "ml-research"
+    },
+    {
+      "title": "GitHub - duncanwp/ClimateBench",
+      "type": "Repo",
+      "url": "https://github.com/duncanwp/ClimateBench",
+      "level": 3,
+      "author": "duncanwp"
+    },
+    {
+      "title": "Code for \"FNOPE: Simulation-based inference on function spaces with Fourier Neural Operators\"",
+      "type": "Repo",
+      "url": "https://github.com/mackelab/fnope",
+      "level": 3,
+      "author": "mackelab"
+    },
+    {
+      "title": "[GSI 2023] Learning Lagrangian Fluid Mechanics with E(3)-Equivariant GNNs",
+      "type": "Repo",
+      "url": "https://github.com/tumaer/sph-hae",
+      "level": 3,
+      "author": "tumaer"
+    },
+    {
+      "title": "Chemical reaction network and systems biology interface for scientific machine learning (SciML). High performance, GPU-parallelized, and O(1) solvers in open source software.",
+      "type": "Repo",
+      "url": "https://github.com/SciML/Catalyst.jl",
+      "level": 3,
+      "author": "SciML"
+    },
+    {
+      "title": "PRANA-G Squad 1 (Generative & Inverse Core + Conditioning): contracts, physics, hard-constraint projection, conditioning, generation, PINN training",
+      "type": "Repo",
+      "url": "https://github.com/Pankaj837/squad1-pinn",
+      "level": 3,
+      "author": "Pankaj837"
+    },
+    {
+      "title": "Code for paper \"Multiple Physics Pretraining for Physical Surrogate Models",
+      "type": "Repo",
+      "url": "https://github.com/PolymathicAI/multiple_physics_pretraining",
+      "level": 3,
+      "author": "PolymathicAI"
+    },
+    {
+      "title": "[NeurIPS 2025] Geometry Aware Operator Transformer As An Efficient And Accurate Neural Surrogate For PDEs On Arbitrary Domains",
+      "type": "Repo",
+      "url": "https://github.com/camlab-ethz/GAOT",
+      "level": 3,
+      "author": "camlab-ethz"
+    },
+    {
+      "title": "PINNs-TF2, Physics-informed Neural Networks (PINNs) implemented in TensorFlow V2.",
+      "type": "Repo",
+      "url": "https://github.com/rezaakb/pinns-tf2",
+      "level": 3,
+      "author": "rezaakb"
+    },
+    {
+      "title": "[NeurIPS'24]Official implementation for Personalized Adapter for Large Meteorology Model on Devices: Towards Weather Foundation Model",
+      "type": "Repo",
+      "url": "https://github.com/shengchaochen82/LM-Weather",
+      "level": 3,
+      "author": "shengchaochen82"
+    },
+    {
+      "title": "Solver-in-the-Loop: Learning from Differentiable Physics to Interact with Iterative PDE-Solvers",
+      "type": "Repo",
+      "url": "https://github.com/tum-pbs/Solver-in-the-Loop",
+      "level": 3,
+      "author": "tum-pbs"
+    },
+    {
+      "title": "Neural Network Based Lattice Boltzmann solver",
+      "type": "Repo",
+      "url": "https://github.com/loliverhennigh/latnet",
+      "level": 3,
+      "author": "loliverhennigh"
+    },
+    {
+      "title": "A PyTorch physics-informed neural network benchmark for the one-dimensional heat equation, compared with an explicit finite-difference solver.",
+      "type": "Repo",
+      "url": "https://github.com/adeelbhatti-1/advanced-ml-heat-pinn",
+      "level": 3,
+      "author": "adeelbhatti-1"
+    },
+    {
+      "title": "Inference code for scalable emulation of protein equilibrium ensembles with generative deep learning",
+      "type": "Repo",
+      "url": "https://github.com/microsoft/bioemu",
+      "level": 3,
+      "author": "microsoft"
+    },
+    {
+      "title": "PDE-Transformer is a neural network architecture designed to efficiently process and predict the evolution of physical systems described by partial differential equations.",
+      "type": "Repo",
+      "url": "https://github.com/tum-pbs/pde-transformer",
+      "level": 3,
+      "author": "tum-pbs"
+    },
+    {
+      "title": "FOST is a general forecasting tool, which demonstrate our experience and advanced technology in practical forecasting domains, including temporal, spatial-temporal and hierarchical forecasting. Current general forecasting tools (Gluon-TS by amazon, Prophet by facebook etc.) can not process and model structural graph data, especially in spatial domains, also those tools suffer from tradeoff between usability and accuracy. To address these challenges, we design and develop FOST and aims to empower engineers and data scientists to build high-accuracy and easy-usability forecasting tools.",
+      "type": "Repo",
+      "url": "https://github.com/microsoft/FOST",
+      "level": 3,
+      "author": "microsoft"
+    },
+    {
+      "title": "[NeurIPS2026] Flexible scientific foundation models trained with synthetic online data generation",
+      "type": "Repo",
+      "url": "https://github.com/tum-pbs/tadpole",
+      "level": 3,
+      "author": "tum-pbs"
+    },
+    {
+      "title": "A differentiable PDE solving framework for machine learning",
+      "type": "Repo",
+      "url": "https://github.com/tum-pbs/PhiFlow",
+      "level": 3,
+      "author": "tum-pbs"
+    },
+    {
+      "title": "Graphormer is a general-purpose deep learning backbone for molecular modeling.",
+      "type": "Repo",
+      "url": "https://github.com/microsoft/Graphormer",
+      "level": 3,
+      "author": "microsoft"
+    },
+    {
+      "title": "MACE - Fast and accurate machine learning interatomic potentials with higher order equivariant message passing.",
+      "type": "Repo",
+      "url": "https://github.com/ACEsuit/mace",
+      "level": 3,
+      "author": "ACEsuit"
+    },
+    {
+      "title": "Graph deep learning library for materials",
+      "type": "Repo",
+      "url": "https://github.com/materialyzeai/matgl",
+      "level": 3,
+      "author": "materialyzeai"
+    },
+    {
+      "title": "FAIR Chemistry's library of machine learning methods for chemistry",
+      "type": "Repo",
+      "url": "https://github.com/FAIR-Chem/fairchem",
+      "level": 3,
+      "author": "FAIR-Chem"
+    },
+    {
+      "title": "SchNetPack - Deep Neural Networks for Atomistic Systems",
+      "type": "Repo",
+      "url": "https://github.com/atomistic-machine-learning/schnetpack",
+      "level": 3,
+      "author": "atomistic-machine-learning"
+    },
+    {
+      "title": "A deep learning package for many-body potential energy representation and molecular dynamics",
+      "type": "Repo",
+      "url": "https://github.com/deepmodeling/deepmd-kit",
+      "level": 3,
+      "author": "deepmodeling"
+    },
+    {
+      "title": "InstanSeg is a pytorch-based cell and nucleus segmentation pipeline for fluorescence and brightfield microscopy images.",
+      "type": "Repo",
+      "url": "https://github.com/instanseg/instanseg",
+      "level": 3,
+      "author": "instanseg"
+    },
+    {
+      "title": "TorchANI 2.0 is an open-source library that supports training, development, and research of ANI-style neural network interatomic potentials. It was originally developed and is currently maintained by the Roitberg group.",
+      "type": "Repo",
+      "url": "https://github.com/aiqm/torchani",
+      "level": 3,
+      "author": "aiqm"
+    },
+    {
+      "title": "scalable molecular simulation",
+      "type": "Repo",
+      "url": "https://github.com/molmod/psiflow",
+      "level": 3,
+      "author": "molmod"
+    },
+    {
+      "title": "ZeroCostDL4Mic: A Google Colab based no-cost toolbox to explore Deep-Learning in Microscopy",
+      "type": "Repo",
+      "url": "https://github.com/HenriquesLab/ZeroCostDL4Mic",
+      "level": 3,
+      "author": "HenriquesLab"
+    },
+    {
+      "title": "DeepMol: A Machine and Deep Learning Framework for Computational Chemistry",
+      "type": "Repo",
+      "url": "https://github.com/BioSystemsUM/DeepMol",
+      "level": 3,
+      "author": "BioSystemsUM"
+    },
+    {
+      "title": "Clair3 - Symphonizing pileup and full-alignment for deep learning-based long-read variant calling",
+      "type": "Repo",
+      "url": "https://github.com/HKU-BAL/Clair3",
+      "level": 3,
+      "author": "HKU-BAL"
+    },
+    {
+      "title": "Official implementation of DeepLabCut: Markerless pose estimation of user-defined features with deep learning for all animals incl. humans",
+      "type": "Repo",
+      "url": "https://github.com/DeepLabCut/DeepLabCut",
+      "level": 3,
+      "author": "DeepLabCut"
+    },
+    {
+      "title": "Global shoreline mapping tool from satellite imagery",
+      "type": "Repo",
+      "url": "https://github.com/kvos/CoastSat",
+      "level": 3,
+      "author": "kvos"
+    },
+    {
+      "title": "Pytorch-based framework for solving parametric constrained optimization problems, physics-informed system identification, and parametric model predictive control.",
+      "type": "Repo",
+      "url": "https://github.com/pnnl/neuromancer",
+      "level": 3,
+      "author": "pnnl"
+    },
+    {
+      "title": "[NeurIPS2025] \"AI-Researcher: Autonomous Scientific Innovation\" -- A production-ready version: https://novix.science/chat",
+      "type": "Repo",
+      "url": "https://github.com/HKUDS/AI-Researcher",
+      "level": 3,
+      "author": "HKUDS"
+    },
+    {
+      "title": "CodeScientist: An automated scientific discovery system for code-based experiments",
+      "type": "Repo",
+      "url": "https://github.com/allenai/codescientist",
+      "level": 3,
+      "author": "allenai"
+    },
+    {
+      "title": "A Large-Scale Knowledge Graph for Automated Scientific Research",
+      "type": "Repo",
+      "url": "https://github.com/zjunlp/SciAtlas",
+      "level": 3,
+      "author": "zjunlp"
+    },
+    {
+      "title": "Turn Claude Code into an interactive scientific workspace: workflow, file system, and knowledge graph.",
+      "type": "Repo",
+      "url": "https://github.com/maxwellsdm1867/wheeler",
+      "level": 3,
+      "author": "maxwellsdm1867"
+    },
+    {
+      "title": "A simple Python wrapper for multiple deep research tools including OpenAI Deep Research, FutureHouse Falcon, and Perplexity AI.",
+      "type": "Repo",
+      "url": "https://github.com/monarch-initiative/deep-research-client",
+      "level": 3,
+      "author": "monarch-initiative"
+    },
+    {
+      "title": "🐙 Accelerating Scientific Discovery — Turn your research into an always-on autonomous lab",
+      "type": "Repo",
+      "url": "https://github.com/jimezsa/opencolab",
+      "level": 3,
+      "author": "jimezsa"
+    },
+    {
+      "title": "[𝐧𝐚𝐭𝐮𝐫𝐞 𝐦𝐚𝐜𝐡𝐢𝐧𝐞 𝐢𝐧𝐭𝐞𝐥𝐥𝐢𝐠𝐞𝐧𝐜𝐞] ImmunoStruct enables multimodal deep learning for immunogenicity prediction",
+      "type": "Repo",
+      "url": "https://github.com/KrishnaswamyLab/ImmunoStruct",
+      "level": 3,
+      "author": "KrishnaswamyLab"
+    },
+    {
+      "title": "SC23 Deep Learning at Scale Tutorial Material",
+      "type": "Repo",
+      "url": "https://github.com/NERSC/sc23-dl-tutorial",
+      "level": 3,
+      "author": "NERSC"
+    },
+    {
+      "title": "Scientific machine learning (SciML) benchmarks, AI for science, and (differential) equation solvers. Covers Julia, Python (PyTorch, Jax), MATLAB, R",
+      "type": "Repo",
+      "url": "https://github.com/SciML/SciMLBenchmarks.jl",
+      "level": 3,
+      "author": "SciML"
+    },
+    {
+      "title": "Time-Series-Optimized Transformer for Observability",
+      "type": "Repo",
+      "url": "https://github.com/DataDog/toto",
+      "level": 3,
+      "author": "DataDog"
+    },
+    {
+      "title": "Reinforcement Learning (DQN) Tutorial",
+      "type": "Course",
+      "url": "https://docs.pytorch.org/tutorials/intermediate/reinforcement_q_learning.html",
+      "level": 2,
+      "author": "PyTorch contributors"
+    },
+    {
+      "title": "Classify structured data using Keras preprocessing layers  |  TensorFlow Core",
+      "type": "Course",
+      "url": "https://www.tensorflow.org/tutorials/structured_data/preprocessing_layers",
+      "level": 2,
+      "author": "TensorFlow authors"
+    },
+    {
+      "title": "Class Attention Image Transformers with LayerScale",
+      "type": "Course",
+      "url": "https://keras.io/examples/vision/cait",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "Tutorial 2: Introduction to PyTorch — UvA DL Notebooks v1.2 documentation",
+      "type": "Course",
+      "url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/tutorial2/Introduction_to_PyTorch.html",
+      "level": 2,
+      "author": "University of Amsterdam"
+    },
+    {
+      "title": "CellWhisperer bridges the gap between transcriptomics data and natural language, enabling intuitive interaction with scRNA-seq datasets",
+      "type": "Repo",
+      "url": "https://github.com/epigen/cellwhisperer",
+      "level": 3,
+      "author": "epigen"
+    },
+    {
+      "title": "Extracting tidally-constrained annual shorelines and robust rates of coastal change from freely available Earth observation data at continental scale",
+      "type": "Repo",
+      "url": "https://github.com/GeoscienceAustralia/dea-coastlines",
+      "level": 3,
+      "author": "GeoscienceAustralia"
+    },
+    {
+      "title": "A QGIS plugin for searching and visualizing NASA Earthdata",
+      "type": "Repo",
+      "url": "https://github.com/opengeos/qgis-nasa-earthdata-plugin",
+      "level": 3,
+      "author": "opengeos"
+    },
+    {
+      "title": "[NeurIPS 2026] SplatLab: Autonomous Scientific Discovery for 3DGS Research. From a one-line idea to reproduced baselines, real GPU experiments, and a compiled paper, driven by Claude Code.",
+      "type": "Repo",
+      "url": "https://github.com/seemandhar/SplatLab",
+      "level": 3,
+      "author": "seemandhar"
+    },
+    {
+      "title": "TimeGPT-2.1: production ready pre-trained Time Series Foundation Model  for forecasting and anomaly detection. Generative pretrained transformer for time series trained on over 100B data points. It's capable of accurately predicting various domains such as retail, electricity, finance, and IoT with just a few lines of code 🚀.",
+      "type": "Repo",
+      "url": "https://github.com/Nixtla/nixtla",
+      "level": 3,
+      "author": "Nixtla"
+    },
+    {
+      "title": "A grounded time-series forecasting framework that combines a language controller with specialist forecasting models. It turns natural-language requests into structured forecasting plans and evidence-grounded predictions, substantially outperforming general-purpose conversational language models used as direct forecasting baselines.",
+      "type": "Repo",
+      "url": "https://github.com/Thekigs/ChronoScribe",
+      "level": 3,
+      "author": "Thekigs"
+    },
+    {
+      "title": "Time-Series Anomaly Detection | Algorithms + Datasets + Tutorials",
+      "type": "Repo",
+      "url": "https://github.com/TheDatumOrg/TSB-AD",
+      "level": 3,
+      "author": "TheDatumOrg"
+    },
+    {
+      "title": "Lecture 2. Linear models - ML Engineering",
+      "type": "Course",
+      "url": "https://ml-course.github.io/master/notebooks/linear-models",
+      "level": 2,
+      "author": "ML Engineering course authors"
+    },
+    {
+      "title": "Extract Satellite Imagery from public constellations at scale",
+      "type": "Repo",
+      "url": "https://github.com/FrontierDevelopmentLab/sat-extractor",
+      "level": 3,
+      "author": "FrontierDevelopmentLab"
+    },
+    {
+      "title": "KERMT is a pretrained graph neural network model for molecular property prediction.",
+      "type": "Repo",
+      "url": "https://github.com/NVIDIA-BioNeMo/KERMT",
+      "level": 3,
+      "author": "NVIDIA-BioNeMo"
+    },
+    {
+      "title": "Tahoe-x1 is a single cell foundation model designed for gigascale datasets",
+      "type": "Repo",
+      "url": "https://github.com/tahoebio/tahoe-x1",
+      "level": 3,
+      "author": "tahoebio"
+    },
+    {
+      "title": "DeepVariant is an analysis pipeline that uses a deep neural network to call genetic variants from next-generation DNA sequencing data.",
+      "type": "Repo",
+      "url": "https://github.com/google/deepvariant",
+      "level": 3,
+      "author": "google"
+    },
+    {
+      "title": "The open-source AI workbench for scientific research",
+      "type": "Repo",
+      "url": "https://github.com/synthetic-sciences/openscience",
+      "level": 3,
+      "author": "synthetic-sciences"
+    },
+    {
+      "title": "A benchmark suite for evaluating LLM-based interactive scientific reasoning.",
+      "type": "Repo",
+      "url": "https://github.com/principia-ai/PhysGym",
+      "level": 3,
+      "author": "principia-ai"
+    },
+    {
+      "title": "Fathom-DeepResearch: Unlocking Long Horizon Information Retrieval And Synthesis For SLMs",
+      "type": "Repo",
+      "url": "https://github.com/FractalAIResearchLabs/Fathom-DeepResearch",
+      "level": 3,
+      "author": "FractalAIResearchLabs"
+    },
+    {
+      "title": "QUASAR is an autonomous system for end-to-end scientific discovery, integrating LLMs with simulation tools to automate workflows across quantum chemistry, materials science, and molecular simulation.",
+      "type": "Repo",
+      "url": "https://github.com/fengxuyy/QUASAR",
+      "level": 3,
+      "author": "fengxuyy"
+    },
+    {
+      "title": "An official implementation of Pangu-Weather",
+      "type": "Repo",
+      "url": "https://github.com/198808xc/Pangu-Weather",
+      "level": 3,
+      "author": "198808xc"
+    },
+    {
+      "title": "The author's officially unofficial PyTorch BigGAN implementation.",
+      "type": "Repo",
+      "url": "https://github.com/ajbrock/BigGAN-PyTorch",
+      "level": 3,
+      "author": "ajbrock"
+    },
+    {
+      "title": "[PVLDB 2024 Best Paper Nomination] TFB: Towards Comprehensive and Fair Benchmarking of Time Series Forecasting Methods",
+      "type": "Repo",
+      "url": "https://github.com/decisionintelligence/TFB",
+      "level": 3,
+      "author": "decisionintelligence"
+    },
+    {
+      "title": "Unified Training of Universal Time Series Forecasting Transformers",
+      "type": "Repo",
+      "url": "https://github.com/SalesforceAIResearch/uni2ts",
+      "level": 3,
+      "author": "SalesforceAIResearch"
+    },
+    {
+      "title": "Chronos: Pretrained Models for Time Series Forecasting",
+      "type": "Repo",
+      "url": "https://github.com/amazon-science/chronos-forecasting",
+      "level": 3,
+      "author": "amazon-science"
+    },
+    {
+      "title": "MOMENT: A Family of Open Time-series Foundation Models, ICML'24",
+      "type": "Repo",
+      "url": "https://github.com/moment-timeseries-foundation-model/moment",
+      "level": 3,
+      "author": "moment-timeseries-foundation-model"
+    },
+    {
+      "title": "[VLDB' 25] ChatTS: LLM for Time Series Understanding and Reasoning",
+      "type": "Repo",
+      "url": "https://github.com/NetManAIOps/ChatTS",
+      "level": 3,
+      "author": "NetManAIOps"
+    },
+    {
+      "title": "Time-R1: Framework and resources for endowing LLMs with comprehensive temporal reasoning (understanding, prediction, creative generation) using a novel three-stage RL curriculum. Includes the Time-Bench dataset and pre-trained models.",
+      "type": "Repo",
+      "url": "https://github.com/ulab-uiuc/Time-R1",
+      "level": 3,
+      "author": "ulab-uiuc"
+    },
+    {
+      "title": "Reproducible CFD-to-scientific-machine-learning experiments",
+      "type": "Repo",
+      "url": "https://github.com/Ehsan-Roohi/FlowMLLab",
+      "level": 3,
+      "author": "Ehsan-Roohi"
+    },
+    {
+      "title": "Overview of State-of-the-art Deep Learning Based Methods for Time Series Forecasting",
+      "type": "Repo",
+      "url": "https://github.com/VectorInstitute/forecasting-with-dl",
+      "level": 3,
+      "author": "VectorInstitute"
+    },
+    {
+      "title": "Nature Methods: RhoFold+, Accurate RNA 3D structure prediction using a language model-based deep learning approach",
+      "type": "Repo",
+      "url": "https://github.com/ml4bio/RhoFold",
+      "level": 3,
+      "author": "ml4bio"
+    },
+    {
+      "title": "RNA-seq prediction with deep convolutional neural networks.",
+      "type": "Repo",
+      "url": "https://github.com/calico/borzoi",
+      "level": 3,
+      "author": "calico"
+    },
+    {
+      "title": "A deep learning framework for multi-animal pose tracking.",
+      "type": "Repo",
+      "url": "https://github.com/talmolab/sleap",
+      "level": 3,
+      "author": "talmolab"
+    },
+    {
+      "title": "Poverty Prediction by Combination of Satellite Imagery",
+      "type": "Repo",
+      "url": "https://github.com/carsonluuu/Poverty-Prediction-by-Satellite-Imagery",
+      "level": 3,
+      "author": "carsonluuu"
+    },
+    {
+      "title": "UCL Geography: 4th year course, Scientific Computing",
+      "type": "Repo",
+      "url": "https://github.com/profLewis/geog0111",
+      "level": 3,
+      "author": "profLewis"
+    },
+    {
+      "title": "Repository for Digital Earth Africa Sandbox, including: Jupyter notebooks, scripts, tools and workflows for geospatial analysis with Open Data Cube and xarray",
+      "type": "Repo",
+      "url": "https://github.com/digitalearthafrica/deafrica-sandbox-notebooks",
+      "level": 3,
+      "author": "digitalearthafrica"
+    },
+    {
+      "title": "Code repository of the paper Learning Long-Term Dependencies in Irregularly-Sampled Time Series",
+      "type": "Repo",
+      "url": "https://github.com/mlech26l/ode-lstms",
+      "level": 3,
+      "author": "mlech26l"
+    },
+    {
+      "title": "Learning nonlinear operators via DeepONet based on the universal approximation theorem of operators",
+      "type": "Repo",
+      "url": "https://github.com/lululxvi/deeponet",
+      "level": 3,
+      "author": "lululxvi"
+    },
+    {
+      "title": "Probing Scientific General Intelligence of LLMs with Scientist-Aligned Workflows",
+      "type": "Repo",
+      "url": "https://github.com/InternScience/SGI-Bench",
+      "level": 3,
+      "author": "InternScience"
+    },
+    {
+      "title": "Live Deep Research Bench. A challenging, objective benchmark for deep research tasks.",
+      "type": "Repo",
+      "url": "https://github.com/microsoft/livedrbench",
+      "level": 3,
+      "author": "microsoft"
+    },
+    {
+      "title": "[ICLR 2024] Mol-Instructions: A Large-Scale Biomolecular Instruction Dataset for Large Language Models",
+      "type": "Repo",
+      "url": "https://github.com/zjunlp/Mol-Instructions",
+      "level": 3,
+      "author": "zjunlp"
+    },
+    {
+      "title": "A deep neural network with hybrid architecture (EGNN + Transformer) for molecular properties prediction.",
+      "type": "Repo",
+      "url": "https://github.com/Curtis-Wu/Equivariant-Graph-Transformer",
+      "level": 3,
+      "author": "Curtis-Wu"
+    },
+    {
+      "title": "A benchmark dataset for Machine Learning emulation of atmospheric radiative transfer in weather and climate models (NeurIPS 2021 Datasets and Benchmarks Track)",
+      "type": "Repo",
+      "url": "https://github.com/RolnickLab/climart",
+      "level": 3,
+      "author": "RolnickLab"
+    },
+    {
+      "title": "Research Software for Neural Weather Prediction for Limited Area Modeling",
+      "type": "Repo",
+      "url": "https://github.com/joeloskarsson/neural-lam",
+      "level": 3,
+      "author": "joeloskarsson"
+    },
+    {
+      "title": "[NeurIPS 2023] A Dynamics-informed Diffusion Model for Spatiotemporal Forecasting",
+      "type": "Repo",
+      "url": "https://github.com/Rose-STL-Lab/dyffusion",
+      "level": 3,
+      "author": "Rose-STL-Lab"
+    },
+    {
+      "title": "A benchmark dataset for data-driven weather forecasting",
+      "type": "Repo",
+      "url": "https://github.com/pangeo-data/WeatherBench",
+      "level": 3,
+      "author": "pangeo-data"
+    },
+    {
+      "title": "GitHub - osilab-kaist/KoMet-Benchmark-Dataset",
+      "type": "Repo",
+      "url": "https://github.com/osilab-kaist/komet-benchmark-dataset",
+      "level": 3,
+      "author": "osilab-kaist"
+    },
+    {
+      "title": "Code and model benchmarks for \"SEVIR : A Storm Event Imagery Dataset for Deep Learning Applications in Radar and Satellite Meteorology\"",
+      "type": "Repo",
+      "url": "https://github.com/MIT-AI-Accelerator/neurips-2020-sevir",
+      "level": 3,
+      "author": "MIT-AI-Accelerator"
+    },
+    {
+      "title": "[ICML 2025] Official implementation of \"AdaPTS: Adapting Univariate Foundation Models to Probabilistic Multivariate Time Series Forecasting\"",
+      "type": "Repo",
+      "url": "https://github.com/abenechehab/AdaPTS",
+      "level": 3,
+      "author": "abenechehab"
+    },
+    {
+      "title": "[ICLR 2025 Spotlight] Official implementation of \"Time-MoE: Billion-Scale Time Series Foundation Models with Mixture of Experts\"",
+      "type": "Repo",
+      "url": "https://github.com/Time-MoE/Time-MoE",
+      "level": 3,
+      "author": "Time-MoE"
+    },
+    {
+      "title": "[ICLR 2024] Official implementation of \" 🦙 Time-LLM: Time Series Forecasting by Reprogramming Large Language Models\"",
+      "type": "Repo",
+      "url": "https://github.com/KimMeen/Time-LLM",
+      "level": 3,
+      "author": "KimMeen"
+    },
+    {
+      "title": "Unified Time-series and Language Models",
+      "type": "Repo",
+      "url": "https://github.com/CharonWangg/TimeBraid",
+      "level": 3,
+      "author": "CharonWangg"
+    },
+    {
+      "title": "[ICASSP 2026] Weather-R1: Logically Consistent Reinforcement Fine-Tuning for Multimodal Reasoning in Meteorology",
+      "type": "Repo",
+      "url": "https://github.com/Marcowky/Weather-R1",
+      "level": 3,
+      "author": "Marcowky"
+    },
+    {
+      "title": "Reinforcement Learning (PPO) with TorchRL Tutorial",
+      "type": "Course",
+      "url": "https://docs.pytorch.org/tutorials/intermediate/reinforcement_ppo.html",
+      "level": 2,
+      "author": "PyTorch contributors"
+    },
+    {
+      "title": "Introduction to the Satellite Embedding Dataset  |  Google Earth Engine  |  Google for Developers",
+      "type": "Course",
+      "url": "https://developers.google.com/earth-engine/tutorials/community/satellite-embedding-01-introduction",
+      "level": 2,
+      "author": "Earth Engine community"
+    },
+    {
+      "title": "Tutorial 3: Activation Functions — UvA DL Notebooks v1.2 documentation",
+      "type": "Course",
+      "url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/tutorial3/Activation_Functions.html",
+      "level": 2,
+      "author": "University of Amsterdam"
+    },
+    {
+      "title": "Working with numerical data — Scikit-learn course",
+      "type": "Course",
+      "url": "https://inria.github.io/scikit-learn-mooc/python_scripts/02_numerical_pipeline_hands_on.html",
+      "level": 2,
+      "author": "Inria"
+    },
+    {
+      "title": "Course materials for \"AI For Weather and Climate\"",
+      "type": "Repo",
+      "url": "https://github.com/andrewcparnell/STAT41130",
+      "level": 3,
+      "author": "andrewcparnell"
+    },
+    {
+      "title": "Message Passing Neural Networks for Molecule Property Prediction",
+      "type": "Repo",
+      "url": "https://github.com/chemprop/chemprop",
+      "level": 3,
+      "author": "chemprop"
+    },
+    {
+      "title": "This is the offical codebase to reproduce and use EVOLVEpro, a model for in silico directed evolution of protein activities using few-shot active learning.",
+      "type": "Repo",
+      "url": "https://github.com/mat10d/EvolvePro",
+      "level": 3,
+      "author": "mat10d"
+    },
+    {
+      "title": "MULTI-evolve: a machine learning-guided end-to-end framework for engineering hyperactive multi-mutant proteins",
+      "type": "Repo",
+      "url": "https://github.com/ArcInstitute/MULTI-evolve",
+      "level": 3,
+      "author": "ArcInstitute"
+    },
+    {
+      "title": "GEARS is a geometric deep learning model that predicts outcomes of novel multi-gene perturbations",
+      "type": "Repo",
+      "url": "https://github.com/snap-stanford/GEARS",
+      "level": 3,
+      "author": "snap-stanford"
+    },
+    {
+      "title": "Self-supervised learning of molecular representations from millions of tandem mass spectra using DreaMS (Nat Biotechnology)",
+      "type": "Repo",
+      "url": "https://github.com/pluskal-lab/DreaMS",
+      "level": 3,
+      "author": "pluskal-lab"
+    },
+    {
+      "title": "[ICLR 2024 spotlight] Large Brain Model for Learning Generic Representations with Tremendous EEG Data in BCI",
+      "type": "Repo",
+      "url": "https://github.com/935963004/LaBraM",
+      "level": 3,
+      "author": "935963004"
+    },
+    {
+      "title": "Detection of slums and informal settlements from satellite imagery",
+      "type": "Repo",
+      "url": "https://github.com/dymaxionlabs/ap-latam",
+      "level": 3,
+      "author": "dymaxionlabs"
+    },
+    {
+      "title": "Repository created for the Earth Observation Sentinel project",
+      "type": "Repo",
+      "url": "https://github.com/techforspace/sentinel",
+      "level": 3,
+      "author": "techforspace"
+    },
+    {
+      "title": "Notebooks and code for the book \"Introduction to Machine Learning with Python\"",
+      "type": "Repo",
+      "url": "https://github.com/amueller/introduction_to_ml_with_python",
+      "level": 3,
+      "author": "amueller"
+    },
+    {
+      "title": "Code for our paper \"Hamiltonian Neural Networks\"",
+      "type": "Repo",
+      "url": "https://github.com/greydanus/hamiltonian-nn",
+      "level": 3,
+      "author": "greydanus"
+    },
+    {
+      "title": "Pytorch implementation of Augmented Neural ODEs :sunflower:",
+      "type": "Repo",
+      "url": "https://github.com/EmilienDupont/augmented-neural-odes",
+      "level": 3,
+      "author": "EmilienDupont"
+    },
+    {
+      "title": "A PyTorch library entirely dedicated to neural differential equations, implicit models and related numerical methods",
+      "type": "Repo",
+      "url": "https://github.com/DiffEqML/torchdyn",
+      "level": 3,
+      "author": "DiffEqML"
+    },
+    {
+      "title": "IDRLnet, a Python toolbox for modeling and solving problems through Physics-Informed Neural Network (PINN) systematically.",
+      "type": "Repo",
+      "url": "https://github.com/idrl-lab/idrlnet",
+      "level": 3,
+      "author": "idrl-lab"
+    },
+    {
+      "title": "DR Pixel: Page-Native Deep Research with Vision-Language Models — benchmark, evaluation harness and training code",
+      "type": "Repo",
+      "url": "https://github.com/StarTrail-org/DRPixel",
+      "level": 3,
+      "author": "StarTrail-org"
+    },
+    {
+      "title": "[𝐍𝐚𝐭𝐮𝐫𝐞 𝐂𝐨𝐦𝐦𝐮𝐧𝐢𝐜𝐚𝐭𝐢𝐨𝐧𝐬] 🤖💡 LiveIdeaBench: Evaluating LLMs' Scientific Creativity and Idea Generation with Minimal Context",
+      "type": "Repo",
+      "url": "https://github.com/x66ccff/liveideabench",
+      "level": 3,
+      "author": "x66ccff"
+    },
+    {
+      "title": "An End-to-End Deep Learning Toolkit for Materials Science",
+      "type": "Repo",
+      "url": "https://github.com/PaddlePaddle/PaddleMaterials",
+      "level": 3,
+      "author": "PaddlePaddle"
+    },
+    {
+      "title": "[NeurIPS 2024] Physics-Informed Regularization for Domain-Agnostic Dynamical System Modeling",
+      "type": "Repo",
+      "url": "https://github.com/wanjiaZhao1203/TREAT",
+      "level": 3,
+      "author": "wanjiaZhao1203"
+    },
+    {
+      "title": "A cascade machine learning forecasting system for 15-day global weather forecast",
+      "type": "Repo",
+      "url": "https://github.com/tpys/FuXi",
+      "level": 3,
+      "author": "tpys"
+    },
+    {
+      "title": "Official implementation for NIPS'17 paper: PredRNN: Recurrent Neural Networks for Predictive Learning Using Spatiotemporal LSTMs.",
+      "type": "Repo",
+      "url": "https://github.com/thuml/predrnn-pytorch",
+      "level": 3,
+      "author": "thuml"
+    },
+    {
+      "title": "Implementation of DeepMind's Deep Generative Model of Radar (DGMR)  https://arxiv.org/abs/2104.00954",
+      "type": "Repo",
+      "url": "https://github.com/openclimatefix/skillful_nowcasting",
+      "level": 3,
+      "author": "openclimatefix"
+    },
+    {
+      "title": "[IJCAI'23] Prompt Federated Learning for Weather Forecasting: Toward Foundation Models on Meteorological Data.",
+      "type": "Repo",
+      "url": "https://github.com/shengchaochen82/MetePFL",
+      "level": 3,
+      "author": "shengchaochen82"
+    },
+    {
+      "title": "Code associated with the paper \"The World as a Graph: Improving El Niño Forecasting with Graph Neural Networks\".",
+      "type": "Repo",
+      "url": "https://github.com/salvaRC/Graphino",
+      "level": 3,
+      "author": "salvaRC"
+    },
+    {
+      "title": "GitHub - earthnet2021/earthnet-model-intercomparison-suite",
+      "type": "Repo",
+      "url": "https://github.com/earthnet2021/earthnet-model-intercomparison-suite",
+      "level": 3,
+      "author": "earthnet2021"
+    },
+    {
+      "title": "Scripts and examples for the ENS-10 Ensemble Prediction System machine learning dataset",
+      "type": "Repo",
+      "url": "https://github.com/spcl/ens10",
+      "level": 3,
+      "author": "spcl"
+    },
+    {
+      "title": "PM2.5-GNN: A Domain Knowledge Enhanced Graph Neural Network For PM2.5 Forecasting",
+      "type": "Repo",
+      "url": "https://github.com/shuowang-ai/PM2.5-GNN",
+      "level": 3,
+      "author": "shuowang-ai"
+    },
+    {
+      "title": "A Tensorflow implentation of light UNet framework for remote sensing semantic segmentation task.",
+      "type": "Repo",
+      "url": "https://github.com/YudeWang/UNet-Satellite-Image-Segmentation",
+      "level": 3,
+      "author": "YudeWang"
+    },
+    {
+      "title": "Hourglass shape network for remote sensing imagery semantic segmentation",
+      "type": "Repo",
+      "url": "https://github.com/Walkerlikesfish/HSNRS",
+      "level": 3,
+      "author": "Walkerlikesfish"
+    },
+    {
+      "title": "Implementing a remote sensing object detector using Tensorflow object detection API",
+      "type": "Repo",
+      "url": "https://github.com/R-Stefano/Remote-Sensing-Analysis",
+      "level": 3,
+      "author": "R-Stefano"
+    },
+    {
+      "title": "PyTorch Implementation of \"FinTSB: A Comprehensive and Practical Benchmark for Financial Time Series Forecasting\" (FCS & ICAIF 2025 Workshop Best Paper)",
+      "type": "Repo",
+      "url": "https://github.com/TongjiFinLab/FinTSB",
+      "level": 3,
+      "author": "TongjiFinLab"
+    },
+    {
+      "title": "LTSM-Bundle: A Toolbox and Benchmark on Large Language Models for Time Series Forecasting",
+      "type": "Repo",
+      "url": "https://github.com/datamllab/ltsm",
+      "level": 3,
+      "author": "datamllab"
+    },
+    {
+      "title": "[NeurIPS 2026] Official code for \"Kairos: Toward Adaptive and Parameter-Efficient Time Series Foundation Models\"",
+      "type": "Repo",
+      "url": "https://github.com/foundation-model-research/Kairos",
+      "level": 3,
+      "author": "foundation-model-research"
+    },
+    {
+      "title": "[ICML 2024] Official repo for paper \"Multi-Patch Prediction: Adapting LLMs for Time Series Representation Learning\"",
+      "type": "Repo",
+      "url": "https://github.com/yxbian23/aLLM4TS",
+      "level": 3,
+      "author": "yxbian23"
+    },
+    {
+      "title": "The official code for \"TEMPO: Prompt-based Generative Pre-trained Transformer for Time Series Forecasting (ICLR 2024)\".  TEMPO is one of the very first open source Time Series Foundation Models for forecasting task v1.0 version.",
+      "type": "Repo",
+      "url": "https://github.com/DC-research/TEMPO",
+      "level": 3,
+      "author": "DC-research"
+    },
+    {
+      "title": "Official Implementation of \"TRACE: Grounding Time Series in Context for Multimodal Embedding and Retrieval\"",
+      "type": "Repo",
+      "url": "https://github.com/Graph-and-Geometric-Learning/TRACE-Multimodal-TSEncoder",
+      "level": 3,
+      "author": "Graph-and-Geometric-Learning"
+    },
+    {
+      "title": "[ACM MM 2025] Official implementation of \"DualSG: A Dual-Stream Explicit Semantic-Guided Multivariate Time Series Forecasting Framework\"",
+      "type": "Repo",
+      "url": "https://github.com/BenchCouncil/DualSG",
+      "level": 3,
+      "author": "BenchCouncil"
+    },
+    {
+      "title": "[IJCAI 2025] Offical implementation of the paper \"LLM-TPF: Multiscale Temporal Periodicity-Semantic Fusion LLMs for Time Series Forecasting\".",
+      "type": "Repo",
+      "url": "https://github.com/switchsky/LLM-TPF",
+      "level": 3,
+      "author": "switchsky"
+    },
+    {
+      "title": "[KDD 2026] Official implementation of \"TimeDistill: Efficient Long-Term Time Series Forecasting with MLPs via Cross-Architecture Distillation\"",
+      "type": "Repo",
+      "url": "https://github.com/LingFengGold/TimeDistill",
+      "level": 3,
+      "author": "LingFengGold"
+    },
+    {
+      "title": "Basic classification: Classify images of clothing  |  TensorFlow Core",
+      "type": "Course",
+      "url": "https://www.tensorflow.org/tutorials/keras/classification",
+      "level": 2,
+      "author": "TensorFlow authors"
+    },
+    {
+      "title": "Image classification via fine-tuning with EfficientNet",
+      "type": "Course",
+      "url": "https://keras.io/examples/vision/image_classification_efficientnet_fine_tuning",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "Lecture 3. Model Evaluation - ML Engineering",
+      "type": "Course",
+      "url": "https://ml-course.github.io/master/notebooks/model-evaluation",
+      "level": 2,
+      "author": "ML Engineering course authors"
+    },
+    {
+      "title": "Open-source pipelines for satellite-based methane detection. Includes trained segmentation models, a synthetic plume generator, and benchmarking tools for Sentinel-2, Landsat 8/9, and EMIT. For research and non-commercial use.",
+      "type": "Repo",
+      "url": "https://github.com/Orbio-Earth/Project-Eucalyptus",
+      "level": 3,
+      "author": "Orbio-Earth"
+    },
+    {
+      "title": "Summary statistics of geospatial raster datasets based on vector geometries.",
+      "type": "Repo",
+      "url": "https://github.com/perrygeo/python-rasterstats",
+      "level": 3,
+      "author": "perrygeo"
+    },
+    {
+      "title": "pyGIS is an online textbook covering all the core geospatial functionality available in Python. This includes handling vector and raster data, satellite remote sensing, machine learning and deep learning applications.",
+      "type": "Repo",
+      "url": "https://github.com/mmann1123/pyGIS",
+      "level": 3,
+      "author": "mmann1123"
+    },
+    {
+      "title": "Pytorch implementation of GRU-ODE-Bayes",
+      "type": "Repo",
+      "url": "https://github.com/edebrouwer/gru_ode_bayes",
+      "level": 3,
+      "author": "edebrouwer"
+    },
+    {
+      "title": "Numerical differential equation solvers in JAX. Autodifferentiable and GPU-capable. https://docs.kidger.site/diffrax/",
+      "type": "Repo",
+      "url": "https://github.com/patrick-kidger/diffrax",
+      "level": 3,
+      "author": "patrick-kidger"
+    },
+    {
+      "title": "Spatio-temporal Numerical Weather Forecasting Pipeline. It has the code for the introduced weather model architecture",
+      "type": "Repo",
+      "url": "https://github.com/sftekin/spatio-temporal-weather-forecasting",
+      "level": 3,
+      "author": "sftekin"
+    },
+    {
+      "title": "NowCasting-Nets: Representation Learning to Mitigate Latency Gap of Satellite Precipitation Products Using Convolutional and Recurrent Neural Networks",
+      "type": "Repo",
+      "url": "https://github.com/rehsani/NowCasting-nets",
+      "level": 3,
+      "author": "rehsani"
+    },
+    {
+      "title": "This is a Pytorch implementation of PFST-LSTM, a recurrent model for precipitation nowcasting (radar echo extrapolation) as described in the following paper: PFST-LSTM: a SpatioTemporal LSTM Model with Pseudo-flow Prediction for Precipitation Nowcasting",
+      "type": "Repo",
+      "url": "https://github.com/luochuyao/PFST-LSTM",
+      "level": 3,
+      "author": "luochuyao"
+    },
+    {
+      "title": "UniTime: A Language-Empowered Unified Model for Cross-Domain Time Series Forecasting (WWW 2024)",
+      "type": "Repo",
+      "url": "https://github.com/liuxu77/UniTime",
+      "level": 3,
+      "author": "liuxu77"
+    },
+    {
+      "title": "The official code for \"One Fits All: Power General Time Series Analysis by Pretrained LM (NeurIPS 2023 Spotlight)\"",
+      "type": "Repo",
+      "url": "https://github.com/DAMO-DI-ML/NeurIPS2023-One-Fits-All",
+      "level": 3,
+      "author": "DAMO-DI-ML"
+    },
+    {
+      "title": "Official implementation for \"LangTime: A Language-Guided Unified Model for Time Series Forecasting with Proximal Policy Optimization\"",
+      "type": "Repo",
+      "url": "https://github.com/niuwz/LangTime",
+      "level": 3,
+      "author": "niuwz"
+    },
+    {
+      "title": "Official implementation of Earthformer",
+      "type": "Repo",
+      "url": "https://github.com/amazon-science/earth-forecasting-transformer",
+      "level": 3,
+      "author": "amazon-science"
+    },
+    {
+      "title": "[ICLR 2026] Aurora: Towards Universal Generative Multimodal Time Series Forecasting",
+      "type": "Repo",
+      "url": "https://github.com/decisionintelligence/Aurora",
+      "level": 3,
+      "author": "decisionintelligence"
+    },
+    {
+      "title": "(Beta) Implementing High-Performance Transformers with Scaled Dot Product Attention (SDPA)",
+      "type": "Course",
+      "url": "https://docs.pytorch.org/tutorials/intermediate/scaled_dot_product_attention_tutorial.html",
+      "level": 2,
+      "author": "PyTorch contributors"
+    },
+    {
+      "title": "Tutorial 4: Optimization and Initialization — UvA DL Notebooks v1.2 documentation",
+      "type": "Course",
+      "url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/tutorial4/Optimization_and_Initialization.html",
+      "level": 2,
+      "author": "University of Amsterdam"
+    },
+    {
+      "title": "Stack is a single-cell foundation model that enables in-context learning at inference time.",
+      "type": "Repo",
+      "url": "https://github.com/ArcInstitute/stack",
+      "level": 3,
+      "author": "ArcInstitute"
+    },
+    {
+      "title": "Graph-based weather forecasting models. Originally, PyTorch implementation of Ryan Keisler's 2022 \"Forecasting Global Weather with Graph Neural Networks\" paper (https://arxiv.org/abs/2202.07575)",
+      "type": "Repo",
+      "url": "https://github.com/openclimatefix/graph_weather",
+      "level": 3,
+      "author": "openclimatefix"
+    },
+    {
+      "title": "Official code, datasets and checkpoints for \"Timer: Generative Pre-trained Transformers Are Large Time Series Models\" (ICML 2024) and subsequent works",
+      "type": "Repo",
+      "url": "https://github.com/thuml/Large-Time-Series-Model",
+      "level": 3,
+      "author": "thuml"
+    },
+    {
+      "title": "Basic text classification  |  TensorFlow Core",
+      "type": "Course",
+      "url": "https://www.tensorflow.org/tutorials/keras/text_classification",
+      "level": 2,
+      "author": "TensorFlow authors"
+    },
+    {
+      "title": "Classification using Attention-based Deep Multiple Instance Learning (MIL).",
+      "type": "Course",
+      "url": "https://keras.io/examples/vision/attention_mil_classification",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "Lecture 4. Ensemble Learning - ML Engineering",
+      "type": "Course",
+      "url": "https://ml-course.github.io/master/notebooks/ensemble-learning",
+      "level": 2,
+      "author": "ML Engineering course authors"
+    },
+    {
+      "title": "Tutorial 5: Inception, ResNet and DenseNet — UvA DL Notebooks v1.2 documentation",
+      "type": "Course",
+      "url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/tutorial5/Inception_ResNet_DenseNet.html",
+      "level": 2,
+      "author": "University of Amsterdam"
+    },
+    {
+      "title": "PyTorch Implementation of Google Research's MetNet and MetNet-2",
+      "type": "Repo",
+      "url": "https://github.com/openclimatefix/metnet",
+      "level": 3,
+      "author": "openclimatefix"
+    },
+    {
+      "title": "Official implementation for \"AutoTimes: Autoregressive Time Series Forecasters via Large Language Models\"",
+      "type": "Repo",
+      "url": "https://github.com/thuml/AutoTimes",
+      "level": 3,
+      "author": "thuml"
+    },
+    {
+      "title": "Text classification with TensorFlow Hub: Movie reviews  |  TensorFlow Core",
+      "type": "Course",
+      "url": "https://www.tensorflow.org/tutorials/keras/text_classification_with_hub",
+      "level": 2,
+      "author": "TensorFlow authors"
+    },
+    {
+      "title": "MobileViT: A mobile-friendly Transformer-based model for image classification",
+      "type": "Course",
+      "url": "https://keras.io/examples/vision/mobilevit",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "Lecture 6. Neural Networks - ML Engineering",
+      "type": "Course",
+      "url": "https://ml-course.github.io/master/notebooks/neural-networks",
+      "level": 2,
+      "author": "ML Engineering course authors"
+    },
+    {
+      "title": "Tutorial 6: Transformers and Multi-Head Attention — UvA DL Notebooks v1.2 documentation",
+      "type": "Course",
+      "url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/tutorial6/Transformers_and_MHAttention.html",
+      "level": 2,
+      "author": "University of Amsterdam"
+    },
+    {
+      "title": "Basic regression: Predict fuel efficiency  |  TensorFlow Core",
+      "type": "Course",
+      "url": "https://www.tensorflow.org/tutorials/keras/regression",
+      "level": 2,
+      "author": "TensorFlow authors"
+    },
+    {
+      "title": "Pneumonia Classification on TPU",
+      "type": "Course",
+      "url": "https://keras.io/examples/vision/xray_classification_with_tpus",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "Lecture 7: Convolutional Neural Networks - ML Engineering",
+      "type": "Course",
+      "url": "https://ml-course.github.io/master/notebooks/convolutional-neural-networks",
+      "level": 2,
+      "author": "ML Engineering course authors"
+    },
+    {
+      "title": "Pruning Tutorial",
+      "type": "Course",
+      "url": "https://docs.pytorch.org/tutorials/intermediate/pruning_tutorial.html",
+      "level": 2,
+      "author": "PyTorch contributors"
+    },
+    {
+      "title": "Tutorial 7: Graph Neural Networks — UvA DL Notebooks v1.2 documentation",
+      "type": "Course",
+      "url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/tutorial7/GNN_overview.html",
+      "level": 2,
+      "author": "University of Amsterdam"
+    },
+    {
+      "title": "Overfit and underfit  |  TensorFlow Core",
+      "type": "Course",
+      "url": "https://www.tensorflow.org/tutorials/keras/overfit_and_underfit",
+      "level": 2,
+      "author": "TensorFlow authors"
+    },
+    {
+      "title": "Compact Convolutional Transformers",
+      "type": "Course",
+      "url": "https://keras.io/examples/vision/cct",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "Lecture 8. Transformers - ML Engineering",
+      "type": "Course",
+      "url": "https://ml-course.github.io/master/notebooks/transformers",
+      "level": 2,
+      "author": "ML Engineering course authors"
+    },
+    {
+      "title": "Tutorial 8: Deep Energy-Based Generative Models — UvA DL Notebooks v1.2 documentation",
+      "type": "Course",
+      "url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/tutorial8/Deep_Energy_Models.html",
+      "level": 2,
+      "author": "University of Amsterdam"
+    },
+    {
+      "title": "Save and load models  |  TensorFlow Core",
+      "type": "Course",
+      "url": "https://www.tensorflow.org/tutorials/keras/save_and_load",
+      "level": 2,
+      "author": "TensorFlow authors"
+    },
+    {
+      "title": "Image classification with EANet (External Attention Transformer)",
+      "type": "Course",
+      "url": "https://keras.io/examples/vision/eanet",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "Lecture 8b. Vision Transformers and Multimodal Models - ML Engineering",
+      "type": "Course",
+      "url": "https://ml-course.github.io/master/notebooks/b-multimodal-transformers",
+      "level": 2,
+      "author": "ML Engineering course authors"
+    },
+    {
+      "title": "Tutorial 9: Deep Autoencoders — UvA DL Notebooks v1.2 documentation",
+      "type": "Course",
+      "url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/tutorial9/AE_CIFAR10.html",
+      "level": 2,
+      "author": "University of Amsterdam"
+    },
+    {
+      "title": "Introduction to the Keras Tuner  |  TensorFlow Core",
+      "type": "Course",
+      "url": "https://www.tensorflow.org/tutorials/keras/keras_tuner",
+      "level": 2,
+      "author": "TensorFlow authors"
+    },
+    {
+      "title": "Involutional neural networks",
+      "type": "Course",
+      "url": "https://keras.io/examples/vision/involution",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "Tutorial 11: Normalizing Flows for image modeling — UvA DL Notebooks v1.2 documentation",
+      "type": "Course",
+      "url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/tutorial11/NF_image_modeling.html",
+      "level": 2,
+      "author": "University of Amsterdam"
+    },
+    {
+      "title": "Data Loading Optimization in PyTorch",
+      "type": "Course",
+      "url": "https://docs.pytorch.org/tutorials/intermediate/intermediate_data_loading_tutorial.html",
+      "level": 2,
+      "author": "PyTorch contributors"
+    },
+    {
+      "title": "Load and preprocess images  |  TensorFlow Core",
+      "type": "Course",
+      "url": "https://www.tensorflow.org/tutorials/load_data/images",
+      "level": 2,
+      "author": "TensorFlow authors"
+    },
+    {
+      "title": "Semi-supervised image classification using contrastive pretraining with SimCLR",
+      "type": "Course",
+      "url": "https://keras.io/examples/vision/semisupervised_simclr",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "Tutorial 12: Autoregressive Image Modeling — UvA DL Notebooks v1.2 documentation",
+      "type": "Course",
+      "url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/tutorial12/Autoregressive_Image_Modeling.html",
+      "level": 2,
+      "author": "University of Amsterdam"
+    },
+    {
+      "title": "Load video data  |  TensorFlow Core",
+      "type": "Course",
+      "url": "https://www.tensorflow.org/tutorials/load_data/video",
+      "level": 2,
+      "author": "TensorFlow authors"
+    },
+    {
+      "title": "Image classification with Swin Transformers",
+      "type": "Course",
+      "url": "https://keras.io/examples/vision/swin_transformers",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "Tutorial 15: Vision Transformers — UvA DL Notebooks v1.2 documentation",
+      "type": "Course",
+      "url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/tutorial15/Vision_Transformer.html",
+      "level": 2,
+      "author": "University of Amsterdam"
+    },
+    {
+      "title": "Train a Mario-playing RL Agent",
+      "type": "Course",
+      "url": "https://docs.pytorch.org/tutorials/intermediate/mario_rl_tutorial.html",
+      "level": 2,
+      "author": "PyTorch contributors"
+    },
+    {
+      "title": "Load CSV data  |  TensorFlow Core",
+      "type": "Course",
+      "url": "https://www.tensorflow.org/tutorials/load_data/csv",
+      "level": 2,
+      "author": "TensorFlow authors"
+    },
+    {
+      "title": "Train a Vision Transformer on small datasets",
+      "type": "Course",
+      "url": "https://keras.io/examples/vision/vit_small_ds",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "Tutorial 16: Meta-Learning - Learning to Learn — UvA DL Notebooks v1.2 documentation",
+      "type": "Course",
+      "url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/tutorial16/Meta_Learning.html",
+      "level": 2,
+      "author": "University of Amsterdam"
+    },
+    {
+      "title": "What is torch.nn really?",
+      "type": "Course",
+      "url": "https://docs.pytorch.org/tutorials/beginner/nn_tutorial.html",
+      "level": 2,
+      "author": "PyTorch contributors"
+    },
+    {
+      "title": "TFRecord and tf.train.Example  |  TensorFlow Core",
+      "type": "Course",
+      "url": "https://www.tensorflow.org/tutorials/load_data/tfrecord",
+      "level": 2,
+      "author": "TensorFlow authors"
+    },
+    {
+      "title": "A Vision Transformer without Attention",
+      "type": "Course",
+      "url": "https://keras.io/examples/vision/shiftvit",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "Tutorial 17: Self-Supervised Contrastive Learning with SimCLR — UvA DL Notebooks v1.2 documentation",
+      "type": "Course",
+      "url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/tutorial17/SimCLR.html",
+      "level": 2,
+      "author": "University of Amsterdam"
+    },
+    {
+      "title": "A guide on good usage of non_blocking and pin_memory() in PyTorch",
+      "type": "Course",
+      "url": "https://docs.pytorch.org/tutorials/intermediate/pinmem_nonblock.html",
+      "level": 2,
+      "author": "PyTorch contributors"
+    },
+    {
+      "title": "Load text  |  TensorFlow Core",
+      "type": "Course",
+      "url": "https://www.tensorflow.org/tutorials/load_data/text",
+      "level": 2,
+      "author": "TensorFlow authors"
+    },
+    {
+      "title": "Image Classification using Global Context Vision Transformer",
+      "type": "Course",
+      "url": "https://keras.io/examples/vision/image_classification_using_global_context_vision_transformer",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "DNN - Tutorial 2 Part II: Physics inspired Machine Learning — UvA DL Notebooks v1.2 documentation",
+      "type": "Course",
+      "url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/DL2/Dynamical_Neural_Networks/Complete_DNN_2_2.html",
+      "level": 2,
+      "author": "University of Amsterdam"
+    },
+    {
+      "title": "Adversarial Example Generation",
+      "type": "Course",
+      "url": "https://docs.pytorch.org/tutorials/beginner/fgsm_tutorial.html",
+      "level": 2,
+      "author": "PyTorch contributors"
+    },
+    {
+      "title": "Image classification  |  TensorFlow Core",
+      "type": "Course",
+      "url": "https://www.tensorflow.org/tutorials/images/classification",
+      "level": 2,
+      "author": "TensorFlow authors"
+    },
+    {
+      "title": "When Recurrence meets Transformers",
+      "type": "Course",
+      "url": "https://keras.io/examples/vision/temporal_latent_bottleneck",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "TorchRL objectives: Coding a DDPG loss",
+      "type": "Course",
+      "url": "https://docs.pytorch.org/tutorials/advanced/coding_ddpg.html",
+      "level": 2,
+      "author": "PyTorch contributors"
+    },
+    {
+      "title": "Transfer learning and fine-tuning  |  TensorFlow Core",
+      "type": "Course",
+      "url": "https://www.tensorflow.org/tutorials/images/transfer_learning",
+      "level": 2,
+      "author": "TensorFlow authors"
+    },
+    {
+      "title": "Using the Forward-Forward Algorithm for Image Classification",
+      "type": "Course",
+      "url": "https://keras.io/examples/vision/forwardforward",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "Guide 1: Working with the Snellius cluster — UvA DL Notebooks v1.2 documentation",
+      "type": "Course",
+      "url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/tutorial1/Lisa_Cluster.html",
+      "level": 2,
+      "author": "University of Amsterdam"
+    },
+    {
+      "title": "Pendulum: Writing your environment and transforms with TorchRL",
+      "type": "Course",
+      "url": "https://docs.pytorch.org/tutorials/advanced/pendulum.html",
+      "level": 2,
+      "author": "PyTorch contributors"
+    },
+    {
+      "title": "Data augmentation  |  TensorFlow Core",
+      "type": "Course",
+      "url": "https://www.tensorflow.org/tutorials/images/data_augmentation",
+      "level": 2,
+      "author": "TensorFlow authors"
+    },
+    {
+      "title": "Focal Modulation: A replacement for Self-Attention",
+      "type": "Course",
+      "url": "https://keras.io/examples/vision/focal_modulation_network",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "GDL - Regular Group Convolutions — UvA DL Notebooks v1.2 documentation",
+      "type": "Course",
+      "url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/DL2/Geometric_deep_learning/tutorial1_regular_group_convolutions.html",
+      "level": 2,
+      "author": "University of Amsterdam"
+    },
+    {
+      "title": "Mosaic: Memory Profiling for PyTorch",
+      "type": "Course",
+      "url": "https://docs.pytorch.org/tutorials/beginner/mosaic_memory_profiling_tutorial.html",
+      "level": 2,
+      "author": "PyTorch contributors"
+    },
+    {
+      "title": "Classification on imbalanced data  |  TensorFlow Core",
+      "type": "Course",
+      "url": "https://www.tensorflow.org/tutorials/structured_data/imbalanced_data",
+      "level": 2,
+      "author": "TensorFlow authors"
+    },
+    {
+      "title": "Image segmentation with a U-Net-like architecture",
+      "type": "Course",
+      "url": "https://keras.io/examples/vision/oxford_pets_image_segmentation",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "GDL - Steerable CNNs — UvA DL Notebooks v1.2 documentation",
+      "type": "Course",
+      "url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/DL2/Geometric_deep_learning/tutorial2_steerable_cnns.html",
+      "level": 2,
+      "author": "University of Amsterdam"
+    },
+    {
+      "title": "Using the PyTorch C++ Frontend",
+      "type": "Course",
+      "url": "https://docs.pytorch.org/tutorials/advanced/cpp_frontend.html",
+      "level": 2,
+      "author": "PyTorch contributors"
+    },
+    {
+      "title": "Time series forecasting  |  TensorFlow Core",
+      "type": "Course",
+      "url": "https://www.tensorflow.org/tutorials/structured_data/time_series",
+      "level": 2,
+      "author": "TensorFlow authors"
+    },
+    {
+      "title": "Multiclass semantic segmentation using DeepLabV3+",
+      "type": "Course",
+      "url": "https://keras.io/examples/vision/deeplabv3_plus",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "DPM1 - Deep Probabilistic Models I — UvA DL Notebooks v1.2 documentation",
+      "type": "Course",
+      "url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/DL2/deep_probabilistic_models_I/tutorial_1.html",
+      "level": 2,
+      "author": "University of Amsterdam"
+    },
+    {
+      "title": "Extending dispatcher for a new backend in C++",
+      "type": "Course",
+      "url": "https://docs.pytorch.org/tutorials/advanced/extend_dispatcher.html",
+      "level": 2,
+      "author": "PyTorch contributors"
+    },
+    {
+      "title": "Neural style transfer  |  TensorFlow Core",
+      "type": "Course",
+      "url": "https://www.tensorflow.org/tutorials/generative/style_transfer",
+      "level": 2,
+      "author": "TensorFlow authors"
+    },
+    {
+      "title": "Highly accurate boundaries segmentation using BASNet",
+      "type": "Course",
+      "url": "https://keras.io/examples/vision/basnet_segmentation",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "DPM2 - Variational inference for deep discrete latent variable models — UvA DL Notebooks v1.2 documentation",
+      "type": "Course",
+      "url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/DL2/deep_probabilistic_models_II/tutorial_2a.html",
+      "level": 2,
+      "author": "University of Amsterdam"
+    },
+    {
+      "title": "Fusing Convolution and Batch Norm using Custom Function",
+      "type": "Course",
+      "url": "https://docs.pytorch.org/tutorials/intermediate/custom_function_conv_bn_tutorial.html",
+      "level": 2,
+      "author": "PyTorch contributors"
+    },
+    {
+      "title": "pix2pix: Image-to-image translation with a conditional GAN  |  TensorFlow Core",
+      "type": "Course",
+      "url": "https://www.tensorflow.org/tutorials/generative/pix2pix",
+      "level": 2,
+      "author": "TensorFlow authors"
+    },
+    {
+      "title": "Image Segmentation using Composable Fully-Convolutional Networks",
+      "type": "Course",
+      "url": "https://keras.io/examples/vision/fully_convolutional_network",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "DPM 2 - Variational Inference for Deep Continuous LVMs — UvA DL Notebooks v1.2 documentation",
+      "type": "Course",
+      "url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/DL2/deep_probabilistic_models_II/tutorial_2b.html",
+      "level": 2,
+      "author": "University of Amsterdam"
+    },
+    {
+      "title": "CUDA Graph Kernel Annotations and Profiling",
+      "type": "Course",
+      "url": "https://docs.pytorch.org/tutorials/advanced/cuda_graph_annotations_tutorial.html",
+      "level": 2,
+      "author": "PyTorch contributors"
+    },
+    {
+      "title": "Intro to Autoencoders  |  TensorFlow Core",
+      "type": "Course",
+      "url": "https://www.tensorflow.org/tutorials/generative/autoencoder",
+      "level": 2,
+      "author": "TensorFlow authors"
+    },
+    {
+      "title": "Keypoint Detection with Transfer Learning",
+      "type": "Course",
+      "url": "https://keras.io/examples/vision/keypoint_detection",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "HDL - Introduction to Multi GPU Programming — UvA DL Notebooks v1.2 documentation",
+      "type": "Course",
+      "url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/DL2/High-performant_DL/Multi_GPU/hpdlmultigpu.html",
+      "level": 2,
+      "author": "University of Amsterdam"
+    },
+    {
+      "title": "Hyperparameter tuning using Ray Tune",
+      "type": "Course",
+      "url": "https://docs.pytorch.org/tutorials/beginner/hyperparameter_tuning_tutorial.html",
+      "level": 2,
+      "author": "PyTorch contributors"
+    },
+    {
+      "title": "Learned data compression  |  TensorFlow Core",
+      "type": "Course",
+      "url": "https://www.tensorflow.org/tutorials/generative/data_compression",
+      "level": 2,
+      "author": "TensorFlow authors"
+    },
+    {
+      "title": "Object detection with Vision Transformers",
+      "type": "Course",
+      "url": "https://keras.io/examples/vision/object_detection_using_vision_transformer",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "DS - Dynamical Systems & Neural ODEs — UvA DL Notebooks v1.2 documentation",
+      "type": "Course",
+      "url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/DL2/Dynamical_systems/dynamical_systems_neural_odes.html",
+      "level": 2,
+      "author": "University of Amsterdam"
+    },
+    {
+      "title": "(beta) Accelerating BERT with semi-structured (2:4) sparsity",
+      "type": "Course",
+      "url": "https://docs.pytorch.org/tutorials/advanced/semi_structured_sparse.html",
+      "level": 2,
+      "author": "PyTorch contributors"
+    },
+    {
+      "title": "Classify structured data with feature columns  |  TensorFlow Core",
+      "type": "Course",
+      "url": "https://www.tensorflow.org/tutorials/structured_data/feature_columns",
+      "level": 2,
+      "author": "TensorFlow authors"
+    },
+    {
+      "title": "3D Multimodal Brain Tumor Segmentation",
+      "type": "Course",
+      "url": "https://keras.io/examples/vision/brain_tumor_segmentation",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "SGA - Sampling Subsets with Gumbel-Top \\(k\\) Relaxations — UvA DL Notebooks v1.2 documentation",
+      "type": "Course",
+      "url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/DL2/sampling/subsets.html",
+      "level": 2,
+      "author": "University of Amsterdam"
+    },
+    {
+      "title": "Inductor CPU backend debugging and profiling",
+      "type": "Course",
+      "url": "https://docs.pytorch.org/tutorials/intermediate/inductor_debug_cpu.html",
+      "level": 2,
+      "author": "PyTorch contributors"
+    },
+    {
+      "title": "3D image classification from CT scans",
+      "type": "Course",
+      "url": "https://keras.io/examples/vision/3D_image_classification",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "SGA: Learning Latent Permutations with Gumbel-Sinkhorn Networks — UvA DL Notebooks v1.2 documentation",
+      "type": "Course",
+      "url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/DL2/sampling/permutations.html",
+      "level": 2,
+      "author": "University of Amsterdam"
+    },
+    {
+      "title": "Transfer learning with TensorFlow Hub  |  TensorFlow Core",
+      "type": "Course",
+      "url": "https://www.tensorflow.org/tutorials/images/transfer_learning_with_hub",
+      "level": 2,
+      "author": "TensorFlow authors"
+    },
+    {
+      "title": "SGA - Graph Sampling for Neural Relational Inference — UvA DL Notebooks v1.2 documentation",
+      "type": "Course",
+      "url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/DL2/sampling/graphs.html",
+      "level": 2,
+      "author": "University of Amsterdam"
+    },
+    {
+      "title": "Image segmentation  |  TensorFlow Core",
+      "type": "Course",
+      "url": "https://www.tensorflow.org/tutorials/images/segmentation",
+      "level": 2,
+      "author": "TensorFlow authors"
+    },
+    {
+      "title": "3D volumetric rendering with NeRF",
+      "type": "Course",
+      "url": "https://keras.io/examples/vision/nerf",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "CRL - Causal Identifiability from Temporal Intervened Sequences — UvA DL Notebooks v1.2 documentation",
+      "type": "Course",
+      "url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/DL2/Causality_and_CRL/citris-tutorial.html",
+      "level": 2,
+      "author": "University of Amsterdam"
+    },
+    {
+      "title": "DeepDream  |  TensorFlow Core",
+      "type": "Course",
+      "url": "https://www.tensorflow.org/tutorials/generative/deepdream",
+      "level": 2,
+      "author": "TensorFlow authors"
+    },
+    {
+      "title": "Point cloud segmentation with PointNet",
+      "type": "Course",
+      "url": "https://keras.io/examples/vision/pointnet_segmentation",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "Distributed Training with Uneven Inputs Using the Join Context Manager",
+      "type": "Course",
+      "url": "https://docs.pytorch.org/tutorials/advanced/generic_join.html",
+      "level": 2,
+      "author": "PyTorch contributors"
+    },
+    {
+      "title": "Deep Convolutional Generative Adversarial Network  |  TensorFlow Core",
+      "type": "Course",
+      "url": "https://www.tensorflow.org/tutorials/generative/dcgan",
+      "level": 2,
+      "author": "TensorFlow authors"
+    },
+    {
+      "title": "SGA - Sampling Discrete Structures — UvA DL Notebooks v1.2 documentation",
+      "type": "Course",
+      "url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/DL2/sampling/introduction.html",
+      "level": 2,
+      "author": "University of Amsterdam"
+    },
+    {
+      "title": "Point cloud classification with PointNet",
+      "type": "Course",
+      "url": "https://keras.io/examples/vision/pointnet",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "Recurrent DQN: Training recurrent policies",
+      "type": "Course",
+      "url": "https://docs.pytorch.org/tutorials/intermediate/dqn_with_rnn_tutorial.html",
+      "level": 2,
+      "author": "PyTorch contributors"
+    },
+    {
+      "title": "CycleGAN  |  TensorFlow Core",
+      "type": "Course",
+      "url": "https://www.tensorflow.org/tutorials/generative/cyclegan",
+      "level": 2,
+      "author": "TensorFlow authors"
+    },
+    {
+      "title": "Handwriting recognition",
+      "type": "Course",
+      "url": "https://keras.io/examples/vision/handwriting_recognition",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "Jacobians, Hessians, hvp, vhp, and more: composing function transforms",
+      "type": "Course",
+      "url": "https://docs.pytorch.org/tutorials/intermediate/jacobians_hessians.html",
+      "level": 2,
+      "author": "PyTorch contributors"
+    },
+    {
+      "title": "Convolutional Variational Autoencoder  |  TensorFlow Core",
+      "type": "Course",
+      "url": "https://www.tensorflow.org/tutorials/generative/cvae",
+      "level": 2,
+      "author": "TensorFlow authors"
+    },
+    {
+      "title": "AGM - Advanced Topics in Normalizing Flows - 1x1 convolution — UvA DL Notebooks v1.2 documentation",
+      "type": "Course",
+      "url": "https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/DL2/Advanced_Generative_Models/Normalizing_flows/advancednormflow.html",
+      "level": 2,
+      "author": "University of Amsterdam"
+    },
+    {
+      "title": "Low-light image enhancement using MIRNet",
+      "type": "Course",
+      "url": "https://keras.io/examples/vision/mirnet",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "Load a pandas DataFrame  |  TensorFlow Core",
+      "type": "Course",
+      "url": "https://www.tensorflow.org/tutorials/load_data/pandas_dataframe",
+      "level": 2,
+      "author": "TensorFlow authors"
+    },
+    {
+      "title": "Image Super-Resolution using an Efficient Sub-Pixel CNN",
+      "type": "Course",
+      "url": "https://keras.io/examples/vision/super_resolution_sub_pixel",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "Multi-Objective NAS with Ax",
+      "type": "Course",
+      "url": "https://docs.pytorch.org/tutorials/intermediate/ax_multiobjective_nas_tutorial.html",
+      "level": 2,
+      "author": "PyTorch contributors"
+    },
+    {
+      "title": "Convolutional Neural Network (CNN)  |  TensorFlow Core",
+      "type": "Course",
+      "url": "https://www.tensorflow.org/tutorials/images/cnn",
+      "level": 2,
+      "author": "TensorFlow authors"
+    },
+    {
+      "title": "Zero-DCE for low-light image enhancement",
+      "type": "Course",
+      "url": "https://keras.io/examples/vision/zero_dce",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "Visualizing Models, Data, and Training with TensorBoard",
+      "type": "Course",
+      "url": "https://docs.pytorch.org/tutorials/intermediate/tensorboard_tutorial.html",
+      "level": 2,
+      "author": "PyTorch contributors"
+    },
+    {
+      "title": "Adversarial example using FGSM  |  TensorFlow Core",
+      "type": "Course",
+      "url": "https://www.tensorflow.org/tutorials/generative/adversarial_fgsm",
+      "level": 2,
+      "author": "TensorFlow authors"
+    },
+    {
+      "title": "CutMix data augmentation for image classification",
+      "type": "Course",
+      "url": "https://keras.io/examples/vision/cutmix",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "Introduction to Distributed Pipeline Parallelism",
+      "type": "Course",
+      "url": "https://docs.pytorch.org/tutorials/intermediate/pipelining_tutorial.html",
+      "level": 2,
+      "author": "PyTorch contributors"
+    },
+    {
+      "title": "Load NumPy data  |  TensorFlow Core",
+      "type": "Course",
+      "url": "https://www.tensorflow.org/tutorials/load_data/numpy",
+      "level": 2,
+      "author": "TensorFlow authors"
+    },
+    {
+      "title": "Understanding requires_grad, retain_grad, Leaf, and Non-leaf Tensors",
+      "type": "Course",
+      "url": "https://docs.pytorch.org/tutorials/beginner/understanding_leaf_vs_nonleaf_tutorial.html",
+      "level": 2,
+      "author": "PyTorch contributors"
+    },
+    {
+      "title": "Investigating Vision Transformer representations",
+      "type": "Course",
+      "url": "https://keras.io/examples/vision/probing_vits",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "Neural machine translation with attention  |  Text  |  TensorFlow",
+      "type": "Course",
+      "url": "https://www.tensorflow.org/tutorials/text/nmt_with_attention",
+      "level": 2,
+      "author": "TensorFlow authors"
+    },
+    {
+      "title": "Image similarity estimation using a Siamese Network with a triplet loss",
+      "type": "Course",
+      "url": "https://keras.io/examples/vision/siamese_network",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "Facilitating New Backend Integration by PrivateUse1",
+      "type": "Course",
+      "url": "https://docs.pytorch.org/tutorials/advanced/privateuseone.html",
+      "level": 2,
+      "author": "PyTorch contributors"
+    },
+    {
+      "title": "Self-supervised contrastive learning with SimSiam",
+      "type": "Course",
+      "url": "https://keras.io/examples/vision/simsiam",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "Forward-mode Automatic Differentiation (Beta)",
+      "type": "Course",
+      "url": "https://docs.pytorch.org/tutorials/intermediate/forward_ad_usage.html",
+      "level": 2,
+      "author": "PyTorch contributors"
+    },
+    {
+      "title": "Video Classification with a CNN-RNN Architecture",
+      "type": "Course",
+      "url": "https://keras.io/examples/vision/video_classification",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "Neural Tangent Kernels",
+      "type": "Course",
+      "url": "https://docs.pytorch.org/tutorials/intermediate/neural_tangent_kernels.html",
+      "level": 2,
+      "author": "PyTorch contributors"
+    },
+    {
+      "title": "Next-Frame Video Prediction with Convolutional LSTMs",
+      "type": "Course",
+      "url": "https://keras.io/examples/vision/conv_lstm",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "Interactive Distributed Applications with Monarch",
+      "type": "Course",
+      "url": "https://docs.pytorch.org/tutorials/intermediate/monarch_distributed_tutorial.html",
+      "level": 2,
+      "author": "PyTorch contributors"
+    },
+    {
+      "title": "Learning to tokenize in Vision Transformers",
+      "type": "Course",
+      "url": "https://keras.io/examples/vision/token_learner",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "FixRes: Fixing train-test resolution discrepancy",
+      "type": "Course",
+      "url": "https://keras.io/examples/vision/fixres",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "Profiling your PyTorch Module",
+      "type": "Course",
+      "url": "https://docs.pytorch.org/tutorials/beginner/profiler.html",
+      "level": 2,
+      "author": "PyTorch contributors"
+    },
+    {
+      "title": "Augmenting convnets with aggregated attention",
+      "type": "Course",
+      "url": "https://keras.io/examples/vision/patch_convnet",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "Double Backward with Custom Functions",
+      "type": "Course",
+      "url": "https://docs.pytorch.org/tutorials/intermediate/custom_function_double_backward_tutorial.html",
+      "level": 2,
+      "author": "PyTorch contributors"
+    },
+    {
+      "title": "Semi-supervision and domain adaptation with AdaMatch",
+      "type": "Course",
+      "url": "https://keras.io/examples/vision/adamatch",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "Model ensembling",
+      "type": "Course",
+      "url": "https://docs.pytorch.org/tutorials/intermediate/ensembling.html",
+      "level": 2,
+      "author": "PyTorch contributors"
+    },
+    {
+      "title": "Consistency training with supervision",
+      "type": "Course",
+      "url": "https://keras.io/examples/vision/consistency_training",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "Per-sample-gradients",
+      "type": "Course",
+      "url": "https://docs.pytorch.org/tutorials/intermediate/per_sample_grads.html",
+      "level": 2,
+      "author": "PyTorch contributors"
+    },
+    {
+      "title": "Distilling Vision Transformers",
+      "type": "Course",
+      "url": "https://keras.io/examples/vision/deit",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "Masked image modeling with Autoencoders",
+      "type": "Course",
+      "url": "https://keras.io/examples/vision/masked_image_modeling",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "PyTorch Distributed Overview",
+      "type": "Course",
+      "url": "https://docs.pytorch.org/tutorials/beginner/dist_overview.html",
+      "level": 2,
+      "author": "PyTorch contributors"
+    },
+    {
+      "title": "Text classification from scratch",
+      "type": "Course",
+      "url": "https://keras.io/examples/nlp/text_classification_from_scratch",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "Review Classification using Active Learning",
+      "type": "Course",
+      "url": "https://keras.io/examples/nlp/active_learning_review_classification",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "Text Classification using FNet",
+      "type": "Course",
+      "url": "https://keras.io/examples/nlp/fnet_classification_with_keras_hub",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "Large-scale multi-label text classification",
+      "type": "Course",
+      "url": "https://keras.io/examples/nlp/multi_label_classification",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "MultipleChoice Task with Transfer Learning",
+      "type": "Course",
+      "url": "https://keras.io/examples/nlp/multiple_choice_task_with_transfer_learning",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "English-to-Spanish translation with KerasHub",
+      "type": "Course",
+      "url": "https://keras.io/examples/nlp/neural_machine_translation_with_keras_hub",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "Character-level recurrent sequence-to-sequence model",
+      "type": "Course",
+      "url": "https://keras.io/examples/nlp/lstm_seq2seq",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "Multimodal entailment",
+      "type": "Course",
+      "url": "https://keras.io/examples/nlp/multimodal_entailment",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "Sequence to sequence learning for performing number addition",
+      "type": "Course",
+      "url": "https://keras.io/examples/nlp/addition_rnn",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "Structured data classification with FeatureSpace",
+      "type": "Course",
+      "url": "https://keras.io/examples/structured_data/structured_data_classification_with_feature_space",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "FeatureSpace advanced use cases",
+      "type": "Course",
+      "url": "https://keras.io/examples/structured_data/feature_space_advanced",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "Structured data classification from scratch",
+      "type": "Course",
+      "url": "https://keras.io/examples/structured_data/structured_data_classification_from_scratch",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "Structured data learning with Wide, Deep, and Cross networks",
+      "type": "Course",
+      "url": "https://keras.io/examples/structured_data/wide_deep_cross_networks",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "Structured data learning with TabTransformer",
+      "type": "Course",
+      "url": "https://keras.io/examples/structured_data/tabtransformer",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "Classification with Gated Residual and Variable Selection Networks with HyperParameters tuning",
+      "type": "Course",
+      "url": "https://keras.io/examples/structured_data/class_with_grn_and_vsn_with_hyperparameters_tuning",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "A Transformer-based recommendation system",
+      "type": "Course",
+      "url": "https://keras.io/examples/structured_data/movielens_recommendations_transformers",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "Timeseries classification from scratch",
+      "type": "Course",
+      "url": "https://keras.io/examples/timeseries/timeseries_classification_from_scratch",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "Timeseries classification with a Transformer model",
+      "type": "Course",
+      "url": "https://keras.io/examples/timeseries/timeseries_classification_transformer",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "Electroencephalogram Signal Classification for action identification",
+      "type": "Course",
+      "url": "https://keras.io/examples/timeseries/eeg_signal_classification",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "Event classification for payment card fraud detection",
+      "type": "Course",
+      "url": "https://keras.io/examples/timeseries/event_classification_for_payment_card_fraud_detection",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "Electroencephalogram Signal Classification for Brain-Computer Interface",
+      "type": "Course",
+      "url": "https://keras.io/examples/timeseries/eeg_bci_ssvepformer",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "Traffic forecasting using graph neural networks and LSTM",
+      "type": "Course",
+      "url": "https://keras.io/examples/timeseries/timeseries_traffic_forecasting",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "Denoising Diffusion Implicit Models",
+      "type": "Course",
+      "url": "https://keras.io/examples/generative/ddim",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "A walk through latent space with Stable Diffusion 3",
+      "type": "Course",
+      "url": "https://keras.io/examples/generative/random_walks_with_stable_diffusion_3",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "Data-efficient GANs with Adaptive Discriminator Augmentation",
+      "type": "Course",
+      "url": "https://keras.io/examples/generative/gan_ada",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "GauGAN for conditional image generation",
+      "type": "Course",
+      "url": "https://keras.io/examples/generative/gaugan",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "Vector-Quantized Variational Autoencoders",
+      "type": "Course",
+      "url": "https://keras.io/examples/generative/vq_vae",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "A walk through latent space with Stable Diffusion",
+      "type": "Course",
+      "url": "https://keras.io/examples/generative/random_walks_with_stable_diffusion",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "Neural Style Transfer with AdaIN",
+      "type": "Course",
+      "url": "https://keras.io/examples/generative/adain",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "Vocal Track Separation with Encoder-Decoder Architecture",
+      "type": "Course",
+      "url": "https://keras.io/examples/audio/vocal_track_separation",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "Automatic Speech Recognition using CTC",
+      "type": "Course",
+      "url": "https://keras.io/examples/audio/ctc_asr",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "Audio Classification with the STFTSpectrogram layer",
+      "type": "Course",
+      "url": "https://keras.io/examples/audio/stft",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "Speaker Recognition",
+      "type": "Course",
+      "url": "https://keras.io/examples/audio/speaker_recognition_using_cnn",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "Image classification with modern MLP models",
+      "type": "Course",
+      "url": "https://keras.io/examples/vision/mlp_image_classification",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "Image classification with Perceiver",
+      "type": "Course",
+      "url": "https://keras.io/examples/vision/perceiver_image_classification",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "Enhanced Deep Residual Networks for single-image super-resolution",
+      "type": "Course",
+      "url": "https://keras.io/examples/vision/edsr",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "MixUp augmentation for image classification",
+      "type": "Course",
+      "url": "https://keras.io/examples/vision/mixup",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "Image similarity estimation using a Siamese Network with a contrastive loss",
+      "type": "Course",
+      "url": "https://keras.io/examples/vision/siamese_contrastive",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "Metric learning for image similarity search",
+      "type": "Course",
+      "url": "https://keras.io/examples/vision/metric_learning",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "Self-supervised contrastive learning with NNCLR",
+      "type": "Course",
+      "url": "https://keras.io/examples/vision/nnclr",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "Video Classification with Transformers",
+      "type": "Course",
+      "url": "https://keras.io/examples/vision/video_transformers",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "Gradient Centralization for Better Training Performance",
+      "type": "Course",
+      "url": "https://keras.io/examples/vision/gradient_centralization",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "Learning to Resize in Computer Vision",
+      "type": "Course",
+      "url": "https://keras.io/examples/vision/learnable_resizer",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "Using pre-trained word embeddings",
+      "type": "Course",
+      "url": "https://keras.io/examples/nlp/pretrained_word_embeddings",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "Semantic Similarity with KerasHub",
+      "type": "Course",
+      "url": "https://keras.io/examples/nlp/semantic_similarity_with_keras_hub",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "Classification with Neural Decision Forests",
+      "type": "Course",
+      "url": "https://keras.io/examples/structured_data/deep_neural_decision_forests",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "Timeseries anomaly detection using an Autoencoder",
+      "type": "Course",
+      "url": "https://keras.io/examples/timeseries/timeseries_anomaly_detection",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "WGAN-GP overriding `Model.train_step`",
+      "type": "Course",
+      "url": "https://keras.io/examples/generative/wgan_gp",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "Conditional GAN",
+      "type": "Course",
+      "url": "https://keras.io/examples/generative/conditional_gan",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "Image classification from scratch",
+      "type": "Course",
+      "url": "https://keras.io/examples/vision/image_classification_from_scratch",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "Image classification with Vision Transformer",
+      "type": "Course",
+      "url": "https://keras.io/examples/vision/image_classification_with_vision_transformer",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "Image Classification using BigTransfer (BiT)",
+      "type": "Course",
+      "url": "https://keras.io/examples/vision/bit",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "RandAugment for Image Classification for Improved Robustness",
+      "type": "Course",
+      "url": "https://keras.io/examples/vision/randaugment",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "Visualizing what convnets learn",
+      "type": "Course",
+      "url": "https://keras.io/examples/vision/visualizing_what_convnets_learn",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "Video Vision Transformer",
+      "type": "Course",
+      "url": "https://keras.io/examples/vision/vivit",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "Neural style transfer",
+      "type": "Course",
+      "url": "https://keras.io/examples/generative/neural_style_transfer",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "Text Generation using FNet",
+      "type": "Course",
+      "url": "https://keras.io/examples/generative/text_generation_fnet",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "Grad-CAM class activation visualization",
+      "type": "Course",
+      "url": "https://keras.io/examples/vision/grad_cam",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "Data Parallel Training with KerasHub and tf.distribute",
+      "type": "Course",
+      "url": "https://keras.io/examples/nlp/data_parallel_training_with_keras_hub",
+      "level": 2,
+      "author": "Keras contributors"
+    },
+    {
+      "title": "Collaborative Filtering for Movie Recommendations",
+      "type": "Course",
+      "url": "https://keras.io/examples/structured_data/collaborative_filtering_movielens",
+      "level": 2,
+      "author": "Keras contributors"
     }
   ]
 }

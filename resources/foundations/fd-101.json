@@ -603,12 +603,6 @@
       "level": 2
     },
     {
-      "title": "Hugging Face Transformers",
-      "type": "Docs",
-      "url": "https://huggingface.co/docs/transformers",
-      "level": 2
-    },
-    {
       "title": "Long decode",
       "type": "Docs",
       "url": "https://aistudio.google.com/docs/long-decode",
@@ -2005,6 +1999,2309 @@
       "url": "https://developers.google.com/machine-learning/crash-course/classification",
       "author": "Google",
       "level": 2
+    },
+    {
+      "title": "Scoring  |  Machine Learning  |  Google for Developers",
+      "type": "Course",
+      "url": "https://developers.google.com/machine-learning/recommendation/dnn/scoring",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Neural networks  |  Machine Learning  |  Google for Developers",
+      "type": "Course",
+      "url": "https://developers.google.com/machine-learning/crash-course/neural-networks",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "6.2 Probabilistic Inference",
+      "type": "Course",
+      "url": "https://inst.eecs.berkeley.edu/~cs188/textbook/bayes-nets/inference.html",
+      "level": 2,
+      "author": "UC Berkeley"
+    },
+    {
+      "title": "A closer look at Discernment · AI Fluency: Framework and foundations · Claude Academy",
+      "type": "Course",
+      "url": "https://academy.claude.com/courses/ai-fluency-framework-foundations/a-closer-look-at-discernment",
+      "level": 2,
+      "author": "Anthropic"
+    },
+    {
+      "title": "A closer look at Diligence · AI Fluency: Framework and foundations · Claude Academy",
+      "type": "Course",
+      "url": "https://academy.claude.com/courses/ai-fluency-framework-foundations/a-closer-look-at-diligence",
+      "level": 2,
+      "author": "Anthropic"
+    },
+    {
+      "title": "Find out what you have to disclose · AI Fluency for Scientists (beta) · Claude Academy",
+      "type": "Course",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-scientists/find-out-what-to-disclose",
+      "level": 2,
+      "author": "Anthropic"
+    },
+    {
+      "title": "Decide what data you can share with AI · AI Fluency for Scientists (beta) · Claude Academy",
+      "type": "Course",
+      "url": "https://academy.claude.com/courses/ai-fluency-for-scientists/decide-what-data-to-share",
+      "level": 2,
+      "author": "Anthropic"
+    },
+    {
+      "title": "1.1 What is Artificial Intelligence?",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch1.S1.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "Neural Computation",
+      "type": "Course",
+      "url": "https://mlsysbook.ai/vol1/05_nn_computation/05_nn_computation.html",
+      "level": 2,
+      "author": "MLSysBook authors"
+    },
+    {
+      "title": "1.5 Agent Design Space",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch1.S5.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "Network Architectures",
+      "type": "Course",
+      "url": "https://mlsysbook.ai/vol1/06_nn_architectures/06_nn_architectures.html",
+      "level": 2,
+      "author": "MLSysBook authors"
+    },
+    {
+      "title": "1.6 Designing Agents",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch1.S6.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "ML Frameworks",
+      "type": "Course",
+      "url": "https://mlsysbook.ai/vol1/07_frameworks/07_frameworks.html",
+      "level": 2,
+      "author": "MLSysBook authors"
+    },
+    {
+      "title": "2.2 Hierarchical Control",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch2.S2.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "2.3 Designing Agents",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch2.S3.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "3.5 Uninformed Search Strategies",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch3.S5.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "3.6 Informed (Heuristic) Search",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch3.S6.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "3.7 Pruning the Search Space",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch3.S7.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "3.8 Search Refinements",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch3.S8.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "4.1 Variables and Constraints",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch4.S1.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "4.6 Local Search",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch4.S6.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "4.8 Optimization",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch4.S8.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "5.3 Propositional Definite Clauses",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch5.S3.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "5.6 Proving by Contradiction",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch5.S6.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "5.7 Complete Knowledge Assumption",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch5.S7.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "1.2 A Brief History of Artificial Intelligence",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch1.S2.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "1.4 Prototypical Applications",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch1.S4.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "2.1 Agents and Environments",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch2.S1.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "4.3 Consistency Algorithms",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch4.S3.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "5.1 Propositions",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch5.S1.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "3.4 A Generic Searching Algorithm",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch3.S4.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "4.5 Variable Elimination",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch4.S5.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "5.2 Propositional Constraints",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch5.S2.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "5.5 Knowledge-Level Debugging",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch5.S5.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "3.2 State Spaces",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch3.S2.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "3.3 Graph Searching",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch3.S3.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "4.2 Solving CSPs by Searching",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch4.S2.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "4.4 Domain Splitting",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch4.S4.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "4.7 Population-Based Methods",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch4.S7.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "1.3 Agents Situated in Environments",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch1.S3.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "3.1 Problem Solving as Search",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch3.S1.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "5.4 Querying the User",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch5.S4.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "Data Engineering",
+      "type": "Course",
+      "url": "https://mlsysbook.ai/vol1/04_data_engineering/04_data_engineering.html",
+      "level": 2,
+      "author": "MLSysBook authors"
+    },
+    {
+      "title": "6.1 Representing States, Actions, and Goals",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch6.S1.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "7.5 Composite Models",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch7.S5.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "System Paradigms",
+      "type": "Course",
+      "url": "https://mlsysbook.ai/vol1/02_system_paradigms/02_system_paradigms.html",
+      "level": 2,
+      "author": "MLSysBook authors"
+    },
+    {
+      "title": "7.2 Supervised Learning Foundations",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch7.S2.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "ML Lifecycle",
+      "type": "Course",
+      "url": "https://mlsysbook.ai/vol1/03_ml_lifecycle/03_ml_lifecycle.html",
+      "level": 2,
+      "author": "MLSysBook authors"
+    },
+    {
+      "title": "7.3 Basic Models for Supervised Learning",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch7.S3.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "Data Selection",
+      "type": "Course",
+      "url": "https://mlsysbook.ai/vol1/09_data_selection/09_data_selection.html",
+      "level": 2,
+      "author": "MLSysBook authors"
+    },
+    {
+      "title": "7.4 Overfitting",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch7.S4.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "Model Compression",
+      "type": "Course",
+      "url": "https://mlsysbook.ai/vol1/10_model_compression/10_model_compression.html",
+      "level": 2,
+      "author": "MLSysBook authors"
+    },
+    {
+      "title": "8.1 Feedforward Neural Networks",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch8.S1.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "Hardware Acceleration",
+      "type": "Course",
+      "url": "https://mlsysbook.ai/vol1/11_hw_acceleration/11_hw_acceleration.html",
+      "level": 2,
+      "author": "MLSysBook authors"
+    },
+    {
+      "title": "8.5 Neural Models for Sequences",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch8.S5.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "Benchmarking",
+      "type": "Course",
+      "url": "https://mlsysbook.ai/vol1/12_benchmarking/12_benchmarking.html",
+      "level": 2,
+      "author": "MLSysBook authors"
+    },
+    {
+      "title": "9.1 Probability",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch9.S1.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "Model Serving",
+      "type": "Course",
+      "url": "https://mlsysbook.ai/vol1/13_model_serving/13_model_serving.html",
+      "level": 2,
+      "author": "MLSysBook authors"
+    },
+    {
+      "title": "9.3 Belief Networks",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch9.S3.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "ML Operations",
+      "type": "Course",
+      "url": "https://mlsysbook.ai/vol1/14_ml_ops/14_ml_ops.html",
+      "level": 2,
+      "author": "MLSysBook authors"
+    },
+    {
+      "title": "9.5 Exact Probabilistic Inference",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch9.S5.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "Responsible Engineering",
+      "type": "Course",
+      "url": "https://mlsysbook.ai/vol1/15_responsible_engr/15_responsible_engr.html",
+      "level": 2,
+      "author": "MLSysBook authors"
+    },
+    {
+      "title": "9.6 Sequential Probability Models",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch9.S6.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "9.7 Stochastic Simulation",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch9.S7.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "6.4 Planning as a CSP",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch6.S4.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "6.5 Partial-Order Planning",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch6.S5.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "8.2 Improved Optimization",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch8.S2.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "8.4 Convolutional Neural Networks",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch8.S4.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "5.8 Abduction",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch5.S8.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "6.3 Regression Planning",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch6.S3.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "7.1 Learning Issues",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch7.S1.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "6.2 Forward Planning",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch6.S2.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "8.3 Improving Generalization",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch8.S3.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "5.9 Causal Models",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch5.S9.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "7.6 Limitations",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch7.S6.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "8.6 Other Neural Network Models",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch8.S6.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "9.2 Independence",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch9.S2.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "9.4 Probabilistic Inference",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch9.S4.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "10.2 Bayesian Learning",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch10.S2.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "10.3 Unsupervised Learning",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch10.S3.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "12.1 Preferences and Utility",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch12.S1.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "12.2 One-Off Decisions",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch12.S2.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "12.3 Sequential Decisions",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch12.S3.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "12.5 Decision Processes",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch12.S5.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "14.4 Reasoning with Imperfect Information",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch14.S4.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "15.3 Predicate Calculus",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch15.S3.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "15.5 Proofs and Substitutions",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch15.S5.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "15.6 Function Symbols and Data Structures",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch15.S6.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "15.7 Applications in Natural Language",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch15.S7.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "16.1 Knowledge Graphs",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch16.S1.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "11.3 Inferring Causality",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch11.S3.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "14.2 Representations of Games",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch14.S2.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "14.3 Solving Perfect Information Games",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch14.S3.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "14.7 Multiagent Reinforcement Learning",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch14.S7.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "15.4 Datalog: A Relational Rule Language",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch15.S4.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "10.4 Learning Belief Networks",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch10.S4.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "11.1 Probabilistic Causal Models",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch11.S1.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "11.2 Missing Data",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch11.S2.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "12.4 The Value of Information and Control",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch12.S4.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "13.9 RL with Generalization",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch13.S9.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "15.8 Equality",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch15.S8.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "15.9 Complete Knowledge Assumption",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch15.S9.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "11.5 Counterfactual Reasoning",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch11.S5.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "13.1 Reinforcement Learning Problem",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch13.S1.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "13.4 Learning from Experiences",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch13.S4.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "13.5 Exploration and Exploitation",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch13.S5.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "13.8 Model-Based RL",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch13.S8.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "14.6 Mechanism Design",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch14.S6.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "11.4 Instrumental Variables",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch11.S4.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "13.2 Evolutionary Algorithms",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch13.S2.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "13.6 Evaluating RL Algorithms",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch13.S6.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "13.7 On-Policy Learning",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch13.S7.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "14.1 Multiagent Framework",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch14.S1.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "15.2 Symbols and Semantics",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch15.S2.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "13.3 Temporal Differences",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch13.S3.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "14.5 Group Decision Making",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch14.S5.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "16.2 Classes and Properties",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch16.S2.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "16.3 Ontologies and Knowledge Sharing",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch16.S3.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "18.3 Human-Centred Artificial Intelligence",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch18.S3.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "18.4 Work and Automation",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch18.S4.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "18.2 Values and Bias",
+      "type": "Course",
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch18.S2.html",
+      "level": 2,
+      "author": "David Poole and Alan Mackworth"
+    },
+    {
+      "title": "Working with numerical data  |  Machine Learning  |  Google for Developers",
+      "type": "Course",
+      "url": "https://developers.google.com/machine-learning/crash-course/numerical-data",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "ML development phases  |  Machine Learning  |  Google for Developers",
+      "type": "Course",
+      "url": "https://developers.google.com/machine-learning/managing-ml-projects/phases",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Working with categorical data  |  Machine Learning  |  Google for Developers",
+      "type": "Course",
+      "url": "https://developers.google.com/machine-learning/crash-course/categorical-data",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "18.9 The Dataset for Pretraining BERT",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_natural-language-processing-pretraining/bert-dataset.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "9.2 Naive Bayes",
+      "type": "Course",
+      "url": "https://inst.eecs.berkeley.edu/~cs188/textbook/ml/naive-bayes.html",
+      "level": 2,
+      "author": "UC Berkeley"
+    },
+    {
+      "title": "ML pipelines",
+      "type": "Course",
+      "url": "https://developers.google.com/machine-learning/managing-ml-projects/pipelines",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Text transfer learning",
+      "type": "Course",
+      "url": "https://docs.fast.ai/tutorials/beginner/tutorial.text.html",
+      "level": 2,
+      "author": "fast.ai"
+    },
+    {
+      "title": "Transformers, what can they do?",
+      "type": "Course",
+      "url": "https://huggingface.co/learn/llm-course/en/chapter1/3",
+      "level": 2,
+      "author": "Hugging Face"
+    },
+    {
+      "title": "19.7 Natural Language Inference: Fine-Tuning BERT",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_natural-language-processing-applications/natural-language-inference-bert.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "10.4 Propositional Logical Inference",
+      "type": "Course",
+      "url": "https://inst.eecs.berkeley.edu/~cs188/textbook/logic/inference.html",
+      "level": 2,
+      "author": "UC Berkeley"
+    },
+    {
+      "title": "Framing an ML problem",
+      "type": "Course",
+      "url": "https://developers.google.com/machine-learning/problem-framing/ml-framing",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "How 🤗 Transformers solve tasks",
+      "type": "Course",
+      "url": "https://huggingface.co/learn/llm-course/en/chapter1/5",
+      "level": 2,
+      "author": "Hugging Face"
+    },
+    {
+      "title": "Tabular training",
+      "type": "Course",
+      "url": "https://docs.fast.ai/tutorials/beginner/tutorial.tabular.html",
+      "level": 2,
+      "author": "fast.ai"
+    },
+    {
+      "title": "20.9 Semantic Segmentation and the Dataset",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_computer-vision/semantic-segmentation-and-dataset.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "3.2 Minimax",
+      "type": "Course",
+      "url": "https://inst.eecs.berkeley.edu/~cs188/textbook/games/minimax.html",
+      "level": 2,
+      "author": "UC Berkeley"
+    },
+    {
+      "title": "Feasibility",
+      "type": "Course",
+      "url": "https://developers.google.com/machine-learning/managing-ml-projects/feasibility",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Collaborative filtering tutorial",
+      "type": "Course",
+      "url": "https://docs.fast.ai/tutorials/beginner/tutorial.collab.html",
+      "level": 2,
+      "author": "fast.ai"
+    },
+    {
+      "title": "2.3 Linear Regression Implementation from Scratch",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_linear-regression/linear-regression-scratch.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "5.3 Model-Free Learning",
+      "type": "Course",
+      "url": "https://inst.eecs.berkeley.edu/~cs188/textbook/rl/mfl.html",
+      "level": 2,
+      "author": "UC Berkeley"
+    },
+    {
+      "title": "ML project planning",
+      "type": "Course",
+      "url": "https://developers.google.com/machine-learning/managing-ml-projects/planning",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Natural Language Processing and Large Language Models",
+      "type": "Course",
+      "url": "https://huggingface.co/learn/llm-course/en/chapter1/2",
+      "level": 2,
+      "author": "Hugging Face"
+    },
+    {
+      "title": "2.7 Weight Decay",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_linear-regression/weight-decay.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "9.4 Binary Perceptron",
+      "type": "Course",
+      "url": "https://inst.eecs.berkeley.edu/~cs188/textbook/ml/binary.html",
+      "level": 2,
+      "author": "UC Berkeley"
+    },
+    {
+      "title": "3.3 Softmax Regression Implementation",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_linear-classification/softmax-regression-scratch.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "Creating a decision tree",
+      "type": "Course",
+      "url": "https://developers.google.com/machine-learning/decision-forests/practice",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "8.2 Hidden Markov Models",
+      "type": "Course",
+      "url": "https://inst.eecs.berkeley.edu/~cs188/textbook/hmms/hmm.html",
+      "level": 2,
+      "author": "UC Berkeley"
+    },
+    {
+      "title": "4.1 Multilayer Perceptrons",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_multilayer-perceptrons/mlp.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "Understand the problem",
+      "type": "Course",
+      "url": "https://developers.google.com/machine-learning/problem-framing/problem",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "8.4 Particle Filtering",
+      "type": "Course",
+      "url": "https://inst.eecs.berkeley.edu/~cs188/textbook/hmms/particle-filtering.html",
+      "level": 2,
+      "author": "UC Berkeley"
+    },
+    {
+      "title": "4.7 Predicting House Prices on Kaggle",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_multilayer-perceptrons/kaggle-house-price.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "Measuring success",
+      "type": "Course",
+      "url": "https://developers.google.com/machine-learning/managing-ml-projects/success",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "5.1 Modules and Model Construction",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_builders-guide/model-construction.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "1.2 State Spaces and Search Problems",
+      "type": "Course",
+      "url": "https://inst.eecs.berkeley.edu/~cs188/textbook/search/state.html",
+      "level": 2,
+      "author": "UC Berkeley"
+    },
+    {
+      "title": "1.1 Data Manipulation",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_preliminaries/ndarray.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "1.3 Uninformed Search",
+      "type": "Course",
+      "url": "https://inst.eecs.berkeley.edu/~cs188/textbook/search/uninformed.html",
+      "level": 2,
+      "author": "UC Berkeley"
+    },
+    {
+      "title": "Deep neural network models",
+      "type": "Course",
+      "url": "https://developers.google.com/machine-learning/recommendation/dnn/softmax",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "1.2 Data Preprocessing",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_preliminaries/pandas.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "1.5 Local Search",
+      "type": "Course",
+      "url": "https://inst.eecs.berkeley.edu/~cs188/textbook/search/local.html",
+      "level": 2,
+      "author": "UC Berkeley"
+    },
+    {
+      "title": "Decision trees",
+      "type": "Course",
+      "url": "https://developers.google.com/machine-learning/decision-forests/decision-trees",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "5.4 Custom Layers and Functions",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_builders-guide/custom-layers.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "4.1 Markov Decision Processes",
+      "type": "Course",
+      "url": "https://inst.eecs.berkeley.edu/~cs188/textbook/mdp/markov-decision-processes.html",
+      "level": 2,
+      "author": "UC Berkeley"
+    },
+    {
+      "title": "Productionization",
+      "type": "Course",
+      "url": "https://developers.google.com/machine-learning/managing-ml-projects/production",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "8.1 Working with Sequences",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_recurrent-neural-networks/sequence.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "4.3 Value Iteration",
+      "type": "Course",
+      "url": "https://inst.eecs.berkeley.edu/~cs188/textbook/mdp/value-iteration.html",
+      "level": 2,
+      "author": "UC Berkeley"
+    },
+    {
+      "title": "Exact splitter for binary classification with numerical features",
+      "type": "Course",
+      "url": "https://developers.google.com/machine-learning/decision-forests/binary-classification",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "12.2 Sequence-to-Sequence Learning",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_recurrent-modern/seq2seq.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "6.5 D-Separation",
+      "type": "Course",
+      "url": "https://inst.eecs.berkeley.edu/~cs188/textbook/bayes-nets/d-separation.html",
+      "level": 2,
+      "author": "UC Berkeley"
+    },
+    {
+      "title": "Content-based filtering",
+      "type": "Course",
+      "url": "https://developers.google.com/machine-learning/recommendation/content-based/basics",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "20.13 Image Classification (CIFAR-10) on Kaggle",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_computer-vision/kaggle-cifar10.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "6.7 Approximate Inference in Bayes Nets: Sampling",
+      "type": "Course",
+      "url": "https://inst.eecs.berkeley.edu/~cs188/textbook/bayes-nets/approximate.html",
+      "level": 2,
+      "author": "UC Berkeley"
+    },
+    {
+      "title": "Collaborative filtering",
+      "type": "Course",
+      "url": "https://developers.google.com/machine-learning/recommendation/collaborative/basics",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "20.14 Dog Breed Identification (ImageNet Dogs) on Kaggle",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_computer-vision/kaggle-dog.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "7.2 Decision Networks",
+      "type": "Course",
+      "url": "https://inst.eecs.berkeley.edu/~cs188/textbook/vpis/decision-networks.html",
+      "level": 2,
+      "author": "UC Berkeley"
+    },
+    {
+      "title": "Matrix factorization",
+      "type": "Course",
+      "url": "https://developers.google.com/machine-learning/recommendation/collaborative/matrix",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "21.5 Singular Value Decomposition and Low-Rank Approximation",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_mdl-linear-algebra/mdl-svd-low-rank.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "7.3 The Value of Perfect Information",
+      "type": "Course",
+      "url": "https://inst.eecs.berkeley.edu/~cs188/textbook/vpis/vpi.html",
+      "level": 2,
+      "author": "UC Berkeley"
+    },
+    {
+      "title": "Softmax training",
+      "type": "Course",
+      "url": "https://developers.google.com/machine-learning/recommendation/dnn/training",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "28.1 Introduction to Gaussian Processes",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_gaussian-processes/gp-intro.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "8.1 Markov Models",
+      "type": "Course",
+      "url": "https://inst.eecs.berkeley.edu/~cs188/textbook/hmms/markov.html",
+      "level": 2,
+      "author": "UC Berkeley"
+    },
+    {
+      "title": "Re-ranking",
+      "type": "Course",
+      "url": "https://developers.google.com/machine-learning/recommendation/dnn/re-ranking",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "3.2 Image Classification Data",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_linear-classification/image-classification-dataset.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "9.5 Linear Regression",
+      "type": "Course",
+      "url": "https://inst.eecs.berkeley.edu/~cs188/textbook/ml/linear-regression.html",
+      "level": 2,
+      "author": "UC Berkeley"
+    },
+    {
+      "title": "Random Forest",
+      "type": "Course",
+      "url": "https://developers.google.com/machine-learning/decision-forests/intro-to-decision-forests",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "10.4 Positional Information",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_attention/positional-information.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "9.9 Neural Networks: Motivation",
+      "type": "Course",
+      "url": "https://inst.eecs.berkeley.edu/~cs188/textbook/ml/motivation.html",
+      "level": 2,
+      "author": "UC Berkeley"
+    },
+    {
+      "title": "Gradient Boosted Decision Trees",
+      "type": "Course",
+      "url": "https://developers.google.com/machine-learning/decision-forests/intro-to-gbdt",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "17.4 Diffusion for Images",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_diffusion-models/image-diffusion.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "10.6 Forward Chaining",
+      "type": "Course",
+      "url": "https://inst.eecs.berkeley.edu/~cs188/textbook/logic/forward.html",
+      "level": 2,
+      "author": "UC Berkeley"
+    },
+    {
+      "title": "Overfitting, regularization, and early stopping",
+      "type": "Course",
+      "url": "https://developers.google.com/machine-learning/decision-forests/overfitting-gbdt",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "17.7 Latent Diffusion and Transformers",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_diffusion-models/latent-diffusion.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "2.1 Constraint Satisfaction Problems",
+      "type": "Course",
+      "url": "https://inst.eecs.berkeley.edu/~cs188/textbook/csp/csps.html",
+      "level": 2,
+      "author": "UC Berkeley"
+    },
+    {
+      "title": "AI and ML ethics and safety",
+      "type": "Course",
+      "url": "https://developers.google.com/machine-learning/managing-ml-projects/ethics",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "18.1 Word Embedding (word2vec)",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_natural-language-processing-pretraining/word2vec.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "2.3 Filtering",
+      "type": "Course",
+      "url": "https://inst.eecs.berkeley.edu/~cs188/textbook/csp/filtering.html",
+      "level": 2,
+      "author": "UC Berkeley"
+    },
+    {
+      "title": "Types of conditions",
+      "type": "Course",
+      "url": "https://developers.google.com/machine-learning/decision-forests/conditions",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "18.8 Bidirectional Encoder Representations from Transformers (BERT)",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_natural-language-processing-pretraining/bert.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "2.4 Ordering",
+      "type": "Course",
+      "url": "https://inst.eecs.berkeley.edu/~cs188/textbook/csp/ordering.html",
+      "level": 2,
+      "author": "UC Berkeley"
+    },
+    {
+      "title": "Growing decision trees",
+      "type": "Course",
+      "url": "https://developers.google.com/machine-learning/decision-forests/growing",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "18.10 Pretraining BERT",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_natural-language-processing-pretraining/bert-pretraining.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "3.1 Games",
+      "type": "Course",
+      "url": "https://inst.eecs.berkeley.edu/~cs188/textbook/games/games.html",
+      "level": 2,
+      "author": "UC Berkeley"
+    },
+    {
+      "title": "Implementing a model",
+      "type": "Course",
+      "url": "https://developers.google.com/machine-learning/problem-framing/implement-model",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "19.2 Sentiment Analysis: Using Recurrent Neural Networks",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_natural-language-processing-applications/sentiment-analysis-rnn.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "3.3 Expectimax",
+      "type": "Course",
+      "url": "https://inst.eecs.berkeley.edu/~cs188/textbook/games/expectimax.html",
+      "level": 2,
+      "author": "UC Berkeley"
+    },
+    {
+      "title": "19.3 Sentiment Analysis: Using Convolutional Neural Networks",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_natural-language-processing-applications/sentiment-analysis-cnn.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "3.5 Monte Carlo Tree Search",
+      "type": "Course",
+      "url": "https://inst.eecs.berkeley.edu/~cs188/textbook/games/monte-carlo.html",
+      "level": 2,
+      "author": "UC Berkeley"
+    },
+    {
+      "title": "Recommendations: what and why?",
+      "type": "Course",
+      "url": "https://developers.google.com/machine-learning/recommendation/overview",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "20.1 Image Augmentation",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_computer-vision/image-augmentation.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "4.4 Policy Iteration",
+      "type": "Course",
+      "url": "https://inst.eecs.berkeley.edu/~cs188/textbook/mdp/policies-iteration.html",
+      "level": 2,
+      "author": "UC Berkeley"
+    },
+    {
+      "title": "Appropriate data for decision forests",
+      "type": "Course",
+      "url": "https://developers.google.com/machine-learning/decision-forests/appropriate-data",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "20.2 Fine-Tuning",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_computer-vision/fine-tuning.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "5.2 Model-Based Learning",
+      "type": "Course",
+      "url": "https://inst.eecs.berkeley.edu/~cs188/textbook/rl/mbl.html",
+      "level": 2,
+      "author": "UC Berkeley"
+    },
+    {
+      "title": "20.12 Neural Style Transfer",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_computer-vision/neural-style.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "6.1 Probability Rundown",
+      "type": "Course",
+      "url": "https://inst.eecs.berkeley.edu/~cs188/textbook/bayes-nets/probability.html",
+      "level": 2,
+      "author": "UC Berkeley"
+    },
+    {
+      "title": "22.5 Automatic Differentiation",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_mdl-calculus/mdl-matrix-calculus-autodiff.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "6.3 Bayesian Network Representation",
+      "type": "Course",
+      "url": "https://inst.eecs.berkeley.edu/~cs188/textbook/bayes-nets/representation.html",
+      "level": 2,
+      "author": "UC Berkeley"
+    },
+    {
+      "title": "2.5 Concise Implementation of Linear Regression",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_linear-regression/linear-regression-concise.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "6.6 Exact Inference in Bayes Nets",
+      "type": "Course",
+      "url": "https://inst.eecs.berkeley.edu/~cs188/textbook/bayes-nets/elimination.html",
+      "level": 2,
+      "author": "UC Berkeley"
+    },
+    {
+      "title": "2.6 Generalization",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_linear-regression/generalization.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "7.1 Utilities",
+      "type": "Course",
+      "url": "https://inst.eecs.berkeley.edu/~cs188/textbook/vpis/utilities.html",
+      "level": 2,
+      "author": "UC Berkeley"
+    },
+    {
+      "title": "3.1 Softmax Regression",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_linear-classification/softmax-regression.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "8.3 The Viterbi Algorithm",
+      "type": "Course",
+      "url": "https://inst.eecs.berkeley.edu/~cs188/textbook/hmms/viterbi.html",
+      "level": 2,
+      "author": "UC Berkeley"
+    },
+    {
+      "title": "3.4 Measuring Classifiers",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_linear-classification/classification.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "9.3 Perceptron",
+      "type": "Course",
+      "url": "https://inst.eecs.berkeley.edu/~cs188/textbook/ml/perceptrons.html",
+      "level": 2,
+      "author": "UC Berkeley"
+    },
+    {
+      "title": "3.5 Generalization in Classification",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_linear-classification/generalization-classification.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "9.7 Logistic Regression",
+      "type": "Course",
+      "url": "https://inst.eecs.berkeley.edu/~cs188/textbook/ml/logistic.html",
+      "level": 2,
+      "author": "UC Berkeley"
+    },
+    {
+      "title": "3.6 Environment and Distribution Shift",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_linear-classification/environment-and-distribution-shift.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "9.8 Multi-Class Logistic Regression",
+      "type": "Course",
+      "url": "https://inst.eecs.berkeley.edu/~cs188/textbook/ml/multi-class-logistic.html",
+      "level": 2,
+      "author": "UC Berkeley"
+    },
+    {
+      "title": "4.3 Backpropagation",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_multilayer-perceptrons/backprop.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "10.3 Propositional Logic",
+      "type": "Course",
+      "url": "https://inst.eecs.berkeley.edu/~cs188/textbook/logic/propositional.html",
+      "level": 2,
+      "author": "UC Berkeley"
+    },
+    {
+      "title": "4.4 Numerical Stability and Initialization",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_multilayer-perceptrons/numerical-stability-and-init.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "10.7 First Order Logic",
+      "type": "Course",
+      "url": "https://inst.eecs.berkeley.edu/~cs188/textbook/logic/first-order-logic.html",
+      "level": 2,
+      "author": "UC Berkeley"
+    },
+    {
+      "title": "4.5 Generalization in Deep Learning",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_multilayer-perceptrons/generalization-deep.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "9.6 Optimization",
+      "type": "Course",
+      "url": "https://inst.eecs.berkeley.edu/~cs188/textbook/ml/optimization.html",
+      "level": 2,
+      "author": "UC Berkeley"
+    },
+    {
+      "title": "4.6 Dropout",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_multilayer-perceptrons/dropout.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "5.2 Parameters, State, and Memory",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_builders-guide/parameters-state-memory.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "1.1 Agents",
+      "type": "Course",
+      "url": "https://inst.eecs.berkeley.edu/~cs188/textbook/search/agents.html",
+      "level": 2,
+      "author": "UC Berkeley"
+    },
+    {
+      "title": "1.3 Linear Algebra",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_preliminaries/linear-algebra.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "5.4 Exploration and Exploitation",
+      "type": "Course",
+      "url": "https://inst.eecs.berkeley.edu/~cs188/textbook/rl/eae.html",
+      "level": 2,
+      "author": "UC Berkeley"
+    },
+    {
+      "title": "1.4 Calculus",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_preliminaries/calculus.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "6.4 Structure of Bayes Nets",
+      "type": "Course",
+      "url": "https://inst.eecs.berkeley.edu/~cs188/textbook/bayes-nets/structure.html",
+      "level": 2,
+      "author": "UC Berkeley"
+    },
+    {
+      "title": "5.3 Initialization",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_builders-guide/init.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "9.1 Machine Learning",
+      "type": "Course",
+      "url": "https://inst.eecs.berkeley.edu/~cs188/textbook/ml/machine-learning.html",
+      "level": 2,
+      "author": "UC Berkeley"
+    },
+    {
+      "title": "5.5 Numerical Formats",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_builders-guide/numerics.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "5.6 Saving, Loading, and Pretrained Weights",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_builders-guide/saving-loading.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "6.1 From Fully Connected Layers to Convolutions",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_convolutional-neural-networks/why-conv.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "6.2 Convolutions for Images",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_convolutional-neural-networks/conv-layer.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "6.3 Padding, Stride, and Dilation",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_convolutional-neural-networks/padding-and-strides.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "6.4 Multiple Input and Multiple Output Channels",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_convolutional-neural-networks/channels.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "6.5 Pooling",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_convolutional-neural-networks/pooling.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "6.6 LeNet",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_convolutional-neural-networks/lenet.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "7.1 AlexNet and Learned Image Representations",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_convolutional-modern/alexnet.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "7.2 Blocks, Bottlenecks, and Branches: VGG, NiN, GoogLeNet",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_convolutional-modern/blocks.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "7.3 Normalization Layers",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_convolutional-modern/batch-norm.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "7.4 Residual Networks",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_convolutional-modern/resnet.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "8.2 From Text to Tokens",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_recurrent-neural-networks/text-sequence.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "8.3 Language Models",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_recurrent-neural-networks/language-model.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "8.4 Recurrent Neural Networks",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_recurrent-neural-networks/rnn.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "8.5 Backpropagation Through Time",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_recurrent-neural-networks/bptt.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "8.6 Decoding and Generation",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_recurrent-neural-networks/decoding.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "9.2 Stochastic and Minibatch Gradient Descent",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_optimization/sgd.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "9.4 Momentum",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_optimization/momentum.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "9.5 Adam and AdamW",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_optimization/adam.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "10.1 Queries, Keys, and Values",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_attention/queries-keys-values.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "10.2 Attention Scoring and Masking",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_attention/attention-scoring.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "10.3 Self-Attention and Multiple Heads",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_attention/multihead-attention.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "11.1 The Transformer Block",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_transformers/transformer-block.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "11.2 Decoder-Only Language Models (GPT)",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_transformers/gpt.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "11.3 The KV Cache and Cache Reduction",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_transformers/kv-cache.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "11.4 Encoders, Decoders, and Cross-Attention",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_transformers/encoders-decoders.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "11.5 Vision Transformer (ViT)",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_transformers/vision-transformer.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "11.6 Scaling Laws",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_transformers/scaling-laws.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "11.7 Mixture of Experts (MoE)",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_transformers/moe.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "12.1 Gated Recurrent Networks",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_recurrent-modern/lstm.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "12.4 State Space Models",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_recurrent-modern/ssm.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "16.1 Generative Adversarial Networks",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_generative-adversarial-networks/gan.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "18.4 Pretraining word2vec",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_natural-language-processing-pretraining/word2vec-pretraining.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "19.5 Natural Language Inference: Using Attention",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_natural-language-processing-applications/natural-language-inference-attention.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "20.4 Anchor Boxes",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_computer-vision/anchor.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "20.6 The Object Detection Dataset",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_computer-vision/object-detection-dataset.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "20.7 Single Shot Multibox Detection",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_computer-vision/ssd.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "20.8 Region-based CNNs (R-CNNs)",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_computer-vision/rcnn.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "20.10 Transposed Convolution",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_computer-vision/transposed-conv.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "20.11 Fully Convolutional Networks",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_computer-vision/fcn.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "21.1 Vectors, Angles, and Projections",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_mdl-linear-algebra/mdl-geometry-linear-algebraic-ops.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "21.2 Matrices as Linear Maps",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_mdl-linear-algebra/mdl-linear-maps.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "21.3 Eigendecompositions",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_mdl-linear-algebra/mdl-eigendecomposition.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "22.3 The Chain Rule on Computational Graphs",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_mdl-calculus/mdl-chain-rule-graphs.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "22.4 Matrix Calculus",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_mdl-calculus/mdl-matrix-calculus.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "23.1 Gradient Descent and Curvature",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_mdl-optimization/mdl-gradient-based-optimization.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "23.4 Stochastic Gradient Methods",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_mdl-optimization/mdl-stochastic-gradient-methods.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "23.5 Adaptive Methods",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_mdl-optimization/mdl-adaptive-stochastic-methods.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "23.8 Numerical Stability and Conditioning",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_mdl-optimization/mdl-numerical-stability-conditioning.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "24.1 Random Variables",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_mdl-probability-statistics/mdl-random-variables.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "24.2 Joint Distributions and Transformations",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_mdl-probability-statistics/mdl-joint-distributions.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "24.3 Distributions",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_mdl-probability-statistics/mdl-distributions.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "24.6 Maximum Likelihood",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_mdl-probability-statistics/mdl-maximum-likelihood.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "25.1 Entropy, Cross-Entropy, and KL Divergence",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_mdl-information-theory/mdl-information-theory.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "25.2 Codes, Compression, and Perplexity",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_mdl-information-theory/mdl-coding-compression.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "28.2 Gaussian Process Priors",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_gaussian-processes/gp-priors.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "28.3 Gaussian Process Inference",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_gaussian-processes/gp-inference.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "29.1 What Is Hyperparameter Optimization?",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_hyperparameter-optimization/hyperopt-intro.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "29.3 Asynchronous Random Search",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_hyperparameter-optimization/rs-async.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "29.4 Multi-Fidelity Hyperparameter Optimization",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_hyperparameter-optimization/sh-intro.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "29.5 Asynchronous Successive Halving",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_hyperparameter-optimization/sh-async.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "30.2 The MovieLens Dataset",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_recommender-systems/movielens.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "30.6 Neural Collaborative Filtering for Personalized Ranking",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_recommender-systems/neumf.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "30.7 Sequence-Aware Recommender Systems",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_recommender-systems/seqrec.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "5.7 GPUs, Devices, and Memory",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_builders-guide/gpus-devices-memory.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "5.8 Reproducibility and Inspection",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_builders-guide/reproducibility-inspection.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "10.5 The Cost of Attention",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_attention/attention-at-scale.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "10.6 Windowed and Linear Attention",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_attention/windowed-linear-attention.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "13.1 The Performance Model",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_computational-performance/performance-model.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "1.6 Probability and Statistics",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_preliminaries/probability.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "19.1 Sentiment Analysis and the Dataset",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_natural-language-processing-applications/sentiment-analysis-and-dataset.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "19.4 Natural Language Inference and the Dataset",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_natural-language-processing-applications/natural-language-inference-and-dataset.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "2.2 Synthetic Data",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_linear-regression/synthetic-regression-data.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "18.5 Word Embedding with Global Vectors (GloVe)",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_natural-language-processing-pretraining/glove.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "30.3 Matrix Factorization",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_recommender-systems/mf.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "18.6 Subword Embedding",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_natural-language-processing-pretraining/subword-embedding.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "18.7 Word Similarity and Analogy",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_natural-language-processing-pretraining/similarity-analogy.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "19.6 Fine-Tuning BERT for Sequence-Level and Token-Level Applications",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_natural-language-processing-applications/finetuning-bert.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "20.5 Multiscale Object Detection",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_computer-vision/multiscale-object-detection.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "30.4 AutoRec: Rating Prediction with Autoencoders",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_recommender-systems/autorec.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "30.8 Feature-Rich Recommender Systems",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_recommender-systems/ctr.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "30.9 Factorization Machines",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_recommender-systems/fm.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "30.10 Deep Factorization Machines",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_recommender-systems/deepfm.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "20.3 Object Detection and Bounding Boxes",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_computer-vision/bounding-box.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
+    },
+    {
+      "title": "30.5 Personalized Ranking for Recommender Systems",
+      "type": "Course",
+      "url": "https://d2l.ai/chapter_recommender-systems/ranking.html",
+      "level": 2,
+      "author": "Dive into Deep Learning authors"
     }
   ]
 }

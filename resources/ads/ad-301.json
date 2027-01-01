@@ -602,6 +602,4297 @@
       "url": "https://shopify.dev/docs/apps/build/webhooks/get-started?deliveryMethod=https",
       "author": "Shopify",
       "level": 2
+    },
+    {
+      "title": "Get Low Inventory Alerts by Shopify Stock Location",
+      "type": "Docs",
+      "url": "https://www.getmesa.com/templates/shopify-location-specific-inventory-alerts",
+      "level": 2,
+      "author": "MESA"
+    },
+    {
+      "title": "Shopify Placeholder Image: Auto-Add to New Products",
+      "type": "Docs",
+      "url": "https://www.getmesa.com/templates/add-placeholder-image-to-new-shopify-products",
+      "level": 2,
+      "author": "MESA"
+    },
+    {
+      "title": "Copy Product Tags to Shopify Orders | Automate Order Tagging",
+      "type": "Docs",
+      "url": "https://www.getmesa.com/templates/copy-product-tags-to-shopify-order",
+      "level": 2,
+      "author": "MESA"
+    },
+    {
+      "title": "Boost Shopify Product Search Rankings with Metafields",
+      "type": "Docs",
+      "url": "https://www.getmesa.com/templates/boost-shopify-product-search-using-metafields",
+      "level": 2,
+      "author": "MESA"
+    },
+    {
+      "title": "Create Trello Cards from Shopify Draft Products | MESA",
+      "type": "Docs",
+      "url": "https://www.getmesa.com/templates/shopify-trello-draft-product-cards",
+      "level": 2,
+      "author": "MESA"
+    },
+    {
+      "title": "Create ShipStation Shipping Labels for Shopify Orders",
+      "type": "Docs",
+      "url": "https://www.getmesa.com/templates/create-shipstation-label-for-shopify-order",
+      "level": 2,
+      "author": "MESA"
+    },
+    {
+      "title": "Slack Alert for No Shopify Orders in the Past Hour",
+      "type": "Docs",
+      "url": "https://www.getmesa.com/templates/send-slack-alert-if-no-shopify-orders-received-in-past-hour",
+      "level": 2,
+      "author": "MESA"
+    },
+    {
+      "title": "Daily Shopify Order Report Card | Automated Email Summary",
+      "type": "Docs",
+      "url": "https://www.getmesa.com/templates/daily-shopify-order-report-card",
+      "level": 2,
+      "author": "MESA"
+    },
+    {
+      "title": "Send New Shopify Orders to an Airtable Base",
+      "type": "Docs",
+      "url": "https://www.getmesa.com/templates/send-shopify-orders-to-airtable",
+      "level": 2,
+      "author": "MESA"
+    },
+    {
+      "title": "Export Infinite Options to Airtable",
+      "type": "Docs",
+      "url": "https://www.getmesa.com/templates/add-shopify-product-options-to-airtable",
+      "level": 2,
+      "author": "MESA"
+    },
+    {
+      "title": "Organize Shopify Orders by Date in a Database",
+      "type": "Docs",
+      "url": "https://www.getmesa.com/templates/organize-shopify-orders-by-order-date",
+      "level": 2,
+      "author": "MESA"
+    },
+    {
+      "title": "Store Shopify Orders in Database | Simplify Order Tracking",
+      "type": "Docs",
+      "url": "https://www.getmesa.com/templates/store-shopify-orders-in-database",
+      "level": 2,
+      "author": "MESA"
+    },
+    {
+      "title": "Send Slack Alerts When Shopify Inventory Runs Low",
+      "type": "Docs",
+      "url": "https://www.getmesa.com/templates/send-slack-message-when-shopify-inventory-runs-low",
+      "level": 2,
+      "author": "MESA"
+    },
+    {
+      "title": "Auto-Add Color Tags to Shopify Products",
+      "type": "Docs",
+      "url": "https://www.getmesa.com/templates/auto-add-color-tag-to-shopify-product",
+      "level": 2,
+      "author": "MESA"
+    },
+    {
+      "title": "Sync Shopify Products to Xero Items | Inventory Automation",
+      "type": "Docs",
+      "url": "https://www.getmesa.com/templates/sync-product-catalog-shopify-to-xero-item-creation",
+      "level": 2,
+      "author": "MESA"
+    },
+    {
+      "title": "Daily Shopify Order Analysis - Automated Sales Reports | MESA",
+      "type": "Docs",
+      "url": "https://www.getmesa.com/templates/daily-shopify-order-analysis",
+      "level": 2,
+      "author": "MESA"
+    },
+    {
+      "title": "Create Trello Cards from Shopify Orders",
+      "type": "Docs",
+      "url": "https://www.getmesa.com/templates/shopify-trello-order-cards",
+      "level": 2,
+      "author": "MESA"
+    },
+    {
+      "title": "Create an Asana Task for New Shopify Orders",
+      "type": "Docs",
+      "url": "https://www.getmesa.com/templates/create-asana-task-for-new-shopify-order",
+      "level": 2,
+      "author": "MESA"
+    },
+    {
+      "title": "Show Inventory Levels by Location on Product Pages",
+      "type": "Docs",
+      "url": "https://www.getmesa.com/templates/inventory-level-by-location-shopify-product-page",
+      "level": 2,
+      "author": "MESA"
+    },
+    {
+      "title": "Write Shopify Product Descriptions Using AI",
+      "type": "Docs",
+      "url": "https://www.getmesa.com/templates/write-shopify-product-descriptions-with-ai",
+      "level": 2,
+      "author": "MESA"
+    },
+    {
+      "title": "Save Infinite Options to Shopify Order Notes",
+      "type": "Docs",
+      "url": "https://www.getmesa.com/templates/save-infinite-options-to-shopify-order-notes",
+      "level": 2,
+      "author": "MESA"
+    },
+    {
+      "title": "Send Slack Message When a Shopify Order Is Paid",
+      "type": "Docs",
+      "url": "https://www.getmesa.com/templates/send-slack-message-when-shopify-order-paid",
+      "level": 2,
+      "author": "MESA"
+    },
+    {
+      "title": "Sync Shopify Orders to Salesforce Opportunities",
+      "type": "Docs",
+      "url": "https://www.getmesa.com/templates/sync-shopify-order-to-salesforce-opportunity-and-products",
+      "level": 2,
+      "author": "MESA"
+    },
+    {
+      "title": "Sync Shopify Products to Salesforce Pricebooks",
+      "type": "Docs",
+      "url": "https://www.getmesa.com/templates/sync-shopify-product-to-salesforce-pricebook",
+      "level": 2,
+      "author": "MESA"
+    },
+    {
+      "title": "Auto-Sync Shopify Products & Variants to Airtable",
+      "type": "Docs",
+      "url": "https://www.getmesa.com/templates/sync-shopify-products-to-airtable",
+      "level": 2,
+      "author": "MESA"
+    },
+    {
+      "title": "Publish Shopify Products from Trello Cards",
+      "type": "Docs",
+      "url": "https://www.getmesa.com/templates/trello-approved-card-publish-shopify-product",
+      "level": 2,
+      "author": "MESA"
+    },
+    {
+      "title": "Tag Shopify Orders as High or Low Value",
+      "type": "Docs",
+      "url": "https://www.getmesa.com/templates/tag-shopify-order-as-high-value-or-low-value",
+      "level": 2,
+      "author": "MESA"
+    },
+    {
+      "title": "Update Shopify Inventory from FTP CSV Files",
+      "type": "Docs",
+      "url": "https://www.getmesa.com/templates/shopify-inventory-updates-from-csv-on-ftp-server",
+      "level": 2,
+      "author": "MESA"
+    },
+    {
+      "title": "Update Shopify Inventory with Square Orders | Real-Time Sync",
+      "type": "Docs",
+      "url": "https://www.getmesa.com/templates/update-shopify-inventory-when-square-order-created",
+      "level": 2,
+      "author": "MESA"
+    },
+    {
+      "title": "Tag Expedited Shipping Orders and Notify Team",
+      "type": "Docs",
+      "url": "https://www.getmesa.com/templates/tag-expedited-shipping-orders-shopify",
+      "level": 2,
+      "author": "MESA"
+    },
+    {
+      "title": "Sync Salesforce Products to Your Shopify Store",
+      "type": "Docs",
+      "url": "https://www.getmesa.com/templates/sync-salesforce-product-to-shopify",
+      "level": 2,
+      "author": "MESA"
+    },
+    {
+      "title": "Schedule Shopify Product Price Changes",
+      "type": "Docs",
+      "url": "https://www.getmesa.com/templates/schedule-shopify-product-price-change",
+      "level": 2,
+      "author": "MESA"
+    },
+    {
+      "title": "Import Shopify Products to Etsy Automatically | MESA",
+      "type": "Docs",
+      "url": "https://www.getmesa.com/templates/add-etsy-listing-when-shopify-product-created",
+      "level": 2,
+      "author": "MESA"
+    },
+    {
+      "title": "Tag Shopify Orders by Fulfillment Status",
+      "type": "Docs",
+      "url": "https://www.getmesa.com/templates/tag-shopify-orders-with-fulfillment-status",
+      "level": 2,
+      "author": "MESA"
+    },
+    {
+      "title": "Update Tracktor Status from Shopify Order Tags",
+      "type": "Docs",
+      "url": "https://www.getmesa.com/templates/update-tracktor-status-on-shopify-order-tag",
+      "level": 2,
+      "author": "MESA"
+    },
+    {
+      "title": "Tag Shopify Orders with Date-Specific Options",
+      "type": "Docs",
+      "url": "https://www.getmesa.com/templates/tag-shopify-orders-with-date-specific-product-options",
+      "level": 2,
+      "author": "MESA"
+    },
+    {
+      "title": "Sync Shopify Order Status Updates to Segment",
+      "type": "Docs",
+      "url": "https://www.getmesa.com/templates/send-shopify-order-status-update-to-segment",
+      "level": 2,
+      "author": "MESA"
+    },
+    {
+      "title": "Tag Shopify POS Orders Automatically",
+      "type": "Docs",
+      "url": "https://www.getmesa.com/templates/tag-shopify-pos-orders",
+      "level": 2,
+      "author": "MESA"
+    },
+    {
+      "title": "Auto-add bundle components to orders, post-purchase – Shopify automation task | Mechanic",
+      "type": "Docs",
+      "url": "https://tasks.mechanic.dev/auto-add-bundle-components-to-orders-post-purchase",
+      "level": 2,
+      "author": "Mechanic"
+    },
+    {
+      "title": "Send Shopify Orders to Google Sheets Automatically | MESA",
+      "type": "Docs",
+      "url": "https://www.getmesa.com/templates/send-shopify-orders-to-google-sheets",
+      "level": 2,
+      "author": "MESA"
+    },
+    {
+      "title": "Create Shopify Products from Google Sheets",
+      "type": "Docs",
+      "url": "https://www.getmesa.com/templates/create-shopify-products-from-google-sheets-rows",
+      "level": 2,
+      "author": "MESA"
+    },
+    {
+      "title": "Add all products to a certain sales channel – Shopify automation task | Mechanic",
+      "type": "Docs",
+      "url": "https://tasks.mechanic.dev/add-all-products-to-a-certain-sales-channel",
+      "level": 2,
+      "author": "Mechanic"
+    },
+    {
+      "title": "Shopify Meta Title and Description Generator for Products",
+      "type": "Docs",
+      "url": "https://www.getmesa.com/templates/seo-meta-titles-and-descriptions-shopify-products",
+      "level": 2,
+      "author": "MESA"
+    },
+    {
+      "title": "Alert when daily order limit is reached – Shopify automation task | Mechanic",
+      "type": "Docs",
+      "url": "https://tasks.mechanic.dev/alert-when-daily-order-limit-is-reached",
+      "level": 2,
+      "author": "Mechanic"
+    },
+    {
+      "title": "Auto-Generate AI-Powered Shopify Product Titles",
+      "type": "Docs",
+      "url": "https://www.getmesa.com/templates/auto-generate-ai-shopify-product-titles",
+      "level": 2,
+      "author": "MESA"
+    },
+    {
+      "title": "Temporarily add an order note – Shopify automation task | Mechanic",
+      "type": "Docs",
+      "url": "https://tasks.mechanic.dev/temporarily-add-an-order-note",
+      "level": 2,
+      "author": "Mechanic"
+    },
+    {
+      "title": "Send Shopify Out-of-Stock Alerts to Discord",
+      "type": "Docs",
+      "url": "https://www.getmesa.com/templates/shopify-stockout-discord-message",
+      "level": 2,
+      "author": "MESA"
+    },
+    {
+      "title": "Create a product inventory CSV feed – Shopify automation task | Mechanic",
+      "type": "Docs",
+      "url": "https://tasks.mechanic.dev/create-a-product-inventory-feed",
+      "level": 2,
+      "author": "Mechanic"
+    },
+    {
+      "title": "Send Shopify Low Stock Alerts to Discord",
+      "type": "Docs",
+      "url": "https://www.getmesa.com/templates/discord-messages-for-shopify-stock-levels",
+      "level": 2,
+      "author": "MESA"
+    },
+    {
+      "title": "Copy Product Options to Shopify Order Notes",
+      "type": "Docs",
+      "url": "https://www.getmesa.com/templates/add-product-options-to-shopify-order-notes",
+      "level": 2,
+      "author": "MESA"
+    },
+    {
+      "title": "Create Shopify Orders from New Square Sales",
+      "type": "Docs",
+      "url": "https://www.getmesa.com/templates/create-shopify-order-when-square-order-created",
+      "level": 2,
+      "author": "MESA"
+    },
+    {
+      "title": "Send Orders Between Shopify Stores Automatically",
+      "type": "Docs",
+      "url": "https://www.getmesa.com/templates/send-orders-between-shopify-stores",
+      "level": 2,
+      "author": "MESA"
+    },
+    {
+      "title": "Send Shopify Orders to Notion Database",
+      "type": "Docs",
+      "url": "https://www.getmesa.com/templates/send-shopify-orders-to-notion-database",
+      "level": 2,
+      "author": "MESA"
+    },
+    {
+      "title": "Auto-tag products by their publish date – Shopify automation task | Mechanic",
+      "type": "Docs",
+      "url": "https://tasks.mechanic.dev/auto-tag-products-by-their-publish-date",
+      "level": 2,
+      "author": "Mechanic"
+    },
+    {
+      "title": "Send Shopify Products to Notion Database Effortlessly",
+      "type": "Docs",
+      "url": "https://www.getmesa.com/templates/send-shopify-products-to-notion-database",
+      "level": 2,
+      "author": "MESA"
+    },
+    {
+      "title": "Auto-tag products based on their publishing status – Shopify automation task | Mechanic",
+      "type": "Docs",
+      "url": "https://tasks.mechanic.dev/auto-tag-products-based-on-their-publishing-status",
+      "level": 2,
+      "author": "Mechanic"
+    },
+    {
+      "title": "Document Shopify Products in Google Docs - MESA Template",
+      "type": "Docs",
+      "url": "https://www.getmesa.com/templates/shopify-google-docs-product-documentation",
+      "level": 2,
+      "author": "MESA"
+    },
+    {
+      "title": "Auto-tag products based on their product type – Shopify automation task | Mechanic",
+      "type": "Docs",
+      "url": "https://tasks.mechanic.dev/auto-tag-products-based-on-their-product-type",
+      "level": 2,
+      "author": "Mechanic"
+    },
+    {
+      "title": "Send Shopify POS Orders to Google Sheets | MESA",
+      "type": "Docs",
+      "url": "https://www.getmesa.com/templates/shopify-pos-orders-to-google-sheets",
+      "level": 2,
+      "author": "MESA"
+    },
+    {
+      "title": "Auto-tag orders with their line item properties – Shopify automation task | Mechanic",
+      "type": "Docs",
+      "url": "https://tasks.mechanic.dev/auto-tag-orders-with-their-line-item-properties",
+      "level": 2,
+      "author": "Mechanic"
+    },
+    {
+      "title": "Send Shopify Products to Google Sheets",
+      "type": "Docs",
+      "url": "https://www.getmesa.com/templates/shopify-products-to-google-sheets",
+      "level": 2,
+      "author": "MESA"
+    },
+    {
+      "title": "Auto-tag orders using product tags – Shopify automation task | Mechanic",
+      "type": "Docs",
+      "url": "https://tasks.mechanic.dev/auto-tag-orders-using-product-tags",
+      "level": 2,
+      "author": "Mechanic"
+    },
+    {
+      "title": "Auto-tag orders that contain an out of stock item – Shopify automation task | Mechanic",
+      "type": "Docs",
+      "url": "https://tasks.mechanic.dev/auto-tag-orders-that-contain-an-out-of-stock-item",
+      "level": 2,
+      "author": "Mechanic"
+    },
+    {
+      "title": "Auto-tag orders that contain a matching product – Shopify automation task | Mechanic",
+      "type": "Docs",
+      "url": "https://tasks.mechanic.dev/auto-tag-orders-that-contain-a-matching-product",
+      "level": 2,
+      "author": "Mechanic"
+    },
+    {
+      "title": "Auto-tag orders that are ready to ship – Shopify automation task | Mechanic",
+      "type": "Docs",
+      "url": "https://tasks.mechanic.dev/auto-tag-orders-that-are-ready-to-ship",
+      "level": 2,
+      "author": "Mechanic"
+    },
+    {
+      "title": "Connect Shopify to Odoo: Sync Product Updates",
+      "type": "Docs",
+      "url": "https://www.getmesa.com/templates/manage-shopify-products-from-odoo-product-updates",
+      "level": 2,
+      "author": "MESA"
+    },
+    {
+      "title": "Auto-tag orders by their risk level – Shopify automation task | Mechanic",
+      "type": "Docs",
+      "url": "https://tasks.mechanic.dev/auto-tag-orders-by-their-risk-level",
+      "level": 2,
+      "author": "Mechanic"
+    },
+    {
+      "title": "Auto-tag orders by sales channel – Shopify automation task | Mechanic",
+      "type": "Docs",
+      "url": "https://tasks.mechanic.dev/auto-tag-orders-by-sales-channel",
+      "level": 2,
+      "author": "Mechanic"
+    },
+    {
+      "title": "Add Product Tags in Shopify Using SKU Pattern Rules | MESA",
+      "type": "Docs",
+      "url": "https://www.getmesa.com/templates/create-shopify-product-tags-from-sku-patterns",
+      "level": 2,
+      "author": "MESA"
+    },
+    {
+      "title": "Auto-tag orders by app – Shopify automation task | Mechanic",
+      "type": "Docs",
+      "url": "https://tasks.mechanic.dev/auto-tag-orders-by-app",
+      "level": 2,
+      "author": "Mechanic"
+    },
+    {
+      "title": "Auto-Tag Shopify Products “On Sale” by Compare-at Price",
+      "type": "Docs",
+      "url": "https://www.getmesa.com/templates/tag-shopify-product-as-on-sale-based-on-compare-at-price",
+      "level": 2,
+      "author": "MESA"
+    },
+    {
+      "title": "Auto-tag orders based on shipping method – Shopify automation task | Mechanic",
+      "type": "Docs",
+      "url": "https://tasks.mechanic.dev/auto-tag-orders-based-on-shipping-method",
+      "level": 2,
+      "author": "Mechanic"
+    },
+    {
+      "title": "Create Shopify Fulfillments from Google Sheets",
+      "type": "Docs",
+      "url": "https://www.getmesa.com/templates/generate-shopify-order-fulfillments-from-google-sheets",
+      "level": 2,
+      "author": "MESA"
+    },
+    {
+      "title": "Auto-tag products by age – Shopify automation task | Mechanic",
+      "type": "Docs",
+      "url": "https://tasks.mechanic.dev/auto-tag-new-products-by-age",
+      "level": 2,
+      "author": "Mechanic"
+    },
+    {
+      "title": "Sync Google Sheets to Shopify Products",
+      "type": "Docs",
+      "url": "https://www.getmesa.com/templates/sync-google-sheets-to-shopify-products",
+      "level": 2,
+      "author": "MESA"
+    },
+    {
+      "title": "Auto-tag new orders with order metafield values – Shopify automation task | Mechanic",
+      "type": "Docs",
+      "url": "https://tasks.mechanic.dev/auto-tag-new-orders-with-order-metafield-values",
+      "level": 2,
+      "author": "Mechanic"
+    },
+    {
+      "title": "Schedule Shopify Product Tagging Efficiently",
+      "type": "Docs",
+      "url": "https://www.getmesa.com/templates/schedule-shopify-product-tagging",
+      "level": 2,
+      "author": "MESA"
+    },
+    {
+      "title": "Auto-tag new orders with company metafield values – Shopify automation task | Mechanic",
+      "type": "Docs",
+      "url": "https://tasks.mechanic.dev/auto-tag-new-orders-with-company-metafield-values",
+      "level": 2,
+      "author": "Mechanic"
+    },
+    {
+      "title": "Send Discord Messages for Shopify Inventory Changes | MESA",
+      "type": "Docs",
+      "url": "https://www.getmesa.com/templates/send-discord-messages-shopify-inventory-changes",
+      "level": 2,
+      "author": "MESA"
+    },
+    {
+      "title": "Add fulfillment tracking when an order is tagged – Shopify automation task | Mechanic",
+      "type": "Docs",
+      "url": "https://tasks.mechanic.dev/add-fulfillment-tracking-when-an-order-is-tagged",
+      "level": 2,
+      "author": "Mechanic"
+    },
+    {
+      "title": "Tag Shopify Orders When Unfulfilled After Set Time | MESA",
+      "type": "Docs",
+      "url": "https://www.getmesa.com/templates/shopify-order-tagging-unfulfilled-delayed",
+      "level": 2,
+      "author": "MESA"
+    },
+    {
+      "title": "Manage fulfillment shipment status using order tags – Shopify automation task | Mechanic",
+      "type": "Docs",
+      "url": "https://tasks.mechanic.dev/manage-fulfillment-status-using-order-tags",
+      "level": 2,
+      "author": "Mechanic"
+    },
+    {
+      "title": "Auto-tag orders by shipment status – Shopify automation task | Mechanic",
+      "type": "Docs",
+      "url": "https://tasks.mechanic.dev/auto-tag-orders-by-shipment-status",
+      "level": 2,
+      "author": "Mechanic"
+    },
+    {
+      "title": "Tag Shopify Orders Processed Through Recharge",
+      "type": "Docs",
+      "url": "https://www.getmesa.com/templates/tag-shopify-orders-processed-with-recharge",
+      "level": 2,
+      "author": "MESA"
+    },
+    {
+      "title": "Tag Shopify Orders by Line Item Properties",
+      "type": "Docs",
+      "url": "https://www.getmesa.com/templates/tag-shopify-orders-by-line-item-properties",
+      "level": 2,
+      "author": "MESA"
+    },
+    {
+      "title": "Auto-tag orders with their tracking numbers – Shopify automation task | Mechanic",
+      "type": "Docs",
+      "url": "https://tasks.mechanic.dev/auto-tag-orders-with-their-tracking-numbers",
+      "level": 2,
+      "author": "Mechanic"
+    },
+    {
+      "title": "Update Shopify Prices from FTP CSV File",
+      "type": "Docs",
+      "url": "https://www.getmesa.com/templates/update-shopify-product-price-from-csv-ftp",
+      "level": 2,
+      "author": "MESA"
+    },
+    {
+      "title": "Track Shopify Fulfillments for Shipment Visibility",
+      "type": "Docs",
+      "url": "https://www.getmesa.com/templates/real-time-shopify-fulfillment-tracking",
+      "level": 2,
+      "author": "MESA"
+    },
+    {
+      "title": "Update Shopify Stock with Odoo Inventory Changes",
+      "type": "Docs",
+      "url": "https://www.getmesa.com/templates/sync-shopify-odoo-stock-levels",
+      "level": 2,
+      "author": "MESA"
+    },
+    {
+      "title": "Archive orders when tagged – Shopify automation task | Mechanic",
+      "type": "Docs",
+      "url": "https://tasks.mechanic.dev/archive-orders-when-tagged",
+      "level": 2,
+      "author": "Mechanic"
+    },
+    {
+      "title": "Add Shopify Fulfillments with Tracking to Sheets",
+      "type": "Docs",
+      "url": "https://www.getmesa.com/templates/shopify-fulfillments-to-google-sheets",
+      "level": 2,
+      "author": "MESA"
+    },
+    {
+      "title": "Send Shopify Inventory to Google Sheets | MESA",
+      "type": "Docs",
+      "url": "https://www.getmesa.com/templates/shopify-product-inventory-google-sheets",
+      "level": 2,
+      "author": "MESA"
+    },
+    {
+      "title": "Shopify Product CSV vs Matrixify Comparison - Matrixify App",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/differences-shopify-csv-matrixify-products-import-export/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "Migrate Products from Magento to Shopify - Matrixify App",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/migrate-products-from-magento-to-shopify/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "Product Metafields to Variant Metafields - Matrixify App",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/convert-shopify-product-metafields-to-variant-metafields/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "Shopify Bulk Edit Google Shopping Fields - Matrixify App",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/how-to-bulk-export-and-update-google-shopping-data-in-shopify/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "How to bulk edit product descriptions In Shopify - Matrixify",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/how-to-bulk-update-product-description-in-shopify/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "Shopify Backup with Scheduled Exports - Matrixify App",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/schedule-your-shopify-store-backup/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "FTP/SFTP, Google Drive and Dropbox Servers - Matrixify App",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/set-up-servers-for-file-import-and-export-in-shopify/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "Auto Import FTP/SFTP Folder Files to Shopify - Matrixify App",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/automatically-import-files-in-a-batch-to-shopify-from-ftp-sftp-folder-as-soon-as-they-appear/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "Auto-Export Shopify Data to Google Drive - Matrixify App",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/export-shopify-data-to-google-drive-folder/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "Schedule import to Shopify from Google Drive - Matrixify App",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/schedule-import-to-shopify-from-google-drive/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "Export Shopify Products to Excel or CSV - Matrixify App",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/shopify-export-products/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "Export Shopify Orders to Excel or CSV - Matrixify App",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/shopify-orders-export/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "Batch Import FTP/SFTP Folder to Shopify - Matrixify App",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/batch-import-multiple-files-from-ftp-sftp-to-shopify/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "Export from Shopify to FTP server directory - Matrixify App",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/shopify-upload-export-to-ftp-directory/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "Export from Shopify to SFTP server directory - Matrixify App",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/export-from-shopify-to-sftp-server/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "Import file from URL - Matrixify App",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/import-file-to-shopify-from-url/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "Shopify FTP Import on a Schedule - Matrixify App",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/schedule-import-to-shopify-from-ftp-server/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "Schedule import to Shopify from SFTP server - Matrixify App",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/schedule-import-to-shopify-from-sftp-server/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "Shopify Bulk Inventory Update by Location - Matrixify App",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/update-shopify-multi-location-inventory-in-bulk/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "Schedule a Shopify Product Price Change - Matrixify App",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/schedule-shopify-product-price-update/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "Shopify Bulk Edit Tags: Add, Remove, Replace - Matrixify App",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/bulk-update-shopify-tags/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "Export Shopify Collections to Excel or CSV - Matrixify App",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/how-to-export-shopify-collections-to-excel-or-csv/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "Auto-Export Shopify to Google Sheets - Matrixify App",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/scheduled-exports-from-shopify-to-google-sheets/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "Import Products from Banggood to Shopify - Matrixify App",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/import-products-from-banggood-to-shopify/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "Schedule import to Shopify from Dropbox - Matrixify App",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/schedule-import-to-shopify-from-dropbox/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "Dynamic placeholders in file names and paths - Matrixify App",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/export-and-import-file-with-dynamic-placeholders/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "Demonstration: Trigger a custom event for specific product or variant changes – Shopify automation task | Mechanic",
+      "type": "Docs",
+      "url": "https://tasks.mechanic.dev/demonstration-trigger-a-custom-event-for-specific-product-or-variant-changes",
+      "level": 2,
+      "author": "Mechanic"
+    },
+    {
+      "title": "Demonstration: Add new orders to a Google Sheet – Shopify automation task | Mechanic",
+      "type": "Docs",
+      "url": "https://tasks.mechanic.dev/demonstration-add-new-orders-to-google-sheet",
+      "level": 2,
+      "author": "Mechanic"
+    },
+    {
+      "title": "Backup inventory to SFTP in Shopify CSV format – Shopify automation task | Mechanic",
+      "type": "Docs",
+      "url": "https://tasks.mechanic.dev/backup-scheduled-inventory-exports-in-shopifys-csv-format",
+      "level": 2,
+      "author": "Mechanic"
+    },
+    {
+      "title": "Set product types by title keywords – Shopify automation task | Mechanic",
+      "type": "Docs",
+      "url": "https://tasks.mechanic.dev/set-product-types-by-title-keywords",
+      "level": 2,
+      "author": "Mechanic"
+    },
+    {
+      "title": "Set product or variant metafields values in bulk – Shopify automation task | Mechanic",
+      "type": "Docs",
+      "url": "https://tasks.mechanic.dev/set-product-or-variant-metafields-in-bulk",
+      "level": 2,
+      "author": "Mechanic"
+    },
+    {
+      "title": "Auto-reserve draft order items for X days – Shopify automation task | Mechanic",
+      "type": "Docs",
+      "url": "https://tasks.mechanic.dev/auto-reserve-draft-order-items-for-x-days",
+      "level": 2,
+      "author": "Mechanic"
+    },
+    {
+      "title": "Auto-price products based on their compare-at prices – Shopify automation task | Mechanic",
+      "type": "Docs",
+      "url": "https://tasks.mechanic.dev/auto-price-products-based-on-their-compare-at-prices",
+      "level": 2,
+      "author": "Mechanic"
+    },
+    {
+      "title": "Export all products to SFTP, as a Shopify-friendly CSV – Shopify automation task | Mechanic",
+      "type": "Docs",
+      "url": "https://tasks.mechanic.dev/export-all-products-to-sftp-as-a-shopify-friendly-csv",
+      "level": 2,
+      "author": "Mechanic"
+    },
+    {
+      "title": "Tag products by metaobject reference field values – Shopify automation task | Mechanic",
+      "type": "Docs",
+      "url": "https://tasks.mechanic.dev/tag-products-by-metaobject-reference-field-values",
+      "level": 2,
+      "author": "Mechanic"
+    },
+    {
+      "title": "Copy product metafields to each product's tags – Shopify automation task | Mechanic",
+      "type": "Docs",
+      "url": "https://tasks.mechanic.dev/copy-product-metafields-to-each-products-tags",
+      "level": 2,
+      "author": "Mechanic"
+    },
+    {
+      "title": "Auto-tag products when their variants change – Shopify automation task | Mechanic",
+      "type": "Docs",
+      "url": "https://tasks.mechanic.dev/auto-tag-products-when-their-skus-change",
+      "level": 2,
+      "author": "Mechanic"
+    },
+    {
+      "title": "Keep inventory levels in sync within products – Shopify automation task | Mechanic",
+      "type": "Docs",
+      "url": "https://tasks.mechanic.dev/keep-inventory-levels-in-sync-within-products",
+      "level": 2,
+      "author": "Mechanic"
+    },
+    {
+      "title": "Tag products by their price ranges – Shopify automation task | Mechanic",
+      "type": "Docs",
+      "url": "https://tasks.mechanic.dev/tag-products-by-their-price-ranges",
+      "level": 2,
+      "author": "Mechanic"
+    },
+    {
+      "title": "Sync in stock locations to a variant metafield – Shopify automation task | Mechanic",
+      "type": "Docs",
+      "url": "https://tasks.mechanic.dev/sync-in-stock-locations-to-a-variant-metafield",
+      "level": 2,
+      "author": "Mechanic"
+    },
+    {
+      "title": "Sync a Product List Metafield Of Products That Share Another Common Metafield Value – Shopify automation task | Mechanic",
+      "type": "Docs",
+      "url": "https://tasks.mechanic.dev/sync-a-product-list-metafield-of-products-that-share-another-common-metafield-value",
+      "level": 2,
+      "author": "Mechanic"
+    },
+    {
+      "title": "Schedule product tags by date – Shopify automation task | Mechanic",
+      "type": "Docs",
+      "url": "https://tasks.mechanic.dev/schedule-product-tags-by-date",
+      "level": 2,
+      "author": "Mechanic"
+    },
+    {
+      "title": "Publish a certain collection, daily – Shopify automation task | Mechanic",
+      "type": "Docs",
+      "url": "https://tasks.mechanic.dev/publish-a-certain-collection-daily",
+      "level": 2,
+      "author": "Mechanic"
+    },
+    {
+      "title": "Flag orders that aren't fulfilled after several days – Shopify automation task | Mechanic",
+      "type": "Docs",
+      "url": "https://tasks.mechanic.dev/flag-orders-that-arent-fulfilled-after-two-days",
+      "level": 2,
+      "author": "Mechanic"
+    },
+    {
+      "title": "Demonstration: Fulfillment order move – Shopify automation task | Mechanic",
+      "type": "Docs",
+      "url": "https://tasks.mechanic.dev/demonstration-fulfillment-order-move",
+      "level": 2,
+      "author": "Mechanic"
+    },
+    {
+      "title": "Auto-update inventory policy based on a \"preorder\" tag – Shopify automation task | Mechanic",
+      "type": "Docs",
+      "url": "https://tasks.mechanic.dev/auto-update-inventory-policy-based-on-a-preorder-tag",
+      "level": 2,
+      "author": "Mechanic"
+    },
+    {
+      "title": "Auto-tag products when another tag is added – Shopify automation task | Mechanic",
+      "type": "Docs",
+      "url": "https://tasks.mechanic.dev/auto-tag-products-when-another-tag-is-added",
+      "level": 2,
+      "author": "Mechanic"
+    },
+    {
+      "title": "Auto-tag products that meet a sales threshold – Shopify automation task | Mechanic",
+      "type": "Docs",
+      "url": "https://tasks.mechanic.dev/auto-tag-products-that-meet-a-sales-threshold",
+      "level": 2,
+      "author": "Mechanic"
+    },
+    {
+      "title": "Auto-tag products that have a \"compare at\" price – Shopify automation task | Mechanic",
+      "type": "Docs",
+      "url": "https://tasks.mechanic.dev/auto-tag-products-that-have-a-compare-at-price",
+      "level": 2,
+      "author": "Mechanic"
+    },
+    {
+      "title": "Auto-tag products that are missing costs – Shopify automation task | Mechanic",
+      "type": "Docs",
+      "url": "https://tasks.mechanic.dev/auto-tag-products-that-are-missing-costs",
+      "level": 2,
+      "author": "Mechanic"
+    },
+    {
+      "title": "Auto publish products by tag – Shopify automation task | Mechanic",
+      "type": "Docs",
+      "url": "https://tasks.mechanic.dev/auto-publish-products-by-tag",
+      "level": 2,
+      "author": "Mechanic"
+    },
+    {
+      "title": "Auto-tag orders with shipping label price adjustments – Shopify automation task | Mechanic",
+      "type": "Docs",
+      "url": "https://tasks.mechanic.dev/auto-tag-orders-with-shipping-label-price-adjustments",
+      "level": 2,
+      "author": "Mechanic"
+    },
+    {
+      "title": "Tag orders in bulk by order name – Shopify automation task | Mechanic",
+      "type": "Docs",
+      "url": "https://tasks.mechanic.dev/tag-orders-in-bulk-by-order-name",
+      "level": 2,
+      "author": "Mechanic"
+    },
+    {
+      "title": "Sync an inverse product tag – Shopify automation task | Mechanic",
+      "type": "Docs",
+      "url": "https://tasks.mechanic.dev/sync-an-inverse-product-tag",
+      "level": 2,
+      "author": "Mechanic"
+    },
+    {
+      "title": "Sync an inverse order tag – Shopify automation task | Mechanic",
+      "type": "Docs",
+      "url": "https://tasks.mechanic.dev/sync-an-inverse-order-tag",
+      "level": 2,
+      "author": "Mechanic"
+    },
+    {
+      "title": "Set product templates based on product tags – Shopify automation task | Mechanic",
+      "type": "Docs",
+      "url": "https://tasks.mechanic.dev/set-product-templates-based-on-product-tags",
+      "level": 2,
+      "author": "Mechanic"
+    },
+    {
+      "title": "Maintain a tag for orders processed today – Shopify automation task | Mechanic",
+      "type": "Docs",
+      "url": "https://tasks.mechanic.dev/maintain-a-tag-for-orders-processed-today",
+      "level": 2,
+      "author": "Mechanic"
+    },
+    {
+      "title": "Demonstration: Auto-tag new orders, with scheduled reconciliation – Shopify automation task | Mechanic",
+      "type": "Docs",
+      "url": "https://tasks.mechanic.dev/demonstration-auto-tag-new-orders-with-reconciliation",
+      "level": 2,
+      "author": "Mechanic"
+    },
+    {
+      "title": "Auto-tag products with their vendors – Shopify automation task | Mechanic",
+      "type": "Docs",
+      "url": "https://tasks.mechanic.dev/auto-tag-products-with-their-vendors",
+      "level": 2,
+      "author": "Mechanic"
+    },
+    {
+      "title": "Auto-tag products with their category – Shopify automation task | Mechanic",
+      "type": "Docs",
+      "url": "https://tasks.mechanic.dev/auto-tag-products-with-their-category",
+      "level": 2,
+      "author": "Mechanic"
+    },
+    {
+      "title": "Auto-publish products tagged with the current day – Shopify automation task | Mechanic",
+      "type": "Docs",
+      "url": "https://tasks.mechanic.dev/auto-publish-products-tagged-with-the-current-day",
+      "level": 2,
+      "author": "Mechanic"
+    },
+    {
+      "title": "Auto-fulfill orders when tagged – Shopify automation task | Mechanic",
+      "type": "Docs",
+      "url": "https://tasks.mechanic.dev/auto-fulfill-orders-when-tagged",
+      "level": 2,
+      "author": "Mechanic"
+    },
+    {
+      "title": "How to manage Shopify Metafields? - Matrixify App",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/how-to-manage-shopify-metafields/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "Combine Shopify Products into Variants - Matrixify App",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/shopify-group-products-into-products-with-variants/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "Bulk Create Shopify Metafield Definitions - Matrixify App",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/bulk-create-shopify-metafield-definitions/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "Copy Metafield Definitions to Another Store - Matrixify App",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/copy-shopify-metafield-and-metaobject-definitions-to-another-store/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "Shopify AI Product Descriptions in Bulk - Matrixify App",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/bulk-generate-shopify-product-descriptions-and-seo-with-chatgpt-ai/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "Bulk Exclude Products from Shopify Markets - Matrixify App",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/how-to-bulk-include-or-exclude-products-from-shopify-markets/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "Bulk Hide Sold Out Products in Shopify - Matrixify App",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/bulk-hide-sold-out-products-from-your-shopify-store/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "Reorder Shopify Product Variants in Bulk - Matrixify App",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/rearrange-product-variant-positions-in-shopify/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "Bulk Update Shopify Unit Prices - Matrixify App",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/bulk-update-shopify-unit-prices/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "Bulk Create Shopify Collections by Tag - Matrixify App",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/create-shopify-collections-in-bulk-by-product-tags/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "Bulk Update Shopify Barcodes: UPC, EAN, GTIN - Matrixify App",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/bulk-update-shopify-barcodes/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "Bulk Update Shopify Product Recommendations - Matrixify App",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/bulk-update-shopify-search-discovery-product-recommendations-and-search-terms/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "Bulk Update Shopify Rich Text Metafields - Matrixify App",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/bulk-update-shopify-rich-text-metafields-using-html-or-markdown/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "Import Amazon FBA Shipments to Shopify - Matrixify App",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/import-amazon-fulfilled-shipments-to-shopify-as-orders/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "Export Shopify Data with Custom Columns - Matrixify App",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/export-data-from-shopify-with-custom-columns/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "Save Shopify Export Setup as a Preset - Matrixify App",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/how-to-save-export-setup-template-as-preset-for-regular-use/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "Manage product market access by location stock status – Shopify automation task | Mechanic",
+      "type": "Docs",
+      "url": "https://tasks.mechanic.dev/manage-product-market-access-by-location-stock-status",
+      "level": 2,
+      "author": "Mechanic"
+    },
+    {
+      "title": "Hide out-of-stock products – Shopify automation task | Mechanic",
+      "type": "Docs",
+      "url": "https://tasks.mechanic.dev/hide-out-of-stock-products",
+      "level": 2,
+      "author": "Mechanic"
+    },
+    {
+      "title": "Maintain inventory for a product bundle – Shopify automation task | Mechanic",
+      "type": "Docs",
+      "url": "https://tasks.mechanic.dev/maintain-inventory-for-a-product-bundle",
+      "level": 2,
+      "author": "Mechanic"
+    },
+    {
+      "title": "Move out-of-stock products to the end of a collection – Shopify automation task | Mechanic",
+      "type": "Docs",
+      "url": "https://tasks.mechanic.dev/move-out-of-stock-products-to-the-end-of-a-collection",
+      "level": 2,
+      "author": "Mechanic"
+    },
+    {
+      "title": "Create a draft order from a storefront form – Shopify automation task | Mechanic",
+      "type": "Docs",
+      "url": "https://tasks.mechanic.dev/create-a-draft-order-from-a-storefront-form",
+      "level": 2,
+      "author": "Mechanic"
+    },
+    {
+      "title": "Manage collection templates by product inventory – Shopify automation task | Mechanic",
+      "type": "Docs",
+      "url": "https://tasks.mechanic.dev/manage-collection-templates-by-product-inventory",
+      "level": 2,
+      "author": "Mechanic"
+    },
+    {
+      "title": "Auto-create collections by product type or vendor – Shopify automation task | Mechanic",
+      "type": "Docs",
+      "url": "https://tasks.mechanic.dev/auto-create-collections-by-product-type-or-vendor",
+      "level": 2,
+      "author": "Mechanic"
+    },
+    {
+      "title": "Accept a maximum number of orders per day – Shopify automation task | Mechanic",
+      "type": "Docs",
+      "url": "https://tasks.mechanic.dev/accept-a-maximum-number-of-orders-per-day",
+      "level": 2,
+      "author": "Mechanic"
+    },
+    {
+      "title": "Auto-associate variants with a delivery profile, by metafield value – Shopify automation task | Mechanic",
+      "type": "Docs",
+      "url": "https://tasks.mechanic.dev/auto-associate-variants-with-a-delivery-profile-by-metafield-value",
+      "level": 2,
+      "author": "Mechanic"
+    },
+    {
+      "title": "Create a draft order from the cart – Shopify automation task | Mechanic",
+      "type": "Docs",
+      "url": "https://tasks.mechanic.dev/create-a-draft-order-from-the-cart",
+      "level": 2,
+      "author": "Mechanic"
+    },
+    {
+      "title": "Maintain a collection of recently purchased products – Shopify automation task | Mechanic",
+      "type": "Docs",
+      "url": "https://tasks.mechanic.dev/maintain-a-collection-of-recently-purchased-products",
+      "level": 2,
+      "author": "Mechanic"
+    },
+    {
+      "title": "Maintain a collection of new products – Shopify automation task | Mechanic",
+      "type": "Docs",
+      "url": "https://tasks.mechanic.dev/maintain-a-collection-of-new-products",
+      "level": 2,
+      "author": "Mechanic"
+    },
+    {
+      "title": "Add Option Name as a Variant Metafield for In Stock Variants – Shopify automation task | Mechanic",
+      "type": "Docs",
+      "url": "https://tasks.mechanic.dev/add-option-names-as-variant-metafields-for-in-stock-variants",
+      "level": 2,
+      "author": "Mechanic"
+    },
+    {
+      "title": "Automatically mark new orders as ready for pickup – Shopify automation task | Mechanic",
+      "type": "Docs",
+      "url": "https://tasks.mechanic.dev/automatically-mark-new-orders-as-ready-for-pickup",
+      "level": 2,
+      "author": "Mechanic"
+    },
+    {
+      "title": "Auto-sort collections by a product property – Shopify automation task | Mechanic",
+      "type": "Docs",
+      "url": "https://tasks.mechanic.dev/auto-sort-collections-by-product-properties",
+      "level": 2,
+      "author": "Mechanic"
+    },
+    {
+      "title": "Publish back-in-stock variants – Shopify automation task | Mechanic",
+      "type": "Docs",
+      "url": "https://tasks.mechanic.dev/publish-back-in-stock-variants",
+      "level": 2,
+      "author": "Mechanic"
+    },
+    {
+      "title": "Publish back-in-stock products – Shopify automation task | Mechanic",
+      "type": "Docs",
+      "url": "https://tasks.mechanic.dev/publish-back-in-stock-products",
+      "level": 2,
+      "author": "Mechanic"
+    },
+    {
+      "title": "Auto-tag products by \"back in stock\" age – Shopify automation task | Mechanic",
+      "type": "Docs",
+      "url": "https://tasks.mechanic.dev/auto-tag-new-products-by-back-in-stock-age",
+      "level": 2,
+      "author": "Mechanic"
+    },
+    {
+      "title": "Auto-sort collections by inventory levels – Shopify automation task | Mechanic",
+      "type": "Docs",
+      "url": "https://tasks.mechanic.dev/auto-sort-collections-by-inventory-levels",
+      "level": 2,
+      "author": "Mechanic"
+    },
+    {
+      "title": "Sync variant inventory within a product by pack size – Shopify automation task | Mechanic",
+      "type": "Docs",
+      "url": "https://tasks.mechanic.dev/sync-variant-inventory-within-a-product-by-pack-size",
+      "level": 2,
+      "author": "Mechanic"
+    },
+    {
+      "title": "Sync inventory across product variants – Shopify automation task | Mechanic",
+      "type": "Docs",
+      "url": "https://tasks.mechanic.dev/sync-inventory-across-product-variants",
+      "level": 2,
+      "author": "Mechanic"
+    },
+    {
+      "title": "Auto-associate products with a delivery profile, by product tag – Shopify automation task | Mechanic",
+      "type": "Docs",
+      "url": "https://tasks.mechanic.dev/auto-associate-products-with-a-delivery-profile-by-product-tag",
+      "level": 2,
+      "author": "Mechanic"
+    },
+    {
+      "title": "Sort collections by recent sales performance – Shopify automation task | Mechanic",
+      "type": "Docs",
+      "url": "https://tasks.mechanic.dev/sort-collections-by-recent-sales-performance",
+      "level": 2,
+      "author": "Mechanic"
+    },
+    {
+      "title": "Auto-tag products in collections – Shopify automation task | Mechanic",
+      "type": "Docs",
+      "url": "https://tasks.mechanic.dev/auto-tag-products-in-a-manual-collection",
+      "level": 2,
+      "author": "Mechanic"
+    },
+    {
+      "title": "Auto-tag orders by product collections – Shopify automation task | Mechanic",
+      "type": "Docs",
+      "url": "https://tasks.mechanic.dev/auto-tag-orders-by-product-collections",
+      "level": 2,
+      "author": "Mechanic"
+    },
+    {
+      "title": "Update product description when out of stock – Shopify automation task | Mechanic",
+      "type": "Docs",
+      "url": "https://tasks.mechanic.dev/update-product-description-when-out-of-stock",
+      "level": 2,
+      "author": "Mechanic"
+    },
+    {
+      "title": "Tag products as in- or out-of-stock – Shopify automation task | Mechanic",
+      "type": "Docs",
+      "url": "https://tasks.mechanic.dev/tag-products-as-in-or-out-of-stock",
+      "level": 2,
+      "author": "Mechanic"
+    },
+    {
+      "title": "Sync inventory levels to variant metafields – Shopify automation task | Mechanic",
+      "type": "Docs",
+      "url": "https://tasks.mechanic.dev/sync-inventory-levels-to-variant-metafields",
+      "level": 2,
+      "author": "Mechanic"
+    },
+    {
+      "title": "Auto-tag products with incoming inventory – Shopify automation task | Mechanic",
+      "type": "Docs",
+      "url": "https://tasks.mechanic.dev/auto-tag-products-with-incoming-inventory",
+      "level": 2,
+      "author": "Mechanic"
+    },
+    {
+      "title": "Auto-tag products by their options – Shopify automation task | Mechanic",
+      "type": "Docs",
+      "url": "https://tasks.mechanic.dev/auto-tag-products-by-their-options",
+      "level": 2,
+      "author": "Mechanic"
+    },
+    {
+      "title": "Auto-tag out-of-stock products – Shopify automation task | Mechanic",
+      "type": "Docs",
+      "url": "https://tasks.mechanic.dev/auto-tag-out-of-stock-products",
+      "level": 2,
+      "author": "Mechanic"
+    },
+    {
+      "title": "Sync inventory for shared SKUs – Shopify automation task | Mechanic",
+      "type": "Docs",
+      "url": "https://tasks.mechanic.dev/sync-inventory-for-shared-skus",
+      "level": 2,
+      "author": "Mechanic"
+    },
+    {
+      "title": "Sync inventory across a product type – Shopify automation task | Mechanic",
+      "type": "Docs",
+      "url": "https://tasks.mechanic.dev/sync-inventory-across-a-product-type",
+      "level": 2,
+      "author": "Mechanic"
+    },
+    {
+      "title": "Scheduled inventory adjustment – Shopify automation task | Mechanic",
+      "type": "Docs",
+      "url": "https://tasks.mechanic.dev/scheduled-inventory-adjustment",
+      "level": 2,
+      "author": "Mechanic"
+    },
+    {
+      "title": "Keep variant inventory in sync across locations – Shopify automation task | Mechanic",
+      "type": "Docs",
+      "url": "https://tasks.mechanic.dev/keep-variant-inventory-in-sync-across-locations",
+      "level": 2,
+      "author": "Mechanic"
+    },
+    {
+      "title": "How to clone / duplicate a Shopify store quickly and easily",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/how-to-clone-duplicate-shopify-store/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "Migrate Orders from Lightspeed C-Series to Shopify - Matrixify App",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/migrate-orders-from-lightspeed-to-shopify/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "Convert automated collections into manual collections in bulk",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/convert-shopify-automated-collections-into-manual-collections-in-bulk/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "Bulk add Line Items to Shopify Orders - Matrixify App",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/bulk-add-line-items-to-shopify-orders/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "Archive Shopify Orders in Bulk (or Unarchive) - Matrixify App",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/archive-and-unarchive-shopify-orders-in-bulk/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "Shopify Multi-Location Inventory Update - Matrixify App",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/shopify-multi-location-inventory/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "Auto-generate Redirects if changing Handle in bulk - Matrixify App",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/auto-generate-shopify-redirects-if-changing-handle-in-bulk/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "Checklist to make your Shopify data imports safe - Matrixify App",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/checklist-to-make-your-shopify-data-imports-safe/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "Bulk update Shopify Product Market and B2B Pricing - Matrixify App",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/bulk-update-shopify-product-pricing-by-markets/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "How to bulk update Shopify SEO Title and Description - Matrixify App",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/how-to-bulk-update-shopify-seo-title-and-description/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "How to import Shopify Transporter CSV files",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/how-to-import-shopify-transporter-csv-files/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "Shopify Bulk Price Change in Excel or CSV - Matrixify App",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/shopify-product-price-bulk-update/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "Schedule Shopify Import from Google Sheets - Matrixify App",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/schedule-import-to-shopify-from-google-sheets/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "Bulk import Shopify B2B Companies - Matrixify App",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/bulk-import-shopify-b2b-companies/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "How to Export Shopify B2B Companies Data to Excel/CSV - Matrixify App",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/how-to-export-shopify-b2b-companies-data-to-excel-csv/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "Bulk Update Shopify Products from Supplier Files | Matrixify",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/bulk-update-shopify-products-from-any-supplier-file-with-claude-ai-and-matrixify-mcp/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "How to Fulfill Shopify Orders in Bulk with Matrixify",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/fulfill-existing-shopify-orders-in-bulk/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "How to Import Shopify Draft Orders with the Matrixify app",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/import-draft-orders-to-shopify-in-bulk/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "Bulk update Shopify Product Category - Matrixify App",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/bulk-update-shopify-product-category/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "How to bulk update and change Shopify Metafield type - Matrixify App",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/change-shopify-metafield-type/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "How to export Shopify URL Redirects to Excel or CSV spreadsheet",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/how-to-export-shopify-url-redirects-to-excel-or-csv-spreadsheet/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "Export Shopify Metaobject Entries to Excel/CSV file - Matrixify App",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/how-to-export-shopify-metaobject-entries-to-excel-csv-file/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "Export & Update Shopify tracking numbers in bulk with Matrixify",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/update-tracking-numbers-for-existing-shopify-orders-in-bulk/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "Automatically synchronize two Shopify stores - Matrixify App",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/automatically-synchronize-your-shopify-store-with-your-other-store-daily-weekly-monthly/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "Migrate BigCommerce CSV Products to Shopify - Matrixify App",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/import-products-from-bigcommerce-csv-file-to-shopify/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "Bulk Update Product URLs by changing Product Handles - Matrixify App",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/bulk-update-product-handles/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "Sort Shopify Product Variants by Price - Matrixify App",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/sort-shopify-product-variants-by-price/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "Export Shopify Order line item properties - Matrixify App",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/export-shopify-order-line-item-properties/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "Bulk import Shopify product variants through combinations of options",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/bulk-import-shopify-product-variants-by-generating-combinations-of-options/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "Automate Shopify product Imports when daily limit is reached",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/automatically-continue-importing-the-next-day-if-shopify-daily-import-limit-is-reached/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "Import to Shopify from Turn14.com - Matrixify App",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/import-to-shopify-from-turn14-com/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "Import Redirects into Shopify Store - Matrixify App",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/import-redirects-shopify-store/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "Export Orders from Shopify to UPS WorldShip® - Matrixify App",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/export-orders-from-shopify-to-ups-worldship/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "How to import large Shopify CSV files with the Matrixify App",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/import-shopify-csv-file-matrixify-app/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "Repeat import from your supplier data feed with Google Sheets",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/repeat-import-from-your-supplier-file-using-google-sheets/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "Import Shopify Metafields as JSON code - Matrixify App",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/import-shopify-metafields-as-json_string/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "Exporting in Google Shopping format with mm-google-shopping metafields",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/export-from-shopify-to-google-shopping-format-from-mm-google-shopping-metafields/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "Migrate WooCommerce to Shopify (WordPress) - Matrixify App",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/migrate-store-from-wordpress-woocommerce-to-shopify/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "How to Migrate Orders from Magento to Shopify with Matrixify",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/migrate-orders-from-magento-to-shopify/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "Shopify bulk edit weight and dimensions - Matrixify App",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/bulk-edit-shopify-product-weight-and-dimensions/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "How to bulk upload images to Shopify from your computer",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/bulk-import-images-shopify-from-computer/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "Force Shopify to identify Products by Variant with Matrixify",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/force-to-identify-shopify-products-by-variants/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "Add variants to existing Shopify Products - Matrixify App",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/shopify-add-variants-existing-product/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "Migrate Products from Lightspeed C-Series to Shopify - Matrixify App",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/migrate-products-from-lightspeed-to-shopify/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "Bulk Add, Include & Exclude Products in Shopify Collections",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/bulk-add-include-and-exclude-specific-products-in-shopify-collections/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "Bulk Edit Shopify Product Sales Channels - Matrixify App",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/publish-or-unpublish-shopify-products-in-bulk/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "Changing product positions in all Shopify Collections with Matrixify",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/bulk-change-product-positions-in-shopify-collections/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "Automatically upload from Shopify to Google Shopping Merchant Center",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/automatically-upload-from-shopify-to-google-shopping-merchant-center/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "How to bulk add a specific amount to your Shopify Product price",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/how-to-add-specific-amount-to-your-shopify-product-price-in-bulk/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "Import Products to Shopify from CSV or Excel - Matrixify App",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/shopify-bulk-product-import/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "Minimum required columns to update specific Product fields",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/minimum-columns-to-update-product/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "How to partially fulfill Shopify Orders in bulk - Matrixify App",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/how-to-partially-fulfill-shopify-orders-in-bulk/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "Bulk Import Shopify Metaobjects from Excel - Matrixify App",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/how-to-bulk-import-shopify-metaobject-entries/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "How to maximize Shopify bulk import speed? - Matrixify App",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/maximize-shopify-bulk-import-speed/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "Schedule Shopify Products to Publish in Bulk - Matrixify App",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/publish-shopify-products-at-future-date-in-bulk/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "Shopify HS Codes & Country of Origin in Bulk - Matrixify App",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/update-shopify-product-hs-code-and-country-of-origin-in-bulk/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "Bulk update your Shopify products by SKU with Matrixify app",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/update-shopify-product-by-sku/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "Bulk adjust Shopify Order quantities - Matrixify App",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/bulk-adjust-line-item-quantities-in-shopify-orders/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "How to import several product images from one row? - Matrixify App",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/import-several-product-images-from-one-row/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "How existing Shopify Products are identified when imported",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/how-existing-shopify-products-are-identified-when-imported/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "How to bulk update Shopify Product Status - Matrixify App",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/how-to-bulk-update-shopify-product-status/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "Import Orders into Shopify in Bulk - Matrixify App",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/import-shopify-orders-in-bulk-with-your-store-products-as-line-items/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "Import Shopify Orders in bulk, with custom line items - Matrixify App",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/import-shopify-orders-in-bulk-with-custom-line-items/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "How to bulk update Shopify Product SKU - Matrixify App",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/bulk-update-shopify-product-sku/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "Bulk Update Product Variant Cost Per Item - Matrixify App",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/shopify-product-variant-cost-per-item/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "Batch Import to Shopify from a JSON of URLs - Matrixify App",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/import-multiple-files-to-shopify-in-one-batch-from-a-file-of-urls/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "Bulk Import Shopify Files from URL Links - Matrixify App",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/bulk-import-shopify-content-files-using-url-links/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "Import, Export and Update Shopify Shop Metafields in bulk",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/import-export-and-update-shopify-shop-metafields-in-bulk/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "How to adjust the inventory quantity for Shopify products",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/adjust-the-inventory-quantity-for-shopify-products/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "Import Shopify Products & sort into Collections simultaneously",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/import-shopify-products-and-include-them-in-collections-from-the-same-file/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "Import Shopify Handles with non-English characters (transliterate)",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/import-shopify-handles-with-non-english-characters/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "Export and Import Shopify Variant Metafields - Matrixify App",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/product-variant-metafields/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "Bulk Update Orders - Matrixify App",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/bulk-update-shopify-orders/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "Export line items product data for Shopify orders & draft orders",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/export-line-items-product-data-for-shopify-orders-and-draft-orders/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "Export Shopify Products with Collections - Matrixify App",
+      "type": "Article",
+      "url": "https://matrixify.app/tutorials/export-collections-as-shopify-product-columns/",
+      "level": 2,
+      "author": "Matrixify"
+    },
+    {
+      "title": "Sync new Shopify orders to Google Sheets with GPT-4.1-mini analysis | n8n workflow template",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/14365-sync-new-shopify-orders-to-google-sheets-with-gpt-41-mini-analysis/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Monitor Shopify low-stock items with OpenAI, Google Sheets, Slack and email | n8n workflow template",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/14370-monitor-shopify-low-stock-items-with-openai-google-sheets-slack-and-email/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Monitor Shopify orders and send no-order alerts via Slack and email | n8n workflow template",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/15608-monitor-shopify-orders-and-send-no-order-alerts-via-slack-and-email/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Validate Shopify product CSVs and generate issue reports with RapidAPI | n8n workflow template",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/22762-validate-shopify-product-csvs-and-generate-issue-reports-with-rapidapi/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Sync Shopify orders to Odoo sales orders with customer and product mapping | n8n workflow template",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/14828-sync-shopify-orders-to-odoo-sales-orders-with-customer-and-product-mapping/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Sync Shopify products to Odoo in real time for create and update events | n8n workflow template",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/14899-sync-shopify-products-to-odoo-in-real-time-for-create-and-update-events/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Send predictive Shopify low-stock alerts with Google Sheets, Slack, and Gmail | n8n workflow template",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/15972-send-predictive-shopify-low-stock-alerts-with-google-sheets-slack-and-gmail/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Sync Shopify inventory and prices with supplier CSV or Excel files | n8n workflow template",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/19313-sync-shopify-inventory-and-prices-with-supplier-csv-or-excel-files/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Sync UnoPim product catalogs to Shopify and log results in Sheets, Slack and Jira | n8n workflow template",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/19443-sync-unopim-product-catalogs-to-shopify-and-log-results-in-sheets-slack-and-jira/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Sync verified Shopify orders to an ERP via Jitterflow with Slack alerts | n8n workflow template",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/20536-sync-verified-shopify-orders-to-an-erp-via-jitterflow-with-slack-alerts/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Generate low stock alerts from Shopify and export results to Sheets or CSV | n8n workflow template",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/20832-generate-low-stock-alerts-from-shopify-and-export-results-to-sheets-or-csv/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Sync inventory across Shopify, Amazon, Flipkart with Google Sheets and Slack alerts | n8n workflow template",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/21270-sync-inventory-across-shopify-amazon-flipkart-with-google-sheets-and-slack-alerts/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Sync Shopify product translations with Gemini and Slack review | n8n workflow template",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/24586-sync-shopify-product-translations-with-gemini-and-slack-review/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Draft low stock alerts from Shopify with Gmail and Google Sheets | n8n workflow template",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/25299-draft-low-stock-alerts-from-shopify-with-gmail-and-google-sheets/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Reorder Point Formula: A Retailer’s Guide (2026) - Shopify",
+      "type": "Docs",
+      "url": "https://www.shopify.com/blog/reorder-point",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "Phantom Inventory: Causes, Solutions, and Prevention (2026) - Shopify",
+      "type": "Docs",
+      "url": "https://www.shopify.com/blog/phantom-inventory",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "Sync Shopify customer order data to Airtable with auto-updates | n8n workflow template",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/6495-sync-shopify-customer-order-data-to-airtable-with-auto-updates/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Shopify 2 Day Shipping: How Fulfillment Delivers (2026) - Shopify",
+      "type": "Docs",
+      "url": "https://www.shopify.com/blog/shopify-fulfillment-network-2-day-delivery",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "Automate Shopify orders from Airtable with Gmail confirmations | n8n workflow template",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/9448-automate-shopify-orders-from-airtable-with-gmail-confirmations/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Mobile Order Management: How to Fulfill Faster (2026) - Shopify",
+      "type": "Docs",
+      "url": "https://www.shopify.com/blog/mobile-order-management-fulfillment",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "Automate Shopify product CSV from images using Gemini, GPT-4o, Google Drive & Sheets | n8n workflow template",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/12120-automate-shopify-product-csv-from-images-using-gemini-gpt-4o-google-drive-and-sheets/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Shopify Fulfillment Orders API: A Better Fulfillment Experience - Shopify",
+      "type": "Docs",
+      "url": "https://www.shopify.com/partners/blog/shopify-fulfillment-orders-api",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "Monitor Shopify inventory & send low stock alerts to Slack | n8n workflow template",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/6110-monitor-shopify-inventory-and-send-low-stock-alerts-to-slack/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Shopify Mobile App: Manage, Monitor, and Move Your Inventory (2026) - Shopify",
+      "type": "Docs",
+      "url": "https://www.shopify.com/blog/keep-control-of-your-inventory-with-the-shopify-mobile-app",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "How and Why to Integrate No-Code Automation into Your App - Shopify",
+      "type": "Docs",
+      "url": "https://www.shopify.com/partners/blog/no-code-automation",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "Upload Product CSVs: Add Products Faster With Product CSVs - Shopify",
+      "type": "Docs",
+      "url": "https://www.shopify.com/partners/blog/shopify-upload-products-csv",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "How to Integrate Shopify into your Client's WordPress Website with Zillacommerce - Shopify",
+      "type": "Docs",
+      "url": "https://www.shopify.com/partners/blog/95710406-how-to-integrate-shopify-into-your-clients-wordpress-website-with-zillacommerce",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "Transform Your Shopify-SAP ERP Experience: Unlock Seamless Integration and Enhanced Efficiency With TMG Fuse - Shopify",
+      "type": "Docs",
+      "url": "https://www.shopify.com/partners/blog/transform-your-shopify-sap-erp-experience-unlock-seamless-integration-and-enhanced-efficiency-with-tmg-fuse",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "Inventory Forecasting: Methods & Steps (2027) - Shopify",
+      "type": "Docs",
+      "url": "https://www.shopify.com/blog/inventory-forecasting",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "How to Reach Nearby Shoppers with Google Local Inventory Ads - Shopify",
+      "type": "Docs",
+      "url": "https://www.shopify.com/blog/google-local-inventory-ads",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "Ecommerce Fulfillment: A Beginner’s Guide (2026) - Shopify",
+      "type": "Docs",
+      "url": "https://www.shopify.com/blog/ecommerce-fulfillment",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "Shopify Trends: 8 Order Fulfillment Benefits (2026) - Shopify",
+      "type": "Docs",
+      "url": "https://www.shopify.com/blog/benefits-of-outsourcing-your-order-fulfillment",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "Shopify Inventory Management: Built-In Tools (2026) - Shopify",
+      "type": "Docs",
+      "url": "https://www.shopify.com/blog/built-in-inventory-management",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "Inventory Replenishment: Methods and Best Practices (2026) - Shopify",
+      "type": "Docs",
+      "url": "https://www.shopify.com/blog/inventory-replenishment",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "Optimize Your Inventory Management With These New Features - Shopify",
+      "type": "Docs",
+      "url": "https://www.shopify.com/blog/new-year-new-inventory-management-features",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "Sales Automation: Definition, Benefits, and Examples (2026) - Shopify",
+      "type": "Docs",
+      "url": "https://www.shopify.com/blog/sales-automation",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "Increase Sales and Customer Lifetime Value by Automating Your Emails (2026) - Shopify",
+      "type": "Docs",
+      "url": "https://www.shopify.com/blog/shopify-marketing-automations",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "Cloud Based Inventory Management System Guide (2026) - Shopify",
+      "type": "Docs",
+      "url": "https://www.shopify.com/blog/cloud-based-inventory-management",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "Order Fulfillment: Process and Strategy Guide (2026) - Shopify",
+      "type": "Docs",
+      "url": "https://www.shopify.com/blog/order-fulfillment",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "How to create a low inventory flow | Klaviyo Help Center",
+      "type": "Docs",
+      "url": "https://help.klaviyo.com/hc/en-us/articles/21374913673243",
+      "level": 2,
+      "author": "Klaviyo"
+    },
+    {
+      "title": "Inventory Aging Report: What It Is & How to Use It (2026) - Shopify",
+      "type": "Docs",
+      "url": "https://www.shopify.com/blog/inventory-aging-report",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "How to create a product-specific flow | Klaviyo Help Center",
+      "type": "Docs",
+      "url": "https://help.klaviyo.com/hc/en-us/articles/115002779431",
+      "level": 2,
+      "author": "Klaviyo"
+    },
+    {
+      "title": "Min-Max Inventory: Formula + How to Set Levels (2026) - Shopify",
+      "type": "Docs",
+      "url": "https://www.shopify.com/blog/min-max-inventory",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "Klaviyo Helpdesk:  Shopify Order Editing | Klaviyo Help Center",
+      "type": "Docs",
+      "url": "https://help.klaviyo.com/hc/en-us/articles/40813520074523",
+      "level": 2,
+      "author": "Klaviyo"
+    },
+    {
+      "title": "Inventory Planning: Definition, Methods, and Steps (2026) - Shopify",
+      "type": "Docs",
+      "url": "https://www.shopify.com/blog/inventory-planning",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "Post-purchase flows | Klaviyo Help Center",
+      "type": "Docs",
+      "url": "https://help.klaviyo.com/hc/en-us/sections/49375576965019",
+      "level": 2,
+      "author": "Klaviyo"
+    },
+    {
+      "title": "How To Use Serialized Inventory to Track Stock Levels (2026) - Shopify",
+      "type": "Docs",
+      "url": "https://www.shopify.com/blog/serialized-inventory",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "How to Use RFID Inventory Tracking (2026) - Shopify",
+      "type": "Docs",
+      "url": "https://www.shopify.com/blog/rfid-inventory-tracking",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "Real Time Inventory: How To Track Stock Levels (2026) - Shopify",
+      "type": "Docs",
+      "url": "https://www.shopify.com/blog/real-time-inventory",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "Order Fulfillment Checklist: 5 Steps for Ecommerce (2026) - Shopify",
+      "type": "Docs",
+      "url": "https://www.shopify.com/blog/order-fulfillment-checklist",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "How to manually import historical event data | Klaviyo Help Center",
+      "type": "Docs",
+      "url": "https://help.klaviyo.com/hc/en-us/articles/115005081247",
+      "level": 2,
+      "author": "Klaviyo"
+    },
+    {
+      "title": "Order Management Tips for Apparel Businesses (2026) - Shopify",
+      "type": "Docs",
+      "url": "https://www.shopify.com/blog/summer-order-management-guide",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "Troubleshooting your Shopify integration | Klaviyo Help Center",
+      "type": "Docs",
+      "url": "https://help.klaviyo.com/hc/en-us/articles/4403927899291",
+      "level": 2,
+      "author": "Klaviyo"
+    },
+    {
+      "title": "Troubleshooting Klaviyo in Shopify | Klaviyo Help Center",
+      "type": "Docs",
+      "url": "https://help.klaviyo.com/hc/en-us/articles/56142527151643",
+      "level": 2,
+      "author": "Klaviyo"
+    },
+    {
+      "title": "Shopify troubleshooting | Klaviyo Help Center",
+      "type": "Docs",
+      "url": "https://help.klaviyo.com/hc/en-us/sections/49375372745115",
+      "level": 2,
+      "author": "Klaviyo"
+    },
+    {
+      "title": "How to use Shopify tags to filter customers | Klaviyo Help Center",
+      "type": "Docs",
+      "url": "https://help.klaviyo.com/hc/en-us/articles/115005080907",
+      "level": 2,
+      "author": "Klaviyo"
+    },
+    {
+      "title": "Shopify best practices | Klaviyo Help Center",
+      "type": "Docs",
+      "url": "https://help.klaviyo.com/hc/en-us/sections/49375337479451",
+      "level": 2,
+      "author": "Klaviyo"
+    },
+    {
+      "title": "How Ecommerce Integrations Work: Guide for SMBs (2026) - Shopify",
+      "type": "Docs",
+      "url": "https://www.shopify.com/blog/ecommerce-integration",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "Your Ecommerce Catalog Management Guide (2026) - Shopify",
+      "type": "Docs",
+      "url": "https://www.shopify.com/blog/ecommerce-catalog-management",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "Barcode Inventory Management: How It Works (2026) - Shopify",
+      "type": "Docs",
+      "url": "https://www.shopify.com/blog/barcode-inventory-management",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "In House Order Fulfillment: Pros, Cons, and Setup (2026) - Shopify",
+      "type": "Docs",
+      "url": "https://www.shopify.com/blog/in-house-order-fulfillment",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "Hybrid Fulfillment: Definition, Types, and Benefits (2026) - Shopify",
+      "type": "Docs",
+      "url": "https://www.shopify.com/blog/hybrid-fulfillment",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "Inventory Reporting Guide for Retail (2026) - Shopify",
+      "type": "Docs",
+      "url": "https://www.shopify.com/blog/inventory-reporting",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "What Are Inventory Levels? How to Calculate and Track Them (2026) - Shopify",
+      "type": "Docs",
+      "url": "https://www.shopify.com/blog/inventory-levels",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "Omnichannel Fulfillment: Meaning, Benefits & Options (2026) - Shopify",
+      "type": "Docs",
+      "url": "https://www.shopify.com/blog/omnichannel-fulfillment",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "Dropshipping Inventory Management: 5 Best Practices (2026) - Shopify",
+      "type": "Docs",
+      "url": "https://www.shopify.com/blog/dropshipping-inventory-management",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "What Is DTC Fulfillment? Benefits, Challenges and Steps (2026) - Shopify",
+      "type": "Docs",
+      "url": "https://www.shopify.com/blog/dtc-fulfillment",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "Order Fulfillment Cycle Time: How To Measure & Improve (2026) - Shopify",
+      "type": "Docs",
+      "url": "https://www.shopify.com/blog/order-fulfillment-cycle-time",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "TikTok Fulfillment: 3 Options for TikTok Shop Sellers (2026) - Shopify",
+      "type": "Docs",
+      "url": "https://www.shopify.com/blog/tiktok-fulfillment",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "AI Inventory Management: Benefits, Uses & Challenges (2026) - Shopify",
+      "type": "Docs",
+      "url": "https://www.shopify.com/blog/ai-inventory-management",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "15 Essential POS Integrations for Retail Growth in 2027 - Shopify",
+      "type": "Docs",
+      "url": "https://www.shopify.com/blog/pos-integrations",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "Marketplace Integration: Steps and Top Tools (2026) - Shopify",
+      "type": "Docs",
+      "url": "https://www.shopify.com/blog/marketplace-integration",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "Customer Service Automation: What It Is and How to Use It - Shopify",
+      "type": "Docs",
+      "url": "https://www.shopify.com/blog/customer-service-automation",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "Customer Experience Automation: 6 Ways To Implement CXA (2026) - Shopify",
+      "type": "Docs",
+      "url": "https://www.shopify.com/blog/customer-experience-automation",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "Shopify eBay Integration: How To Connect Your Store (2027) - Shopify",
+      "type": "Docs",
+      "url": "https://www.shopify.com/blog/shopify-ebay-integration",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "Shopify Help Center | Importing products with a CSV file",
+      "type": "Docs",
+      "url": "https://help.shopify.com/en/manual/products/import-export/import-products",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "Build fulfillment solutions",
+      "type": "Docs",
+      "url": "https://shopify.dev/docs/apps/build/orders-fulfillment/order-management-apps/build-fulfillment-solutions",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "Manage your data sources - Google Merchant Center Help",
+      "type": "Docs",
+      "url": "https://support.google.com/merchants/answer/13982673",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Edit existing orders",
+      "type": "Docs",
+      "url": "https://shopify.dev/docs/apps/build/orders-fulfillment/order-management-apps/edit-orders",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "Troubleshoot my data source - Google Merchant Center Help",
+      "type": "Docs",
+      "url": "https://support.google.com/merchants/answer/13760862",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Order management for enterprise",
+      "type": "Docs",
+      "url": "https://shopify.dev/docs/apps/build/orders-fulfillment/order-management-apps/enterprise-oms-integration",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "Set up automated discounts on the Google & YouTube app on Shopify - Google Merchant Center Help",
+      "type": "Docs",
+      "url": "https://support.google.com/merchants/answer/16565024",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Add a customized bundle function",
+      "type": "Docs",
+      "url": "https://shopify.dev/docs/apps/build/product-merchandising/bundles/add-customized-bundle-function",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "View your product performance with automated discounts - Google Merchant Center Help",
+      "type": "Docs",
+      "url": "https://support.google.com/merchants/answer/16797461",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Create pickup orders",
+      "type": "Docs",
+      "url": "https://shopify.dev/docs/apps/build/orders-fulfillment/order-management-apps/create-pickup-orders",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "Apps in order management",
+      "type": "Docs",
+      "url": "https://shopify.dev/docs/apps/build/orders-fulfillment/order-management-apps",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "Track orders placed on other platforms",
+      "type": "Docs",
+      "url": "https://shopify.dev/docs/apps/build/orders-fulfillment/order-management-apps/track-orders-other-platforms",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "Apps in orders and fulfillment",
+      "type": "Docs",
+      "url": "https://shopify.dev/docs/apps/build/orders-fulfillment",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "Allow Merchant Center to update product information automatically - Google Merchant Center Help",
+      "type": "Docs",
+      "url": "https://support.google.com/merchants/answer/12157888",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "About fulfillment services",
+      "type": "Docs",
+      "url": "https://shopify.dev/docs/apps/build/orders-fulfillment/fulfillment-service-apps",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "Viewing and understanding your product data - Google Merchant Center Help",
+      "type": "Docs",
+      "url": "https://support.google.com/merchants/answer/16488801",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Apps in order routing",
+      "type": "Docs",
+      "url": "https://shopify.dev/docs/apps/build/orders-fulfillment/order-routing-apps",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "About product data alerts - Google Merchant Center Help",
+      "type": "Docs",
+      "url": "https://support.google.com/merchants/answer/9262984",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Add configuration to your location rule function",
+      "type": "Docs",
+      "url": "https://shopify.dev/docs/apps/build/orders-fulfillment/order-routing-apps/location-rules/add-configuration",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "Build a location rule function",
+      "type": "Docs",
+      "url": "https://shopify.dev/docs/apps/build/orders-fulfillment/order-routing-apps/location-rules/build-location-rule-function",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "Build the UI to configure the location rule function",
+      "type": "Docs",
+      "url": "https://shopify.dev/docs/apps/build/orders-fulfillment/order-routing-apps/location-rules/build-ui",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "How To Do Inventory Counts with Shopify POS (2026) - Shopify",
+      "type": "Docs",
+      "url": "https://www.shopify.com/blog/how-to-do-inventory-counts-with-shopify-pos",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "Inventory Management: How it Works and Tools (2026) - Shopify",
+      "type": "Docs",
+      "url": "https://www.shopify.com/blog/inventory-management",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "Stock Count Discrepancy: Causes and How to Fix It (2026) - Shopify",
+      "type": "Docs",
+      "url": "https://www.shopify.com/blog/inventory-adjustment",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "Inventory Tracking: A 5-Step Guide for Retail Businesses (2026) - Shopify",
+      "type": "Docs",
+      "url": "https://www.shopify.com/blog/inventory-tracking",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "Inventory Flow: 5 Stages and Optimization Tips (2026) - Shopify",
+      "type": "Docs",
+      "url": "https://www.shopify.com/blog/inventory-flow",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "How to use Shopify Markets with Klaviyo | Klaviyo Help Center",
+      "type": "Docs",
+      "url": "https://help.klaviyo.com/hc/en-us/articles/45224022467739",
+      "level": 2,
+      "author": "Klaviyo"
+    },
+    {
+      "title": "How To Achieve Perfect Order Fulfillment in 7 Steps (2026) - Shopify",
+      "type": "Docs",
+      "url": "https://www.shopify.com/blog/perfect-order-fulfillment",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "B2B Fulfillment: How It Works and Best Practices (2026) - Shopify",
+      "type": "Docs",
+      "url": "https://www.shopify.com/blog/b2b-fulfillment",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "How to display product recommendations in Customer Hub | Klaviyo Help Center",
+      "type": "Docs",
+      "url": "https://help.klaviyo.com/hc/en-us/articles/33660504643867",
+      "level": 2,
+      "author": "Klaviyo"
+    },
+    {
+      "title": "Inventory Analysis: 8 Strategies, Metrics, and KPIs (2026) - Shopify",
+      "type": "Docs",
+      "url": "https://www.shopify.com/blog/inventory-analysis",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "Inventory Discrepancy Management: Fix & Prevent Errors - Shopify",
+      "type": "Docs",
+      "url": "https://www.shopify.com/blog/inventory-discrepancy",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "SEO Bulk Editor: Practical Bulk Editing Apps + Best Practices - Shopify",
+      "type": "Docs",
+      "url": "https://www.shopify.com/blog/seo-bulk-editor",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "What Is a Website Integration? How Integrations Expand Functionality (2026) - Shopify",
+      "type": "Docs",
+      "url": "https://www.shopify.com/blog/website-integration",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "How To Set Up Multi-Location Inventory Management (2026) - Shopify",
+      "type": "Docs",
+      "url": "https://www.shopify.com/blog/multi-location-inventory-management",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "What is an Inventory System? Process and How to Set One Up (2026) - Shopify",
+      "type": "Docs",
+      "url": "https://www.shopify.com/blog/inventory-system",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "Inventory Segmentation Guide: Strategies for 2026 - Shopify",
+      "type": "Docs",
+      "url": "https://www.shopify.com/blog/inventory-segmentation",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "Retail Inventory Management (2026): How It Works, Common Challenges, and 7 Best Practices - Shopify",
+      "type": "Docs",
+      "url": "https://www.shopify.com/blog/retail-inventory-management",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "Costly Inventory Errors and How to Prevent Them (2026) - Shopify",
+      "type": "Docs",
+      "url": "https://www.shopify.com/blog/inventory-errors",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "Centralize Retail Inventory to Cut Costs and Stockouts (2026) - Shopify",
+      "type": "Docs",
+      "url": "https://www.shopify.com/blog/how-to-centralize-your-inventory",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "How To Set Up a Pinterest Product Feed: Best Practices (2026) - Shopify",
+      "type": "Docs",
+      "url": "https://www.shopify.com/blog/pinterest-product-feed",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "What is a Perpetual Inventory System? Set Up Guide (2026) - Shopify",
+      "type": "Docs",
+      "url": "https://www.shopify.com/blog/perpetual-inventory-system",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "Centralized Inventory Management: Benefits and Setup (2026) - Shopify",
+      "type": "Docs",
+      "url": "https://www.shopify.com/blog/centralized-inventory-management",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "Managing inventory in Shopify just got easier (2026) - Shopify",
+      "type": "Docs",
+      "url": "https://www.shopify.com/blog/enhanced-inventory-management",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "Ecommerce Fulfillment Automation: Types + Tips (2026) - Shopify",
+      "type": "Docs",
+      "url": "https://www.shopify.com/blog/ecommerce-fulfillment-automation",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "How to Build an Ecommerce Product Catalog (2026) - Shopify",
+      "type": "Docs",
+      "url": "https://www.shopify.com/blog/ecommerce-product-catalog",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "Retail Automation: 5 Processes to Save Time & Money (2026) - Shopify",
+      "type": "Docs",
+      "url": "https://www.shopify.com/blog/better-time-management-5-processes-retailers-can-automate",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "How To Automate Your Ecommerce Business in 2026 - Shopify",
+      "type": "Docs",
+      "url": "https://www.shopify.com/blog/automate-ecommerce-business",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "Shopify Help Center | For each loop (iterate)",
+      "type": "Docs",
+      "url": "https://help.shopify.com/en/manual/shopify-flow/reference/actions/for-each",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "Shopify Help Center | Count",
+      "type": "Docs",
+      "url": "https://help.shopify.com/en/manual/shopify-flow/reference/actions/count",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "Events delivery structure",
+      "type": "Docs",
+      "url": "https://shopify.dev/docs/apps/build/events/delivery-structure",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "Migrate from webhooks",
+      "type": "Docs",
+      "url": "https://shopify.dev/docs/apps/build/events/migrate-from-webhooks",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "Manage B2B catalogs",
+      "type": "Docs",
+      "url": "https://shopify.dev/docs/apps/build/b2b/manage-catalogs",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "Filter Events deliveries",
+      "type": "Docs",
+      "url": "https://shopify.dev/docs/apps/build/events/delivery-filtering",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "Optimizing your subscriptions",
+      "type": "Docs",
+      "url": "https://shopify.dev/docs/apps/build/events/optimizing-your-subscriptions",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "Use draft orders",
+      "type": "Docs",
+      "url": "https://shopify.dev/docs/apps/build/b2b/draft-orders",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "About Events and webhooks",
+      "type": "Docs",
+      "url": "https://shopify.dev/docs/apps/build/events-webhooks",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "List of action endpoints",
+      "type": "Docs",
+      "url": "https://shopify.dev/docs/apps/build/marketing/automations/action-endpoints",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "About marketing automations",
+      "type": "Docs",
+      "url": "https://shopify.dev/docs/apps/build/marketing/automations",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "Manage inventory in bins",
+      "type": "Docs",
+      "url": "https://shopify.dev/docs/apps/build/inventory-management-apps/manage-inventory-in-bins",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "Manage inventory quantities",
+      "type": "Docs",
+      "url": "https://shopify.dev/docs/apps/build/inventory-management-apps/manage-quantities-states",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "Perform stock counts in Shopify and sync the results to an external system",
+      "type": "Docs",
+      "url": "https://shopify.dev/docs/apps/build/inventory-management-apps/syncing-stock-counts-to-external-systems",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "Use market metafields",
+      "type": "Docs",
+      "url": "https://shopify.dev/docs/apps/build/markets/market-metafields",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "Manage Events subscriptions",
+      "type": "Docs",
+      "url": "https://shopify.dev/docs/apps/build/events/subscribe",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "Migrate from inventory levels and states to bins",
+      "type": "Docs",
+      "url": "https://shopify.dev/docs/apps/build/inventory-management-apps/migrate-from-inventory-levels-and-states-to-bins",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "Build a catalog",
+      "type": "Docs",
+      "url": "https://shopify.dev/docs/apps/build/markets/build-catalog",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "Create a catalog for a specific market",
+      "type": "Docs",
+      "url": "https://shopify.dev/docs/apps/build/markets/create-catalog",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "Troubleshoot Events",
+      "type": "Docs",
+      "url": "https://shopify.dev/docs/apps/build/events/troubleshoot",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "Create transfers in an external system and receive them in POS",
+      "type": "Docs",
+      "url": "https://shopify.dev/docs/apps/build/inventory-management-apps/receiving-external-transfers-in-pos",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "Apps in inventory management",
+      "type": "Docs",
+      "url": "https://shopify.dev/docs/apps/build/inventory-management-apps",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "InventoryFlow ERP",
+      "type": "Docs",
+      "url": "https://woocommerce.com/document/inventoryflow-erp/",
+      "level": 4,
+      "author": "WooCommerce"
+    },
+    {
+      "title": "Shopify Help Center | Creating and managing marketing automations in Shopify Messaging",
+      "type": "Docs",
+      "url": "https://help.shopify.com/en/manual/promoting-marketing/create-marketing/shopify-messaging/marketing-automations/create",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "Google Cloud Platform (GCP) Pub/Sub Webhooks Overview - BigCommerce Docs",
+      "type": "Docs",
+      "url": "https://docs.bigcommerce.com/developer/docs/integrations/webhooks/gcp-pubsub",
+      "level": 3,
+      "author": "BigCommerce"
+    },
+    {
+      "title": "Automatic Free Gifts",
+      "type": "Docs",
+      "url": "https://woocommerce.com/document/free-gifts-for-woocommerce/automatic-free-gifts/",
+      "level": 3,
+      "author": "WooCommerce"
+    },
+    {
+      "title": "Shopify Help Center | How actions work in Shopify Flow",
+      "type": "Docs",
+      "url": "https://help.shopify.com/en/manual/shopify-flow/getting-started/understanding-actions",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "Shopify Help Center | Manage, duplicate, copy, import, export, or delete workflows in Shopify Flow",
+      "type": "Docs",
+      "url": "https://help.shopify.com/en/manual/shopify-flow/manage/manage",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "Supplier and Purchase Order Manager",
+      "type": "Docs",
+      "url": "https://woocommerce.com/document/supplier-and-purchase-order-management/",
+      "level": 3,
+      "author": "WooCommerce"
+    },
+    {
+      "title": "Shopify Help Center | Reviewing the version history of a workflow in Shopify Flow",
+      "type": "Docs",
+      "url": "https://help.shopify.com/en/manual/shopify-flow/manage/version-history",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "Connect BigCommerce to Pipe17",
+      "type": "Docs",
+      "url": "https://support.pipe17.com/hc/en-us/articles/10142906228763-Connect-BigCommerce-to-Pipe17",
+      "level": 3,
+      "author": "Pipe17"
+    },
+    {
+      "title": "Shopify Help Center | Requirements and considerations for creating marketing automations in Shopify Messaging",
+      "type": "Docs",
+      "url": "https://help.shopify.com/en/manual/promoting-marketing/create-marketing/shopify-messaging/marketing-automations/requirements-considerations",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "Batch, Lot & Recall Manager",
+      "type": "Docs",
+      "url": "https://woocommerce.com/document/batch-lot-recall-manager/",
+      "level": 3,
+      "author": "WooCommerce"
+    },
+    {
+      "title": "Import and Export Products in WooCommerce",
+      "type": "Docs",
+      "url": "https://woocommerce.com/document/import-and-export-of-woocommerce-products/",
+      "level": 3,
+      "author": "WooCommerce"
+    },
+    {
+      "title": "Shopify Help Center | Finding and monitoring workflow runs in Shopify Flow",
+      "type": "Docs",
+      "url": "https://help.shopify.com/en/manual/shopify-flow/manage/monitor",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "Shopify Help Center | How triggers work in Shopify Flow",
+      "type": "Docs",
+      "url": "https://help.shopify.com/en/manual/shopify-flow/getting-started/understanding-triggers",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "QuickBooks Online and BigCommerce Integration",
+      "type": "Article",
+      "url": "https://www.activepieces.com/blog/quickbooks-online-bigcommerce-integration-without-code",
+      "level": 3,
+      "author": "Activepieces"
+    },
+    {
+      "title": "Magento 2 Product Feeds Exported on Schedule",
+      "type": "Article",
+      "url": "https://www.mag-manager.com/useful-articles/magento-product-management/how-to-get-magento-2-product-feeds-exported-on-schedule/",
+      "level": 3,
+      "author": "Mag Manager"
+    },
+    {
+      "title": "Automatic Promotions (Legacy Editor)",
+      "type": "Docs",
+      "url": "https://support.bigcommerce.com/s/article/Automatic-Promotions?language=en_US",
+      "level": 3,
+      "author": "BigCommerce"
+    },
+    {
+      "title": "Create and delete customer segments",
+      "type": "Docs",
+      "url": "https://experienceleague.adobe.com/en/docs/commerce-admin/customers/segments/customer-segment-create",
+      "level": 3,
+      "author": "Adobe"
+    },
+    {
+      "title": "Creating Product Discount Promotions",
+      "type": "Docs",
+      "url": "https://support.bigcommerce.com/s/article/Creating-Product-Level-Discounts?language=en_US",
+      "level": 3,
+      "author": "BigCommerce"
+    },
+    {
+      "title": "Product Dependencies for WooCommerce",
+      "type": "Docs",
+      "url": "https://woocommerce.com/document/product-dependencies/",
+      "level": 3,
+      "author": "WooCommerce"
+    },
+    {
+      "title": "BigCommerce: Configure for Automated Fulfillment",
+      "type": "Docs",
+      "url": "https://support.getdropstream.com/hc/en-us/articles/360016219093-BigCommerce-Configure-for-Automated-Fulfillment",
+      "level": 3,
+      "author": "DropStream"
+    },
+    {
+      "title": "Product Expiration and Batch Inventory",
+      "type": "Docs",
+      "url": "https://woocommerce.com/document/edr-product-expiration-and-batch-inventory/",
+      "level": 3,
+      "author": "WooCommerce"
+    },
+    {
+      "title": "Dynamic Product Categories",
+      "type": "Docs",
+      "url": "https://woocommerce.com/document/dynamic-product-categories/",
+      "level": 3,
+      "author": "WooCommerce"
+    },
+    {
+      "title": "Order Approval System",
+      "type": "Docs",
+      "url": "https://woocommerce.com/document/order-approval-system/",
+      "level": 3,
+      "author": "WooCommerce"
+    },
+    {
+      "title": "Push Down or Hide Out of Stock Products",
+      "type": "Docs",
+      "url": "https://woocommerce.com/document/sort-hide-out-of-stock/",
+      "level": 3,
+      "author": "WooCommerce"
+    },
+    {
+      "title": "Integrating BigCommerce with Klaviyo",
+      "type": "Article",
+      "url": "https://www.pabbly.com/integrating-bigcommerce-with-klaviyo-using-pabbly-connect-a-step-by-step-guide/",
+      "level": 3,
+      "author": "Pabbly"
+    },
+    {
+      "title": "Integrating BigCommerce with Trello",
+      "type": "Article",
+      "url": "https://www.pabbly.com/integrating-bigcommerce-with-trello-using-pabbly-connect-a-step-by-step-guide/",
+      "level": 3,
+      "author": "Pabbly"
+    },
+    {
+      "title": "Bulk Edit Products by CSV on BigCommerce",
+      "type": "Article",
+      "url": "https://epicdesignlabs.com/resources/how-to-bulk-edit-products-by-csv-on-bigcommerce/",
+      "level": 3,
+      "author": "Epic Design Labs"
+    },
+    {
+      "title": "BigCommerce Google Sheets Integration",
+      "type": "Article",
+      "url": "https://www.pabbly.com/bigcommerce-google-sheets-integration-using-pabbly-connect/",
+      "level": 3,
+      "author": "Pabbly"
+    },
+    {
+      "title": "M2E Temu Connect",
+      "type": "Docs",
+      "url": "https://woocommerce.com/document/woocommerce-temu-integration-by-m2e/",
+      "level": 3,
+      "author": "WooCommerce"
+    },
+    {
+      "title": "ERPNext Integration",
+      "type": "Docs",
+      "url": "https://woocommerce.com/document/erpnext-integration/",
+      "level": 3,
+      "author": "WooCommerce"
+    },
+    {
+      "title": "07. Odoo for WooCommerce - Orders, Invoices and Refunds Documentation - WooCommerce",
+      "type": "Docs",
+      "url": "https://woocommerce.com/document/odoo-for-woocommerce-configuration/07-odoo-for-woocommerce-orders-invoices-and-refunds/",
+      "level": 3,
+      "author": "WooCommerce"
+    },
+    {
+      "title": "03. Odoo for WooCommerce - Product and Catalog Synchronization Documentation - WooCommerce",
+      "type": "Docs",
+      "url": "https://woocommerce.com/document/odoo-for-woocommerce-configuration/03-odoo-for-woocommerce-product-and-catalog-synchronization/",
+      "level": 3,
+      "author": "WooCommerce"
+    },
+    {
+      "title": "Scheduled changes for catalog price rules",
+      "type": "Docs",
+      "url": "https://experienceleague.adobe.com/en/docs/commerce-admin/marketing/promotions/catalog-rules/price-rule-catalog-scheduled-changes",
+      "level": 3,
+      "author": "Adobe"
+    },
+    {
+      "title": "Failed Recurring Payment Retry System",
+      "type": "Docs",
+      "url": "https://woocommerce.com/document/subscriptions/failed-payment-retry/",
+      "level": 3,
+      "author": "WooCommerce"
+    },
+    {
+      "title": "Purchase order approval rules",
+      "type": "Docs",
+      "url": "https://experienceleague.adobe.com/en/docs/commerce-admin/b2b/purchase-orders/account-dashboard-approval-rules",
+      "level": 3,
+      "author": "Adobe"
+    },
+    {
+      "title": "Set Up Your Feed",
+      "type": "Docs",
+      "url": "https://woocommerce.com/document/product-feed-manager/set-up-your-feed/",
+      "level": 3,
+      "author": "WooCommerce"
+    },
+    {
+      "title": "Fruugo Integration for WooCommerce",
+      "type": "Docs",
+      "url": "https://woocommerce.com/document/fruugo-integration-for-woocommerce/",
+      "level": 3,
+      "author": "WooCommerce"
+    },
+    {
+      "title": "Schedule product updates",
+      "type": "Docs",
+      "url": "https://experienceleague.adobe.com/en/docs/commerce-admin/catalog/products/product-scheduled-changes",
+      "level": 3,
+      "author": "Adobe"
+    },
+    {
+      "title": "Zapier Integration for WooCommerce",
+      "type": "Docs",
+      "url": "https://woocommerce.com/document/woocommerce-zapier-integration/",
+      "level": 3,
+      "author": "WooCommerce"
+    },
+    {
+      "title": "Scheduled Order Exports",
+      "type": "Docs",
+      "url": "https://woocommerce.com/document/extra-order-filters-for-woocommerce/scheduled-order-exports/",
+      "level": 3,
+      "author": "WooCommerce"
+    },
+    {
+      "title": "FreeAgent Sync for WooCommerce",
+      "type": "Docs",
+      "url": "https://woocommerce.com/document/freeagent-for-woocommerce/",
+      "level": 3,
+      "author": "WooCommerce"
+    },
+    {
+      "title": "Connect WooCommerce to ShipStation",
+      "type": "Docs",
+      "url": "https://woocommerce.com/document/shipstation-for-woocommerce/",
+      "level": 3,
+      "author": "WooCommerce"
+    },
+    {
+      "title": "Dolibarr Integration",
+      "type": "Docs",
+      "url": "https://woocommerce.com/document/dolibarr-integration/",
+      "level": 3,
+      "author": "WooCommerce"
+    },
+    {
+      "title": "Syncing with MYOB Integration Plugin",
+      "type": "Docs",
+      "url": "https://woocommerce.com/document/myob/syncing-with-myob-integration-plugin/",
+      "level": 3,
+      "author": "WooCommerce"
+    },
+    {
+      "title": "Setting up Local Product Inventory Feed",
+      "type": "Docs",
+      "url": "https://woocommerce.com/document/google-product-feed-setting-up-local-product-inventory-feed/",
+      "level": 3,
+      "author": "WooCommerce"
+    },
+    {
+      "title": "Amazon Fulfillment (MCF) for WooCommerce Documentation - WooCommerce",
+      "type": "Docs",
+      "url": "https://woocommerce.com/document/amazon-fulfillment/",
+      "level": 3,
+      "author": "WooCommerce"
+    },
+    {
+      "title": "Create a cart price rule",
+      "type": "Docs",
+      "url": "https://experienceleague.adobe.com/en/docs/commerce-admin/marketing/promotions/cart-rules/price-rules-cart-create",
+      "level": 3,
+      "author": "Adobe"
+    },
+    {
+      "title": "Create a catalog price rule",
+      "type": "Docs",
+      "url": "https://experienceleague.adobe.com/en/docs/commerce-admin/marketing/promotions/catalog-rules/price-rules-catalog-create",
+      "level": 3,
+      "author": "Adobe"
+    },
+    {
+      "title": "Create email reminders",
+      "type": "Docs",
+      "url": "https://experienceleague.adobe.com/en/docs/commerce-admin/marketing/communications/email-reminders/email-reminder-rules-create",
+      "level": 3,
+      "author": "Adobe"
+    },
+    {
+      "title": "Cart price rule example: buy this get that",
+      "type": "Docs",
+      "url": "https://experienceleague.adobe.com/en/docs/commerce-admin/marketing/promotions/cart-rules/price-rules-cart-buy-this-get-that",
+      "level": 3,
+      "author": "Adobe"
+    },
+    {
+      "title": "Create a related product rule",
+      "type": "Docs",
+      "url": "https://experienceleague.adobe.com/en/docs/commerce-admin/marketing/promotions/product-relationships/product-related-rule-create",
+      "level": 3,
+      "author": "Adobe"
+    },
+    {
+      "title": "WooCommerce Shipwire",
+      "type": "Docs",
+      "url": "https://woocommerce.com/document/shipwire/",
+      "level": 3,
+      "author": "WooCommerce"
+    },
+    {
+      "title": "Automatic Order Printing for WooCommerce",
+      "type": "Docs",
+      "url": "https://woocommerce.com/document/automatic-order-printing-for-woocommerce/",
+      "level": 3,
+      "author": "WooCommerce"
+    },
+    {
+      "title": "GP Order Splitter",
+      "type": "Docs",
+      "url": "https://woocommerce.com/document/gp-order-splitter/",
+      "level": 3,
+      "author": "WooCommerce"
+    },
+    {
+      "title": "Order Workflows",
+      "type": "Docs",
+      "url": "https://woocommerce.com/document/order-workflows/",
+      "level": 3,
+      "author": "WooCommerce"
+    },
+    {
+      "title": "Sync Orders Between Square and WooCommerce",
+      "type": "Docs",
+      "url": "https://woocommerce.com/document/woocommerce-square/sync-settings/sync-orders-between-woocommerce-and-square/",
+      "level": 3,
+      "author": "WooCommerce"
+    },
+    {
+      "title": "Cart price rule example: discount with minimum product price",
+      "type": "Docs",
+      "url": "https://experienceleague.adobe.com/en/docs/commerce-admin/marketing/promotions/cart-rules/price-rule-discount-minimum-purchase",
+      "level": 3,
+      "author": "Adobe"
+    },
+    {
+      "title": "NetSuite Connector for WooCommerce",
+      "type": "Docs",
+      "url": "https://woocommerce.com/document/netsuite-connector/",
+      "level": 3,
+      "author": "WooCommerce"
+    },
+    {
+      "title": "Create a webhook",
+      "type": "Docs",
+      "url": "https://developer.adobe.com/commerce/extensibility/webhooks/create-webhooks",
+      "level": 3,
+      "author": "Adobe"
+    },
+    {
+      "title": "Integration with Zoho Books & Inventory",
+      "type": "Docs",
+      "url": "https://woocommerce.com/document/integration-with-zoho-books-inventory/",
+      "level": 3,
+      "author": "WooCommerce"
+    },
+    {
+      "title": "QuickBooks Sync for WooCommerce",
+      "type": "Docs",
+      "url": "https://woocommerce.com/document/quickbooks-sync-for-woocommerce/",
+      "level": 3,
+      "author": "WooCommerce"
+    },
+    {
+      "title": "Scheduled import and export",
+      "type": "Docs",
+      "url": "https://experienceleague.adobe.com/en/docs/commerce-admin/systems/data-transfer/data-scheduled-import-export",
+      "level": 3,
+      "author": "Adobe"
+    },
+    {
+      "title": "Xero Sync",
+      "type": "Docs",
+      "url": "https://woocommerce.com/document/myworks-sync-for-xero/",
+      "level": 3,
+      "author": "WooCommerce"
+    },
+    {
+      "title": "Magento 2 Scheduled Import Guide",
+      "type": "Article",
+      "url": "https://firebearstudio.com/blog/how-to-run-product-import-on-daily-basis-in-magento-2.html",
+      "level": 3,
+      "author": "FireBear"
+    },
+    {
+      "title": "Magento 2 MSI Guide",
+      "type": "Article",
+      "url": "https://www.mgt-commerce.com/tutorial/magento-multi-source-inventory/",
+      "level": 3,
+      "author": "MGT Commerce"
+    },
+    {
+      "title": "Adobe Commerce Data Migration",
+      "type": "Article",
+      "url": "https://firebearstudio.com/blog/how-to-improve-magento-2-commercecloud-import-and-export-procedures-import-xml-and-json.html",
+      "level": 3,
+      "author": "FireBear"
+    },
+    {
+      "title": "Import/Export cookbook: How to automate Magento 2 product catalog update from Google Sheets, FTP/SFTP, Google Drive, OneDrive, Dropbox | FireBear",
+      "type": "Article",
+      "url": "https://firebearstudio.com/blog/importexport-cookbook-how-to-automate-magento-2-product-catalog-update-from-google-sheets-ftpsftp-google-drive-onedrive-dropbox.html",
+      "level": 3,
+      "author": "FireBear"
+    },
+    {
+      "title": "Magento 2 Order Import & Export Guide 2026 | FireBear",
+      "type": "Article",
+      "url": "https://firebearstudio.com/blog/how-to-import-orders-to-magento-2.html",
+      "level": 3,
+      "author": "FireBear"
+    },
+    {
+      "title": "Magento 2 Product Import and Export",
+      "type": "Article",
+      "url": "https://firebearstudio.com/blog/the-complete-guide-to-magento-2-product-import-export.html",
+      "level": 3,
+      "author": "FireBear"
+    },
+    {
+      "title": "Products and Orders Sync",
+      "type": "Docs",
+      "url": "https://woocommerce.com/document/products-and-orders-sync/",
+      "level": 3,
+      "author": "WooCommerce"
+    },
+    {
+      "title": "Webhooks Tutorial",
+      "type": "Course",
+      "url": "https://docs.bigcommerce.com/developer/docs/integrations/webhooks/tutorial",
+      "level": 3,
+      "author": "BigCommerce"
+    },
+    {
+      "title": "Pre-paid subscriptions",
+      "type": "Docs",
+      "url": "https://woocommerce.com/document/automatewoo/examples/subscription-workflows/pre-paid-subscriptions/",
+      "level": 3,
+      "author": "WooCommerce"
+    },
+    {
+      "title": "Packlink PRO WooCommerce extension",
+      "type": "Docs",
+      "url": "https://woocommerce.com/document/packlink-pro-woocommerce-extension-plugin/",
+      "level": 3,
+      "author": "WooCommerce"
+    },
+    {
+      "title": "Manage orders and shipments",
+      "type": "Docs",
+      "url": "https://experienceleague.adobe.com/en/docs/commerce-admin/inventory/orders/shipments",
+      "level": 3,
+      "author": "Adobe"
+    },
+    {
+      "title": "Bulk update subscription prices",
+      "type": "Docs",
+      "url": "https://woocommerce.com/document/automatewoo/examples/subscription-workflows/bulk-update-subscription-prices/",
+      "level": 3,
+      "author": "WooCommerce"
+    },
+    {
+      "title": "Create a fixed expiration subscription",
+      "type": "Docs",
+      "url": "https://woocommerce.com/document/automatewoo/examples/subscription-workflows/create-a-fixed-expiration-subscription/",
+      "level": 3,
+      "author": "WooCommerce"
+    },
+    {
+      "title": "Update renewal schedule from monthly to every two months",
+      "type": "Docs",
+      "url": "https://woocommerce.com/document/automatewoo/examples/subscription-workflows/update-renewal-schedule-from-monthly-to-every-two-months/",
+      "level": 3,
+      "author": "WooCommerce"
+    },
+    {
+      "title": "Discount three monthly subscription renewals",
+      "type": "Docs",
+      "url": "https://woocommerce.com/document/automatewoo/examples/subscription-workflows/pause-monthly-subscriptions-renewals-for-three-months/",
+      "level": 3,
+      "author": "WooCommerce"
+    },
+    {
+      "title": "Send a coupon to customers with expired subscriptions",
+      "type": "Docs",
+      "url": "https://woocommerce.com/document/automatewoo/examples/winback-workflows/how-to-send-a-coupon-to-customers-with-expired-subscriptions/",
+      "level": 3,
+      "author": "WooCommerce"
+    },
+    {
+      "title": "Store and Products Sync",
+      "type": "Docs",
+      "url": "https://woocommerce.com/document/store-and-products-sync/",
+      "level": 3,
+      "author": "WooCommerce"
+    },
+    {
+      "title": "Email reminder about bookings",
+      "type": "Docs",
+      "url": "https://woocommerce.com/document/automatewoo/examples/bookings-workflows/email-reminder-about-bookings/",
+      "level": 3,
+      "author": "WooCommerce"
+    },
+    {
+      "title": "Remind customers about products on their wishlist",
+      "type": "Docs",
+      "url": "https://woocommerce.com/document/automatewoo/examples/wishlist-workflows/remind-customers-about-products-on-their-wishlist/",
+      "level": 3,
+      "author": "WooCommerce"
+    },
+    {
+      "title": "Send new customers a welcome email",
+      "type": "Docs",
+      "url": "https://woocommerce.com/document/automatewoo/examples/new-customer-workflows/send-new-customers-a-welcome-email/",
+      "level": 2,
+      "author": "WooCommerce"
+    },
+    {
+      "title": "Bring customers back to your store by promoting your new products Documentation - WooCommerce",
+      "type": "Docs",
+      "url": "https://woocommerce.com/document/automatewoo/examples/winback-workflows/bring-customers-back-to-your-store-by-promoting-your-new-products/",
+      "level": 2,
+      "author": "WooCommerce"
+    },
+    {
+      "title": "Onboard a subscription in WooCommerce to automatic renewals Documentation - WooCommerce",
+      "type": "Docs",
+      "url": "https://woocommerce.com/document/automatewoo/examples/subscription-workflows/onboard-woocommerce-subscriptions-to-automatic-renewals/",
+      "level": 3,
+      "author": "WooCommerce"
+    },
+    {
+      "title": "Remind customers to leave a review",
+      "type": "Docs",
+      "url": "https://woocommerce.com/document/automatewoo/examples/review-workflows/remind-customers-to-leave-a-review/",
+      "level": 2,
+      "author": "WooCommerce"
+    },
+    {
+      "title": "Encourage a repeat purchase from first time buyers",
+      "type": "Docs",
+      "url": "https://woocommerce.com/document/automatewoo/examples/cross-sell-workflows/encourage-a-repeat-purchase-from-first-time-buyers-with-complementary-products-services/",
+      "level": 3,
+      "author": "WooCommerce"
+    },
+    {
+      "title": "Order replenishment follow-up email",
+      "type": "Docs",
+      "url": "https://woocommerce.com/document/automatewoo/examples/winback-workflows/order-replenishment-follow-up-email/",
+      "level": 3,
+      "author": "WooCommerce"
+    },
+    {
+      "title": "Reward high-spending customers with a personalized coupon",
+      "type": "Docs",
+      "url": "https://woocommerce.com/document/automatewoo/examples/loyalty-workflows/reward-high-spending-customers-with-a-personalized-coupon/",
+      "level": 3,
+      "author": "WooCommerce"
+    },
+    {
+      "title": "Reward customers with points for purchasing specific products",
+      "type": "Docs",
+      "url": "https://woocommerce.com/document/automatewoo/examples/loyalty-workflows/reward-customers-with-points-for-purchasing-specific-products/",
+      "level": 3,
+      "author": "WooCommerce"
+    },
+    {
+      "title": "How to collect SMS and/or Whatsapp consent on Shopify checkout pages | Klaviyo Help Center",
+      "type": "Docs",
+      "url": "https://help.klaviyo.com/hc/en-us/articles/35067557759771",
+      "level": 2,
+      "author": "Klaviyo"
+    },
+    {
+      "title": "How to set up Customer Agent for multiple countries and regions | Klaviyo Help Center",
+      "type": "Docs",
+      "url": "https://help.klaviyo.com/hc/en-us/articles/57202526968731",
+      "level": 2,
+      "author": "Klaviyo"
+    },
+    {
+      "title": "How to use Shopify with Composer | Klaviyo Help Center",
+      "type": "Docs",
+      "url": "https://help.klaviyo.com/hc/en-us/articles/58304901263643",
+      "level": 2,
+      "author": "Klaviyo"
+    },
+    {
+      "title": "How to add SMS to your abandoned cart flow | Klaviyo Help Center",
+      "type": "Docs",
+      "url": "https://help.klaviyo.com/hc/en-us/articles/9352115400219",
+      "level": 2,
+      "author": "Klaviyo"
+    },
+    {
+      "title": "Getting started with Discount Affinity | Klaviyo Help Center",
+      "type": "Docs",
+      "url": "https://help.klaviyo.com/hc/en-us/articles/58493382646043",
+      "level": 2,
+      "author": "Klaviyo"
+    },
+    {
+      "title": "How to create a customer service ticket when you receive a negative review | Klaviyo Help Center",
+      "type": "Docs",
+      "url": "https://help.klaviyo.com/hc/en-us/articles/16680027976731",
+      "level": 2,
+      "author": "Klaviyo"
+    },
+    {
+      "title": "How to create and edit sign-up forms with Klaviyo in Shopify | Klaviyo Help Center",
+      "type": "Docs",
+      "url": "https://help.klaviyo.com/hc/en-us/articles/56142197312923",
+      "level": 2,
+      "author": "Klaviyo"
+    },
+    {
+      "title": "Understanding flow triggers and filters | Klaviyo Help Center",
+      "type": "Docs",
+      "url": "https://help.klaviyo.com/hc/en-us/articles/115002779051",
+      "level": 2,
+      "author": "Klaviyo"
+    },
+    {
+      "title": "How to send order updates via SMS for Shopify | Klaviyo Help Center",
+      "type": "Docs",
+      "url": "https://help.klaviyo.com/hc/en-us/articles/18389135527323",
+      "level": 2,
+      "author": "Klaviyo"
+    },
+    {
+      "title": "How to migrate from another reviews provider to Klaviyo | Klaviyo Help Center",
+      "type": "Docs",
+      "url": "https://help.klaviyo.com/hc/en-us/articles/27631521070235",
+      "level": 2,
+      "author": "Klaviyo"
+    },
+    {
+      "title": "How to migrate to our automatic Added to Cart event for Shopify | Klaviyo Help Center",
+      "type": "Docs",
+      "url": "https://help.klaviyo.com/hc/en-us/articles/28709780787355",
+      "level": 2,
+      "author": "Klaviyo"
+    },
+    {
+      "title": "Understanding how Klaviyo monitors flow performance | Klaviyo Help Center",
+      "type": "Docs",
+      "url": "https://help.klaviyo.com/hc/en-us/articles/15768091187227",
+      "level": 2,
+      "author": "Klaviyo"
+    },
+    {
+      "title": "How to request reviews from your customers with Klaviyo Reviews flows | Klaviyo Help Center",
+      "type": "Docs",
+      "url": "https://help.klaviyo.com/hc/en-us/articles/16319809379611",
+      "level": 2,
+      "author": "Klaviyo"
+    },
+    {
+      "title": "Syncing locations from Shopify POS | Klaviyo Help Center",
+      "type": "Docs",
+      "url": "https://help.klaviyo.com/hc/en-us/articles/58639069305115",
+      "level": 2,
+      "author": "Klaviyo"
+    },
+    {
+      "title": "How to resync your Shopify catalog feed | Klaviyo Help Center",
+      "type": "Docs",
+      "url": "https://help.klaviyo.com/hc/en-us/articles/4406529213083",
+      "level": 2,
+      "author": "Klaviyo"
+    },
+    {
+      "title": "How to use Customer Hub with Shopify Markets | Klaviyo Help Center",
+      "type": "Docs",
+      "url": "https://help.klaviyo.com/hc/en-us/articles/44768355991195",
+      "level": 2,
+      "author": "Klaviyo"
+    },
+    {
+      "title": "How to segment subscribers by assigned coupons | Klaviyo Help Center",
+      "type": "Docs",
+      "url": "https://help.klaviyo.com/hc/en-us/articles/22166996219419",
+      "level": 2,
+      "author": "Klaviyo"
+    },
+    {
+      "title": "How to set up Customer Hub with Headless Shopify | Klaviyo Help Center",
+      "type": "Docs",
+      "url": "https://help.klaviyo.com/hc/en-us/articles/41413854379291",
+      "level": 2,
+      "author": "Klaviyo"
+    },
+    {
+      "title": "How to create content blocks for Customer Hub | Klaviyo Help Center",
+      "type": "Docs",
+      "url": "https://help.klaviyo.com/hc/en-us/articles/33660517680795",
+      "level": 2,
+      "author": "Klaviyo"
+    },
+    {
+      "title": "How to create unique coupon codes for Shopify | Klaviyo Help Center",
+      "type": "Docs",
+      "url": "https://help.klaviyo.com/hc/en-us/articles/115006155388",
+      "level": 2,
+      "author": "Klaviyo"
+    },
+    {
+      "title": "How to set up lead capture with Shop on a sign-up form | Klaviyo Help Center",
+      "type": "Docs",
+      "url": "https://help.klaviyo.com/hc/en-us/articles/17292871409947",
+      "level": 2,
+      "author": "Klaviyo"
+    },
+    {
+      "title": "How to set up a back in stock form | Klaviyo Help Center",
+      "type": "Docs",
+      "url": "https://help.klaviyo.com/hc/en-us/articles/38767539287323",
+      "level": 2,
+      "author": "Klaviyo"
+    },
+    {
+      "title": "How to create a price drop flow | Klaviyo Help Center",
+      "type": "Docs",
+      "url": "https://help.klaviyo.com/hc/en-us/articles/4404249033755",
+      "level": 2,
+      "author": "Klaviyo"
+    },
+    {
+      "title": "How to show favorite buttons on your site and in Customer Hub | Klaviyo Help Center",
+      "type": "Docs",
+      "url": "https://help.klaviyo.com/hc/en-us/articles/33660543083419",
+      "level": 2,
+      "author": "Klaviyo"
+    },
+    {
+      "title": "How to style Back in Stock buttons and forms for free Shopify themes | Klaviyo Help Center",
+      "type": "Docs",
+      "url": "https://help.klaviyo.com/hc/en-us/articles/360001894192",
+      "level": 2,
+      "author": "Klaviyo"
+    },
+    {
+      "title": "How to add SMS to a thank you flow | Klaviyo Help Center",
+      "type": "Docs",
+      "url": "https://help.klaviyo.com/hc/en-us/articles/15800790306715",
+      "level": 2,
+      "author": "Klaviyo"
+    },
+    {
+      "title": "How to configure back in stock alert emails | Klaviyo Help Center",
+      "type": "Docs",
+      "url": "https://help.klaviyo.com/hc/en-us/articles/360051612751",
+      "level": 2,
+      "author": "Klaviyo"
+    },
+    {
+      "title": "How to use SMS in your back in stock flows | Klaviyo Help Center",
+      "type": "Docs",
+      "url": "https://help.klaviyo.com/hc/en-us/articles/7954040204827",
+      "level": 2,
+      "author": "Klaviyo"
+    },
+    {
+      "title": "How to build a customer lifetime value (CLV) dashboard | Klaviyo Help Center",
+      "type": "Docs",
+      "url": "https://help.klaviyo.com/hc/en-us/articles/17797912816795",
+      "level": 2,
+      "author": "Klaviyo"
+    },
+    {
+      "title": "Getting started with Customer Agent | Klaviyo Help Center",
+      "type": "Docs",
+      "url": "https://help.klaviyo.com/hc/en-us/articles/37659268052635",
+      "level": 2,
+      "author": "Klaviyo"
+    },
+    {
+      "title": "How to add cart to Customer Hub | Klaviyo Help Center",
+      "type": "Docs",
+      "url": "https://help.klaviyo.com/hc/en-us/articles/52113139654043",
+      "level": 2,
+      "author": "Klaviyo"
+    },
+    {
+      "title": "How to use flows to send transactional emails | Klaviyo Help Center",
+      "type": "Docs",
+      "url": "https://help.klaviyo.com/hc/en-us/articles/360003165732",
+      "level": 2,
+      "author": "Klaviyo"
+    },
+    {
+      "title": "How to set up the Add to Cart Widget in Customer Hub | Klaviyo Help Center",
+      "type": "Docs",
+      "url": "https://help.klaviyo.com/hc/en-us/articles/42782506830107",
+      "level": 2,
+      "author": "Klaviyo"
+    },
+    {
+      "title": "How to use product feeds and recommendations | Klaviyo Help Center",
+      "type": "Docs",
+      "url": "https://help.klaviyo.com/hc/en-us/articles/115005082787",
+      "level": 2,
+      "author": "Klaviyo"
+    },
+    {
+      "title": "How to use sign-up forms to offer tiered discounts | Klaviyo Help Center",
+      "type": "Docs",
+      "url": "https://help.klaviyo.com/hc/en-us/articles/360034336572",
+      "level": 2,
+      "author": "Klaviyo"
+    },
+    {
+      "title": "How to add a link that applies a coupon code to a Shopify cart | Klaviyo Help Center",
+      "type": "Docs",
+      "url": "https://help.klaviyo.com/hc/en-us/articles/115005253088",
+      "level": 2,
+      "author": "Klaviyo"
+    },
+    {
+      "title": "How to create a third-party product review flow | Klaviyo Help Center",
+      "type": "Docs",
+      "url": "https://help.klaviyo.com/hc/en-us/articles/115002779391",
+      "level": 2,
+      "author": "Klaviyo"
+    },
+    {
+      "title": "How to segment by customer lifetime value (CLV) | Klaviyo Help Center",
+      "type": "Docs",
+      "url": "https://help.klaviyo.com/hc/en-us/articles/360013201072",
+      "level": 2,
+      "author": "Klaviyo"
+    },
+    {
+      "title": "How to connect your returns provider to Customer Hub | Klaviyo Help Center",
+      "type": "Docs",
+      "url": "https://help.klaviyo.com/hc/en-us/articles/33660683592603",
+      "level": 2,
+      "author": "Klaviyo"
+    },
+    {
+      "title": "How to connect Smile.io to Customer Hub | Klaviyo Help Center",
+      "type": "Docs",
+      "url": "https://help.klaviyo.com/hc/en-us/articles/33660672085019",
+      "level": 2,
+      "author": "Klaviyo"
+    },
+    {
+      "title": "How to personalize and export Shopify notification emails | Klaviyo Help Center",
+      "type": "Docs",
+      "url": "https://help.klaviyo.com/hc/en-us/articles/115005080587",
+      "level": 2,
+      "author": "Klaviyo"
+    },
+    {
+      "title": "How to add historical Shopify SMS subscribers to your list | Klaviyo Help Center",
+      "type": "Docs",
+      "url": "https://help.klaviyo.com/hc/en-us/articles/25184840445467",
+      "level": 2,
+      "author": "Klaviyo"
+    },
+    {
+      "title": "How to create a replenishment flow | Klaviyo Help Center",
+      "type": "Docs",
+      "url": "https://help.klaviyo.com/hc/en-us/articles/360003195232",
+      "level": 2,
+      "author": "Klaviyo"
+    },
+    {
+      "title": "How to create an email welcome series | Klaviyo Help Center",
+      "type": "Docs",
+      "url": "https://help.klaviyo.com/hc/en-us/articles/115002775172",
+      "level": 2,
+      "author": "Klaviyo"
+    },
+    {
+      "title": "How to create an abandoned cart flow | Klaviyo Help Center",
+      "type": "Docs",
+      "url": "https://help.klaviyo.com/hc/en-us/articles/115002779411",
+      "level": 2,
+      "author": "Klaviyo"
+    },
+    {
+      "title": "How to build dynamic blocks in a flow email | Klaviyo Help Center",
+      "type": "Docs",
+      "url": "https://help.klaviyo.com/hc/en-us/articles/4408802597659",
+      "level": 2,
+      "author": "Klaviyo"
+    },
+    {
+      "title": "How to build a back in stock flow | Klaviyo Help Center",
+      "type": "Docs",
+      "url": "https://help.klaviyo.com/hc/en-us/articles/115003872251",
+      "level": 2,
+      "author": "Klaviyo"
+    },
+    {
+      "title": "How to create a metric-triggered flow | Klaviyo Help Center",
+      "type": "Docs",
+      "url": "https://help.klaviyo.com/hc/en-us/articles/360003057151",
+      "level": 2,
+      "author": "Klaviyo"
+    },
+    {
+      "title": "How to create and manage automated messages with Klaviyo in Shopify | Klaviyo Help Center",
+      "type": "Docs",
+      "url": "https://help.klaviyo.com/hc/en-us/articles/56142251688859",
+      "level": 2,
+      "author": "Klaviyo"
+    },
+    {
+      "title": "How to sync Shopify email subscribers to a Klaviyo list | Klaviyo Help Center",
+      "type": "Docs",
+      "url": "https://help.klaviyo.com/hc/en-us/articles/115005080667",
+      "level": 2,
+      "author": "Klaviyo"
+    },
+    {
+      "title": "How to create an abandoned site flow with email and SMS | Klaviyo Help Center",
+      "type": "Docs",
+      "url": "https://help.klaviyo.com/hc/en-us/articles/21137997887771",
+      "level": 2,
+      "author": "Klaviyo"
+    },
+    {
+      "title": "How to disable notification emails sent by Shopify | Klaviyo Help Center",
+      "type": "Docs",
+      "url": "https://help.klaviyo.com/hc/en-us/articles/4403589811611",
+      "level": 2,
+      "author": "Klaviyo"
+    },
+    {
+      "title": "Automated Supply Replenishment Systems Are Key in 2026 - Shopify",
+      "type": "Article",
+      "url": "https://www.shopify.com/blog/automated-supply-replenishment-systems-are",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "AI Recommendation Systems: How They Work + Types (2026) - Shopify",
+      "type": "Article",
+      "url": "https://www.shopify.com/blog/ai-recommendation-system",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "Ecommerce Inventory Management: Best Practices & Challenges (2026) - Shopify",
+      "type": "Article",
+      "url": "https://www.shopify.com/blog/ecommerce-inventory-management",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "Personalized Marketing Automation Strategies and Examples - Shopify Canada",
+      "type": "Article",
+      "url": "https://www.shopify.com/ca/enterprise/blog/63971715-how-to-maintain-a-personal-touch-with-customers-as-you-grow",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "How To Use AI for Your Ecommerce Business (2026) - Shopify",
+      "type": "Article",
+      "url": "https://www.shopify.com/blog/how-to-use-ai",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "Machine Learning in Ecommerce: 8 Uses & Benefits (2026) - Shopify",
+      "type": "Article",
+      "url": "https://www.shopify.com/blog/machine-learning-in-ecommerce",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "AI Personalization in Ecommerce: How to Use It to Drive Growth (2026) - Shopify",
+      "type": "Article",
+      "url": "https://www.shopify.com/blog/ai-personalization-ecommerce",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "How to create a browse abandonment flow | Klaviyo Help Center",
+      "type": "Docs",
+      "url": "https://help.klaviyo.com/hc/en-us/articles/115002775252",
+      "level": 2,
+      "author": "Klaviyo"
+    },
+    {
+      "title": "Create order alert and record for fulfillment team | Zapier",
+      "type": "Docs",
+      "url": "https://zapier.com/automations/business-owners/e-commerce-operations/order-fulfillment/create-order-alert-and-record-for-fulfillment-team",
+      "level": 2,
+      "author": "Zapier"
+    },
+    {
+      "title": "How to create a fulfilled partial order flow for Shopify | Klaviyo Help Center",
+      "type": "Docs",
+      "url": "https://help.klaviyo.com/hc/en-us/articles/4401771131419",
+      "level": 2,
+      "author": "Klaviyo"
+    },
+    {
+      "title": "Create a Flow template",
+      "type": "Docs",
+      "url": "https://shopify.dev/docs/apps/build/flow/templates/create-a-template",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "How I Built Customer-Friendly Shopify Order Updates from ClickUp Using Make.com - Knowledge Hub - Make Community",
+      "type": "Docs",
+      "url": "https://community.make.com/t/how-i-built-customer-friendly-shopify-order-updates-from-clickup-using-make-com/118000",
+      "level": 2,
+      "author": "Make"
+    },
+    {
+      "title": "Getting started with Shopify | Klaviyo Help Center",
+      "type": "Docs",
+      "url": "https://help.klaviyo.com/hc/en-us/articles/115005080407",
+      "level": 2,
+      "author": "Klaviyo"
+    },
+    {
+      "title": "How to configure out-of-stock items for automated flows on Shopify | Klaviyo Help Center",
+      "type": "Docs",
+      "url": "https://help.klaviyo.com/hc/en-us/articles/115005253188",
+      "level": 2,
+      "author": "Klaviyo"
+    },
+    {
+      "title": "Create Flow action endpoints",
+      "type": "Docs",
+      "url": "https://shopify.dev/docs/apps/build/flow/actions/endpoints",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "How to use event data to personalize email and SMS flows | Klaviyo Help Center",
+      "type": "Docs",
+      "url": "https://help.klaviyo.com/hc/en-us/articles/115002779071",
+      "level": 2,
+      "author": "Klaviyo"
+    },
+    {
+      "title": "How to use Shopify Flow and the Klaviyo Connector | Klaviyo Help Center",
+      "type": "Docs",
+      "url": "https://help.klaviyo.com/hc/en-us/articles/360014410811",
+      "level": 2,
+      "author": "Klaviyo"
+    },
+    {
+      "title": "How to add an embed form to your Shopify site | Klaviyo Help Center",
+      "type": "Docs",
+      "url": "https://help.klaviyo.com/hc/en-us/articles/32004602396443",
+      "level": 2,
+      "author": "Klaviyo"
+    },
+    {
+      "title": "How to sync data from Klaviyo to Shopify | Klaviyo Help Center",
+      "type": "Docs",
+      "url": "https://help.klaviyo.com/hc/en-us/articles/360030919351",
+      "level": 2,
+      "author": "Klaviyo"
+    },
+    {
+      "title": "How to manually install Klaviyo.js for Shopify stores | Klaviyo Help Center",
+      "type": "Docs",
+      "url": "https://help.klaviyo.com/hc/en-us/articles/360020342232",
+      "level": 2,
+      "author": "Klaviyo"
+    },
+    {
+      "title": "Getting started with onsite product recommendations | Klaviyo Help Center",
+      "type": "Docs",
+      "url": "https://help.klaviyo.com/hc/en-us/articles/53665916979099",
+      "level": 2,
+      "author": "Klaviyo"
+    },
+    {
+      "title": "How to connect your subscriptions provider to Customer Hub | Klaviyo Help Center",
+      "type": "Docs",
+      "url": "https://help.klaviyo.com/hc/en-us/articles/39786250669083",
+      "level": 2,
+      "author": "Klaviyo"
+    },
+    {
+      "title": "How to create an abandoned \"Added to Cart\" flow for Shopify | Klaviyo Help Center",
+      "type": "Docs",
+      "url": "https://help.klaviyo.com/hc/en-us/articles/35510464880027",
+      "level": 2,
+      "author": "Klaviyo"
+    },
+    {
+      "title": "How to sync Shopify segments to Klaviyo | Klaviyo Help Center",
+      "type": "Docs",
+      "url": "https://help.klaviyo.com/hc/en-us/articles/38417082235675",
+      "level": 2,
+      "author": "Klaviyo"
+    },
+    {
+      "title": "How to display recently viewed items in an email | Klaviyo Help Center",
+      "type": "Docs",
+      "url": "https://help.klaviyo.com/hc/en-us/articles/360019921772",
+      "level": 2,
+      "author": "Klaviyo"
+    },
+    {
+      "title": "How to differentiate Shopify POS and Shopify web data | Klaviyo Help Center",
+      "type": "Docs",
+      "url": "https://help.klaviyo.com/hc/en-us/articles/115005253248",
+      "level": 2,
+      "author": "Klaviyo"
+    },
+    {
+      "title": "How to Build an AI Agent: Two Ways in Shopify (2026) - Shopify",
+      "type": "Article",
+      "url": "https://www.shopify.com/blog/how-to-build-an-ai-agent",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "AI Chatbot Customer Service: Shopify Guide (2026) - Shopify",
+      "type": "Article",
+      "url": "https://www.shopify.com/blog/ai-chatbot-customer-service",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "Email Marketing Automation: Shopify Guide (2027) - Shopify",
+      "type": "Article",
+      "url": "https://www.shopify.com/blog/57720581-7-automated-email-campaigns-that-win-customers-and-keep-them-coming-back",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "7 ways to use the Zapier Shopify integration | Zapier",
+      "type": "Article",
+      "url": "https://zapier.com/blog/favorite-zaps-shopify/",
+      "level": 2,
+      "author": "Zapier"
+    },
+    {
+      "title": "How to automatically save Shopify orders to a Google Sheet | Zapier",
+      "type": "Article",
+      "url": "https://zapier.com/blog/save-shopify-orders-google-sheet/",
+      "level": 2,
+      "author": "Zapier"
+    },
+    {
+      "title": "Marketing Automation: A Guide for Online Stores (2026) - Shopify",
+      "type": "Article",
+      "url": "https://www.shopify.com/blog/what-is-marketing-automation",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "Ecommerce Email Automation Types, Examples, and Tips (2026) - Shopify",
+      "type": "Article",
+      "url": "https://www.shopify.com/blog/ecommerce-email-automation",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "Shopify Customer Segmentation Tools Explained (2026) - Shopify",
+      "type": "Article",
+      "url": "https://www.shopify.com/blog/customer-engagement",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "Unlock the Power of Segmentation in Shopify with Segment Triggers - Shopify UK",
+      "type": "Article",
+      "url": "https://www.shopify.com/uk/blog/segment-triggers",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "Ecommerce Marketing Automation: 7 Types and Tools (2026) - Shopify Canada",
+      "type": "Article",
+      "url": "https://www.shopify.com/ca/blog/marketing-automation-ecommerce",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "Agentic AI Tools Guide for Ecommerce Businesses (2026) - Shopify",
+      "type": "Article",
+      "url": "https://www.shopify.com/blog/agentic-ai-tools",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "Use Zapier and Google Sheets to generate car sales videos — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/automatically-generate-automotive-video-zapier/",
+      "level": 2,
+      "author": "Shotstack"
+    },
+    {
+      "title": "Build a custom configuration page",
+      "type": "Docs",
+      "url": "https://shopify.dev/docs/apps/build/marketing/automations/build-custom-configuration-page",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "Track Flow lifecycle events",
+      "type": "Docs",
+      "url": "https://shopify.dev/docs/apps/build/flow/track-lifecycle-events",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "Migrating existing subscription contracts to Shopify",
+      "type": "Docs",
+      "url": "https://shopify.dev/docs/apps/build/purchase-options/subscriptions/migrate-to-subscriptions-api/migrate-subscription-contracts",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "Automated Order Fulfillment: How It Works and Steps (2026) - Shopify",
+      "type": "Article",
+      "url": "https://www.shopify.com/blog/automated-order-fulfillment",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "Ecommerce Order Automation (2026): What It Is, the 8-Step Workflow, and How To Implement It With Shopify - Shopify",
+      "type": "Article",
+      "url": "https://www.shopify.com/blog/ecommerce-order-automation",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "Automated Order Management (2026): How It Works, Benefits, Manual Comparisons, and Core Components - Shopify",
+      "type": "Article",
+      "url": "https://www.shopify.com/blog/automated-order-management",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "10 Ways To Automate Your Back Office Tasks With Shopify Flow - Shopify",
+      "type": "Article",
+      "url": "https://www.shopify.com/blog/back-office-automations",
+      "level": 2,
+      "author": "Shopify"
     }
   ]
 }

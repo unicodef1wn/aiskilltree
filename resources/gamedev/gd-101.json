@@ -931,6 +931,839 @@
       "url": "https://gdquest.com/tutorial/godot/2d/lighting-with-normal-maps/",
       "author": "GDQuest",
       "level": 2
+    },
+    {
+      "title": "Blender Procedural Texture Tutorial | Polygon Runway",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=eTqSiEJ2tlY",
+      "level": 2,
+      "author": "Polygon Runway"
+    },
+    {
+      "title": "AI Sprite Sheets: From Prompt to a Playable Game",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=JFMWQTn2Zlc",
+      "level": 2,
+      "author": "Makko AI"
+    },
+    {
+      "title": "Build a Local Game-Art Workflow with ComfyUI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hVwpVVnlk8o",
+      "level": 2,
+      "author": "Aditya Bharti"
+    },
+    {
+      "title": "How to make a procedural grunge material in Blender [2.91]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Uf2BWRPwI8M",
+      "level": 2,
+      "author": "Jen Abbott Creates"
+    },
+    {
+      "title": "Blender 2.8 Procedural PBR Texturing: Beginner Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2Ea7JKvTYhg",
+      "level": 2,
+      "author": "Jayanam"
+    },
+    {
+      "title": "How I Turned an AI Model into a GAME-READY Asset",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8YCMNtcvgbI",
+      "level": 2,
+      "author": "Opusgeo"
+    },
+    {
+      "title": "How to Create Game Animations & Sprite Sheets with AI | ComfyUI + ChatGPT + Photoshop",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=WL2YWQJuSjs",
+      "level": 2,
+      "author": "Big Bro Studios"
+    },
+    {
+      "title": "Tutorial: Procedural Textures in Blender",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=O_spJmmST5I",
+      "level": 2,
+      "author": "Polyfjord"
+    },
+    {
+      "title": "Procedural Nodes (part 1) - Using simple math to create shapes in Blender",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Uvc2P911rZk",
+      "level": 2,
+      "author": "Sam Bowman"
+    },
+    {
+      "title": "How to Make AI Game Animations and Use Them in Godot",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=lFEA7nwyu2A",
+      "level": 2,
+      "author": "Makko AI"
+    },
+    {
+      "title": "Procedural Fabric Material (Blender Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=umrARvXC_MI",
+      "level": 2,
+      "author": "Ryan King Art"
+    },
+    {
+      "title": "Procedural Fabric w/ Fuzz and Cloth Simulation",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=PnFDKaZuV4w",
+      "level": 2,
+      "author": "Derek Elliott"
+    },
+    {
+      "title": "Procedural Sci-Fi Panels Material (Blender Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=KbNPddQbaDo",
+      "level": 2,
+      "author": "Ryan King Art"
+    },
+    {
+      "title": "Procedural Sci-Fi Detailed Metal Material (Blender Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4DtzsCLPIjU",
+      "level": 2,
+      "author": "Ryan King Art"
+    },
+    {
+      "title": "Procedural Chipped Paint Material (Blender Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_gCcVIC_2SA",
+      "level": 2,
+      "author": "Ryan King Art"
+    },
+    {
+      "title": "Procedural Sci-Fi Metal (Blender Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=qJEkhSXMTj4",
+      "level": 2,
+      "author": "Ryan King Art"
+    },
+    {
+      "title": "Procedural Sci-Fi Greeble Material (Blender Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ttcBJ-A8e3s",
+      "level": 2,
+      "author": "Ryan King Art"
+    },
+    {
+      "title": "Procedural Mold Material in Blender - Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Ly3MLEHuYTI",
+      "level": 2,
+      "author": "Ryan King Art"
+    },
+    {
+      "title": "Procedural Clay Material (Blender Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=eYw5sbF5bhU",
+      "level": 2,
+      "author": "Ryan King Art"
+    },
+    {
+      "title": "Procedural Sci-Fi Alien Metal (Blender Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=oPsP7ZlTbn8",
+      "level": 2,
+      "author": "Ryan King Art"
+    },
+    {
+      "title": "Procedural Wood Plank Material (Blender Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=27AoKoTv7Q4",
+      "level": 2,
+      "author": "Ryan King Art"
+    },
+    {
+      "title": "Procedural Rock Material 🪨 (Blender Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=PSqExTCGfa4",
+      "level": 2,
+      "author": "Ryan King Art"
+    },
+    {
+      "title": "Procedural Brick Material 🧱 (Blender Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=U7Fxp-GzGLg",
+      "level": 2,
+      "author": "Ryan King Art"
+    },
+    {
+      "title": "Procedural Pixel Shaders (Blender Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=G1T8H58EP70",
+      "level": 2,
+      "author": "Ryan King Art"
+    },
+    {
+      "title": "Procedural Mossy Dirt Material (Blender Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=WAC_amUh__w",
+      "level": 2,
+      "author": "Ryan King Art"
+    },
+    {
+      "title": "Procedural Skin Material (Blender Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=iDXGPsrO0_M",
+      "level": 2,
+      "author": "Ryan King Art"
+    },
+    {
+      "title": "Introduction to Procedural Shader Nodes for Complete Beginners (Blender Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=J5t7gzIfTt0",
+      "level": 2,
+      "author": "Ryan King Art"
+    },
+    {
+      "title": "Compose interesting VFX by combining shader functions | GDQuest Library",
+      "type": "Article",
+      "url": "https://www.gdquest.com/library/compose_interesting_vfx_by_combining_shader_functions/",
+      "level": 2,
+      "author": "www.gdquest.com"
+    },
+    {
+      "title": "Drawing a character's silhouette | GDQuest Library",
+      "type": "Article",
+      "url": "https://www.gdquest.com/library/silhouette_2d/",
+      "level": 2,
+      "author": "www.gdquest.com"
+    },
+    {
+      "title": "Game Asset Pipeline",
+      "type": "Article",
+      "url": "https://tanstack.com/ai/latest/docs/tutorials/game-asset-pipeline",
+      "level": 2,
+      "author": "tanstack.com"
+    },
+    {
+      "title": "Hashing (Unity)",
+      "type": "Article",
+      "url": "https://catlikecoding.com/unity/tutorials/pseudorandom-noise/hashing/",
+      "level": 2,
+      "author": "Catlike Coding"
+    },
+    {
+      "title": "Lighting with 2D normal maps | GDQuest Library",
+      "type": "Article",
+      "url": "https://www.gdquest.com/library/lighting_with_normal_maps/",
+      "level": 2,
+      "author": "www.gdquest.com"
+    },
+    {
+      "title": "Waves (Unity)",
+      "type": "Article",
+      "url": "https://catlikecoding.com/unity/tutorials/flow/waves/",
+      "level": 2,
+      "author": "Catlike Coding"
+    },
+    {
+      "title": "ComfyUI Chibi Sprite Pipelines — Personal | Manuel Vargas",
+      "type": "Article",
+      "url": "https://manuelvargas.dev/personal/comfyui-sprites",
+      "level": 2,
+      "author": "manuelvargas.dev"
+    },
+    {
+      "title": "Triplanar Mapping",
+      "type": "Article",
+      "url": "https://catlikecoding.com/unity/tutorials/advanced-rendering/triplanar-mapping/",
+      "level": 2,
+      "author": "Catlike Coding"
+    },
+    {
+      "title": "Gradient map | GDQuest Library",
+      "type": "Article",
+      "url": "https://www.gdquest.com/library/shader_gradient_map/",
+      "level": 2,
+      "author": "www.gdquest.com"
+    },
+    {
+      "title": "3D flag shader | GDQuest Library",
+      "type": "Article",
+      "url": "https://www.gdquest.com/library/shader_3d_flag/",
+      "level": 2,
+      "author": "www.gdquest.com"
+    },
+    {
+      "title": "GitHub - themessie/comfy-sprite-lab: Turn a character design into a 48×64, 4-direction pixel-art walk sheet with ComfyUI: Qwen-Image design sheets, Wan 2.2 walk loops, a lossless ÷8 downscale and pixel-art clean-up rules. · GitHub",
+      "type": "Article",
+      "url": "https://github.com/themessie/comfy-sprite-lab",
+      "level": 2,
+      "author": "github.com"
+    },
+    {
+      "title": "PIXEL ART TUTORIAL: BASICS",
+      "type": "Article",
+      "url": "https://derekyu.com/makegames/pixelart.html",
+      "level": 2,
+      "author": "derekyu.com"
+    },
+    {
+      "title": "AI 3D model to game engine | Gamedev AI Tools",
+      "type": "Article",
+      "url": "https://gamedevaitools.com/guides/ai-3d-model-to-engine/",
+      "level": 2,
+      "author": "gamedevaitools.com"
+    },
+    {
+      "title": "Hashing Space",
+      "type": "Article",
+      "url": "https://catlikecoding.com/unity/tutorials/pseudorandom-noise/hashing-space/",
+      "level": 2,
+      "author": "Catlike Coding"
+    },
+    {
+      "title": "How to Make Game Assets in Blender?",
+      "type": "Article",
+      "url": "https://gamedesignskills.com/game-art/make-assets-blender/",
+      "level": 2,
+      "author": "gamedesignskills.com"
+    },
+    {
+      "title": "Piskel – Free Online Pixel Art & Sprite Editor",
+      "type": "Article",
+      "url": "https://www.piskel.net/guide/how-to-use-piskel/",
+      "level": 2,
+      "author": "www.piskel.net"
+    },
+    {
+      "title": "2D Game Animation with Free, Locally Hosted AI (ComfyUI) | Andrew McAlister",
+      "type": "Article",
+      "url": "https://anj.me/2d-game-animation-with-free-locally-hosted-ai-comfyui/",
+      "level": 2,
+      "author": "anj.me"
+    },
+    {
+      "title": "Game Sprites: From AI Drift to Video Extraction",
+      "type": "Article",
+      "url": "https://changeinmotion.tech/blog/2026/animating-pixel-art-game-character-ai-when-generation-isnt-answer/",
+      "level": 2,
+      "author": "changeinmotion.tech"
+    },
+    {
+      "title": "Kyle McArthur - The Process of Pixel Art Animation: A Beginner's Guide",
+      "type": "Article",
+      "url": "https://www.kylemcarthur.com/blog/wVE2/the-process-of-pixel-art-animation-a-beginner-s-guide",
+      "level": 2,
+      "author": "www.kylemcarthur.com"
+    },
+    {
+      "title": "Perlin Noise",
+      "type": "Article",
+      "url": "https://catlikecoding.com/unity/tutorials/pseudorandom-noise/perlin-noise/",
+      "level": 2,
+      "author": "Catlike Coding"
+    },
+    {
+      "title": "2D bones animation - PixelOver Manual",
+      "type": "Article",
+      "url": "https://docs.pixelover.io/tutorials/bones_animation/",
+      "level": 2,
+      "author": "docs.pixelover.io"
+    },
+    {
+      "title": "GitHub - cueqzapper/pixel-video-sprites: Pixel-perfect sprite animations from a video model: Wan 2.2 motion + Krea 2 pixel re-draw (ComfyUI) · GitHub",
+      "type": "Article",
+      "url": "https://github.com/cueqzapper/pixel-video-sprites",
+      "level": 2,
+      "author": "github.com"
+    },
+    {
+      "title": "Voronoi Noise",
+      "type": "Article",
+      "url": "https://catlikecoding.com/unity/tutorials/pseudorandom-noise/voronoi-noise/",
+      "level": 2,
+      "author": "Catlike Coding"
+    },
+    {
+      "title": "Simplex Noise",
+      "type": "Article",
+      "url": "https://catlikecoding.com/unity/tutorials/pseudorandom-noise/simplex-noise/",
+      "level": 2,
+      "author": "Catlike Coding"
+    },
+    {
+      "title": "ComfyUI-TextureAlchemy/WORKFLOWS.md at main · amtarr/ComfyUI-TextureAlchemy · GitHub",
+      "type": "Article",
+      "url": "https://github.com/amtarr/ComfyUI-TextureAlchemy/blob/main/WORKFLOWS.md",
+      "level": 2,
+      "author": "github.com"
+    },
+    {
+      "title": "Surface Elevation",
+      "type": "Article",
+      "url": "https://catlikecoding.com/unity/tutorials/pseudorandom-surfaces/surface-elevation/",
+      "level": 2,
+      "author": "Catlike Coding"
+    },
+    {
+      "title": "pixel-asset-gen/README.md at main · MozeeB/pixel-asset-gen · GitHub",
+      "type": "Article",
+      "url": "https://github.com/MozeeB/pixel-asset-gen/blob/main/README.md",
+      "level": 2,
+      "author": "github.com"
+    },
+    {
+      "title": "Voronoi Derivatives",
+      "type": "Article",
+      "url": "https://catlikecoding.com/unity/tutorials/pseudorandom-surfaces/voronoi-derivatives/",
+      "level": 2,
+      "author": "Catlike Coding"
+    },
+    {
+      "title": "GitHub - coffeegrind123/game-texture-forge-comfyui: Local ComfyUI pipeline + REST gateway to restyle game textures (realistic, tiling-preserved) and generate PBR maps, drivable by AI agents / s&box. · GitHub",
+      "type": "Article",
+      "url": "https://github.com/coffeegrind123/game-texture-forge-comfyui",
+      "level": 2,
+      "author": "github.com"
+    },
+    {
+      "title": "Understanding UVs in Godot Shaders | GDQuest Library",
+      "type": "Article",
+      "url": "https://www.gdquest.com/library/uvs/",
+      "level": 2,
+      "author": "www.gdquest.com"
+    },
+    {
+      "title": "Attempts at sprite generation in ComfyUI, Pt. 1",
+      "type": "Article",
+      "url": "https://shark-works.blogspot.com/2025/05/attempts-at-sprite-generation-in.html",
+      "level": 2,
+      "author": "shark-works.blogspot.com"
+    },
+    {
+      "title": "How to Turn AI-Generated Art into a Pixel-Perfect Game Sprite | Final Parsec",
+      "type": "Article",
+      "url": "https://www.finalparsec.com/blog_posts/how_to_turn_ai_art_into_game_sprite",
+      "level": 2,
+      "author": "www.finalparsec.com"
+    },
+    {
+      "title": "Spherical Elevation",
+      "type": "Article",
+      "url": "https://catlikecoding.com/unity/tutorials/pseudorandom-surfaces/spherical-elevation/",
+      "level": 2,
+      "author": "Catlike Coding"
+    },
+    {
+      "title": "comfyui-h3-game-sprites/README.md at main · gunug/comfyui-h3-game-sprites · GitHub",
+      "type": "Article",
+      "url": "https://github.com/gunug/comfyui-h3-game-sprites/blob/main/README.md",
+      "level": 2,
+      "author": "github.com"
+    },
+    {
+      "title": "Creating a Mesh",
+      "type": "Article",
+      "url": "https://catlikecoding.com/unity/tutorials/procedural-meshes/creating-a-mesh/",
+      "level": 2,
+      "author": "Catlike Coding"
+    },
+    {
+      "title": "Square Grid",
+      "type": "Article",
+      "url": "https://catlikecoding.com/unity/tutorials/procedural-meshes/square-grid/",
+      "level": 2,
+      "author": "Catlike Coding"
+    },
+    {
+      "title": "Triangle Grid",
+      "type": "Article",
+      "url": "https://catlikecoding.com/unity/tutorials/procedural-meshes/triangle-grid/",
+      "level": 2,
+      "author": "Catlike Coding"
+    },
+    {
+      "title": "UV Sphere",
+      "type": "Article",
+      "url": "https://catlikecoding.com/unity/tutorials/procedural-meshes/uv-sphere/",
+      "level": 2,
+      "author": "Catlike Coding"
+    },
+    {
+      "title": "Cube Sphere",
+      "type": "Article",
+      "url": "https://catlikecoding.com/unity/tutorials/procedural-meshes/cube-sphere/",
+      "level": 2,
+      "author": "Catlike Coding"
+    },
+    {
+      "title": "Octasphere",
+      "type": "Article",
+      "url": "https://catlikecoding.com/unity/tutorials/procedural-meshes/octasphere/",
+      "level": 2,
+      "author": "Catlike Coding"
+    },
+    {
+      "title": "Icosphere",
+      "type": "Article",
+      "url": "https://catlikecoding.com/unity/tutorials/procedural-meshes/icosphere/",
+      "level": 2,
+      "author": "Catlike Coding"
+    },
+    {
+      "title": "Texture Distortion",
+      "type": "Article",
+      "url": "https://catlikecoding.com/unity/tutorials/flow/texture-distortion/",
+      "level": 2,
+      "author": "Catlike Coding"
+    },
+    {
+      "title": "Directional Flow",
+      "type": "Article",
+      "url": "https://catlikecoding.com/unity/tutorials/flow/directional-flow/",
+      "level": 2,
+      "author": "Catlike Coding"
+    },
+    {
+      "title": "Looking Through Water",
+      "type": "Article",
+      "url": "https://catlikecoding.com/unity/tutorials/flow/looking-through-water/",
+      "level": 2,
+      "author": "Catlike Coding"
+    },
+    {
+      "title": "Rendering 6",
+      "type": "Article",
+      "url": "https://catlikecoding.com/unity/tutorials/rendering/part-6/",
+      "level": 2,
+      "author": "Catlike Coding"
+    },
+    {
+      "title": "Rendering 9",
+      "type": "Article",
+      "url": "https://catlikecoding.com/unity/tutorials/rendering/part-9/",
+      "level": 2,
+      "author": "Catlike Coding"
+    },
+    {
+      "title": "Rendering 20",
+      "type": "Article",
+      "url": "https://catlikecoding.com/unity/tutorials/rendering/part-20/",
+      "level": 2,
+      "author": "Catlike Coding"
+    },
+    {
+      "title": "Geodesic Octasphere",
+      "type": "Article",
+      "url": "https://catlikecoding.com/unity/tutorials/procedural-meshes/geodesic-octasphere/",
+      "level": 2,
+      "author": "Catlike Coding"
+    },
+    {
+      "title": "Value Noise",
+      "type": "Article",
+      "url": "https://catlikecoding.com/unity/tutorials/pseudorandom-noise/value-noise/",
+      "level": 2,
+      "author": "Catlike Coding"
+    },
+    {
+      "title": "Noise Variants",
+      "type": "Article",
+      "url": "https://catlikecoding.com/unity/tutorials/pseudorandom-noise/noise-variants/",
+      "level": 2,
+      "author": "Catlike Coding"
+    },
+    {
+      "title": "Simplex Derivatives",
+      "type": "Article",
+      "url": "https://catlikecoding.com/unity/tutorials/pseudorandom-surfaces/simplex-derivatives/",
+      "level": 2,
+      "author": "Catlike Coding"
+    },
+    {
+      "title": "Surface Flow",
+      "type": "Article",
+      "url": "https://catlikecoding.com/unity/tutorials/pseudorandom-surfaces/surface-flow/",
+      "level": 2,
+      "author": "Catlike Coding"
+    },
+    {
+      "title": "Modified Grid",
+      "type": "Article",
+      "url": "https://catlikecoding.com/unity/tutorials/procedural-meshes/modified-grid/",
+      "level": 2,
+      "author": "Catlike Coding"
+    },
+    {
+      "title": "Seamless Cube Sphere",
+      "type": "Article",
+      "url": "https://catlikecoding.com/unity/tutorials/procedural-meshes/seamless-cube-sphere/",
+      "level": 2,
+      "author": "Catlike Coding"
+    },
+    {
+      "title": "Rendering 3",
+      "type": "Article",
+      "url": "https://catlikecoding.com/unity/tutorials/rendering/part-3/",
+      "level": 2,
+      "author": "Catlike Coding"
+    },
+    {
+      "title": "Rendering 10",
+      "type": "Article",
+      "url": "https://catlikecoding.com/unity/tutorials/rendering/part-10/",
+      "level": 2,
+      "author": "Catlike Coding"
+    },
+    {
+      "title": "Perlin Derivatives",
+      "type": "Article",
+      "url": "https://catlikecoding.com/unity/tutorials/pseudorandom-surfaces/perlin-derivatives/",
+      "level": 2,
+      "author": "Catlike Coding"
+    },
+    {
+      "title": "Build a Game-Ready Character with Agentic Canvas",
+      "type": "Article",
+      "url": "https://www.tripo3d.ai/tutorials/agentic-canvas-game-character?returnTo=%2Ftutorials%23tutorial-library",
+      "level": 2,
+      "author": "Tripo"
+    },
+    {
+      "title": "Scenario Apps for Gaming | Scenario Knowledge Base",
+      "type": "Article",
+      "url": "https://help.scenario.com/articles/2974691727-Scenario-Apps-for-Gaming",
+      "level": 2,
+      "author": "Scenario"
+    },
+    {
+      "title": "Game Assets: Create 3D Game Models with AI | Meshy Docs",
+      "type": "Article",
+      "url": "https://docs.meshy.ai/en/webapp/guides/use-cases/game-assets",
+      "level": 2,
+      "author": "Meshy"
+    },
+    {
+      "title": "Create isometric tile - PixelLab Docs",
+      "type": "Article",
+      "url": "https://www.pixellab.ai/docs/tools/create-isometric-tile",
+      "level": 2,
+      "author": "PixelLab"
+    },
+    {
+      "title": "Create Spritesheets with Scenario | Scenario Knowledge Base",
+      "type": "Article",
+      "url": "https://help.scenario.com/articles/9088582240-create-spritesheets-with-scenario",
+      "level": 2,
+      "author": "Scenario"
+    },
+    {
+      "title": "Workflow: Game - Scene",
+      "type": "Article",
+      "url": "https://www.tripo3d.ai/tutorials/workflow-game-scene",
+      "level": 2,
+      "author": "Tripo"
+    },
+    {
+      "title": "Create 8-directional sprite (Pro) - PixelLab Docs",
+      "type": "Article",
+      "url": "https://www.pixellab.ai/docs/tools/create-8-rotations-pro",
+      "level": 2,
+      "author": "PixelLab"
+    },
+    {
+      "title": "Animation with text - PixelLab Docs",
+      "type": "Article",
+      "url": "https://www.pixellab.ai/docs/tools/animation",
+      "level": 2,
+      "author": "PixelLab"
+    },
+    {
+      "title": "A Studio Workflow Case Study — From Concept Art to Game Engine in One Day",
+      "type": "Article",
+      "url": "https://www.tripo3d.ai/tutorials/game-industry-character-workflow",
+      "level": 2,
+      "author": "Tripo"
+    },
+    {
+      "title": "Learn how to create AI-driven 3D games in 2 hours or less—no programming needed.",
+      "type": "Article",
+      "url": "https://www.tripo3d.ai/blog/create-ai-driven-3d-games-english",
+      "level": 2,
+      "author": "Tripo"
+    },
+    {
+      "title": "Pixel Snapper - The Essentials | Scenario Knowledge Base",
+      "type": "Article",
+      "url": "https://help.scenario.com/articles/1753861053-Pixel-Snapper---The-Essentials",
+      "level": 2,
+      "author": "Scenario"
+    },
+    {
+      "title": "Workflow: A complete game-character workflow using Tripo Smart Mesh P2.0",
+      "type": "Article",
+      "url": "https://www.tripo3d.ai/tutorials/mesh-game-character-p-2",
+      "level": 2,
+      "author": "Tripo"
+    },
+    {
+      "title": "Using the Create Map tool - PixelLab Docs",
+      "type": "Article",
+      "url": "https://www.pixellab.ai/docs/guides/map-tiles",
+      "level": 2,
+      "author": "PixelLab"
+    },
+    {
+      "title": "Rotating a character - PixelLab Docs",
+      "type": "Article",
+      "url": "https://www.pixellab.ai/docs/guides/rotating-a-character",
+      "level": 2,
+      "author": "PixelLab"
+    },
+    {
+      "title": "Workflow: From Sketch to Game-Ready Character",
+      "type": "Article",
+      "url": "https://www.tripo3d.ai/tutorials/from-sketch-to-game-ready-character",
+      "level": 2,
+      "author": "Tripo"
+    },
+    {
+      "title": "Animation to animation - PixelLab Docs",
+      "type": "Article",
+      "url": "https://www.pixellab.ai/docs/tools/animation-to-animation",
+      "level": 2,
+      "author": "PixelLab"
+    },
+    {
+      "title": "Animate with skeleton - PixelLab Docs",
+      "type": "Article",
+      "url": "https://www.pixellab.ai/docs/tools/animate-with-skeleton",
+      "level": 2,
+      "author": "PixelLab"
+    },
+    {
+      "title": "Create Tileset - PixelLab Docs",
+      "type": "Article",
+      "url": "https://www.pixellab.ai/docs/tools/create-tileset",
+      "level": 2,
+      "author": "PixelLab"
+    },
+    {
+      "title": "Create tiles (Pro) - PixelLab Docs",
+      "type": "Article",
+      "url": "https://www.pixellab.ai/docs/tools/create-tiles-pro",
+      "level": 2,
+      "author": "PixelLab"
+    },
+    {
+      "title": "Init images and inpainting - PixelLab Docs",
+      "type": "Article",
+      "url": "https://www.pixellab.ai/docs/getting-started",
+      "level": 2,
+      "author": "PixelLab"
+    },
+    {
+      "title": "Create S-XL image (Pro) - PixelLab Docs",
+      "type": "Article",
+      "url": "https://www.pixellab.ai/docs/tools/create-sl-image-pro",
+      "level": 2,
+      "author": "PixelLab"
+    },
+    {
+      "title": "Importing a model • Importing models into Unity • 6000.7 • Unity Editor",
+      "type": "Course",
+      "url": "https://docs.unity3d.com/Manual/ImportingModelFiles.html",
+      "level": 2,
+      "author": "Unity Technologies"
+    },
+    {
+      "title": "Animation from external sources • Animation clips • 6000.7 • Unity Editor",
+      "type": "Course",
+      "url": "https://docs.unity3d.com/Manual/AnimationsImport.html",
+      "level": 2,
+      "author": "Unity Technologies"
+    },
+    {
+      "title": "Creating and Using LODs in Unreal Engine | Unreal Engine 5.9 Documentation | Epic Developer Community",
+      "type": "Course",
+      "url": "https://dev.epicgames.com/documentation/unreal-engine/creating-and-using-lods-in-unreal-engine",
+      "level": 2,
+      "author": "Epic Games"
+    },
+    {
+      "title": "Creating and Using Material Instances in Unreal Engine | Unreal Engine 5.9 Documentation | Epic Developer Community",
+      "type": "Course",
+      "url": "https://dev.epicgames.com/documentation/unreal-engine/creating-and-using-material-instances-in-unreal-engine",
+      "level": 2,
+      "author": "Epic Games"
+    },
+    {
+      "title": "Runtime IK Retargeting in Unreal Engine | Unreal Engine 5.9 Documentation | Epic Developer Community",
+      "type": "Course",
+      "url": "https://dev.epicgames.com/documentation/unreal-engine/runtime-ik-retargeting-in-unreal-engine",
+      "level": 2,
+      "author": "Epic Games"
+    },
+    {
+      "title": "Importing Static Mesh LODs Using FBX in Unreal Engine | Unreal Engine 5.9 Documentation | Epic Developer Community",
+      "type": "Course",
+      "url": "https://dev.epicgames.com/documentation/unreal-engine/importing-static-mesh-lods-using-fbx-in-unreal-engine",
+      "level": 2,
+      "author": "Epic Games"
+    },
+    {
+      "title": "Importing Static Meshes Using FBX in Unreal Engine | Unreal Engine 5.9 Documentation | Epic Developer Community",
+      "type": "Course",
+      "url": "https://dev.epicgames.com/documentation/unreal-engine/importing-static-meshes-using-fbx-in-unreal-engine",
+      "level": 2,
+      "author": "Epic Games"
+    },
+    {
+      "title": "Setting Up Collisions With Static Meshes in Unreal Engine | Unreal Engine 5.9 Documentation | Epic Developer Community",
+      "type": "Course",
+      "url": "https://dev.epicgames.com/documentation/unreal-engine/setting-up-collisions-with-static-meshes-in-unreal-engine",
+      "level": 2,
+      "author": "Epic Games"
+    },
+    {
+      "title": "How to Animate with Sequencer | Unreal Engine 5.9 Documentation | Epic Developer Community",
+      "type": "Course",
+      "url": "https://dev.epicgames.com/documentation/unreal-engine/how-to-animate-with-sequencer",
+      "level": 2,
+      "author": "Epic Games"
+    },
+    {
+      "title": "glTF 2.0 - Blender 5.3 Manual",
+      "type": "Course",
+      "url": "https://docs.blender.org/manual/en/latest/addons/scene_gltf2.html",
+      "level": 2,
+      "author": "Blender Foundation"
+    },
+    {
+      "title": "Retargeting Bipeds with IK Rig in Unreal Engine | Unreal Engine 5.9 Documentation | Epic Developer Community",
+      "type": "Course",
+      "url": "https://dev.epicgames.com/documentation/unreal-engine/retargeting-bipeds-with-ik-rig-in-unreal-engine",
+      "level": 2,
+      "author": "Epic Games"
+    },
+    {
+      "title": "Importing Skeletal Meshes Using FBX in Unreal Engine | Unreal Engine 5.9 Documentation | Epic Developer Community",
+      "type": "Course",
+      "url": "https://dev.epicgames.com/documentation/unreal-engine/importing-skeletal-meshes-using-fbx-in-unreal-engine",
+      "level": 2,
+      "author": "Epic Games"
+    },
+    {
+      "title": "FBX Animation Pipeline in Unreal Engine | Unreal Engine 5.9 Documentation | Epic Developer Community",
+      "type": "Course",
+      "url": "https://dev.epicgames.com/documentation/unreal-engine/fbx-animation-pipeline-in-unreal-engine",
+      "level": 2,
+      "author": "Epic Games"
+    },
+    {
+      "title": "Importing Skeletal Mesh LODs Using FBX in Unreal Engine | Unreal Engine 5.9 Documentation | Epic Developer Community",
+      "type": "Course",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/importing-skeletal-mesh-lods-using-fbx-in-unreal-engine",
+      "level": 2,
+      "author": "Epic Games"
     }
   ]
 }

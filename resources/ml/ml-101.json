@@ -987,6 +987,3436 @@
       "url": "https://seaborn.pydata.org/tutorial/color_palettes.html",
       "author": "seaborn",
       "level": 2
+    },
+    {
+      "title": "SQL GROUP BY",
+      "type": "Course",
+      "url": "https://www.sqltutorial.org/sql-group-by/",
+      "level": 2,
+      "author": "SQLTutorial.org"
+    },
+    {
+      "title": "SQL ALL Operator",
+      "type": "Course",
+      "url": "https://www.sqltutorial.org/sql-all/",
+      "level": 2,
+      "author": "SQLTutorial.org"
+    },
+    {
+      "title": "SQL ANY Operator",
+      "type": "Course",
+      "url": "https://www.sqltutorial.org/sql-any/",
+      "level": 2,
+      "author": "SQLTutorial.org"
+    },
+    {
+      "title": "SQL WITH Tutorial",
+      "type": "Course",
+      "url": "https://www.sqltutorial.org/sql-with/",
+      "level": 2,
+      "author": "SQLTutorial.org"
+    },
+    {
+      "title": "SQL SELECT Statement",
+      "type": "Course",
+      "url": "https://www.sqltutorial.org/sql-select/",
+      "level": 2,
+      "author": "SQLTutorial.org"
+    },
+    {
+      "title": "SQL DISTINCT",
+      "type": "Course",
+      "url": "https://www.sqltutorial.org/sql-distinct/",
+      "level": 2,
+      "author": "SQLTutorial.org"
+    },
+    {
+      "title": "SQL HAVING Clause",
+      "type": "Course",
+      "url": "https://www.sqltutorial.org/sql-having/",
+      "level": 2,
+      "author": "SQLTutorial.org"
+    },
+    {
+      "title": "SQL ROLLUP",
+      "type": "Course",
+      "url": "https://www.sqltutorial.org/sql-rollup/",
+      "level": 2,
+      "author": "SQLTutorial.org"
+    },
+    {
+      "title": "SQL UNION Operator",
+      "type": "Course",
+      "url": "https://www.sqltutorial.org/sql-union/",
+      "level": 2,
+      "author": "SQLTutorial.org"
+    },
+    {
+      "title": "SQL COALESCE Function",
+      "type": "Course",
+      "url": "https://www.sqltutorial.org/sql-coalesce/",
+      "level": 2,
+      "author": "SQLTutorial.org"
+    },
+    {
+      "title": "SQL NULLIF Function",
+      "type": "Course",
+      "url": "https://www.sqltutorial.org/sql-nullif/",
+      "level": 2,
+      "author": "SQLTutorial.org"
+    },
+    {
+      "title": "SQL Subquery",
+      "type": "Course",
+      "url": "https://www.sqltutorial.org/sql-subquery/",
+      "level": 2,
+      "author": "SQLTutorial.org"
+    },
+    {
+      "title": "SQL EXISTS Operator",
+      "type": "Course",
+      "url": "https://www.sqltutorial.org/sql-exists/",
+      "level": 2,
+      "author": "SQLTutorial.org"
+    },
+    {
+      "title": "SQL MINUS Operator",
+      "type": "Course",
+      "url": "https://www.sqltutorial.org/sql-minus/",
+      "level": 2,
+      "author": "SQLTutorial.org"
+    },
+    {
+      "title": "LEFT JOIN",
+      "type": "Course",
+      "url": "https://www.sqltutorial.org/sql-left-join/",
+      "level": 2,
+      "author": "SQLTutorial.org"
+    },
+    {
+      "title": "Estimation - Computational and Inferential Thinking",
+      "type": "Docs",
+      "url": "https://inferentialthinking.com/chapters/13/estimation",
+      "level": 2,
+      "author": "UC Berkeley"
+    },
+    {
+      "title": "Sum if not blank - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/sum-if-not-blank",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Visualize geospatial analytics data using a Colab notebook  |  BigQuery  |  Google Cloud Documentation",
+      "type": "Course",
+      "url": "https://docs.cloud.google.com/bigquery/docs/geospatial-visualize-colab",
+      "level": 3,
+      "author": "Google Cloud"
+    },
+    {
+      "title": "Analyze data using pipe syntax",
+      "type": "Course",
+      "url": "https://docs.cloud.google.com/bigquery/docs/analyze-data-pipe-syntax",
+      "level": 3,
+      "author": "Google Cloud"
+    },
+    {
+      "title": "Try BigQuery using the sandbox",
+      "type": "Course",
+      "url": "https://docs.cloud.google.com/bigquery/docs/sandbox",
+      "level": 3,
+      "author": "Google Cloud"
+    },
+    {
+      "title": "Explore query results in notebooks",
+      "type": "Course",
+      "url": "https://docs.cloud.google.com/bigquery/docs/explore-data-colab",
+      "level": 3,
+      "author": "Google Cloud"
+    },
+    {
+      "title": "Get employee information with VLOOKUP - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/get-employee-information-with-vlookup",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "List missing values - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/list-missing-values",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "XLOOKUP case-sensitive - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/xlookup-case-sensitive",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Average last 3 numeric values - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/average-last-3-numeric-values",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Match long text - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/match-long-text",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Multiple matches into separate rows - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/multiple-matches-into-separate-rows",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "VLOOKUP case-sensitive - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/vlookup-case-sensitive",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Gantt chart with weekends - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/gantt-chart-with-weekends",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Unique values with criteria - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/unique-values-with-criteria",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Sum by month ignore year - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/sum-by-month-ignore-year",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Lookup latest price - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/lookup-latest-price",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "If cell equals - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/if-cell-equals",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Average if not blank - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/average-if-not-blank",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "FILTER case-sensitive - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/filter-case-sensitive",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "LAMBDA replace characters recursive - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/lambda-replace-characters-recursive",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Sort text by length - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/sort-text-by-length",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Tutorial: Create a report from an Excel workbook in Power BI",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/power-bi/create-reports/desktop-excel-stunning-report",
+      "level": 2,
+      "author": "Microsoft Learn"
+    },
+    {
+      "title": "Create an authorized view  |  BigQuery  |  Google Cloud Documentation",
+      "type": "Course",
+      "url": "https://docs.cloud.google.com/bigquery/docs/create-authorized-views",
+      "level": 3,
+      "author": "Google Cloud"
+    },
+    {
+      "title": "Tutorial: From dimensional model to stunning report in Power BI Desktop",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/power-bi/create-reports/desktop-dimensional-model-report",
+      "level": 2,
+      "author": "Microsoft Learn"
+    },
+    {
+      "title": "Analyze multimodal data with SQL, object tables, and BigQuery DataFrames  |  Google Cloud Documentation",
+      "type": "Course",
+      "url": "https://docs.cloud.google.com/bigquery/docs/multimodal-data-sql-tutorial",
+      "level": 3,
+      "author": "Google Cloud"
+    },
+    {
+      "title": "Tutorial: Create your own measures in Power BI Desktop",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/power-bi/transform-model/desktop-tutorial-create-measures/",
+      "level": 2,
+      "author": "Microsoft Learn"
+    },
+    {
+      "title": "Get started with geospatial analytics  |  BigQuery  |  Google Cloud Documentation",
+      "type": "Course",
+      "url": "https://docs.cloud.google.com/bigquery/docs/geospatial-get-started",
+      "level": 3,
+      "author": "Google Cloud"
+    },
+    {
+      "title": "Tutorial: Analyze sales data from Excel and an OData feed",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/power-bi/transform-model/desktop-tutorial-analyzing-sales-data-from-excel-and-an-odata-feed",
+      "level": 2,
+      "author": "Microsoft Learn"
+    },
+    {
+      "title": "Analyze data with BI Engine and Tableau Desktop",
+      "type": "Course",
+      "url": "https://docs.cloud.google.com/bigquery/docs/analyze-data-tableau",
+      "level": 3,
+      "author": "Google Cloud"
+    },
+    {
+      "title": "Tutorial: Create a translytical task flow",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/power-bi/create-reports/translytical-task-flow-tutorial",
+      "level": 2,
+      "author": "Microsoft Learn"
+    },
+    {
+      "title": "Python for Data Analysis, 3E - 13  Data Analysis Examples",
+      "type": "Docs",
+      "url": "https://wesmckinney.com/book/data-analysis-examples.html",
+      "level": 2,
+      "author": "Wes McKinney"
+    },
+    {
+      "title": "Accelerate analytics with materialized views",
+      "type": "Course",
+      "url": "https://docs.cloud.google.com/bigquery/docs/materialized-views-tutorial",
+      "level": 3,
+      "author": "Google Cloud"
+    },
+    {
+      "title": "Python for Data Analysis, 3E - 8  Data Wrangling: Join, Combine, and Reshape",
+      "type": "Docs",
+      "url": "https://wesmckinney.com/book/data-wrangling.html",
+      "level": 2,
+      "author": "Wes McKinney"
+    },
+    {
+      "title": "Tutorial: Explore a Power BI sample",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/power-bi/create-reports/sample-tutorial-connect-to-the-samples",
+      "level": 2,
+      "author": "Microsoft Learn"
+    },
+    {
+      "title": "Python for Data Analysis, 3E - 7  Data Cleaning and Preparation",
+      "type": "Docs",
+      "url": "https://wesmckinney.com/book/data-cleaning.html",
+      "level": 2,
+      "author": "Wes McKinney"
+    },
+    {
+      "title": "Tutorial: Create calculated columns in Power BI Desktop",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/power-bi/desktop-tutorial-create-calculated-columns",
+      "level": 2,
+      "author": "Microsoft Learn"
+    },
+    {
+      "title": "Python for Data Analysis, 3E - 9  Plotting and Visualization",
+      "type": "Docs",
+      "url": "https://wesmckinney.com/book/plotting-and-visualization.html",
+      "level": 2,
+      "author": "Wes McKinney"
+    },
+    {
+      "title": "Tutorial: From Excel Workbook to a Power BI Report in Microsoft Teams - Power BI | Microsoft Learn",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/power-bi/create-reports/service-from-excel-to-stunning-report",
+      "level": 2,
+      "author": "Microsoft Learn"
+    },
+    {
+      "title": "Tutorial: Time travel with T-SQL in a warehouse",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/fabric/data-warehouse/tutorial-time-travel",
+      "level": 2,
+      "author": "Microsoft Learn"
+    },
+    {
+      "title": "Shape and combine data in Power BI Desktop",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/power-bi/transform-model/desktop-shape-and-combine-data",
+      "level": 2,
+      "author": "Microsoft Learn"
+    },
+    {
+      "title": "Use report themes",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/power-bi/create-reports/desktop-report-themes",
+      "level": 2,
+      "author": "Microsoft Learn"
+    },
+    {
+      "title": "Create a dashboard",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/power-bi/create-reports/service-dashboard-create",
+      "level": 2,
+      "author": "Microsoft Learn"
+    },
+    {
+      "title": "Create buttons",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/power-bi/create-reports/desktop-buttons",
+      "level": 2,
+      "author": "Microsoft Learn"
+    },
+    {
+      "title": "Report parameters",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/power-bi/paginated-reports/parameters/paginated-reports-create-parameters",
+      "level": 2,
+      "author": "Microsoft Learn"
+    },
+    {
+      "title": "Connect to data in Power BI Desktop",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/power-bi/connect-data/desktop-quickstart-connect-to-data",
+      "level": 2,
+      "author": "Microsoft Learn"
+    },
+    {
+      "title": "Group visuals in a report",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/power-bi/create-reports/desktop-grouping-visuals",
+      "level": 2,
+      "author": "Microsoft Learn"
+    },
+    {
+      "title": "Create mobile-optimized reports",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/power-bi/create-reports/power-bi-create-mobile-optimized-report-about",
+      "level": 2,
+      "author": "Microsoft Learn"
+    },
+    {
+      "title": "Create a scorecard",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/power-bi/create-reports/service-goals-create",
+      "level": 2,
+      "author": "Microsoft Learn"
+    },
+    {
+      "title": "Create connected goals",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/power-bi/create-reports/service-goals-create-connected",
+      "level": 2,
+      "author": "Microsoft Learn"
+    },
+    {
+      "title": "Get last match - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/get-last-match",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Count visible rows with criteria - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/count-visible-rows-with-criteria",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Get first non-blank value in a list - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/get-first-non-blank-value-in-a-list",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Count cells that do not contain - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/count-cells-that-do-not-contain",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Count missing values - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/count-missing-values",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Sum if with multiple ranges - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/sum-if-with-multiple-ranges",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Sum last 30 days - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/sum-last-30-days",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Sum last n rows - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/sum-last-n-rows",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Filter data between dates - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/filter-data-between-dates",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "XLOOKUP horizontal lookup - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/xlookup-horizontal-lookup",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "INDEX and MATCH exact match - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/index-and-match-exact-match",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Lookup up cost for product or service - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/lookup-up-cost-for-product-or-service",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "VLOOKUP if blank return blank - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/vlookup-if-blank-return-blank",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "If cell is this OR that - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/if-cell-is-this-or-that",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Sum by month in columns - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/sum-by-month-in-columns",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "If complete show checkmark - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/if-complete-show-checkmark",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Sum by weekday - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/sum-by-weekday",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Average top 3 scores - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/average-top-3-scores",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "VLOOKUP with 2 lookup tables - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/vlookup-with-2-lookup-tables",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "If not blank multiple cells - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/if-not-blank-multiple-cells",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Count cells that contain either x or y - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/count-cells-that-contain-either-x-or-y",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "XLOOKUP with complex multiple criteria - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/xlookup-with-complex-multiple-criteria",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "If cell contains one of many things - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/if-cell-contains-one-of-many-things",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Count cells that contain errors - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/count-cells-that-contain-errors",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Filter values within tolerance - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/filter-values-within-tolerance",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Count cells that contain text - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/count-cells-that-contain-text",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Sum if cells are equal to - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/sum-if-cells-are-equal-to",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Sum if cells are not equal to - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/sum-if-cells-are-not-equal-to",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Sum if cells contain an asterisk - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/sum-if-cells-contain-an-asterisk",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Count cells that do not contain many strings - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/count-cells-that-do-not-contain-many-strings",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Sum if x or y - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/sum-if-x-or-y",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Count not equal to multiple criteria - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/count-not-equal-to-multiple-criteria",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Count numbers by nth digit - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/count-numbers-by-nth-digit",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Sum last n columns - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/sum-last-n-columns",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Count numbers by range - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/count-numbers-by-range",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Count numbers that begin with - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/count-numbers-that-begin-with",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Sum matching columns - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/sum-matching-columns",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Count total matches in two ranges - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/count-total-matches-in-two-ranges",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Count unique dates - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/count-unique-dates",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "LAMBDA strip characters - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/lambda-strip-characters",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Count cells greater than - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/count-cells-greater-than",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "FILTER on first or last n values - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/filter-on-first-or-last-n-values",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "XLOOKUP match text contains - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/xlookup-match-text-contains",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "INDEX with variable array - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/index-with-variable-array",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "IF with wildcards - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/if-with-wildcards",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "FILTER to show duplicate values - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/filter-to-show-duplicate-values",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Sum first n matching values - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/sum-first-n-matching-values",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "XLOOKUP with logical criteria - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/xlookup-with-logical-criteria",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Count cells that contain n characters - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/count-cells-that-contain-n-characters",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Count cells that do not contain errors - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/count-cells-that-do-not-contain-errors",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Sum if cells contain both x and y - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/sum-if-cells-contain-both-x-and-y",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Count non-blank cells by category - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/count-non-blank-cells-by-category",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Count unique values in a range with COUNTIF - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/count-unique-values-in-a-range-with-countif",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Count visible rows in a filtered list - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/count-visible-rows-in-a-filtered-list",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Count cells that contain formulas - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/count-cells-that-contain-formulas",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Use data clustering in Fabric Data Warehouse (Preview)",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/fabric/data-warehouse/tutorial-data-clustering",
+      "level": 2,
+      "author": "Microsoft Learn"
+    },
+    {
+      "title": "XLOOKUP with multiple criteria - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/xlookup-with-multiple-criteria",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Sum if cells contain specific text - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/sum-if-cells-contain-specific-text",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Sum if multiple columns - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/sum-if-multiple-columns",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Count matching values in matching columns - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/count-matching-values-in-matching-columns",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Sum top n values - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/sum-top-n-values",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Count rows that contain specific values - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/count-rows-that-contain-specific-values",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Count rows with multiple OR criteria - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/count-rows-with-multiple-or-criteria",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Count unique values with criteria - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/count-unique-values-with-criteria",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Sum first n rows - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/sum-first-n-rows",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "FILTER with complex multiple criteria - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/filter-with-complex-multiple-criteria",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Sum if cells contain either x or y - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/sum-if-cells-contain-either-x-or-y",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Count columns that contain specific values - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/count-columns-that-contain-specific-values",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Sum if date is between - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/sum-if-date-is-between",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Sum if date is greater than - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/sum-if-date-is-greater-than",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Count if row meets multiple criteria - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/count-if-row-meets-multiple-criteria",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Sum if greater than - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/sum-if-greater-than",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Count if two criteria match - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/count-if-two-criteria-match",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Sum if less than - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/sum-if-less-than",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Count long numbers - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/count-long-numbers",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Sum if multiple criteria - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/sum-if-multiple-criteria",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Sum if one of many things - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/sum-if-one-of-many-things",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Count numbers with leading zeros - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/count-numbers-with-leading-zeros",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Sum matching columns and rows - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/sum-matching-columns-and-rows",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Count occurrences in entire workbook - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/count-occurrences-in-entire-workbook",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Sum numbers in single cell - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/sum-numbers-in-single-cell",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Count or sum whole numbers only - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/count-or-sum-whole-numbers-only",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Sum top n values with criteria - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/sum-top-n-values-with-criteria",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Sum visible rows in a filtered list - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/sum-visible-rows-in-a-filtered-list",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Sum numbers with text - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/sum-numbers-with-text",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Count unique values - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/count-unique-values",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Count cells that contain negative numbers - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/count-cells-that-contain-negative-numbers",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Count cells that end with - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/count-cells-that-end-with",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Count dates by day of week - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/count-dates-by-day-of-week",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Count dates in given year - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/count-dates-in-given-year",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Count if row meets internal criteria - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/count-if-row-meets-internal-criteria",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Sum if ends with - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/sum-if-ends-with",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Count items in list - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/count-items-in-list",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Count matches between two columns - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/count-matches-between-two-columns",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Count or sum variance - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/count-or-sum-variance",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Count paired items in listed combinations - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/count-paired-items-in-listed-combinations",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Count rows with at least n matching values - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/count-rows-with-at-least-n-matching-values",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Sum range with INDEX - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/sum-range-with-index",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Count sold and remaining - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/count-sold-and-remaining",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Sum lookup values using SUMIF - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/sum-lookup-values-using-sumif",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Joins Between Tables",
+      "type": "Docs",
+      "url": "https://www.postgresql.org/docs/current/tutorial-join.html",
+      "level": 2,
+      "author": "PostgreSQL Global Development Group"
+    },
+    {
+      "title": "Querying a Table",
+      "type": "Docs",
+      "url": "https://www.postgresql.org/docs/current/tutorial-select.html",
+      "level": 2,
+      "author": "PostgreSQL Global Development Group"
+    },
+    {
+      "title": "Populating a Table With Rows",
+      "type": "Docs",
+      "url": "https://www.postgresql.org/docs/current/tutorial-populate.html",
+      "level": 2,
+      "author": "PostgreSQL Global Development Group"
+    },
+    {
+      "title": "Get location of value in 2D array - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/get-location-of-value-in-2d-array",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "FILTER with optional criteria - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/filter-with-optional-criteria",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Sum by year - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/sum-by-year",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Get last match cell contains - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/get-last-match-cell-contains",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Get value of last non-empty cell - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/get-value-of-last-non-empty-cell",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "XLOOKUP with regex match - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/xlookup-with-regex-match",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Sum if cell contains text in another cell - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/sum-if-cell-contains-text-in-another-cell",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "VLOOKUP with multiple criteria advanced - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/vlookup-with-multiple-criteria-advanced",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Get nth match with INDEX / MATCH - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/get-nth-match-with-index-match",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "XLOOKUP wildcard contains substring - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/xlookup-wildcard-contains-substring",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Sum every n rows - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/sum-every-n-rows",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Get nth match with VLOOKUP - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/get-nth-match-with-vlookup",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "VLOOKUP without #N/A error - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/vlookup-without-na-error",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Count cells that contain specific text - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/count-cells-that-contain-specific-text",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "VLOOKUP with multiple criteria - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/vlookup-with-multiple-criteria",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "If NOT this or that - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/if-not-this-or-that",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "If this AND that - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/if-this-and-that",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Count cells that are blank - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/count-cells-that-are-blank",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Get nth match - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/get-nth-match",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "VLOOKUP with numbers and text - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/vlookup-with-numbers-and-text",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "If this AND that OR that - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/if-this-and-that-or-that",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Count cells that are not blank - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/count-cells-that-are-not-blank",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "IF with boolean logic - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/if-with-boolean-logic",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Count cells that begin with - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/count-cells-that-begin-with",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Filter to extract matching values - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/filter-to-extract-matching-values",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "VLOOKUP with variable table array - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/vlookup-with-variable-table-array",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "IF with other calculations - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/if-with-other-calculations",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Count cells that contain case sensitive - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/count-cells-that-contain-case-sensitive",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "FILTER to remove columns - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/filter-to-remove-columns",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "XLOOKUP with Boolean OR logic - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/xlookup-with-boolean-or-logic",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Filter with multiple criteria - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/filter-with-multiple-criteria",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "FILTER with multiple OR criteria - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/filter-with-multiple-or-criteria",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "XLOOKUP without #N/A error - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/xlookup-without-na-error",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Sum if between - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/sum-if-between",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Sum if case-sensitive - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/sum-if-case-sensitive",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "FILTER with partial match - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/filter-with-partial-match",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Count cells not equal to x or y - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/count-cells-not-equal-to-x-or-y",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Average with multiple criteria - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/average-with-multiple-criteria",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "FILTER on top n values - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/filter-on-top-n-values",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "XLOOKUP rearrange columns - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/xlookup-rearrange-columns",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Count cells over n characters - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/count-cells-over-n-characters",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Sum columns based on adjacent criteria - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/sum-columns-based-on-adjacent-criteria",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "FILTER on top n values with criteria - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/filter-on-top-n-values-with-criteria",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "XLOOKUP return blank if blank - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/xlookup-return-blank-if-blank",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Sum entire column - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/sum-entire-column",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Filter text contains - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/filter-text-contains",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "XLOOKUP two-way exact match - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/xlookup-two-way-exact-match",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Sum entire row - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/sum-entire-row",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Filter this or that - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/filter-this-or-that",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "XLOOKUP wildcard match example - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/xlookup-wildcard-match-example",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Sum formulas only - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/sum-formulas-only",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Count cells that contain numbers - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/count-cells-that-contain-numbers",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Sum if begins with - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/sum-if-begins-with",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Count cells that contain odd numbers - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/count-cells-that-contain-odd-numbers",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Count cells that contain positive numbers - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/count-cells-that-contain-positive-numbers",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Sum by quarter - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/sum-by-quarter",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "INDEX and MATCH two-column lookup - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/index-and-match-two-column-lookup",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Sum by month - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/sum-by-month",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Average if with filter - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/average-if-with-filter",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Average last n rows - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/average-last-n-rows",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Get first text value in a range - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/get-first-text-value-in-a-range",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Sum by week - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/sum-by-week",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Sum by week number - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/sum-by-week-number",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "INDEX and MATCH case-sensitive - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/index-and-match-case-sensitive",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "VLOOKUP from another sheet - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/vlookup-from-another-sheet",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "If cell is greater than - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/if-cell-is-greater-than",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Average last n columns - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/average-last-n-columns",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Get first numeric value in a range - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/get-first-numeric-value-in-a-range",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "VLOOKUP override output - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/vlookup-override-output",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "If cell is x or y and z - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/if-cell-is-x-or-y-and-z",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Lookup with variable sheet name - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/lookup-with-variable-sheet-name",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "VLOOKUP tax rate calculation - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/vlookup-tax-rate-calculation",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Average numbers ignore zero - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/average-numbers-ignore-zero",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Get first text value in a row - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/get-first-text-value-in-a-row",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "INDEX and MATCH with multiple criteria - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/index-and-match-with-multiple-criteria",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "If date is between two dates - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/if-date-is-between-two-dates",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Average salary by department - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/average-salary-by-department",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "FILTER last n valid entries - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/filter-last-n-valid-entries",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Get information about max value - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/get-information-about-max-value",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "INDEX and MATCH with variable columns - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/index-and-match-with-variable-columns",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "If else - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/if-else",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Count cells not equal to many things - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/count-cells-not-equal-to-many-things",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Find duplicate values in two columns - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/find-duplicate-values-in-two-columns",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Max if criteria match - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/max-if-criteria-match",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Lookup lowest value - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/lookup-lowest-value",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Count cells equal to one of many things - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/count-cells-equal-to-one-of-many-things",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Filter every nth row - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/filter-every-nth-row",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "LAMBDA strip trailing characters recursive - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/lambda-strip-trailing-characters-recursive",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "XLOOKUP last match - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/xlookup-last-match",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Index and match on multiple columns - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/index-and-match-on-multiple-columns",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Lookup value between two numbers - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/lookup-value-between-two-numbers",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Count cells less than - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/count-cells-less-than",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Filter exclude blank values - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/filter-exclude-blank-values",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "XLOOKUP latest by date - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/xlookup-latest-by-date",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Count cells not between two numbers - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/count-cells-not-between-two-numbers",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Filter horizontal data - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/filter-horizontal-data",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "XLOOKUP lookup left - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/xlookup-lookup-left",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Count cells not equal to - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/count-cells-not-equal-to",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "XLOOKUP lookup row or column - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/xlookup-lookup-row-or-column",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "INNER JOIN",
+      "type": "Course",
+      "url": "https://www.sqltutorial.org/sql-inner-join/",
+      "level": 2,
+      "author": "SQLTutorial.org"
+    },
+    {
+      "title": "FULL OUTER JOIN",
+      "type": "Course",
+      "url": "https://www.sqltutorial.org/sql-full-outer-join/",
+      "level": 2,
+      "author": "SQLTutorial.org"
+    },
+    {
+      "title": "Right Join",
+      "type": "Course",
+      "url": "https://www.sqltutorial.org/sql-right-join/",
+      "level": 2,
+      "author": "SQLTutorial.org"
+    },
+    {
+      "title": "LIKE operator",
+      "type": "Course",
+      "url": "https://www.sqltutorial.org/sql-like/",
+      "level": 2,
+      "author": "SQLTutorial.org"
+    },
+    {
+      "title": "CROSS JOIN",
+      "type": "Course",
+      "url": "https://www.sqltutorial.org/sql-cross-join/",
+      "level": 2,
+      "author": "SQLTutorial.org"
+    },
+    {
+      "title": "SELF JOIN",
+      "type": "Course",
+      "url": "https://www.sqltutorial.org/sql-self-join/",
+      "level": 2,
+      "author": "SQLTutorial.org"
+    },
+    {
+      "title": "IS NULL operator",
+      "type": "Course",
+      "url": "https://www.sqltutorial.org/sql-is-null/",
+      "level": 2,
+      "author": "SQLTutorial.org"
+    },
+    {
+      "title": "NOT operator",
+      "type": "Course",
+      "url": "https://www.sqltutorial.org/sql-not/",
+      "level": 2,
+      "author": "SQLTutorial.org"
+    },
+    {
+      "title": "List all permutations of a list - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/list-all-permutations",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "List all combinations from multiple lists - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/list-all-combinations-from-lists",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Maximum value if - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/maximum-value-if",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Lookup lowest Monday tide - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/lookup-lowest-monday-tide",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Get first match cell contains - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/get-first-match-cell-contains",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "VLOOKUP calculate grades - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/vlookup-calculate-grades",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "If cell contains - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/if-cell-contains",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Summary count with percentage breakdown - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/summary-count-with-percentage-breakdown",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Average by month - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/average-by-month",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Average call time per month - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/average-call-time-per-month",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Minimum value if - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/minimum-value-if",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Max value on given weekday - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/max-value-on-given-weekday",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "List upcoming birthdays - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/list-upcoming-birthdays",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "nth smallest value with criteria - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/nth-smallest-value-with-criteria",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "VLOOKUP faster VLOOKUP - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/vlookup-faster-vlookup",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "XMATCH with multiple criteria - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/xmatch-with-multiple-criteria",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Gantt chart by week - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/gantt-chart-by-week",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Highlight approximate match lookup conditional formatting - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/highlight-approximate-match-lookup-conditional-formatting",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Count cells between dates - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/count-cells-between-dates",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "SUMPRODUCT case-sensitive lookup - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/sumproduct-case-sensitive-lookup",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Sum and ignore errors - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/sum-and-ignore-errors",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Dynamic two-way count - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/dynamic-two-way-count",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Extract numbers from text - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/extract-numbers-from-text",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Map text to numbers - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/map-text-to-numbers",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Conditional formatting column is blank - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/conditional-formatting-column-is-blank",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Gantt chart time schedule - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/gantt-chart-time-schedule",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Count cells between two numbers - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/count-cells-between-two-numbers",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Sum bottom n values - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/sum-bottom-n-values",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Dynamic two-way sum - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/dynamic-two-way-sum",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Filter by column, sort by row - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/filter-by-column-sort-by-row",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "LAMBDA contains which things - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/lambda-contains-which-things",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Find longest string with criteria - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/find-longest-string-with-criteria",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "INDEX and MATCH approximate match - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/index-and-match-approximate-match",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Count cells equal to - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/count-cells-equal-to",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Sum bottom n values with criteria - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/sum-bottom-n-values-with-criteria",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Average hourly pay per day - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/average-hourly-pay-per-day",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Filter by date - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/filter-by-date",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "XLOOKUP binary search - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/xlookup-binary-search",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Find missing values - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/find-missing-values",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "INDEX and MATCH approximate match with multiple criteria - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/index-and-match-approximate-match-with-multiple-criteria",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "If cell is blank - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/if-cell-is-blank",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Count cells equal to case sensitive - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/count-cells-equal-to-case-sensitive",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Lookup number plus or minus N - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/lookup-number-plus-or-minus-n",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "VLOOKUP from another workbook - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/vlookup-from-another-workbook",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Conditional formatting last n rows - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/conditional-formatting-last-n-rows",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Count cells equal to this or that - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/count-cells-equal-to-this-or-that",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Nested IF with multiple AND - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/nested-if-with-multiple-and",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Group numbers at uneven intervals - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/group-numbers-at-uneven-intervals",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Two-way lookup with INDEX and MATCH - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/two-way-lookup-with-index-and-match",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Subtotal invoices by age - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/subtotal-invoices-by-age",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "SUMIFS multiple criteria lookup in table - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/sumifs-multiple-criteria-lookup-in-table",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Filter and transpose horizontal to vertical - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/filter-and-transpose-horizontal-to-vertical",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Get address of lookup result - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/get-address-of-lookup-result",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "LAMBDA contains one of many - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/lambda-contains-one-of-many",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Get all matches cell contains - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/get-all-matches-cell-contains",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Sort by substring - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/sort-by-substring",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "XLOOKUP basic exact match - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/xlookup-basic-exact-match",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Get cell content at given row and column - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/get-cell-content-at-given-row-and-column",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "LAMBDA count words - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/lambda-count-words",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Sort by two columns - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/sort-by-two-columns",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Unique values ignore blanks - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/unique-values-ignore-blanks",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Max value with variable column - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/max-value-with-variable-column",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Group times into unequal buckets - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/group-times-into-unequal-buckets",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Conditional formatting dates overlap - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/conditional-formatting-dates-overlap",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Sum by group - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/sum-by-group",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "LAMBDA split text to array - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/lambda-split-text-to-array",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "UNIQUE with non-adjacent columns - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/unique-with-non-adjacent-columns",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "XLOOKUP date of max value - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/xlookup-date-of-max-value",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "INDEX and MATCH descending order - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/index-and-match-descending-order",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Match next highest value - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/match-next-highest-value",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Filter contains one of many - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/filter-contains-one-of-many",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Sort values by columns - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/sort-values-by-columns",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "GROUPING SETS",
+      "type": "Course",
+      "url": "https://www.sqltutorial.org/sql-grouping-sets/",
+      "level": 2,
+      "author": "SQLTutorial.org"
+    },
+    {
+      "title": "INTERSECT",
+      "type": "Course",
+      "url": "https://www.sqltutorial.org/sql-intersect/",
+      "level": 2,
+      "author": "SQLTutorial.org"
+    },
+    {
+      "title": "CASE Expression",
+      "type": "Course",
+      "url": "https://www.sqltutorial.org/sql-case/",
+      "level": 2,
+      "author": "SQLTutorial.org"
+    },
+    {
+      "title": "Correlated Subquery",
+      "type": "Course",
+      "url": "https://www.sqltutorial.org/sql-correlated-subquery/",
+      "level": 2,
+      "author": "SQLTutorial.org"
+    },
+    {
+      "title": "Extract common values from two lists - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/extract-common-values-from-two-lists",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "GROUPBY with survey results - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/groupby-with-survey-results",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "List all combinations - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/list-all-combinations",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Minimum if multiple criteria - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/minimum-if-multiple-criteria",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Random numbers without duplicates - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/random-numbers-without-duplicates",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Multiple matches into separate columns - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/multiple-matches-into-separate-columns",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "VLOOKUP calculate shipping cost - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/vlookup-calculate-shipping-cost",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "If cell contains this or that - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/if-cell-contains-this-or-that",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "SUMIFS with multiple criteria and OR logic - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/sumifs-with-multiple-criteria-and-or-logic",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Average by group - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/average-by-group",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Combine ranges - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/combine-ranges",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Dynamic two-way average - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/dynamic-two-way-average",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Get row totals - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/get-row-totals",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "LAMBDA append range horizontal - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/lambda-append-range-horizontal",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Map inputs to arbitrary values - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/map-inputs-to-arbitrary-values",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Minimum value - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/minimum-value",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Random sort - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/random-sort",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Find longest string - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/find-longest-string",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "nth largest without duplicates - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/nth-largest-without-duplicates",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "INDEX and MATCH all partial matches - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/index-and-match-all-partial-matches",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Group numbers with VLOOKUP - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/group-numbers-with-vlookup",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Basic filter example - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/basic-filter-example",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Filter and sort without errors - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/filter-and-sort-without-errors",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Unique values case-sensitive - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/unique-values-case-sensitive",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "XLOOKUP basic approximate match - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/xlookup-basic-approximate-match",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Max value ignore all errors - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/max-value-ignore-all-errors",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Maximum value - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/maximum-value",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Look up entire row - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/look-up-entire-row",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Lookup last file version - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/lookup-last-file-version",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Match first occurrence does not contain - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/match-first-occurrence-does-not-contain",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "ORDER BY Clause",
+      "type": "Course",
+      "url": "https://www.sqltutorial.org/sql-order-by/",
+      "level": 2,
+      "author": "SQLTutorial.org"
+    },
+    {
+      "title": "Aggregate Functions",
+      "type": "Course",
+      "url": "https://www.sqltutorial.org/sql-aggregate-functions/",
+      "level": 2,
+      "author": "SQLTutorial.org"
+    },
+    {
+      "title": "Window Functions",
+      "type": "Course",
+      "url": "https://www.sqltutorial.org/sql-window-functions/",
+      "level": 2,
+      "author": "SQLTutorial.org"
+    },
+    {
+      "title": "WHERE Clause",
+      "type": "Course",
+      "url": "https://www.sqltutorial.org/sql-where/",
+      "level": 2,
+      "author": "SQLTutorial.org"
+    },
+    {
+      "title": "OR operator",
+      "type": "Course",
+      "url": "https://www.sqltutorial.org/sql-or/",
+      "level": 2,
+      "author": "SQLTutorial.org"
+    },
+    {
+      "title": "BETWEEN Operator",
+      "type": "Course",
+      "url": "https://www.sqltutorial.org/sql-between/",
+      "level": 2,
+      "author": "SQLTutorial.org"
+    },
+    {
+      "title": "IN operator",
+      "type": "Course",
+      "url": "https://www.sqltutorial.org/sql-in/",
+      "level": 2,
+      "author": "SQLTutorial.org"
+    },
+    {
+      "title": "Summarize weather data by day and month - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/summarize-weather-data-by-day-and-month",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Fuzzy match noisy data - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/fuzzy-match-noisy-data",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Moving average formula - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/moving-average-formula",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Random list of names - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/random-list-of-names",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "XLOOKUP approximate match with multiple criteria - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/xlookup-approximate-match-with-multiple-criteria",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Running count of occurrence in list - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/running-count-of-occurrence-in-list",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Tiered discounts based on quantity - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/tiered-discounts-based-on-quantity",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Values that appear only once - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/distinct-values",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "First in last out times - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/first-in-last-out-times",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Max by month - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/max-by-month",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Maximum change - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/maximum-change",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Name of nth largest value - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/name-of-nth-largest-value",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "INDEX and MATCH advanced example - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/index-and-match-advanced-example",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Look up and return to single cell - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/look-up-and-return-to-single-cell",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Quantity based discount - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/quantity-based-discount",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Step-based lookup example - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/step-based-lookup-example",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Zodiac sign lookup - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/zodiac-sign-lookup",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "If cell begins with x, y, or z - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/if-cell-begins-with-x-y-or-z",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Categorize text with keywords - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/categorize-text-with-keywords",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Count birthdays by year - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/count-birthdays-by-year",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "SUMPRODUCT with IF - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/sumproduct-with-if",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Find closest match - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/find-closest-match",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Max of every nth column - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/max-of-every-nth-column",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Maximum if multiple criteria - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/maximum-if-multiple-criteria",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "nth largest value with criteria - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/nth-largest-value-with-criteria",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Count between dates by age range - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/count-between-dates-by-age-range",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "COUNTIF with non-contiguous range - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/countif-with-non-contiguous-range",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "COUNTIFS with multiple criteria and OR logic - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/countifs-with-multiple-criteria-and-or-logic",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Summary count by month with COUNTIFS - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/summary-count-by-month-with-countifs",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "SUMPRODUCT count multiple OR criteria - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/sumproduct-count-multiple-or-criteria",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Two-way summary count - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/two-way-summary-count",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Calculate running total - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/calculate-running-total",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Subtotal by color - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/subtotal-by-color",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Average and ignore errors - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/average-and-ignore-errors",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Remove blank rows - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/remove-blank-rows",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Sort birthdays by month and day - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/sort-birthdays-by-month-and-day",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Split number into digits - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/split-number-into-digits",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "XLOOKUP match any column - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/xlookup-match-any-column",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Large with criteria - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/large-with-criteria",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Case sensitive lookup - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/case-sensitive-lookup",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Left lookup with INDEX and MATCH - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/left-lookup-with-index-and-match",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Match first does not begin with - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/match-first-does-not-begin-with",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Merge tables with VLOOKUP - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/merge-tables-with-vlookup",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Rank and score with INDEX and MATCH - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/rank-and-score-with-index-and-match",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Self-contained VLOOKUP - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/self-contained-vlookup",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Invoice age and status - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/invoice-age-and-status",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Nested IF function example - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/nested-if-function-example",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Only calculate if not blank - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/only-calculate-if-not-blank",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Group arbitrary text values - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/group-arbitrary-text-values",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Summary count with COUNTIF - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/summary-count-with-countif",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Two-way approximate match multiple criteria - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/two-way-approximate-match-multiple-criteria",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Calculate sales commission with if - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/calculate-sales-commission-with-if",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Sum across multiple worksheets with criteria - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/sum-across-multiple-worksheets-with-criteria",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Name of nth largest value with criteria - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/name-of-nth-largest-value-with-criteria",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "INDEX and MATCH all matches - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/index-and-match-all-matches",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Left lookup with VLOOKUP - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/left-lookup-with-vlookup",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Lookup first negative value - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/lookup-first-negative-value",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Partial match with VLOOKUP - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/partial-match-with-vlookup",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Histogram with FREQUENCY - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/histogram-with-frequency",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Sum across multiple worksheets - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/sum-across-multiple-worksheets",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "SUMIFS with horizontal range - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/sumifs-with-horizontal-range",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Basic average example - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/basic-average-example",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "TEXTSPLIT get numeric values - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/textsplit-get-numeric-values",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Unique rows - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/unique-rows",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Find lowest n values - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/find-lowest-n-values",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Larger of two values - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/larger-of-two-values",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Smaller of two values - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/smaller-of-two-values",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Join tables with INDEX and MATCH - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/join-tables-with-index-and-match",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Lookup and sum column - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/lookup-and-sum-column",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Multi-criteria lookup and transpose - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/multi-criteria-lookup-and-transpose",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Multiple chained VLOOKUPs - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/multiple-chained-vlookups",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Nearest location with XMATCH - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/nearest-location-with-xmatch",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Next largest match with the MATCH function - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/next-largest-match-with-the-match-function",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Partial match with numbers and wildcard - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/partial-match-with-numbers-and-wildcard",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "VLOOKUP by date - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/vlookup-by-date",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Gantt chart - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/gantt-chart",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Highlight 3 smallest values with criteria - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/highlight-3-smallest-values-with-criteria",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Subtotal by invoice number - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/subtotal-by-invoice-number",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Sort by custom list - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/sort-by-custom-list",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Unique values by count - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/unique-values-by-count",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Look up entire column - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/look-up-entire-column",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Multiple matches in comma separated list - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/multiple-matches-in-comma-separated-list",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Position of max value in list - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/position-of-max-value-in-list",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Position of first partial match - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/position-of-first-partial-match",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Running count group by n size - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/running-count-group-by-n-size",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Match first error - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/match-first-error",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "GROUPBY with monthly totals - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/groupby-with-monthly-totals",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "List all combination lock codes - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/list-all-combination-lock-codes",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Dynamic summary count - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/dynamic-summary-count",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Combine data in multiple worksheets - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/combine-data-in-multiple-worksheets",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Detailed LET function example - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/detailed-let-function-example",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Extract common values from text strings - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/extract-common-values-from-text-strings",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Filter and exclude columns - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/filter-and-exclude-columns",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Must pass 4 out of 6 subjects - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/must-pass-4-out-of-6-subjects",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Weighted average - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/weighted-average",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Biggest gainers and losers - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/biggest-gainers-and-losers",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Generate random text strings - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/generate-random-text-strings",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Get column totals - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/get-column-totals",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "LAMBDA append range - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/lambda-append-range",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "MAP with AND and OR logic - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/map-with-and-and-or-logic",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Minimum value if unique - Excel formula | Exceljet",
+      "type": "Article",
+      "url": "https://exceljet.net/formulas/minimum-value-if-unique",
+      "level": 2,
+      "author": "Exceljet"
+    },
+    {
+      "title": "Classification - Computational and Inferential Thinking",
+      "type": "Docs",
+      "url": "https://inferentialthinking.com/chapters/17/classification",
+      "level": 2,
+      "author": "UC Berkeley"
     }
   ]
 }

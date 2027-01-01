@@ -362,12 +362,6 @@
       "level": 1
     },
     {
-      "title": "好牛逼的文章，太太太干了，让我感觉没有什么是代码做不出来的，如果有就是模型还不够强，Opus5.5这波真赢麻了😅 Opus 5.5 尽管不能直接出视频，但它写代码（Canvas、WebGL、Three.js、Remotion），把每一帧画面画出来，拼成 MP4 好像更好诶 1、D",
-      "type": "X",
-      "url": "https://x.com/gkxspace/status/2105260627937923139",
-      "level": 1
-    },
-    {
       "title": "How to Create a 3D game with React Three Fiber: Part 1 - Zustand",
       "type": "Video",
       "url": "https://www.youtube.com/watch?v=zwNF1-lsia8",
@@ -395,12 +389,6 @@
       "title": "Introducing Spline for ChatGPT 🚀",
       "type": "Video",
       "url": "https://www.youtube.com/watch?v=tWNgzLG9-2c",
-      "level": 1
-    },
-    {
-      "title": "提示词: 帮我做一个原创的手游「高光时刻」动效：[主体，例如：开宝箱 / 段位晋升 / 成就解锁 / Boss 掉落 / 角色升级]。",
-      "type": "X",
-      "url": "https://x.com/op7418/status/2104085539419021491",
       "level": 1
     },
     {
@@ -1008,6 +996,874 @@
       "url": "https://webgl2fundamentals.org/webgl/lessons/webgl-load-obj.html",
       "author": "WebGL2 Fundamentals",
       "level": 2
+    },
+    {
+      "title": "Three.js Shadows Explained | Tutorial for Beginners! (JavaScript)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=AUF15I3sy6s",
+      "level": 2,
+      "author": "SimonDev"
+    },
+    {
+      "title": "Create 100,000+ Objects With Instancing - Three.js Instanced Rendering Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=dKg5H1OtDK8",
+      "level": 2,
+      "author": "Wael Yasmina"
+    },
+    {
+      "title": "From Blender to Three.js: The Complete Baking Guide (AO, PBR, High→Low Poly)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fBH8SYA1aTI",
+      "level": 2,
+      "author": "Wawa Sensei"
+    },
+    {
+      "title": "Better Performance With LOD (Level Of Detail) In Three.js",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=IsRBxh4Jb18",
+      "level": 2,
+      "author": "Wael Yasmina"
+    },
+    {
+      "title": "How To Create Objects On Mouse Click In Three.js",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=By9qRmcrTzs",
+      "level": 2,
+      "author": "Wael Yasmina"
+    },
+    {
+      "title": "three.js Buffergeometry -  How to Morph 3D Objects",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ZYi0xGp882I",
+      "level": 2,
+      "author": "Genka"
+    },
+    {
+      "title": "Customize ThreeJS Materials With Shaders",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=vowT_8oVFmM",
+      "level": 2,
+      "author": "arya 3d"
+    },
+    {
+      "title": "How to Load a 3D model in Three.js | GLTF/GLB Model | GLTFLoader",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=yPA2z7fl4J8",
+      "level": 2,
+      "author": "Rajat Kumar Gupta"
+    },
+    {
+      "title": "Building a Simple 3D Scene with Physics in JavaScript & Three.js",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=puDiCbrjIzc",
+      "level": 2,
+      "author": "SimonDev"
+    },
+    {
+      "title": "Three.js Project: Realistic Rendering with Environment Maps",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=JGpfwvX0iCY",
+      "level": 2,
+      "author": "Robot Bobby"
+    },
+    {
+      "title": "Three.js Crash Course for Beginners | Build a 3D Art/Project Gallery!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=HxPgbXlq1mo",
+      "level": 2,
+      "author": "Dan Greenheck"
+    },
+    {
+      "title": "three.js - Textures & Texture Mapping",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=thVl4UOQSEM",
+      "level": 2,
+      "author": "Genka"
+    },
+    {
+      "title": "TEXTURES COSA SONO e a COSA SERVONO (GUIDA DEFINITIVA di THREE.JS)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=DunDdJTQxMk",
+      "level": 2,
+      "author": "Gianluca Lomarco - Creative Developer"
+    },
+    {
+      "title": "How to Load 3D Models in FBX and OBJ File Formats - ThreeJs Tutorial #threejs #3dmodels #webar",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=IlQC97Wsv1E",
+      "level": 2,
+      "author": "Genotechies"
+    },
+    {
+      "title": "Three.js Realistic Material Reflection Tutorial in 8 Minutes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=aJun0Q0CG_A",
+      "level": 2,
+      "author": "Red Stapler"
+    },
+    {
+      "title": "Three.js Lighting Tutorial with Examples",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=bsLosbweLNE",
+      "level": 2,
+      "author": "Suboptimal Engineer"
+    },
+    {
+      "title": "Loading Models (using Three.js) - Both Static and Animated!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8n_v1aJmLmc",
+      "level": 2,
+      "author": "SimonDev"
+    },
+    {
+      "title": "Three.js: Loading Models Update",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=iPtlShz9i9A",
+      "level": 2,
+      "author": "CJ Gammon"
+    },
+    {
+      "title": "ThreeJs Tutorial: Textures",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=RSV7_f5dJhM",
+      "level": 2,
+      "author": "Robot Bobby"
+    },
+    {
+      "title": "three.js Glass Objects with Physical Material",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=q63VhC3vYI0",
+      "level": 2,
+      "author": "Genka"
+    },
+    {
+      "title": "Realistic Reflections in Three.js with Environment Mapping",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7gtrBJzm2xE",
+      "level": 2,
+      "author": "Dan Greenheck"
+    },
+    {
+      "title": "Three.js Tutorial: How to Load a Model",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ylyLefnMc1c",
+      "level": 2,
+      "author": "Robot Bobby"
+    },
+    {
+      "title": "THREE.js: Loading a Model",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Cxd2gYRrz4c",
+      "level": 2,
+      "author": "Robot Bobby"
+    },
+    {
+      "title": "WebGL2 Shaders and GLSL",
+      "type": "Course",
+      "url": "https://webgl2fundamentals.org/webgl/lessons/webgl-shaders-and-glsl.html",
+      "level": 2,
+      "author": "WebGL2 Fundamentals"
+    },
+    {
+      "title": "WebGPU WGSL",
+      "type": "Course",
+      "url": "https://webgpufundamentals.org/webgpu/lessons/webgpu-wgsl.html",
+      "level": 2,
+      "author": "WebGPU Fundamentals"
+    },
+    {
+      "title": "WebGPU Orthographic Projection",
+      "type": "Course",
+      "url": "https://webgpufundamentals.org/webgpu/lessons/webgpu-orthographic-projection.html",
+      "level": 2,
+      "author": "WebGPU Fundamentals"
+    },
+    {
+      "title": "WebGL2 Fundamentals",
+      "type": "Course",
+      "url": "https://webgl2fundamentals.org/webgl/lessons/webgl-fundamentals.html",
+      "level": 2,
+      "author": "WebGL2 Fundamentals"
+    },
+    {
+      "title": "WebGPU Perspective Projection",
+      "type": "Course",
+      "url": "https://webgpufundamentals.org/webgpu/lessons/webgpu-perspective-projection.html",
+      "level": 2,
+      "author": "WebGPU Fundamentals"
+    },
+    {
+      "title": "WebGL2 How It Works",
+      "type": "Course",
+      "url": "https://webgl2fundamentals.org/webgl/lessons/webgl-how-it-works.html",
+      "level": 2,
+      "author": "WebGL2 Fundamentals"
+    },
+    {
+      "title": "WebGPU Cameras",
+      "type": "Course",
+      "url": "https://webgpufundamentals.org/webgpu/lessons/webgpu-cameras.html",
+      "level": 2,
+      "author": "WebGPU Fundamentals"
+    },
+    {
+      "title": "WebGPU - Directional Lighting",
+      "type": "Course",
+      "url": "https://webgpufundamentals.org/webgpu/lessons/webgpu-lighting-directional.html",
+      "level": 2,
+      "author": "WebGPU Fundamentals"
+    },
+    {
+      "title": "WebGPU Post Processing - Basic CRT Effect",
+      "type": "Course",
+      "url": "https://webgpufundamentals.org/webgpu/lessons/webgpu-post-processing.html",
+      "level": 2,
+      "author": "WebGPU Fundamentals"
+    },
+    {
+      "title": "WebGPU Camera Controls",
+      "type": "Course",
+      "url": "https://webgpufundamentals.org/webgpu/lessons/webgpu-camera-controls.html",
+      "level": 2,
+      "author": "WebGPU Fundamentals"
+    },
+    {
+      "title": "WebGPU Fundamentals",
+      "type": "Course",
+      "url": "https://webgpufundamentals.org/webgpu/lessons/webgpu-fundamentals.html",
+      "level": 2,
+      "author": "WebGPU Fundamentals"
+    },
+    {
+      "title": "WebGPU Uniforms",
+      "type": "Course",
+      "url": "https://webgpufundamentals.org/webgpu/lessons/webgpu-uniforms.html",
+      "level": 2,
+      "author": "WebGPU Fundamentals"
+    },
+    {
+      "title": "WebGPU Vertex Buffers",
+      "type": "Course",
+      "url": "https://webgpufundamentals.org/webgpu/lessons/webgpu-vertex-buffers.html",
+      "level": 2,
+      "author": "WebGPU Fundamentals"
+    },
+    {
+      "title": "WebGPU Textures",
+      "type": "Course",
+      "url": "https://webgpufundamentals.org/webgpu/lessons/webgpu-textures.html",
+      "level": 2,
+      "author": "WebGPU Fundamentals"
+    },
+    {
+      "title": "WebGPU Loading Images into Textures",
+      "type": "Course",
+      "url": "https://webgpufundamentals.org/webgpu/lessons/webgpu-importing-textures.html",
+      "level": 2,
+      "author": "WebGPU Fundamentals"
+    },
+    {
+      "title": "WebGPU Cubemaps",
+      "type": "Course",
+      "url": "https://webgpufundamentals.org/webgpu/lessons/webgpu-cube-maps.html",
+      "level": 2,
+      "author": "WebGPU Fundamentals"
+    },
+    {
+      "title": "WebGPU Multisampling",
+      "type": "Course",
+      "url": "https://webgpufundamentals.org/webgpu/lessons/webgpu-multisampling.html",
+      "level": 2,
+      "author": "WebGPU Fundamentals"
+    },
+    {
+      "title": "WebGPU Transparency and Blending",
+      "type": "Course",
+      "url": "https://webgpufundamentals.org/webgpu/lessons/webgpu-transparency.html",
+      "level": 2,
+      "author": "WebGPU Fundamentals"
+    },
+    {
+      "title": "WebGPU How It Works",
+      "type": "Course",
+      "url": "https://webgpufundamentals.org/webgpu/lessons/webgpu-how-it-works.html",
+      "level": 2,
+      "author": "WebGPU Fundamentals"
+    },
+    {
+      "title": "WebGPU Matrix Stacks",
+      "type": "Course",
+      "url": "https://webgpufundamentals.org/webgpu/lessons/webgpu-matrix-stacks.html",
+      "level": 2,
+      "author": "WebGPU Fundamentals"
+    },
+    {
+      "title": "WebGPU Scene Graphs",
+      "type": "Course",
+      "url": "https://webgpufundamentals.org/webgpu/lessons/webgpu-scene-graphs.html",
+      "level": 2,
+      "author": "WebGPU Fundamentals"
+    },
+    {
+      "title": "WebGPU - Point Lighting",
+      "type": "Course",
+      "url": "https://webgpufundamentals.org/webgpu/lessons/webgpu-lighting-point.html",
+      "level": 2,
+      "author": "WebGPU Fundamentals"
+    },
+    {
+      "title": "WebGPU - Spot Lighting",
+      "type": "Course",
+      "url": "https://webgpufundamentals.org/webgpu/lessons/webgpu-lighting-spot.html",
+      "level": 2,
+      "author": "WebGPU Fundamentals"
+    },
+    {
+      "title": "WebGPU Environment Maps (reflections)",
+      "type": "Course",
+      "url": "https://webgpufundamentals.org/webgpu/lessons/webgpu-environment-maps.html",
+      "level": 2,
+      "author": "WebGPU Fundamentals"
+    },
+    {
+      "title": "WebGPU Post Processing - Image Adjustments",
+      "type": "Course",
+      "url": "https://webgpufundamentals.org/webgpu/lessons/webgpu-image-adjustments.html",
+      "level": 2,
+      "author": "WebGPU Fundamentals"
+    },
+    {
+      "title": "WebGPU Post Processing - 3d lookup table (LUT)",
+      "type": "Course",
+      "url": "https://webgpufundamentals.org/webgpu/lessons/webgpu-3dlut.html",
+      "level": 2,
+      "author": "WebGPU Fundamentals"
+    },
+    {
+      "title": "WebGPU Picking",
+      "type": "Course",
+      "url": "https://webgpufundamentals.org/webgpu/lessons/webgpu-picking.html",
+      "level": 2,
+      "author": "WebGPU Fundamentals"
+    },
+    {
+      "title": "WebGPU Compute Shaders - Image Histogram",
+      "type": "Course",
+      "url": "https://webgpufundamentals.org/webgpu/lessons/webgpu-compute-shaders-histogram.html",
+      "level": 2,
+      "author": "WebGPU Fundamentals"
+    },
+    {
+      "title": "WebGPU Speed and Optimization",
+      "type": "Course",
+      "url": "https://webgpufundamentals.org/webgpu/lessons/webgpu-optimization.html",
+      "level": 2,
+      "author": "WebGPU Fundamentals"
+    },
+    {
+      "title": "WebGPU Inter-stage Variables",
+      "type": "Course",
+      "url": "https://webgpufundamentals.org/webgpu/lessons/webgpu-inter-stage-variables.html",
+      "level": 2,
+      "author": "WebGPU Fundamentals"
+    },
+    {
+      "title": "WebGPU Storage Buffers",
+      "type": "Course",
+      "url": "https://webgpufundamentals.org/webgpu/lessons/webgpu-storage-buffers.html",
+      "level": 2,
+      "author": "WebGPU Fundamentals"
+    },
+    {
+      "title": "WebGPU Post Processing - 1D Lookup Tables (1D-LUT)",
+      "type": "Course",
+      "url": "https://webgpufundamentals.org/webgpu/lessons/webgpu-1dlut.html",
+      "level": 2,
+      "author": "WebGPU Fundamentals"
+    },
+    {
+      "title": "WebGPU Compute Shader Basics",
+      "type": "Course",
+      "url": "https://webgpufundamentals.org/webgpu/lessons/webgpu-compute-shaders.html",
+      "level": 2,
+      "author": "WebGPU Fundamentals"
+    },
+    {
+      "title": "WebGPU Storage Textures",
+      "type": "Course",
+      "url": "https://webgpufundamentals.org/webgpu/lessons/webgpu-storage-textures.html",
+      "level": 2,
+      "author": "WebGPU Fundamentals"
+    },
+    {
+      "title": "WebGPU SkyBox",
+      "type": "Course",
+      "url": "https://webgpufundamentals.org/webgpu/lessons/webgpu-skybox.html",
+      "level": 2,
+      "author": "WebGPU Fundamentals"
+    },
+    {
+      "title": "WebGPU Highlighting",
+      "type": "Course",
+      "url": "https://webgpufundamentals.org/webgpu/lessons/webgpu-highlighting.html",
+      "level": 2,
+      "author": "WebGPU Fundamentals"
+    },
+    {
+      "title": "WebGL2 - Orthographic 3D",
+      "type": "Course",
+      "url": "https://webgl2fundamentals.org/webgl/lessons/webgl-3d-orthographic.html",
+      "level": 2,
+      "author": "WebGL2 Fundamentals"
+    },
+    {
+      "title": "WebGL2 2D Matrices",
+      "type": "Course",
+      "url": "https://webgl2fundamentals.org/webgl/lessons/webgl-2d-matrices.html",
+      "level": 2,
+      "author": "WebGL2 Fundamentals"
+    },
+    {
+      "title": "WebGL2 Load Obj with Mtl",
+      "type": "Course",
+      "url": "https://webgl2fundamentals.org/webgl/lessons/webgl-load-obj-w-mtl.html",
+      "level": 2,
+      "author": "WebGL2 Fundamentals"
+    },
+    {
+      "title": "WebGL2 Planar and Perspective Projection Mapping",
+      "type": "Course",
+      "url": "https://webgl2fundamentals.org/webgl/lessons/webgl-planar-projection-mapping.html",
+      "level": 2,
+      "author": "WebGL2 Fundamentals"
+    },
+    {
+      "title": "WebGL2 Fog",
+      "type": "Course",
+      "url": "https://webgl2fundamentals.org/webgl/lessons/webgl-fog.html",
+      "level": 2,
+      "author": "WebGL2 Fundamentals"
+    },
+    {
+      "title": "WebGL2 GPGPU",
+      "type": "Course",
+      "url": "https://webgl2fundamentals.org/webgl/lessons/webgl-gpgpu.html",
+      "level": 2,
+      "author": "WebGL2 Fundamentals"
+    },
+    {
+      "title": "WebGL2 - Drawing Multiple Things",
+      "type": "Course",
+      "url": "https://webgl2fundamentals.org/webgl/lessons/webgl-drawing-multiple-things.html",
+      "level": 2,
+      "author": "WebGL2 Fundamentals"
+    },
+    {
+      "title": "WebGL2 Text - Using a Glyph Texture",
+      "type": "Course",
+      "url": "https://webgl2fundamentals.org/webgl/lessons/webgl-text-glyphs.html",
+      "level": 2,
+      "author": "WebGL2 Fundamentals"
+    },
+    {
+      "title": "WebGL2 Visualizing the Camera",
+      "type": "Course",
+      "url": "https://webgl2fundamentals.org/webgl/lessons/webgl-visualizing-the-camera.html",
+      "level": 2,
+      "author": "WebGL2 Fundamentals"
+    },
+    {
+      "title": "WebGL2 3D - Data Textures",
+      "type": "Course",
+      "url": "https://webgl2fundamentals.org/webgl/lessons/webgl-data-textures.html",
+      "level": 2,
+      "author": "WebGL2 Fundamentals"
+    },
+    {
+      "title": "WebGL2 Attributes",
+      "type": "Course",
+      "url": "https://webgl2fundamentals.org/webgl/lessons/webgl-attributes.html",
+      "level": 2,
+      "author": "WebGL2 Fundamentals"
+    },
+    {
+      "title": "WebGL2 Using 2 or More Textures",
+      "type": "Course",
+      "url": "https://webgl2fundamentals.org/webgl/lessons/webgl-2-textures.html",
+      "level": 2,
+      "author": "WebGL2 Fundamentals"
+    },
+    {
+      "title": "WebGL2 - Animation",
+      "type": "Course",
+      "url": "https://webgl2fundamentals.org/webgl/lessons/webgl-animation.html",
+      "level": 2,
+      "author": "WebGL2 Fundamentals"
+    },
+    {
+      "title": "WebGL2 Points, Lines, and Triangles",
+      "type": "Course",
+      "url": "https://webgl2fundamentals.org/webgl/lessons/webgl-points-lines-triangles.html",
+      "level": 2,
+      "author": "WebGL2 Fundamentals"
+    },
+    {
+      "title": "WebGL2 Framebuffers",
+      "type": "Course",
+      "url": "https://webgl2fundamentals.org/webgl/lessons/webgl-framebuffers.html",
+      "level": 2,
+      "author": "WebGL2 Fundamentals"
+    },
+    {
+      "title": "Generated Environment Maps in React Three Fiber and Three.js",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=15vSOupAyqk",
+      "level": 2,
+      "author": "Threeveloper"
+    },
+    {
+      "title": "Learn Three.js while building a 3D game with physics",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hBiGFpBle7E",
+      "level": 2,
+      "author": "Hunor Márton Borbély"
+    },
+    {
+      "title": "8b How to use DragControls in three.js",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=YyK6o8MhUf4",
+      "level": 2,
+      "author": "flanniganable"
+    },
+    {
+      "title": "Three.JS Orbit Controls: Zoom, Pan, Rotate [Checkers 1]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4ZgkMS5rH3E",
+      "level": 2,
+      "author": "SyntaxByte"
+    },
+    {
+      "title": "[Tutorial] Adding outline detailing to meshes in Three.js with Blender and Post-Processing.",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=AUJlkwLiciw",
+      "level": 2,
+      "author": "Angus Fan"
+    },
+    {
+      "title": "ThreeJS - Interactive Globe | Inspired by Google Maps",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=q6vyDFSS11k",
+      "level": 2,
+      "author": "Lagnesh Thakur"
+    },
+    {
+      "title": "Voxel(Minecraft Like) Geometry",
+      "type": "Course",
+      "url": "https://threejs.org/manual/pages/voxel-geometry.html",
+      "level": 2,
+      "author": "three.js"
+    },
+    {
+      "title": "Making a Game",
+      "type": "Course",
+      "url": "https://threejs.org/manual/pages/game.html",
+      "level": 2,
+      "author": "three.js"
+    },
+    {
+      "title": "Indexed Textures for Picking and Color",
+      "type": "Course",
+      "url": "https://threejs.org/manual/pages/indexed-textures.html",
+      "level": 2,
+      "author": "three.js"
+    },
+    {
+      "title": "Color Management",
+      "type": "Course",
+      "url": "https://threejs.org/manual/pages/color-management.html",
+      "level": 2,
+      "author": "three.js"
+    },
+    {
+      "title": "Three.js and Shadertoy",
+      "type": "Course",
+      "url": "https://threejs.org/manual/pages/shadertoy.html",
+      "level": 2,
+      "author": "three.js"
+    },
+    {
+      "title": "Transparency",
+      "type": "Course",
+      "url": "https://threejs.org/manual/pages/transparency.html",
+      "level": 2,
+      "author": "three.js"
+    },
+    {
+      "title": "Backgrounds and Skyboxes",
+      "type": "Course",
+      "url": "https://threejs.org/manual/pages/backgrounds.html",
+      "level": 2,
+      "author": "three.js"
+    },
+    {
+      "title": "How to update Things",
+      "type": "Course",
+      "url": "https://threejs.org/manual/pages/how-to-update-things.html",
+      "level": 2,
+      "author": "three.js"
+    },
+    {
+      "title": "How to use Post Processing",
+      "type": "Course",
+      "url": "https://threejs.org/manual/pages/how-to-use-post-processing.html",
+      "level": 2,
+      "author": "three.js"
+    },
+    {
+      "title": "Animation System",
+      "type": "Course",
+      "url": "https://threejs.org/manual/pages/animation-system.html",
+      "level": 2,
+      "author": "three.js"
+    },
+    {
+      "title": "[ TUTORIAL ] THREEJS Particle System",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0zPSfCvUoQ4",
+      "level": 2,
+      "author": "Anderson Mancini - Threejs Creative Developer"
+    },
+    {
+      "title": "Three.js Raycaster Tutorial | How to Handle Mouse Input in Three.js",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=CbUhot3K-gc",
+      "level": 2,
+      "author": "Suboptimal Engineer"
+    },
+    {
+      "title": "Three.js in practice - Procedural Map - tutorial for beginners 2022 - part 1",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=HsCYEA_UuZA",
+      "level": 2,
+      "author": "Irradiance"
+    },
+    {
+      "title": "EASY THREE.JS TUTORIAL | Build your first three.js game",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Sv8z__KiR5Y",
+      "level": 2,
+      "author": "lowpolyprincess"
+    },
+    {
+      "title": "Intermediate Three.js Tutorial: Make a Globe with Custom Shaders",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=vM8M4QloVL0",
+      "level": 2,
+      "author": "Chris Courses"
+    },
+    {
+      "title": "Three.js Drag and Drop Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=gEZcJ3GufmE",
+      "level": 2,
+      "author": "Learn Threejs"
+    },
+    {
+      "title": "Three.js Texture Mapping Tutorial | How to Add Textures to 3D Geometry",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=vLz2Rk1r_gQ",
+      "level": 2,
+      "author": "Suboptimal Engineer"
+    },
+    {
+      "title": "3D Chess App with Three.js | Code Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=5M7i3AfezkE",
+      "level": 2,
+      "author": "RainDust"
+    },
+    {
+      "title": "Three.js  Post Processing Tutorial | Easy & Quick for Beginners (JavaScript)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_da8WNeZZ4w",
+      "level": 2,
+      "author": "SimonDev"
+    },
+    {
+      "title": "Learn Three.js: Animated Text Effects",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=a7qmBRAXqCY",
+      "level": 2,
+      "author": "Robot Bobby"
+    },
+    {
+      "title": "Custom BufferGeometry",
+      "type": "Course",
+      "url": "https://threejs.org/manual/pages/custom-buffergeometry.html",
+      "level": 2,
+      "author": "three.js"
+    },
+    {
+      "title": "Loading a .OBJ File",
+      "type": "Course",
+      "url": "https://threejs.org/manual/pages/load-obj.html",
+      "level": 2,
+      "author": "three.js"
+    },
+    {
+      "title": "Aligning HTML Elements to 3D",
+      "type": "Course",
+      "url": "https://threejs.org/manual/pages/align-html-elements-to-3d.html",
+      "level": 2,
+      "author": "three.js"
+    },
+    {
+      "title": "Primitives",
+      "type": "Course",
+      "url": "https://threejs.org/manual/pages/primitives.html",
+      "level": 2,
+      "author": "three.js"
+    },
+    {
+      "title": "Canvas Textures",
+      "type": "Course",
+      "url": "https://threejs.org/manual/pages/canvas-textures.html",
+      "level": 2,
+      "author": "three.js"
+    },
+    {
+      "title": "Billboards",
+      "type": "Course",
+      "url": "https://threejs.org/manual/pages/billboards.html",
+      "level": 2,
+      "author": "three.js"
+    },
+    {
+      "title": "Materials",
+      "type": "Course",
+      "url": "https://threejs.org/manual/pages/materials.html",
+      "level": 2,
+      "author": "three.js"
+    },
+    {
+      "title": "Render Targets",
+      "type": "Course",
+      "url": "https://threejs.org/manual/pages/rendertargets.html",
+      "level": 2,
+      "author": "three.js"
+    },
+    {
+      "title": "Three.js Postprocessing Effect Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=jmld3mIKBIo",
+      "level": 2,
+      "author": "Red Stapler"
+    },
+    {
+      "title": "Writing a Particle System (using Three.js)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=OFqENgtqRAY",
+      "level": 2,
+      "author": "SimonDev"
+    },
+    {
+      "title": "How to create a 3D product configurator in three.js/r3f - beginner friendly!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=NNTxgoxT9aY",
+      "level": 2,
+      "author": "Mark Nguyen"
+    },
+    {
+      "title": "Creating a 3D Paint App in JavaScript | Three.js Raycasting Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=oNXw5zQiIbY",
+      "level": 2,
+      "author": "Dan Greenheck"
+    },
+    {
+      "title": "24b How to make a river three.js",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=FT1O2G55yS8",
+      "level": 2,
+      "author": "flanniganable"
+    },
+    {
+      "title": "Create a 3D Globe with Three.js",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=f4zncVufL_I",
+      "level": 2,
+      "author": "Robot Bobby"
+    },
+    {
+      "title": "WebGL2 Shadows",
+      "type": "Course",
+      "url": "https://webgl2fundamentals.org/webgl/lessons/webgl-shadows.html",
+      "level": 2,
+      "author": "WebGL2 Fundamentals"
+    },
+    {
+      "title": "WebGL2 Textures",
+      "type": "Course",
+      "url": "https://webgl2fundamentals.org/webgl/lessons/webgl-3d-textures.html",
+      "level": 2,
+      "author": "WebGL2 Fundamentals"
+    },
+    {
+      "title": "WebGL2 Skinning",
+      "type": "Course",
+      "url": "https://webgl2fundamentals.org/webgl/lessons/webgl-skinning.html",
+      "level": 2,
+      "author": "WebGL2 Fundamentals"
+    },
+    {
+      "title": "WebGL2 Picking",
+      "type": "Course",
+      "url": "https://webgl2fundamentals.org/webgl/lessons/webgl-picking.html",
+      "level": 2,
+      "author": "WebGL2 Fundamentals"
+    },
+    {
+      "title": "WebGL2 Multiple Views, Multiple Canvases",
+      "type": "Course",
+      "url": "https://webgl2fundamentals.org/webgl/lessons/webgl-multiple-views.html",
+      "level": 2,
+      "author": "WebGL2 Fundamentals"
+    },
+    {
+      "title": "WebGL2 Optimization - Instanced Drawing",
+      "type": "Course",
+      "url": "https://webgl2fundamentals.org/webgl/lessons/webgl-instanced-drawing.html",
+      "level": 2,
+      "author": "WebGL2 Fundamentals"
+    },
+    {
+      "title": "WebGL2 3D Perspective Correct Texture Mapping",
+      "type": "Course",
+      "url": "https://webgl2fundamentals.org/webgl/lessons/webgl-3d-perspective-correct-texturemapping.html",
+      "level": 2,
+      "author": "WebGL2 Fundamentals"
+    },
+    {
+      "title": "WebGL2 Environment Maps (reflections)",
+      "type": "Course",
+      "url": "https://webgl2fundamentals.org/webgl/lessons/webgl-environment-maps.html",
+      "level": 2,
+      "author": "WebGL2 Fundamentals"
+    },
+    {
+      "title": "WebGL2 SkyBox",
+      "type": "Course",
+      "url": "https://webgl2fundamentals.org/webgl/lessons/webgl-skybox.html",
+      "level": 2,
+      "author": "WebGL2 Fundamentals"
+    },
+    {
+      "title": "WebGL2 Cubemaps",
+      "type": "Course",
+      "url": "https://webgl2fundamentals.org/webgl/lessons/webgl-cube-maps.html",
+      "level": 2,
+      "author": "WebGL2 Fundamentals"
     }
   ]
 }

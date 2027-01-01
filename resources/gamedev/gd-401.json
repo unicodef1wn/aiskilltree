@@ -863,6 +863,412 @@
       "url": "https://dev.epicgames.com/documentation/unreal-engine/custom-navigation-areas-and-query-filters-quick-start-in-unreal-engine?lang=en-US",
       "author": "Epic Games",
       "level": 2
+    },
+    {
+      "title": "Enemy AI in Unity",
+      "type": "Article",
+      "url": "https://gamedevbeginner.com/enemy-ai-in-unity/",
+      "level": 2,
+      "author": "gamedevbeginner.com"
+    },
+    {
+      "title": "CubeTrack: Deep RL for Active Tracking with Unity and ML-Agents",
+      "type": "Article",
+      "url": "https://medium.com/data-science/cubetrack-deep-rl-for-active-tracking-with-unity-ml-agents-6b92d58acb5d",
+      "level": 2,
+      "author": "medium.com"
+    },
+    {
+      "title": "Build Your Own RL Environments with Unity ML Agents",
+      "type": "Article",
+      "url": "https://marksaroufim.medium.com/building-your-own-game-simulations-for-reinforcement-learning-with-unity-ml-agents-a-code-deep-e69a7bbc601e",
+      "level": 2,
+      "author": "marksaroufim.medium.com"
+    },
+    {
+      "title": "Blueprint Behavior Tree Tutorial",
+      "type": "Article",
+      "url": "https://unrealcommunity.wiki/blueprint-behavior-tree-tutorial-5hggclgn",
+      "level": 2,
+      "author": "unrealcommunity.wiki"
+    },
+    {
+      "title": "Imitation Learning in Game Development",
+      "type": "Article",
+      "url": "https://medium.com/%40pmchrist/imitation-learning-in-game-development-759d70998f69",
+      "level": 2,
+      "author": "medium.com"
+    },
+    {
+      "title": "Spatial Intelligence: Mastering EQS in Unreal Engine 5, Part 1",
+      "type": "Article",
+      "url": "https://medium.com/%40gaetano.tonzuso/spatial-intelligence-mastering-the-environment-query-system-eqs-in-unreal-engine-5-part-1-abb2f2716d24",
+      "level": 2,
+      "author": "medium.com"
+    },
+    {
+      "title": "Setting Up Unity ML Agents with Ray and Stable Baselines",
+      "type": "Article",
+      "url": "https://medium.com/aureliantactics/setting-up-unity-ml-agents-with-ray-and-stable-baselines-e4e2a72dd1b4",
+      "level": 2,
+      "author": "medium.com"
+    },
+    {
+      "title": "Curriculum Learning With Unity ML-Agents",
+      "type": "Article",
+      "url": "https://medium.com/data-science/curriculum-learning-with-unity-ml-agents-c8e7a1aa5415",
+      "level": 2,
+      "author": "medium.com"
+    },
+    {
+      "title": "PPO algorithm with custom RL environment made with Unity engine",
+      "type": "Article",
+      "url": "https://medium.com/analytics-vidhya/ppo-algorithm-with-custom-rl-environment-made-with-unity-engine-effed6d98b9d",
+      "level": 2,
+      "author": "medium.com"
+    },
+    {
+      "title": "Building the Brain: AI Controllers, Behavior Trees, and Blackboards in Unreal Engine 5 C++",
+      "type": "Article",
+      "url": "https://medium.com/%40gaetano.tonzuso/building-the-brain-ai-controllers-behavior-trees-and-blackboards-in-unreal-engine-5-c-007f5dc789f0",
+      "level": 2,
+      "author": "medium.com"
+    },
+    {
+      "title": "Navigating through Unity’s ML Agent’s environment using DQN",
+      "type": "Article",
+      "url": "https://medium.com/%40amresh.venugopal/navigating-through-unitys-ml-agent-s-environment-using-dqn-2d8124b5df2e",
+      "level": 2,
+      "author": "medium.com"
+    },
+    {
+      "title": "Learning Unreal: Setting Up AI Controllers and Pathfinding",
+      "type": "Article",
+      "url": "https://medium.com/%40lemapp09/learning-unreal-setting-up-ai-controllers-and-pathfinding-9a6209635756",
+      "level": 2,
+      "author": "medium.com"
+    },
+    {
+      "title": "Building an Intelligent Maze Navigator in Unity Using ML-Agents",
+      "type": "Article",
+      "url": "https://medium.com/%40mxguleria/building-an-intelligent-maze-navigator-in-unity-using-ml-agents-563899f3fbc9",
+      "level": 2,
+      "author": "medium.com"
+    },
+    {
+      "title": "JellyZen: Unity ML Agents Reinforcement Learning, Part 3",
+      "type": "Article",
+      "url": "https://medium.com/%40TCWicks/jellyzen-unity-ml-agents-reinforcement-learning-for-an-asymmetric-adversarial-simulation-part-3-437a74653269",
+      "level": 2,
+      "author": "medium.com"
+    },
+    {
+      "title": "Diving deeper into Unity-ML Agents",
+      "type": "Article",
+      "url": "https://medium.com/data-science/diving-deeper-into-unity-ml-agents-e1667f869dc3",
+      "level": 2,
+      "author": "medium.com"
+    },
+    {
+      "title": "Self-Play: a classic technique to train competitive agents in adversarial games · Hugging Face",
+      "type": "Course",
+      "url": "https://huggingface.co/learn/deep-rl-course/unit7/self-play",
+      "level": 2,
+      "author": "Hugging Face"
+    },
+    {
+      "title": "Unity NPC AI: Build Sight and Hearing Senses | Part I | GameDev.tv",
+      "type": "Article",
+      "url": "https://gamedev.tv/articles/how-to-make-ai-sentient-in-unity",
+      "level": 2,
+      "author": "gamedev.tv"
+    },
+    {
+      "title": "UE5 Behavior Tree Patrol Basics | Rambod Dev",
+      "type": "Article",
+      "url": "https://rambod.net/tutorial/ue5-behavior-tree-patrol-basics",
+      "level": 2,
+      "author": "rambod.net"
+    },
+    {
+      "title": "UE5 Enemy AI Setup with Sight | Rambod Dev",
+      "type": "Course",
+      "url": "https://rambod.net/tutorial/ue5-enemy-ai-setup-with-sight",
+      "level": 2,
+      "author": "Rambod Dev"
+    },
+    {
+      "title": "ML-Agents Platformer: Simple Coin Collector — Immersive Limit",
+      "type": "Course",
+      "url": "https://www.immersivelimit.com/tutorials/ml-agents-platformer-simple-coin-collector",
+      "level": 2,
+      "author": "Immersive Limit"
+    },
+    {
+      "title": "Objects and Components | Arm Learning Paths",
+      "type": "Course",
+      "url": "https://learn.arm.com/learning-paths/mobile-graphics-and-gaming/using_unity_machine_learning_agents/07-objects-and-components/",
+      "level": 2,
+      "author": "Arm"
+    },
+    {
+      "title": "UE5 AI Patrol Paths and NavMesh | Rambod Dev",
+      "type": "Course",
+      "url": "https://rambod.net/tutorial/ue5-ai-patrol-paths-and-navmesh",
+      "level": 2,
+      "author": "Rambod Dev"
+    },
+    {
+      "title": "UE5 AI Chase and Forget System | Rambod Dev",
+      "type": "Course",
+      "url": "https://rambod.net/tutorial/ue5-ai-chase-and-forget-system",
+      "level": 2,
+      "author": "Rambod Dev"
+    },
+    {
+      "title": "ML-Agents Platformer: Visual Coin Collector — Immersive Limit",
+      "type": "Course",
+      "url": "https://www.immersivelimit.com/tutorials/ml-agents-camera-vision-coin-collector",
+      "level": 2,
+      "author": "Immersive Limit"
+    },
+    {
+      "title": "Unity AI Development: A Finite-state Machine Tutorial | Toptal®",
+      "type": "Article",
+      "url": "https://www.toptal.com/developers/unity/unity-ai-development-finite-state-machine-tutorial",
+      "level": 2,
+      "author": "www.toptal.com"
+    },
+    {
+      "title": "Unity NPC AI: Patrol, Chase and Investigate | Part II | GameDev.tv",
+      "type": "Article",
+      "url": "https://gamedev.tv/articles/how-to-make-ai-sentient-in-unity-part-ii",
+      "level": 2,
+      "author": "gamedev.tv"
+    },
+    {
+      "title": "Jack McKew's Blog – Reinforcement Learning in Unity",
+      "type": "Article",
+      "url": "https://jackmckew.dev/reinforcement-learning-in-unity",
+      "level": 2,
+      "author": "jackmckew.dev"
+    },
+    {
+      "title": "UE5 AI Distraction System with Hearing | Rambod Dev",
+      "type": "Course",
+      "url": "https://rambod.net/tutorial/ue5-ai-distraction-system-with-hearing",
+      "level": 2,
+      "author": "Rambod Dev"
+    },
+    {
+      "title": "Training our ML agents | Arm Learning Paths",
+      "type": "Course",
+      "url": "https://learn.arm.com/learning-paths/mobile-graphics-and-gaming/using_unity_machine_learning_agents/08-training-our-ml-agents/",
+      "level": 2,
+      "author": "Arm"
+    },
+    {
+      "title": "ML-Agents Platformer: Curriculum Training for an Advanced Puzzle — Immersive Limit",
+      "type": "Course",
+      "url": "https://www.immersivelimit.com/tutorials/ml-agents-platformer-curriculum-training-for-an-advanced-puzzle",
+      "level": 2,
+      "author": "Immersive Limit"
+    },
+    {
+      "title": "The Unity project | Arm Learning Paths",
+      "type": "Course",
+      "url": "https://learn.arm.com/learning-paths/mobile-graphics-and-gaming/using_unity_machine_learning_agents/06-the-unity-project/",
+      "level": 2,
+      "author": "Arm"
+    },
+    {
+      "title": "Build a reinforcement learning environment using Unity ML-Agents",
+      "type": "Article",
+      "url": "https://medium.com/coder-one/build-a-reinforcement-learning-environment-using-unity-ml-agents-706c70e9bf30",
+      "level": 2,
+      "author": "medium.com"
+    },
+    {
+      "title": "FSM in Unity to Create Smart AI",
+      "type": "Article",
+      "url": "https://dennisse-pd.medium.com/fsm-in-unity-to-create-smart-ai-91d310f6c1a3",
+      "level": 2,
+      "author": "dennisse-pd.medium.com"
+    },
+    {
+      "title": "Proximal Policy Optimization (PPO) with Unity ML-Agents",
+      "type": "Article",
+      "url": "https://medium.com/coder-one/proximal-policy-optimization-ppo-with-unity-ml-agents-491669a4a16f",
+      "level": 2,
+      "author": "medium.com"
+    },
+    {
+      "title": "Training ML-Agents - Unity ML-Agents Toolkit",
+      "type": "Article",
+      "url": "https://unity-technologies.github.io/ml-agents/Training-ML-Agents/",
+      "level": 2,
+      "author": "Unity Technologies"
+    },
+    {
+      "title": "Making a New Learning Environment - Unity ML-Agents Toolkit",
+      "type": "Article",
+      "url": "https://unity-technologies.github.io/ml-agents/Learning-Environment-Create-New/",
+      "level": 2,
+      "author": "Unity Technologies"
+    },
+    {
+      "title": "An introduction to machine learning with Unity ML-Agents | Coder One",
+      "type": "Article",
+      "url": "https://www.coderone.dev/blog/introduction-to-unity-ml-agents/",
+      "level": 2,
+      "author": "www.coderone.dev"
+    },
+    {
+      "title": "Agents - Unity ML-Agents Toolkit",
+      "type": "Article",
+      "url": "https://unity-technologies.github.io/ml-agents/Learning-Environment-Design-Agents/",
+      "level": 2,
+      "author": "Unity Technologies"
+    },
+    {
+      "title": "Competitive self-play with Unity ML-Agents | Coder One",
+      "type": "Article",
+      "url": "https://www.coderone.dev/blog/competitive-self-play-unity-ml-agents/",
+      "level": 2,
+      "author": "www.coderone.dev"
+    },
+    {
+      "title": "Using an Environment Executable - Unity ML-Agents Toolkit",
+      "type": "Article",
+      "url": "https://unity-technologies.github.io/ml-agents/Learning-Environment-Executable/",
+      "level": 2,
+      "author": "Unity Technologies"
+    },
+    {
+      "title": "External StateTree Quick Start Guide | Unreal Engine 5.9 Documentation | Epic Developer Community",
+      "type": "Article",
+      "url": "https://dev.epicgames.com/documentation/unreal-engine/external-statetree-quick-start-guide",
+      "level": 2,
+      "author": "Epic Games"
+    },
+    {
+      "title": "Design reinforcement learning agents using Unity ML-Agents | Coder One",
+      "type": "Article",
+      "url": "https://www.coderone.dev/blog/designing-reinforcement-learning-agents-using-unity-ml-agents/",
+      "level": 2,
+      "author": "www.coderone.dev"
+    },
+    {
+      "title": "Custom Trainer Plugin - Unity ML-Agents Toolkit",
+      "type": "Article",
+      "url": "https://unity-technologies.github.io/ml-agents/Tutorial-Custom-Trainer-Plugin/",
+      "level": 2,
+      "author": "Unity Technologies"
+    },
+    {
+      "title": "Using TensorBoard to Observe Training - Unity ML-Agents Toolkit",
+      "type": "Article",
+      "url": "https://unity-technologies.github.io/ml-agents/Using-Tensorboard/",
+      "level": 2,
+      "author": "Unity Technologies"
+    },
+    {
+      "title": "ml-agents/com.unity.ml-agents/Documentation~/Training-ML-Agents.md at develop · Unity-Technologies/ml-agents · GitHub",
+      "type": "Course",
+      "url": "https://github.com/Unity-Technologies/ml-agents/blob/develop/com.unity.ml-agents/Documentation~/Training-ML-Agents.md",
+      "level": 2,
+      "author": "Unity Technologies"
+    },
+    {
+      "title": "ml-agents/com.unity.ml-agents/Documentation~/Learning-Environment-Design-Agents.md at develop · Unity-Technologies/ml-agents · GitHub",
+      "type": "Course",
+      "url": "https://github.com/Unity-Technologies/ml-agents/blob/develop/com.unity.ml-agents/Documentation~/Learning-Environment-Design-Agents.md",
+      "level": 2,
+      "author": "Unity Technologies"
+    },
+    {
+      "title": "ml-agents/com.unity.ml-agents/Documentation~/Python-Gym-API.md at develop · Unity-Technologies/ml-agents · GitHub",
+      "type": "Course",
+      "url": "https://github.com/Unity-Technologies/ml-agents/blob/develop/com.unity.ml-agents/Documentation~/Python-Gym-API.md",
+      "level": 2,
+      "author": "Unity Technologies"
+    },
+    {
+      "title": "Locomotion Based Blending in Unreal Engine | Unreal Engine 5.9 Documentation | Epic Developer Community",
+      "type": "Course",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/locomotion-based-blending-in-unreal-engine",
+      "level": 2,
+      "author": "Epic Games"
+    },
+    {
+      "title": "Using Avoidance With the Navigation System in Unreal Engine | Unreal Engine 5.9 Documentation | Epic Developer Community",
+      "type": "Course",
+      "url": "https://dev.epicgames.com/documentation/unreal-engine/using-avoidance-with-the-navigation-system-in-unreal-engine",
+      "level": 2,
+      "author": "Epic Games"
+    },
+    {
+      "title": "Basic Navigation in Unreal Engine | Unreal Engine 5.9 Documentation | Epic Developer Community",
+      "type": "Course",
+      "url": "https://dev.epicgames.com/documentation/unreal-engine/basic-navigation-in-unreal-engine",
+      "level": 2,
+      "author": "Epic Games"
+    },
+    {
+      "title": "Animation in Lyra Sample Game in Unreal Engine  | Unreal Engine 5.9 Documentation | Epic Developer Community",
+      "type": "Course",
+      "url": "https://dev.epicgames.com/documentation/unreal-engine/animation-in-lyra-sample-game-in-unreal-engine",
+      "level": 2,
+      "author": "Epic Games"
+    },
+    {
+      "title": "Unity NavMesh - Unity Learn",
+      "type": "Course",
+      "url": "https://learn.unity.com/course/navigation/tutorial/unity-navmesh",
+      "level": 2,
+      "author": "Unity Technologies"
+    },
+    {
+      "title": "ml-agents/docs/Learning-Environment-Create-New.md at main · Unity-Technologies/ml-agents · GitHub",
+      "type": "Course",
+      "url": "https://github.com/Unity-Technologies/ml-agents/blob/main/docs/Learning-Environment-Create-New.md",
+      "level": 2,
+      "author": "Unity Technologies"
+    },
+    {
+      "title": "AI Perception in Unreal Engine | Unreal Engine 5.9 Documentation | Epic Developer Community",
+      "type": "Docs",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/ai-perception-in-unreal-engine",
+      "level": 2,
+      "author": "Epic Games"
+    },
+    {
+      "title": "ml-agents/docs/Getting-Started.md at main · Unity-Technologies/ml-agents · GitHub",
+      "type": "Course",
+      "url": "https://github.com/Unity-Technologies/ml-agents/blob/master/docs/Getting-Started.md",
+      "level": 2,
+      "author": "Unity Technologies"
+    },
+    {
+      "title": "Behavior Tree in Unreal Engine - User Guide | Unreal Engine 5.9 Documentation | Epic Developer Community",
+      "type": "Docs",
+      "url": "https://dev.epicgames.com/documentation/unreal-engine/behavior-tree-in-unreal-engine-user-guide?lang=en-US",
+      "level": 2,
+      "author": "Epic Games"
+    },
+    {
+      "title": "Overview of how to modify the Navigation Mesh in Unreal Engine | Unreal Engine 5.9 Documentation | Epic Developer Community",
+      "type": "Docs",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/overview-of-how-to-modify-the-navigation-mesh-in-unreal-engine",
+      "level": 2,
+      "author": "Epic Games"
+    },
+    {
+      "title": "Enemy Characters in Parrot for Unreal Engine | Unreal Engine 5.9 Documentation | Epic Developer Community",
+      "type": "Docs",
+      "url": "https://dev.epicgames.com/documentation/unreal-engine/enemy-characters-in-parrot-for-unreal-engine",
+      "level": 2,
+      "author": "Epic Games"
     }
   ]
 }

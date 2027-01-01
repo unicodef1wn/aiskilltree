@@ -986,36 +986,6 @@
       "level": 1
     },
     {
-      "title": "Ad Blocking Guide",
-      "type": "Article",
-      "url": "https://ai-privacy-tools.vercel.app/anti-chat-control/adblockers",
-      "level": 1
-    },
-    {
-      "title": "Privacy Browsers Guide",
-      "type": "Article",
-      "url": "https://ai-privacy-tools.vercel.app/anti-chat-control/privacy-browsers",
-      "level": 1
-    },
-    {
-      "title": "Hardening Guide",
-      "type": "Article",
-      "url": "https://ai-privacy-tools.vercel.app/anti-chat-control/privacy-browsers/firefox",
-      "level": 1
-    },
-    {
-      "title": "Email Privacy Guide",
-      "type": "Article",
-      "url": "https://ai-privacy-tools.vercel.app/anti-chat-control/email-privacy",
-      "level": 1
-    },
-    {
-      "title": "Self-Hosted AI Guide",
-      "type": "Article",
-      "url": "https://ai-privacy-tools.vercel.app/self-hosted-ai",
-      "level": 1
-    },
-    {
       "title": "Privacy Guides",
       "type": "Article",
       "url": "https://privacyguides.org",
@@ -1729,6 +1699,468 @@
       "url": "https://docs.langchain.com/langsmith/run-evaluation-from-playground",
       "author": "LangChain",
       "level": 2
+    },
+    {
+      "title": "Train, Validate, Test",
+      "type": "Docs",
+      "url": "https://mlbook.explained.ai/bulldozer-testing.html",
+      "level": 3,
+      "author": "Parr and Howard"
+    },
+    {
+      "title": "How to build an LLM evaluation framework | Attempts",
+      "type": "Docs",
+      "url": "https://attempts.ai/learn/llm-evaluation-framework/",
+      "level": 3,
+      "author": "Attempts Learning"
+    },
+    {
+      "title": "Modeling and Evaluation – Introduction to Machine Learning",
+      "type": "Docs",
+      "url": "https://ai.buas.nl/open-courses/introduction-to-ml/modules/3_modeling_and_evaluation/1_self_study/01_modeling_and_evaluation.html",
+      "level": 2,
+      "author": "Breda University of Applied Sciences"
+    },
+    {
+      "title": "5.6. Model Evaluation: How Good Is Our Model? — Introduction to Real World Data Science",
+      "type": "Docs",
+      "url": "https://dssdecal.org/textbook/chapters/fa26/model-evaluation.html",
+      "level": 2,
+      "author": "UC Berkeley Data Science Student Society"
+    },
+    {
+      "title": "LLM-as-a-judge: biases, calibration and agreement | Attempts",
+      "type": "Docs",
+      "url": "https://attempts.ai/learn/llm-as-a-judge/",
+      "level": 3,
+      "author": "Attempts Learning"
+    },
+    {
+      "title": "Linear Regression – Introduction to Machine Learning",
+      "type": "Docs",
+      "url": "https://ai.buas.nl/open-courses/introduction-to-ml/modules/3_modeling_and_evaluation/1_self_study/02_linear_regression.html",
+      "level": 2,
+      "author": "Breda University of Applied Sciences"
+    },
+    {
+      "title": "How to evaluate RAG pipelines and AI agents | Attempts",
+      "type": "Docs",
+      "url": "https://attempts.ai/learn/evaluate-rag-and-agents/",
+      "level": 3,
+      "author": "Attempts Learning"
+    },
+    {
+      "title": "Logistic Regression – Introduction to Machine Learning",
+      "type": "Docs",
+      "url": "https://ai.buas.nl/open-courses/introduction-to-ml/modules/3_modeling_and_evaluation/1_self_study/03_logistic_regression.html",
+      "level": 2,
+      "author": "Breda University of Applied Sciences"
+    },
+    {
+      "title": "Measure whether fine-tuning improved your model | Attempts",
+      "type": "Docs",
+      "url": "https://attempts.ai/learn/measure-fine-tuning-improvement/",
+      "level": 3,
+      "author": "Attempts Learning"
+    },
+    {
+      "title": "Why is my fine-tuned model worse than the base model? | Attempts",
+      "type": "Docs",
+      "url": "https://attempts.ai/learn/fine-tuned-model-worse-than-base-model/",
+      "level": 3,
+      "author": "Attempts Learning"
+    },
+    {
+      "title": "Classification – Introduction to Machine Learning",
+      "type": "Docs",
+      "url": "https://ai.buas.nl/open-courses/introduction-to-ml/modules/3_modeling_and_evaluation/2_datalab/01_classification.html",
+      "level": 3,
+      "author": "Breda University of Applied Sciences"
+    },
+    {
+      "title": "Fine-tuned LLM won't stop generating: causes and fixes | Attempts",
+      "type": "Docs",
+      "url": "https://attempts.ai/learn/fine-tuned-model-wont-stop-generating/",
+      "level": 3,
+      "author": "Attempts Learning"
+    },
+    {
+      "title": "Clustering – Introduction to Machine Learning",
+      "type": "Docs",
+      "url": "https://ai.buas.nl/open-courses/introduction-to-ml/modules/3_modeling_and_evaluation/2_datalab/03_clustering.html",
+      "level": 3,
+      "author": "Breda University of Applied Sciences"
+    },
+    {
+      "title": "Regression – Introduction to Machine Learning",
+      "type": "Docs",
+      "url": "https://ai.buas.nl/open-courses/introduction-to-ml/modules/3_modeling_and_evaluation/2_datalab/02_regression.html",
+      "level": 3,
+      "author": "Breda University of Applied Sciences"
+    },
+    {
+      "title": "LLM-as-a-judge: a complete guide to using LLMs for evaluations",
+      "type": "Docs",
+      "url": "https://www.evidentlyai.com/llm-guide/llm-as-a-judge",
+      "level": 3,
+      "author": "Evidently AI"
+    },
+    {
+      "title": "LLM evaluation: a beginner's guide",
+      "type": "Docs",
+      "url": "https://www.evidentlyai.com/llm-guide/llm-evaluation",
+      "level": 3,
+      "author": "Evidently AI"
+    },
+    {
+      "title": "LLM evaluation metrics and methods",
+      "type": "Docs",
+      "url": "https://www.evidentlyai.com/llm-guide/llm-evaluation-metrics",
+      "level": 3,
+      "author": "Evidently AI"
+    },
+    {
+      "title": "30 LLM evaluation benchmarks and how they work",
+      "type": "Docs",
+      "url": "https://www.evidentlyai.com/llm-guide/llm-benchmarks",
+      "level": 3,
+      "author": "Evidently AI"
+    },
+    {
+      "title": "A complete guide to RAG evaluation: metrics, testing and best practices",
+      "type": "Docs",
+      "url": "https://www.evidentlyai.com/llm-guide/rag-evaluation",
+      "level": 3,
+      "author": "Evidently AI"
+    },
+    {
+      "title": "10 metrics to evaluate recommender and ranking systems",
+      "type": "Docs",
+      "url": "https://www.evidentlyai.com/ranking-metrics/evaluating-recommender-systems",
+      "level": 3,
+      "author": "Evidently AI"
+    },
+    {
+      "title": "Precision and recall at K in ranking and recommendations",
+      "type": "Docs",
+      "url": "https://www.evidentlyai.com/ranking-metrics/precision-recall-at-k",
+      "level": 3,
+      "author": "Evidently AI"
+    },
+    {
+      "title": "Mean Average Precision (MAP) in ranking and recommendations",
+      "type": "Docs",
+      "url": "https://www.evidentlyai.com/ranking-metrics/mean-average-precision-map",
+      "level": 3,
+      "author": "Evidently AI"
+    },
+    {
+      "title": "Normalized Discounted Cumulative Gain (NDCG) explained",
+      "type": "Docs",
+      "url": "https://www.evidentlyai.com/ranking-metrics/ndcg-metric",
+      "level": 3,
+      "author": "Evidently AI"
+    },
+    {
+      "title": "Mean Reciprocal Rank (MRR) explained",
+      "type": "Docs",
+      "url": "https://www.evidentlyai.com/ranking-metrics/mean-reciprocal-rank-mrr",
+      "level": 3,
+      "author": "Evidently AI"
+    },
+    {
+      "title": "Lecture 10: Testing & Explainability - The Full Stack",
+      "type": "Docs",
+      "url": "https://fullstackdeeplearning.com/spring2021/lecture-10/",
+      "level": 3,
+      "author": "Full Stack Deep Learning"
+    },
+    {
+      "title": "14  LIME – Interpretable Machine Learning",
+      "type": "Docs",
+      "url": "https://christophm.github.io/interpretable-ml-book/lime.html",
+      "level": 3,
+      "author": "Christoph Molnar"
+    },
+    {
+      "title": "15  Counterfactual Explanations – Interpretable Machine Learning",
+      "type": "Docs",
+      "url": "https://christophm.github.io/interpretable-ml-book/counterfactual.html",
+      "level": 3,
+      "author": "Christoph Molnar"
+    },
+    {
+      "title": "16  Scoped Rules (Anchors) – Interpretable Machine Learning",
+      "type": "Docs",
+      "url": "https://christophm.github.io/interpretable-ml-book/anchors.html",
+      "level": 3,
+      "author": "Christoph Molnar"
+    },
+    {
+      "title": "18  SHAP – Interpretable Machine Learning",
+      "type": "Docs",
+      "url": "https://christophm.github.io/interpretable-ml-book/shap.html",
+      "level": 3,
+      "author": "Christoph Molnar"
+    },
+    {
+      "title": "19  Partial Dependence Plot (PDP) – Interpretable Machine Learning",
+      "type": "Docs",
+      "url": "https://christophm.github.io/interpretable-ml-book/pdp.html",
+      "level": 3,
+      "author": "Christoph Molnar"
+    },
+    {
+      "title": "20  Accumulated Local Effects (ALE) – Interpretable Machine Learning",
+      "type": "Docs",
+      "url": "https://christophm.github.io/interpretable-ml-book/ale.html",
+      "level": 3,
+      "author": "Christoph Molnar"
+    },
+    {
+      "title": "23  Permutation Feature Importance – Interpretable Machine Learning",
+      "type": "Docs",
+      "url": "https://christophm.github.io/interpretable-ml-book/feature-importance.html",
+      "level": 3,
+      "author": "Christoph Molnar"
+    },
+    {
+      "title": "26  Prototypes and Criticisms – Interpretable Machine Learning",
+      "type": "Docs",
+      "url": "https://christophm.github.io/interpretable-ml-book/proto.html",
+      "level": 3,
+      "author": "Christoph Molnar"
+    },
+    {
+      "title": "31  Influential Instances – Interpretable Machine Learning",
+      "type": "Docs",
+      "url": "https://christophm.github.io/interpretable-ml-book/influential.html",
+      "level": 3,
+      "author": "Christoph Molnar"
+    },
+    {
+      "title": "21  Feature Interaction – Interpretable Machine Learning",
+      "type": "Docs",
+      "url": "https://christophm.github.io/interpretable-ml-book/interaction.html",
+      "level": 3,
+      "author": "Christoph Molnar"
+    },
+    {
+      "title": "32  Evaluation of Interpretability Methods – Interpretable Machine Learning",
+      "type": "Docs",
+      "url": "https://christophm.github.io/interpretable-ml-book/evaluation.html",
+      "level": 3,
+      "author": "Christoph Molnar"
+    },
+    {
+      "title": "24  Leave One Feature Out (LOFO) Importance – Interpretable Machine Learning",
+      "type": "Docs",
+      "url": "https://christophm.github.io/interpretable-ml-book/lofo.html",
+      "level": 3,
+      "author": "Christoph Molnar"
+    },
+    {
+      "title": "25  Surrogate Models – Interpretable Machine Learning",
+      "type": "Docs",
+      "url": "https://christophm.github.io/interpretable-ml-book/global.html",
+      "level": 3,
+      "author": "Christoph Molnar"
+    },
+    {
+      "title": "3  Goals of Interpretability – Interpretable Machine Learning",
+      "type": "Docs",
+      "url": "https://christophm.github.io/interpretable-ml-book/goals.html",
+      "level": 3,
+      "author": "Christoph Molnar"
+    },
+    {
+      "title": "13  Individual Conditional Expectation (ICE) – Interpretable Machine Learning",
+      "type": "Docs",
+      "url": "https://christophm.github.io/interpretable-ml-book/ice.html",
+      "level": 3,
+      "author": "Christoph Molnar"
+    },
+    {
+      "title": "Demystifying evals for AI agents \\ Anthropic",
+      "type": "Docs",
+      "url": "https://www.anthropic.com/research/demystifying-evals-for-ai-agents",
+      "level": 3,
+      "author": "Anthropic"
+    },
+    {
+      "title": "Review speaker labels and timing with audio understanding",
+      "type": "Docs",
+      "url": "https://developers.openai.com/cookbook/examples/audio/diarization/readme",
+      "level": 3,
+      "author": "OpenAI"
+    },
+    {
+      "title": "Verify an OpenAI Evals migration to Promptfoo",
+      "type": "Docs",
+      "url": "https://developers.openai.com/cookbook/examples/evaluation/promptfoo_migration/readme",
+      "level": 3,
+      "author": "OpenAI"
+    },
+    {
+      "title": "Realtime Eval Guide",
+      "type": "Docs",
+      "url": "https://developers.openai.com/cookbook/examples/evals/realtime_evals/readme",
+      "level": 3,
+      "author": "OpenAI"
+    },
+    {
+      "title": "Assess errors in machine learning models - Azure Machine Learning | Microsoft Learn",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/azure/machine-learning/concept-error-analysis",
+      "level": 3,
+      "author": "Microsoft"
+    },
+    {
+      "title": "Wrong but useful: an LLM-as-a-judge tutorial",
+      "type": "Docs",
+      "url": "https://www.evidentlyai.com/blog/llm-as-a-judge-tutorial",
+      "level": 3,
+      "author": "Evidently AI"
+    },
+    {
+      "title": "What Is Your Model Hiding? A Tutorial on Evaluating ML Models",
+      "type": "Docs",
+      "url": "https://www.evidentlyai.com/blog/tutorial-2-model-evaluation-hr-attrition",
+      "level": 3,
+      "author": "Evidently AI"
+    },
+    {
+      "title": "Evaluate a simple RAG system - Ragas",
+      "type": "Docs",
+      "url": "https://docs.ragas.io/en/stable/tutorials/rag/",
+      "level": 3,
+      "author": "Ragas"
+    },
+    {
+      "title": "Evaluating Machine Learning Models - Made With ML by Anyscale",
+      "type": "Docs",
+      "url": "https://madewithml.com/courses/mlops/evaluation/",
+      "level": 3,
+      "author": "Made With ML"
+    },
+    {
+      "title": "Classification: ROC and AUC  |  Machine Learning  |  Google for Developers",
+      "type": "Docs",
+      "url": "https://developers.google.com/machine-learning/crash-course/classification/roc-and-auc",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Evaluate a prompt - Ragas",
+      "type": "Docs",
+      "url": "https://docs.ragas.io/en/stable/tutorials/prompt/",
+      "level": 2,
+      "author": "Ragas"
+    },
+    {
+      "title": "LLM as a Judge Evaluation Guide | Promptfoo",
+      "type": "Docs",
+      "url": "https://www.promptfoo.dev/docs/guides/llm-as-a-judge/",
+      "level": 2,
+      "author": "Promptfoo"
+    },
+    {
+      "title": "Production ML systems: Monitoring pipelines  |  Machine Learning  |  Google for Developers",
+      "type": "Docs",
+      "url": "https://developers.google.com/machine-learning/crash-course/production-ml-systems/monitoring",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Evaluate Coding Agents | Promptfoo",
+      "type": "Docs",
+      "url": "https://www.promptfoo.dev/docs/guides/evaluate-coding-agents/",
+      "level": 2,
+      "author": "Promptfoo"
+    },
+    {
+      "title": "Evaluate an AI Workflow - Ragas",
+      "type": "Docs",
+      "url": "https://docs.ragas.io/en/stable/tutorials/workflow/",
+      "level": 2,
+      "author": "Ragas"
+    },
+    {
+      "title": "Evaluation types - Docs by LangChain",
+      "type": "Docs",
+      "url": "https://docs.langchain.com/langsmith/evaluation-types",
+      "level": 2,
+      "author": "LangChain"
+    },
+    {
+      "title": "Evaluate LangGraph | Promptfoo",
+      "type": "Docs",
+      "url": "https://www.promptfoo.dev/docs/guides/evaluate-langgraph/",
+      "level": 2,
+      "author": "Promptfoo"
+    },
+    {
+      "title": "Evaluate an AI Agent - Ragas",
+      "type": "Docs",
+      "url": "https://docs.ragas.io/en/stable/tutorials/agent/",
+      "level": 2,
+      "author": "Ragas"
+    },
+    {
+      "title": "Manage datasets - Docs by LangChain",
+      "type": "Docs",
+      "url": "https://docs.langchain.com/langsmith/manage-datasets",
+      "level": 2,
+      "author": "LangChain"
+    },
+    {
+      "title": "Evaluating Factuality | Promptfoo",
+      "type": "Docs",
+      "url": "https://www.promptfoo.dev/docs/guides/factuality-eval/",
+      "level": 2,
+      "author": "Promptfoo"
+    },
+    {
+      "title": "Evaluate Google ADK Agents | Promptfoo",
+      "type": "Docs",
+      "url": "https://www.promptfoo.dev/docs/guides/evaluate-google-adk/",
+      "level": 2,
+      "author": "Promptfoo"
+    },
+    {
+      "title": "LLM evaluation techniques for JSON outputs | Promptfoo",
+      "type": "Docs",
+      "url": "https://www.promptfoo.dev/docs/guides/evaluate-json/",
+      "level": 2,
+      "author": "Promptfoo"
+    },
+    {
+      "title": "How to Choose the Right LLM Temperature Setting | Promptfoo",
+      "type": "Docs",
+      "url": "https://www.promptfoo.dev/docs/guides/evaluate-llm-temperature/",
+      "level": 2,
+      "author": "Promptfoo"
+    },
+    {
+      "title": "Evaluating LLM text-to-SQL performance | Promptfoo",
+      "type": "Docs",
+      "url": "https://www.promptfoo.dev/docs/guides/text-to-sql-evaluation/",
+      "level": 2,
+      "author": "Promptfoo"
+    },
+    {
+      "title": "How to Measure and Prevent LLM Hallucinations | Promptfoo",
+      "type": "Docs",
+      "url": "https://www.promptfoo.dev/docs/guides/prevent-llm-hallucinations/",
+      "level": 2,
+      "author": "Promptfoo"
+    },
+    {
+      "title": "Trace-Based Agent Evals: Tool Calls, Trajectories, and CI | Promptfoo",
+      "type": "Docs",
+      "url": "https://www.promptfoo.dev/docs/guides/trace-based-agent-evals/",
+      "level": 2,
+      "author": "Promptfoo"
     }
   ]
 }

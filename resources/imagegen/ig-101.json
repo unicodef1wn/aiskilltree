@@ -2883,6 +2883,5389 @@
       "url": "https://docs.ideogram.ai/edit/studio",
       "author": "Ideogram",
       "level": 2
+    },
+    {
+      "title": "Weighted Terms in Prompts: Control AI Image Generation",
+      "type": "Docs",
+      "url": "https://learnprompting.org/docs/image_prompting/weighted_terms",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Repetition in Prompts: Enhancing AI Image Generation",
+      "type": "Docs",
+      "url": "https://learnprompting.org/docs/image_prompting/repetition",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Master Midjourney: AI Image Prompting Guide",
+      "type": "Docs",
+      "url": "https://learnprompting.org/docs/image_prompting/midjourney",
+      "level": 2,
+      "author": "Learn Prompting"
+    },
+    {
+      "title": "Remix – Midjourney",
+      "type": "Article",
+      "url": "https://docs.midjourney.com/hc/en-us/articles/32799074515213-Remix",
+      "level": 2,
+      "author": "Midjourney"
+    },
+    {
+      "title": "Text Prompting, Part 1: Introduction to Fundamentals of Effective Text Prompting in Midjourney",
+      "type": "Article",
+      "url": "https://www.asla.org/news-insights/the-field/text-prompting-part-1-introduction-to-fundamentals-of-effective-text-prompting-in-midjourney",
+      "level": 2,
+      "author": "www.asla.org"
+    },
+    {
+      "title": "Midjourney Style Reference and sref Codes: Complete Guide | 3DArt",
+      "type": "Article",
+      "url": "https://www.3dart.it/en/midjourney-tutorial-05-style-reference-sref/",
+      "level": 2,
+      "author": "www.3dart.it"
+    },
+    {
+      "title": "Text Prompting, Part 2: Unlocking the Power of Parameters in Midjourney",
+      "type": "Article",
+      "url": "https://www.asla.org/news-insights/the-field/text-prompting-part-2-unlocking-the-power-of-parameters-in-midjourney",
+      "level": 2,
+      "author": "www.asla.org"
+    },
+    {
+      "title": "Midjourney Personalization and Moodboards (--p): Practical Guide | 3DArt",
+      "type": "Article",
+      "url": "https://www.3dart.it/en/midjourney-tutorial-06-personalization-moodboards-en/",
+      "level": 2,
+      "author": "www.3dart.it"
+    },
+    {
+      "title": "Midjourney Film Camera Aesthetics – Weird Wonderful AI Art",
+      "type": "Article",
+      "url": "https://weirdwonderfulai.art/resources/midjourney-film-camera-aesthetics/",
+      "level": 2,
+      "author": "weirdwonderfulai.art"
+    },
+    {
+      "title": "Midjourney Prompts for Creating Cinematic Camera Angles — Curious Refuge",
+      "type": "Article",
+      "url": "https://curiousrefuge.com/blog/midjourney-prompts-for-creating-camera-angles",
+      "level": 2,
+      "author": "curiousrefuge.com"
+    },
+    {
+      "title": "Midjourney Parameters: Aspect Ratio, Stylize, Chaos, Raw, Seed (V8.2) | 3DArt",
+      "type": "Article",
+      "url": "https://www.3dart.it/en/midjourney-tutorial-03-parameters/",
+      "level": 2,
+      "author": "www.3dart.it"
+    },
+    {
+      "title": "How to Write a Midjourney Prompt That Works (V8.2) | 3DArt",
+      "type": "Article",
+      "url": "https://www.3dart.it/en/midjourney-tutorial-02-writing-prompts/",
+      "level": 2,
+      "author": "www.3dart.it"
+    },
+    {
+      "title": "Iterating in Midjourney: Draft Mode, Vary, Remix and Organize | 3DArt",
+      "type": "Article",
+      "url": "https://www.3dart.it/en/midjourney-tutorial-04-iterating-draft-mode/",
+      "level": 2,
+      "author": "www.3dart.it"
+    },
+    {
+      "title": "Midjourney Edit Model (V8): Practical Guide with Examples | 3DArt",
+      "type": "Article",
+      "url": "https://www.3dart.it/en/midjourney-tutorial-07-edit-model-v8-en/",
+      "level": 2,
+      "author": "www.3dart.it"
+    },
+    {
+      "title": "Consistent Characters in Midjourney V8: The Complete Method | 3DArt",
+      "type": "Article",
+      "url": "https://www.3dart.it/en/midjourney-tutorial-08-consistent-characters-products/",
+      "level": 2,
+      "author": "www.3dart.it"
+    },
+    {
+      "title": "Midjourney V6: Imagine Anything | Prompt Tutorial | AI Art",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ED6YyVclAqw",
+      "level": 2,
+      "author": "Carly AI"
+    },
+    {
+      "title": "Midjourney V6: In-Painting, Pan, and Zoom Now in the Wild | AI Art Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=z5UdIVmEwvQ",
+      "level": 2,
+      "author": "Carly AI"
+    },
+    {
+      "title": "Midjourney V6 | Level Up Your Art Style | Ai Art Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=AjlPyl3PfbE",
+      "level": 2,
+      "author": "Carly AI"
+    },
+    {
+      "title": "Midjourney V6 is in the Wild | A Guided Tour | AI Art Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=iBGOsEkKQvM",
+      "level": 2,
+      "author": "Carly AI"
+    },
+    {
+      "title": "Creating Christmas Art | DALL-E 3 | Midjourneyv5.2 | AI Art Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9jxz3eP8U7s",
+      "level": 2,
+      "author": "Carly AI"
+    },
+    {
+      "title": "AI Art Tutorial | Vivid Color Styles | Midjourney v5.2",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8mBB4iZ8gKQ",
+      "level": 2,
+      "author": "Carly AI"
+    },
+    {
+      "title": "AI Art Tutorial | People and Fashion Aesthetics | Midjourney v5.2",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=gkvkkbpElC0",
+      "level": 2,
+      "author": "Carly AI"
+    },
+    {
+      "title": "AI Art Tutorial | Midjourney v5.2 | Prompts for AI Art | Photographic Moods",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=JygeBQWO8-w",
+      "level": 2,
+      "author": "Carly AI"
+    },
+    {
+      "title": "Prompts for AI Art | The Punk Styles | Midjourney v5.2",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=vDK9LqoIiEk",
+      "level": 2,
+      "author": "Carly AI"
+    },
+    {
+      "title": "How to Create AI Art with Adobe Firefly: Step-by-Step Tutorial",
+      "type": "Article",
+      "url": "https://wegic.ai/blog/adobe-ai-image-generator",
+      "level": 2,
+      "author": "wegic.ai"
+    },
+    {
+      "title": "Midjourney character consistency: web storyboard tutorial",
+      "type": "Article",
+      "url": "https://biegao.ai/en/midjourney-consistent-character-storyboard",
+      "level": 2,
+      "author": "biegao.ai"
+    },
+    {
+      "title": "Mastering AI Art: A Concise Guide to Midjourney and Prompt Engineering – Unite.AI",
+      "type": "Article",
+      "url": "https://www.unite.ai/mastering-ai-art-a-concise-guide-to-midjourney-and-prompt-engineering",
+      "level": 2,
+      "author": "www.unite.ai"
+    },
+    {
+      "title": "Midjourney Tutorial: How to Use and Prompt It | Pollo AI",
+      "type": "Article",
+      "url": "https://pollo.ai/hub/midjourney-tutorial",
+      "level": 2,
+      "author": "pollo.ai"
+    },
+    {
+      "title": "How to Create Cartoons Using Midjourney - Imagine with Rashid",
+      "type": "Article",
+      "url": "https://imaginewithrashid.com/how-to-create-cartoons-using-midjourney",
+      "level": 2,
+      "author": "imaginewithrashid.com"
+    },
+    {
+      "title": "Midjourney consistent characters: V8, V7 and V6 tutorial",
+      "type": "Article",
+      "url": "https://szkoleniemidjourney.pl/en/blog/consistent-characters-midjourney-spojne-postacie",
+      "level": 2,
+      "author": "szkoleniemidjourney.pl"
+    },
+    {
+      "title": "Stable Diffusion Pixel Art Tutorial: From Prompts to Final Image",
+      "type": "Article",
+      "url": "https://filmora.wondershare.com/ai-prompt/stable-diffusion-pixel-art.html",
+      "level": 2,
+      "author": "filmora.wondershare.com"
+    },
+    {
+      "title": "How to Create Midjourney Pixel Art — Tokenized",
+      "type": "Article",
+      "url": "https://tokenizedhq.com/midjourney-pixel-art",
+      "level": 2,
+      "author": "tokenizedhq.com"
+    },
+    {
+      "title": "Stable Diffusion Inpainting Tutorial",
+      "type": "Article",
+      "url": "https://pngmaker.io/blog-stable-diffusion-inpainting-tutorial-53430",
+      "level": 2,
+      "author": "pngmaker.io"
+    },
+    {
+      "title": "How to Create Seamless Repeating Patterns Using Tile Parameter on Midjourney",
+      "type": "Article",
+      "url": "https://nerdschalk.com/how-to-create-seamless-repeating-patterns-using-tile-parameter-on-midjourney",
+      "level": 2,
+      "author": "nerdschalk.com"
+    },
+    {
+      "title": "How to Create AI Storyboard Frames with Midjourney v7 | Astorie",
+      "type": "Article",
+      "url": "https://astorie.ai/how-to/create-storyboard-frames/midjourney",
+      "level": 2,
+      "author": "astorie.ai"
+    },
+    {
+      "title": "How to generate animals in Stable Diffusion - Stable Diffusion Art",
+      "type": "Article",
+      "url": "https://stable-diffusion-art.com/animals",
+      "level": 2,
+      "author": "stable-diffusion-art.com"
+    },
+    {
+      "title": "How to Create Simple One-Color Logos with CivitAI Stable Diffusion",
+      "type": "Article",
+      "url": "https://pupuweb.com/how-create-simple-one-color-logos-civitai-stable-diffusion",
+      "level": 2,
+      "author": "pupuweb.com"
+    },
+    {
+      "title": "Stable Diffusion text2image Prompt Guide - Open Designer Cloud",
+      "type": "Article",
+      "url": "https://opencreativecloud.com/stable-diffusion-text2imageprompt-guide",
+      "level": 2,
+      "author": "opencreativecloud.com"
+    },
+    {
+      "title": "Illustrator Generative Recolor Tutorial (Adobe Firefly) | Learn By Ain",
+      "type": "Article",
+      "url": "https://learnbyain.com/ai/illustrator-generative-recolor-firefly",
+      "level": 2,
+      "author": "learnbyain.com"
+    },
+    {
+      "title": "Stable Diffusion for Game Art: A Practical Tutorial (2026)",
+      "type": "Article",
+      "url": "https://game.fengyuai.site/blog/stable-diffusion-game-art-tutorial",
+      "level": 2,
+      "author": "game.fengyuai.site"
+    },
+    {
+      "title": "How to Create Stunning Logo Art with Stable Diffusion - Next Diffusion | Next Diffusion",
+      "type": "Article",
+      "url": "https://www.nextdiffusion.ai/tutorials/how-to-make-logos-with-stable-diffusion",
+      "level": 2,
+      "author": "www.nextdiffusion.ai"
+    },
+    {
+      "title": "How to Create Beautiful Line Art Using Midjourney - Imagine with Rashid",
+      "type": "Article",
+      "url": "https://imaginewithrashid.com/how-to-create-beautiful-line-art-using-midjourney",
+      "level": 2,
+      "author": "imaginewithrashid.com"
+    },
+    {
+      "title": "Stable Diffusion Project: Commercial Poster - MachineLearningMastery.com",
+      "type": "Article",
+      "url": "https://machinelearningmastery.com/stable-diffusion-project-commercial-poster",
+      "level": 2,
+      "author": "machinelearningmastery.com"
+    },
+    {
+      "title": "How to Create Colored Pencil Art Using Midjourney - Imagine with Rashid",
+      "type": "Article",
+      "url": "https://imaginewithrashid.com/how-to-create-colored-pencil-art-using-midjourney",
+      "level": 2,
+      "author": "imaginewithrashid.com"
+    },
+    {
+      "title": "How to Get Consistent Characters in Midjourney (2026) - LA Tech Post",
+      "type": "Article",
+      "url": "https://latechpost.com/how-to-get-consistent-characters-in-midjourney",
+      "level": 2,
+      "author": "latechpost.com"
+    },
+    {
+      "title": "How to Turn a Photo Into an AI Sketch: Firefly and Canva Steps",
+      "type": "Article",
+      "url": "https://www.peepstune.com/how-to-make-an-ai-generated-sketch-from-a-photo",
+      "level": 2,
+      "author": "www.peepstune.com"
+    },
+    {
+      "title": "Mastering Midjourney — UXO | Design, UX & AI Articles",
+      "type": "Article",
+      "url": "https://uxo.link/publications/mastering-midjourney",
+      "level": 2,
+      "author": "uxo.link"
+    },
+    {
+      "title": "How to Use Midjourney’s Image Editor: Complete Web Guide",
+      "type": "Article",
+      "url": "https://www.itechguides.com/how-to-use-midjourneys-image-editor-current-web-guide",
+      "level": 2,
+      "author": "www.itechguides.com"
+    },
+    {
+      "title": "How to Use Midjourney’s Image Editor: A Practical Guide",
+      "type": "Article",
+      "url": "https://sekin.in/how-to-use-midjourneys-image-editor",
+      "level": 2,
+      "author": "sekin.in"
+    },
+    {
+      "title": "Captivating Portraits with Midjourney: Your Step-by-Step Guide - MyAIForce",
+      "type": "Article",
+      "url": "https://myaiforce.com/master-midjourney-portrait",
+      "level": 2,
+      "author": "myaiforce.com"
+    },
+    {
+      "title": "Stable Diffusion Prompts: Step-by-Step Guide - Mikhael.Love",
+      "type": "Article",
+      "url": "https://mikhael.love/master-stable-diffusion-prompts-step-by-step-guide-pro-tips",
+      "level": 2,
+      "author": "mikhael.love"
+    },
+    {
+      "title": "Stable Diffusion Prompt Guide: Structure, Weights, Templates | Easton",
+      "type": "Article",
+      "url": "https://eastondev.com/blog/en/posts/ai/20260603-stable-diffusion-prompt-template-guide",
+      "level": 2,
+      "author": "eastondev.com"
+    },
+    {
+      "title": "Stable Diffusion Prompt Engineering Guide | Prompix",
+      "type": "Article",
+      "url": "https://prompix.net/blog/stable-diffusion-prompt-engineering-guide",
+      "level": 2,
+      "author": "prompix.net"
+    },
+    {
+      "title": "Stable Diffusion Prompts Guide | AI Wiki",
+      "type": "Article",
+      "url": "https://www.artificial-intelligence-wiki.com/prompt-engineering/image-generation-prompts/stable-diffusion-prompts-guide",
+      "level": 2,
+      "author": "www.artificial-intelligence-wiki.com"
+    },
+    {
+      "title": "Midjourney AI Image Editor: How to Use Erase, Layers and Retexture",
+      "type": "Article",
+      "url": "https://howpremium.com/midjourneys-ai-image-editor-how-to-use-it-in-2026",
+      "level": 2,
+      "author": "howpremium.com"
+    },
+    {
+      "title": "Master Retro Film Aesthetics with Midjourney AI Art",
+      "type": "Article",
+      "url": "https://www.imaginepro.ai/blog/2025/7/retro-film-aesthetic-midjourney-guide",
+      "level": 2,
+      "author": "www.imaginepro.ai"
+    },
+    {
+      "title": "How to Prompt Emotion and Facial Expression in Stable Diffusion | PhoneDiffusion",
+      "type": "Article",
+      "url": "https://phonediffusion.com/guides/posts/how-to-prompt-emotion-and-facial-expression-in-stable-diffusion",
+      "level": 2,
+      "author": "phonediffusion.com"
+    },
+    {
+      "title": "How to Write an Awesome Stable Diffusion Prompt | WukiHow",
+      "type": "Article",
+      "url": "https://wukihow.com/vo/833169/how-to-write-an-awesome-stable-diffusion-prompt",
+      "level": 2,
+      "author": "wukihow.com"
+    },
+    {
+      "title": "How to Use Midjourney’s Image Editor: Editing, Layers and Retexture",
+      "type": "Article",
+      "url": "https://rottenwifi.com/how-to-use-midjourneys-image-editor",
+      "level": 2,
+      "author": "rottenwifi.com"
+    },
+    {
+      "title": "AI Photography Prompts: Master Midjourney & ChatGPT Image Creation | AIToolGo",
+      "type": "Article",
+      "url": "https://www.aitoolgo.com/learning/detail/the-art-of-artificial-intelligence-prompting-for-photography",
+      "level": 2,
+      "author": "www.aitoolgo.com"
+    },
+    {
+      "title": "How to Unleash Your Creativity with Stable Diffusion AI Image Generation | 33rd Square",
+      "type": "Article",
+      "url": "https://33rdsquare.com/how-to-unleash-your-creativity-with-stable-diffusion-ai-image-generation",
+      "level": 2,
+      "author": "33rdsquare.com"
+    },
+    {
+      "title": "How to Create Movie Images with Midjourney",
+      "type": "Article",
+      "url": "https://promptfolder.com/learn/movie-images-with-midjourney",
+      "level": 2,
+      "author": "promptfolder.com"
+    },
+    {
+      "title": "How to Create Midjourney Facial Expressions — Tokenized",
+      "type": "Article",
+      "url": "https://tokenizedhq.com/midjourney-facial-expressions",
+      "level": 2,
+      "author": "tokenizedhq.com"
+    },
+    {
+      "title": "How to Make Consistent Characters in Midjourney | Dreamdrive",
+      "type": "Article",
+      "url": "https://www.dreamdrive.ai/learn/midjourney/midjourney-consistent-characters",
+      "level": 2,
+      "author": "www.dreamdrive.ai"
+    },
+    {
+      "title": "How To Create A ‘Key Art’ Image For A Film Poster Using MidJourney and AI - Chris Jones Filmmaker Blog",
+      "type": "Article",
+      "url": "https://chrisjonesblog.com/2023/09/how-to-create-a-movie-poster-using-midjourney-and-ai.html",
+      "level": 2,
+      "author": "chrisjonesblog.com"
+    },
+    {
+      "title": "How to create cinematic Images using MidJourney v6?",
+      "type": "Article",
+      "url": "https://midjourneyv6.org/cinematic-images-using-midjourney-v6",
+      "level": 2,
+      "author": "midjourneyv6.org"
+    },
+    {
+      "title": "How to Generate AI Images with Midjourney 8 | 6 Steps — Curious Refuge",
+      "type": "Article",
+      "url": "https://curiousrefuge.com/blog/how-to-use-midjourney-v8",
+      "level": 2,
+      "author": "curiousrefuge.com"
+    },
+    {
+      "title": "Midjourney Prompt: How to Prompt Midjourney in Five Passes",
+      "type": "Article",
+      "url": "https://scenemixer.com/guides/midjourney-prompt",
+      "level": 2,
+      "author": "scenemixer.com"
+    },
+    {
+      "title": "Midjourney Describe Guide: How to Recreate the Images You Like - AI Creative Tools",
+      "type": "Article",
+      "url": "https://aicreative.tools/guides/midjourney-describe-guide",
+      "level": 2,
+      "author": "aicreative.tools"
+    },
+    {
+      "title": "How to Generate Midjourney Prompts from Any Image | Pix2Word",
+      "type": "Article",
+      "url": "https://pix2word.com/tutorials/midjourney-prompt-from-image-guide",
+      "level": 2,
+      "author": "pix2word.com"
+    },
+    {
+      "title": "How to Use Multiple Characters in Midjourney — Tokenized",
+      "type": "Article",
+      "url": "https://tokenizedhq.com/multiple-characters-in-midjourney",
+      "level": 2,
+      "author": "tokenizedhq.com"
+    },
+    {
+      "title": "Simple Guide to Create On-Brand Images with Midjourney",
+      "type": "Article",
+      "url": "https://pupuweb.com/simple-guide-to-create-on-brand-images-with-midjourney",
+      "level": 2,
+      "author": "pupuweb.com"
+    },
+    {
+      "title": "How to Create Beautiful Isometric Illustrations Using Midjourney - Imagine with Rashid",
+      "type": "Article",
+      "url": "https://imaginewithrashid.com/how-to-create-beautiful-isometric-illustrations-using-midjourney",
+      "level": 2,
+      "author": "imaginewithrashid.com"
+    },
+    {
+      "title": "How to Create Midjourney Patterns & Tiles — Tokenized",
+      "type": "Article",
+      "url": "https://tokenizedhq.com/midjourney-patterns-tiles",
+      "level": 2,
+      "author": "tokenizedhq.com"
+    },
+    {
+      "title": "How to Create Stylized Low Poly Images Using Midjourney - Imagine with Rashid",
+      "type": "Article",
+      "url": "https://imaginewithrashid.com/how-to-create-stylized-low-poly-images-using-midjourney",
+      "level": 2,
+      "author": "imaginewithrashid.com"
+    },
+    {
+      "title": "How to Create Magazine Style Photos Using Midjourney - Imagine with Rashid",
+      "type": "Article",
+      "url": "https://imaginewithrashid.com/how-to-create-magazine-style-photos-using-midjourney",
+      "level": 2,
+      "author": "imaginewithrashid.com"
+    },
+    {
+      "title": "Scenario 6: Game Scenes | Learning Prompt",
+      "type": "Docs",
+      "url": "https://learningprompt.gh.miniasp.com/docs/midjourney/mj-tutorial-text-prompt/scenario-6-game",
+      "level": 2,
+      "author": "learningprompt.gh.miniasp.com"
+    },
+    {
+      "title": "Scenario 7: Material Object | Learning Prompt",
+      "type": "Docs",
+      "url": "https://learningprompt.gh.miniasp.com/docs/midjourney/mj-tutorial-text-prompt/scenario-7-substance",
+      "level": 2,
+      "author": "learningprompt.gh.miniasp.com"
+    },
+    {
+      "title": "Scenario 1: Stock Photo | Learning Prompt",
+      "type": "Docs",
+      "url": "https://learningprompt.gh.miniasp.com/docs/midjourney/mj-tutorial-text-prompt/scenario-1-stock-photo",
+      "level": 2,
+      "author": "learningprompt.gh.miniasp.com"
+    },
+    {
+      "title": "Prompt Common Parameters | Learning Prompt",
+      "type": "Docs",
+      "url": "https://learningprompt.gh.miniasp.com/docs/midjourney/mj-tutorial-basics/midjourney-common-parameters",
+      "level": 2,
+      "author": "learningprompt.gh.miniasp.com"
+    },
+    {
+      "title": "Scenario 2: Brand Logos | Learning Prompt",
+      "type": "Docs",
+      "url": "https://learningprompt.gh.miniasp.com/docs/midjourney/mj-tutorial-text-prompt/scenario-2-brands-logo",
+      "level": 2,
+      "author": "learningprompt.gh.miniasp.com"
+    },
+    {
+      "title": "Scenario 5: Avatars | Learning Prompt",
+      "type": "Docs",
+      "url": "https://learningprompt.gh.miniasp.com/docs/midjourney/mj-tutorial-text-prompt/scenario-5-avatar",
+      "level": 2,
+      "author": "learningprompt.gh.miniasp.com"
+    },
+    {
+      "title": "Writing Text Prompt Guidelines | Learning Prompt",
+      "type": "Docs",
+      "url": "https://learningprompt.gh.miniasp.com/docs/midjourney/mj-tutorial-text-prompt/text-prompt-cautions",
+      "level": 2,
+      "author": "learningprompt.gh.miniasp.com"
+    },
+    {
+      "title": "How to Use Midjourney? | Learning Prompt",
+      "type": "Docs",
+      "url": "https://learningprompt.gh.miniasp.com/docs/midjourney/mj-tutorial-basics/how-to-use-midjourney",
+      "level": 2,
+      "author": "learningprompt.gh.miniasp.com"
+    },
+    {
+      "title": "Scenario 4: Illustrations | Learning Prompt",
+      "type": "Docs",
+      "url": "https://learningprompt.gh.miniasp.com/docs/midjourney/mj-tutorial-text-prompt/scenario-4-illustrations",
+      "level": 2,
+      "author": "learningprompt.gh.miniasp.com"
+    },
+    {
+      "title": "Scenario 3: App & Badge Logos | Learning Prompt",
+      "type": "Docs",
+      "url": "https://learningprompt.gh.miniasp.com/docs/midjourney/mj-tutorial-text-prompt/scenario-3-app-and-emblem-logo",
+      "level": 2,
+      "author": "learningprompt.gh.miniasp.com"
+    },
+    {
+      "title": "Scenario 8: Human | Learning Prompt",
+      "type": "Docs",
+      "url": "https://learningprompt.gh.miniasp.com/docs/midjourney/mj-tutorial-text-prompt/scenario-8-human",
+      "level": 2,
+      "author": "learningprompt.gh.miniasp.com"
+    },
+    {
+      "title": "Scenario 9: Landscapes | Learning Prompt",
+      "type": "Docs",
+      "url": "https://learningprompt.gh.miniasp.com/docs/midjourney/mj-tutorial-text-prompt/scenario-9-landscapes",
+      "level": 2,
+      "author": "learningprompt.gh.miniasp.com"
+    },
+    {
+      "title": "Scenario 11: Miscellaneous | Learning Prompt",
+      "type": "Docs",
+      "url": "https://learningprompt.gh.miniasp.com/docs/midjourney/mj-tutorial-text-prompt/scenario-11-other",
+      "level": 2,
+      "author": "learningprompt.gh.miniasp.com"
+    },
+    {
+      "title": "Tip 13: Use Lighting | Learning Prompt",
+      "type": "Docs",
+      "url": "https://learningprompt.gh.miniasp.com/docs/midjourney/mj-tutorial-tips/tips-13-lighting",
+      "level": 2,
+      "author": "learningprompt.gh.miniasp.com"
+    },
+    {
+      "title": "Prompt Basic Structure | Learning Prompt",
+      "type": "Docs",
+      "url": "https://learningprompt.gh.miniasp.com/docs/midjourney/mj-tutorial-basics/midjourney-basics-prompt",
+      "level": 2,
+      "author": "learningprompt.gh.miniasp.com"
+    },
+    {
+      "title": "Tip 1: Imitating | Learning Prompt",
+      "type": "Docs",
+      "url": "https://learningprompt.gh.miniasp.com/docs/midjourney/mj-tutorial-tips/tips-1-imitation",
+      "level": 2,
+      "author": "learningprompt.gh.miniasp.com"
+    },
+    {
+      "title": "Tip 10: Iteratively Improve via Controlled Variable Changes | Learning Prompt",
+      "type": "Docs",
+      "url": "https://learningprompt.gh.miniasp.com/docs/midjourney/mj-tutorial-tips/tips-10-control-variables-method",
+      "level": 2,
+      "author": "learningprompt.gh.miniasp.com"
+    },
+    {
+      "title": "Tip 12: Increase Weight | Learning Prompt",
+      "type": "Docs",
+      "url": "https://learningprompt.gh.miniasp.com/docs/midjourney/mj-tutorial-tips/tips-12-increase-weight",
+      "level": 2,
+      "author": "learningprompt.gh.miniasp.com"
+    },
+    {
+      "title": "Tip 16: Change Camera & Lens | Learning Prompt",
+      "type": "Docs",
+      "url": "https://learningprompt.gh.miniasp.com/docs/midjourney/mj-tutorial-tips/tips-16-camera-lens",
+      "level": 2,
+      "author": "learningprompt.gh.miniasp.com"
+    },
+    {
+      "title": "Artist Styles on Midjourney v4 – Weird Wonderful AI Art",
+      "type": "Article",
+      "url": "https://weirdwonderfulai.art/resources/artist-styles-on-midjourney-v4/",
+      "level": 2,
+      "author": "weirdwonderfulai.art"
+    },
+    {
+      "title": "How to create multiple AI Profile Pics of yourself using Midjourney – Weird Wonderful AI Art",
+      "type": "Article",
+      "url": "https://weirdwonderfulai.art/resources/how-to-create-multiple-ai-profile-pics-of-yourself-using-midjourney/",
+      "level": 2,
+      "author": "weirdwonderfulai.art"
+    },
+    {
+      "title": "Prompt Editing in Stable Diffusion Automatic1111 – Weird Wonderful AI Art",
+      "type": "Article",
+      "url": "https://weirdwonderfulai.art/resources/prompt-editing-in-stable-diffusion-automatic1111/",
+      "level": 2,
+      "author": "weirdwonderfulai.art"
+    },
+    {
+      "title": "Get the Prompt of any Image with Midjourney – Weird Wonderful AI Art",
+      "type": "Article",
+      "url": "https://weirdwonderfulai.art/resources/get-the-prompt-of-any-image-with-midjourney/",
+      "level": 2,
+      "author": "weirdwonderfulai.art"
+    },
+    {
+      "title": "Stable Diffusion XL (SDXL) Artist Study – Weird Wonderful AI Art",
+      "type": "Article",
+      "url": "https://weirdwonderfulai.art/resources/stable-diffusion-xl-sdxl-artist-study/",
+      "level": 2,
+      "author": "weirdwonderfulai.art"
+    },
+    {
+      "title": "Flux Dev Image to Prompt Workflow with Upscaler – Weird Wonderful AI Art",
+      "type": "Article",
+      "url": "https://weirdwonderfulai.art/resources/flux-dev-image-to-prompt-workflow-with-upscaler/",
+      "level": 2,
+      "author": "weirdwonderfulai.art"
+    },
+    {
+      "title": "Create Multiple Prompts in Midjourney – Permutations – Weird Wonderful AI Art",
+      "type": "Article",
+      "url": "https://weirdwonderfulai.art/resources/create-multiple-prompts-in-midjourney-permutations/",
+      "level": 2,
+      "author": "weirdwonderfulai.art"
+    },
+    {
+      "title": "Punk Styles in Midjourney AI – Weird Wonderful AI Art",
+      "type": "Article",
+      "url": "https://weirdwonderfulai.art/resources/punk-styles-in-midjourney-ai/",
+      "level": 2,
+      "author": "weirdwonderfulai.art"
+    },
+    {
+      "title": "Artist Study in Midjourney v5.2 – Weird Wonderful AI Art",
+      "type": "Article",
+      "url": "https://weirdwonderfulai.art/resources/artist-study-in-midjourney-v5-2/",
+      "level": 2,
+      "author": "weirdwonderfulai.art"
+    },
+    {
+      "title": "Using AI Art To Make American Traditional Tattoo Flash (Midjourney Prompts and Procreate Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=cp_NdreRg-A",
+      "level": 2,
+      "author": "The Techie Tattooer"
+    },
+    {
+      "title": "Midjourney Style Prompts Guide Full Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=A9D9xB_aD10",
+      "level": 2,
+      "author": "PromoAmbitions"
+    },
+    {
+      "title": "Midjourney: Blend Command Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=OLk_WunKTkI",
+      "level": 2,
+      "author": "AI John"
+    },
+    {
+      "title": "Midjourney's --tile Parameter Guide - AI-generated Seamless Tile/Pattern",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=JGuvCBJh7-k",
+      "level": 2,
+      "author": "AR Critic"
+    },
+    {
+      "title": "3ds Max & Midjourney: L-Shape Symmetry AI Design Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=PBPJGr6yYjA",
+      "level": 2,
+      "author": "Neo Vector Academy"
+    },
+    {
+      "title": "Midjourney v5.1 Tutorial - How to Build a Prompt - Including Prompts +  Beginner Friendly",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=r4T-kaM1crc",
+      "level": 2,
+      "author": "Alie Jules"
+    },
+    {
+      "title": "How to Create 80's Dark Fantasy Ai ART ? -  Full Midjourney Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9DeciOFQNks",
+      "level": 2,
+      "author": "Fraco Ai"
+    },
+    {
+      "title": "Remix and Blend Images Midjourney tutorial - how to use Remix and blend",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0yZCpFUZ5AU",
+      "level": 2,
+      "author": "KATE CREATE"
+    },
+    {
+      "title": "How to use Midjourney for EPIC AI Art (2025 Midjourney AI Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Qs6gu7KEdPo",
+      "level": 2,
+      "author": "Wade McMaster - Creator Impact"
+    },
+    {
+      "title": "Vision Board 2025: Using AI Selfies to Manifest Your Goals (Midjourney Moodboard Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=NwQlk70RgjE",
+      "level": 2,
+      "author": "Pretty Fabulous Designs"
+    },
+    {
+      "title": "How to Use STYLIZE | Midjourney's Aesthetic Control Parameter | Tips & Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=jX3P6eT6i2A",
+      "level": 2,
+      "author": "Woollyfern"
+    },
+    {
+      "title": "How to Use the Stylize Parameter in Midjourney",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hD-kwaLX2_0",
+      "level": 2,
+      "author": "Brig Tutorials"
+    },
+    {
+      "title": "Beginner's Guide to Midjourney Website! Step by Step Walkthrough",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=cm4q7ij90pA",
+      "level": 2,
+      "author": "Tao Prompts"
+    },
+    {
+      "title": "How To: Midjourney Prompt Crafting - Full Body? How to Do Anything!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=RJx0PLuO5kc",
+      "level": 2,
+      "author": "Crypto Crow"
+    },
+    {
+      "title": "The Ultimate Beginners Guide to Photorealism in Midjourney",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=n8KR9raA9iM",
+      "level": 2,
+      "author": "Future Tech Pilot"
+    },
+    {
+      "title": "How To Achieve Photorealism With Midjourney --testp",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=tn8kkbebd04",
+      "level": 2,
+      "author": "Promptist"
+    },
+    {
+      "title": "Midjourney Version 5 - Create EXTREME PHOTOREALISM From Sketches And Drawings!  Full Prompt Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1CP_FX-BYw0",
+      "level": 2,
+      "author": "Kingy AI"
+    },
+    {
+      "title": "The ULTIMATE Midjourney v4 Prompt Engineering Guide (2023)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=qd_boct8l-Q",
+      "level": 2,
+      "author": "Alex Leischow"
+    },
+    {
+      "title": "How To Make RPG Game Assets (Midjourney 2D Sprite Sheet Prompt Example)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=5XNmRlmJZg8",
+      "level": 2,
+      "author": "Hunter Dev"
+    },
+    {
+      "title": "Midjourney and ChatGPT Prompt Development Guide [129 Minutes]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=lw2lc8yLdgY",
+      "level": 2,
+      "author": "Micah"
+    },
+    {
+      "title": "How to Use Midjourney's Chaos Parameter",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8NagN9TTPe4",
+      "level": 2,
+      "author": "Tokenized AI by Christian Heidorn"
+    },
+    {
+      "title": "Midjourney 5.2 Zoom Out (Full Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=FR2HkvKHdbc",
+      "level": 2,
+      "author": "PromoAmbitions"
+    },
+    {
+      "title": "How to Use the Quality Parameter in Midjourney",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=uQF7PsCfCMg",
+      "level": 2,
+      "author": "Brig Tutorials"
+    },
+    {
+      "title": "Creating High Quality 2D Game Assets: How to Generate Magic Potion Sprite Sheets with Midjourney",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7VnLP3ueKBo",
+      "level": 2,
+      "author": "Hunter Dev"
+    },
+    {
+      "title": "How to Use the --SEED Parameter in Midjourney",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=vpp5NtdrViU",
+      "level": 2,
+      "author": "Tokenized AI by Christian Heidorn"
+    },
+    {
+      "title": "How to Use the Chaos Parameter in Midjourney",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=BKsWfm5oVYE",
+      "level": 2,
+      "author": "Brig Tutorials"
+    },
+    {
+      "title": "How to Use Aspect Ratio in Midjourney",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=pmY_ysnL5bQ",
+      "level": 2,
+      "author": "Tokenized AI by Christian Heidorn"
+    },
+    {
+      "title": "How to Use the Describe Command in Midjourney",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-DRKK11oF0w",
+      "level": 2,
+      "author": "Brig Tutorials"
+    },
+    {
+      "title": "How to Use the Weird Parameter in Midjourney",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=yrirh2rk0mQ",
+      "level": 2,
+      "author": "Brig Tutorials"
+    },
+    {
+      "title": "Post-Digital Architectural Collage with Midjourney | Photoshop Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Skq8H8Khp-w",
+      "level": 2,
+      "author": "Toffu Co"
+    },
+    {
+      "title": "AI Art Tutorial | Silhouette Styles | Midjourney v5.2 | DALL-E 3",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=UGvV008uZk4",
+      "level": 2,
+      "author": "Carly AI"
+    },
+    {
+      "title": "Dual Lighting with Affinity Photo + MidJourney : Step-by-Step Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4ehANKudfBo",
+      "level": 2,
+      "author": "Technically Trent"
+    },
+    {
+      "title": "Midjourney AI Portrait Art Tutorial - From worst Photo to best Portrait - Affinity Photo Tut",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=O2FV_iWVk58",
+      "level": 2,
+      "author": "Olivio Sarikas"
+    },
+    {
+      "title": "Midjourney Ai Face Swap - Complete Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=LkjmwuP7Z1Q",
+      "level": 2,
+      "author": "Howfinity"
+    },
+    {
+      "title": "Midjourney V4 Tutorial: How to Create AI Art using Midjourney!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=jsvbNlh_lxU",
+      "level": 2,
+      "author": "OrangeIsAi"
+    },
+    {
+      "title": "Midjourney Camera Angles Tutorial │Ai Hipe",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=l4faqJw0D74",
+      "level": 2,
+      "author": "AI Hipe"
+    },
+    {
+      "title": "How to Create Characters in Midjourney for Children's Books (Full Tutorial) #midjourneyai",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hIEe058I3mI",
+      "level": 2,
+      "author": "YourChicGeek"
+    },
+    {
+      "title": "KDP Book Cover Mockup Tutorial - Midjourney New Editor & Canva Ai",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=EsAZth11cvI",
+      "level": 2,
+      "author": "Rags To Niches"
+    },
+    {
+      "title": "Master Lighting with MidJourney: Prompt Engineering for Lighting Types",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mK5e1d9cybE",
+      "level": 2,
+      "author": "AI whisperer"
+    },
+    {
+      "title": "Midjourney V4 Prompt Crafting Basics Anyone Can Learn",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7jaYq9DENPY",
+      "level": 2,
+      "author": "Monzon Media"
+    },
+    {
+      "title": "Midjourney: How To Get Full Body Images",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zY2-uVv6Ibo",
+      "level": 2,
+      "author": "AI in 5 Minutes"
+    },
+    {
+      "title": "2025 Midjourney Full Guide - Beginner to Pro",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=NM_pnGGdsac",
+      "level": 2,
+      "author": "Han’s AI Podcast | 한 AI 팟캐스트"
+    },
+    {
+      "title": "How to Create Multiple Consistent Characters in Midjourney?",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=IG1kF0x8ruo",
+      "level": 2,
+      "author": "AI Concoction"
+    },
+    {
+      "title": "Photorealistic Midjourney Portrait Prompt (85mm lens F 1.2 aperture)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Uw_auG0IFlM",
+      "level": 2,
+      "author": "Hunter Dev"
+    },
+    {
+      "title": "How to Recreate Viral Cinematic Scenes with AI (Midjourney, Kling AI & ChatGPT)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=e4563b8HH_Y",
+      "level": 2,
+      "author": "The AI Surfer"
+    },
+    {
+      "title": "How To Illustrate A Children's Book With Midjourney",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=lxQZSM4mzHU",
+      "level": 2,
+      "author": "AI in 5 Minutes"
+    },
+    {
+      "title": "Midjourney Negative Prompts Tutorial for Cleaner AI Images | ClickUp",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=YQzTkG0YKcI",
+      "level": 2,
+      "author": "ClickUp"
+    },
+    {
+      "title": "MidJourney Parameters Tutorial 2025: Unlock the Full Power of MidJourney",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=UMelevcHoP4",
+      "level": 2,
+      "author": "The AI Project"
+    },
+    {
+      "title": "How to Create a Seamless Pattern in Midjourney",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=vXzRmnmVnpk",
+      "level": 2,
+      "author": "Brig Tutorials"
+    },
+    {
+      "title": "Create best in class food photography with MidJourney Ai Art tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0YQHBq19NoE",
+      "level": 2,
+      "author": "Ai Artist"
+    },
+    {
+      "title": "How to Refine Prompts when Creating Art with Dall-E",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=FQlTuFEoV3w",
+      "level": 2,
+      "author": "Juniper Consulting LLC"
+    },
+    {
+      "title": "How to Create Consistent Characters in Midjourney for a Children's Book - Step-by-step AI Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=m-xTH54nU64",
+      "level": 2,
+      "author": "Kostiantyn Luchshev"
+    },
+    {
+      "title": "Midjourney: 80s Fantasy Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=CEiCQ_leWOg",
+      "level": 2,
+      "author": "AI in 5 Minutes"
+    },
+    {
+      "title": "Midjourney Trick - ONE PROMPT - For Photo-realism, Ultra-Realism, and Hyper-Realistic Art And Images",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=b8R6645rjDE",
+      "level": 2,
+      "author": "Kingy AI"
+    },
+    {
+      "title": "Artificial intelligence (Ai) Image Creating using Midjourney - Detailed Tutorial - Malayalam",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9dzQJfTZMpM",
+      "level": 2,
+      "author": "Learn With Sibin"
+    },
+    {
+      "title": "How to Use MidJourney AI | Beginner to Pro AI Art Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=MJWsi4haBgA",
+      "level": 2,
+      "author": "Viren Baid"
+    },
+    {
+      "title": "Midjourney Tutorial: Advanced Composition and Storytelling",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=x1_xUqGK20E",
+      "level": 2,
+      "author": "cmkosemen"
+    },
+    {
+      "title": "Character Consistency Midjourney Essential Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=vf4zWlfWHHw",
+      "level": 2,
+      "author": "Snowball AI"
+    },
+    {
+      "title": "How To Use MidJourney AI (Full Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=NNzUsrvqz6A",
+      "level": 2,
+      "author": "Hustle Base Tech🤖"
+    },
+    {
+      "title": "Ultimate Guide to Camera Angles in Midjourney",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=v8Eeqi_SxUQ",
+      "level": 2,
+      "author": "Guide Infinity"
+    },
+    {
+      "title": "Create Jaw-Dropping Fantasy Art with Midjourney V5 and ChatGPT - Step By Step Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ojeuf6ZSQHw",
+      "level": 2,
+      "author": "Kingy AI"
+    },
+    {
+      "title": "How To Create Photorealism - Midjourney V4 - Suggested Prompts and Ideas",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mlvv8gcfhgg",
+      "level": 2,
+      "author": "Kingy AI"
+    },
+    {
+      "title": "Beginner's Guide to prompt AI Art: Stable Diffusion, Midjourney, Kaiber AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=qmkO_Poyb-4",
+      "level": 2,
+      "author": "The AI Lizard"
+    },
+    {
+      "title": "Mastering Negative Prompts in Stable Diffusion",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=BUv0gcAuNsU",
+      "level": 2,
+      "author": "Making AI Magic"
+    },
+    {
+      "title": "How to Prompt, CFG Scale, and Samplers - Stable Diffusion AI | Learn to use negative prompts!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=dRTl70418Fs",
+      "level": 2,
+      "author": "Jennifer Doebelin"
+    },
+    {
+      "title": "Stable Diffusion Prompt Guide For Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=KvrN4FJ1IYg",
+      "level": 2,
+      "author": "Warm Diffusion"
+    },
+    {
+      "title": "Important Prompting Tips - Stable Diffusion, Fooocus, Midjourney and others",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=dRwIDsgOeqA",
+      "level": 2,
+      "author": "Kleebz Tech AI"
+    },
+    {
+      "title": "How to Prompt as a Photographer in Adobe Firefly",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Mm0tSvBbby0",
+      "level": 2,
+      "author": "Rob de Winter"
+    },
+    {
+      "title": "Adobe Firefly Ai Prompts | 3D Paint Typography",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hblYhX5pne0",
+      "level": 2,
+      "author": "Design from Nick"
+    },
+    {
+      "title": "Prompt Monkey I Adobe Firefly: Advanced Techniques",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=tYmm4i9wF80",
+      "level": 2,
+      "author": "Prompt Monkey"
+    },
+    {
+      "title": "The Ultimate Guide to Using ChatGPT as a Prompt Generator for Blue Willow, Midjourney, and Dall-E",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2SfBljL-36M",
+      "level": 2,
+      "author": "AI Mastery"
+    },
+    {
+      "title": "Midjourney Product Photography: How to Use It (and When to Choose Something Else)",
+      "type": "Article",
+      "url": "https://www.avocadoai.co/blog/midjourney-product-photography-2026",
+      "level": 2,
+      "author": "www.avocadoai.co"
+    },
+    {
+      "title": "Midjourney Personalization Profiles: How to Teach Midjourney Your Taste",
+      "type": "Article",
+      "url": "https://www.ty1er.com/midjourney-personalization-profiles-guide",
+      "level": 2,
+      "author": "www.ty1er.com"
+    },
+    {
+      "title": "Midjourney Logo Design Tutorial — Tokenized",
+      "type": "Article",
+      "url": "https://tokenizedhq.com/midjourney-logo-design",
+      "level": 2,
+      "author": "tokenizedhq.com"
+    },
+    {
+      "title": "How to Use Midjourney for AI Music Cover Art\n – Jack Righteous",
+      "type": "Article",
+      "url": "https://jackrighteous.com/en-us/blogs/ai-art-visuals-creatives/midjourney-music-cover-art-guide",
+      "level": 2,
+      "author": "jackrighteous.com"
+    },
+    {
+      "title": "Text Prompting, Part 3: A Deep Dive into Advanced Parameters in Midjourney",
+      "type": "Article",
+      "url": "https://www.asla.org/news-insights/the-field/text-prompting-part-3-a-deep-dive-into-advanced-parameters-in-midjourney",
+      "level": 2,
+      "author": "www.asla.org"
+    },
+    {
+      "title": "Cyberpunk dreaming with Midjourney (Tutorial)",
+      "type": "Article",
+      "url": "https://blog.ihku.net/cyberpunk-dreaming-with-midjourney",
+      "level": 2,
+      "author": "blog.ihku.net"
+    },
+    {
+      "title": "Logo Design with Midjourney: A Vector Image Prompt Guide for Professional Brands | İsmail Hakkı EREN",
+      "type": "Article",
+      "url": "https://ismailhakkieren.com/en/blog/midjourney-logo-design-vector-prompt-guide",
+      "level": 2,
+      "author": "ismailhakkieren.com"
+    },
+    {
+      "title": "Midjourney --sref Guide: Image URLs, Style Codes, and --sw",
+      "type": "Article",
+      "url": "https://midjourney.wang/blog/midjourney-sref-style-reference-guide",
+      "level": 2,
+      "author": "midjourney.wang"
+    },
+    {
+      "title": "Midjourney for Product Pictures on a Budget | GuideTopics",
+      "type": "Article",
+      "url": "https://guidetopics.com/blog/how-to-use-midjourney-for-product-photography-on-a-budget",
+      "level": 2,
+      "author": "guidetopics.com"
+    },
+    {
+      "title": "Imagifly | Midjourney tutorial: how to use negative prompts",
+      "type": "Article",
+      "url": "https://imagifly.co/articles/midjourney-tutorial-how-to-use-negative-prompts",
+      "level": 2,
+      "author": "imagifly.co"
+    },
+    {
+      "title": "A guide to SREF Style Reference in Midjourney – Weird Wonderful AI Art",
+      "type": "Article",
+      "url": "https://weirdwonderfulai.art/resources/a-guide-to-sref-style-reference-in-midjourney",
+      "level": 2,
+      "author": "weirdwonderfulai.art"
+    },
+    {
+      "title": "Midjourney --sref: how to get a consistent style",
+      "type": "Article",
+      "url": "https://www.dreamdrive.ai/learn/midjourney/midjourney-style-references-sref",
+      "level": 2,
+      "author": "www.dreamdrive.ai"
+    },
+    {
+      "title": "Midjourney Style Keywords Guide: 8 Cases and Practice…",
+      "type": "Article",
+      "url": "https://midjourney.ink/tutorials/midjourney-style-keywords",
+      "level": 2,
+      "author": "midjourney.ink"
+    },
+    {
+      "title": "How To Use Midjourney AI To Generate Awesome Images",
+      "type": "Article",
+      "url": "https://powerusers.ai/how-to-use-midjourney-ai",
+      "level": 2,
+      "author": "powerusers.ai"
+    },
+    {
+      "title": "How to Use Midjourney: Beginner's Guide",
+      "type": "Article",
+      "url": "https://passivebook.com/ai/create-edit-images/midjourney",
+      "level": 2,
+      "author": "passivebook.com"
+    },
+    {
+      "title": "Midjourney V6 Essential: Prompting Multiple Subjects",
+      "type": "Article",
+      "url": "https://readmedium.com/midjourney-v6-essential-prompting-multiple-subjects-36badc7983c6",
+      "level": 2,
+      "author": "readmedium.com"
+    },
+    {
+      "title": "How to Create AI Images on Midjourney: V8.1 Web Guide",
+      "type": "Article",
+      "url": "https://www.itechguides.com/how-to-create-ai-images-on-midjourney-a-complete-web-guide-for-v8-1",
+      "level": 2,
+      "author": "www.itechguides.com"
+    },
+    {
+      "title": "Midjourney Image Reference Guide: How to Use Reference Images | Midjourney.ing",
+      "type": "Article",
+      "url": "https://midjourney.ing/en/blog/midjourney-image-reference-guide",
+      "level": 2,
+      "author": "midjourney.ing"
+    },
+    {
+      "title": "How to Use Midjourney to Create AI generated Images in 2025",
+      "type": "Article",
+      "url": "https://www.insidr.ai/how-to-use-midjourney",
+      "level": 2,
+      "author": "www.insidr.ai"
+    },
+    {
+      "title": "Midjourney Prompting for Professional AI Images: A Practical Workflow",
+      "type": "Article",
+      "url": "https://thatpainter.com/how-to-use-midjourney-prompts-for-professional-grade-ai-images",
+      "level": 2,
+      "author": "thatpainter.com"
+    },
+    {
+      "title": "Midjourney Guide: Cinematic Key Art & Style Systems | Phygital+",
+      "type": "Article",
+      "url": "https://phygital.plus/blog/midjourney-guide-cinematic-key-art-style-systems",
+      "level": 2,
+      "author": "phygital.plus"
+    },
+    {
+      "title": "How to Use Midjourney Inpainting: A Complete Step-by-Step Guide - Marketing Scoop",
+      "type": "Article",
+      "url": "https://www.marketingscoop.com/tech/how-to-use-midjourney-inpainting-a-complete-step-by-step-guide",
+      "level": 2,
+      "author": "www.marketingscoop.com"
+    },
+    {
+      "title": "Midjourney Prompt Writing: How to Describe Images Like a Pro | GoToUseAI",
+      "type": "Article",
+      "url": "https://gotouseai.com/midjourney/prompt-writing",
+      "level": 2,
+      "author": "gotouseai.com"
+    },
+    {
+      "title": "How to Use Midjourney for Your Marketing Campaigns – A Beginner's Guid",
+      "type": "Article",
+      "url": "https://www.connectmediagroup.uk/guides/ai/how-to-use-midjourney-for-your-marketing-campaigns-a-beginners-guide",
+      "level": 2,
+      "author": "www.connectmediagroup.uk"
+    },
+    {
+      "title": "How to write effective Midjourney prompts - IONOS",
+      "type": "Article",
+      "url": "https://www.ionos.com/en-ie/digitalguide/websites/website-creation/midjourney-prompts",
+      "level": 2,
+      "author": "www.ionos.com"
+    },
+    {
+      "title": "Midjourney tips and tricks for beginners - additive prompting explained - PC Guide",
+      "type": "Article",
+      "url": "https://www.pcguide.com/ai/midjourney-tips-and-tricks",
+      "level": 2,
+      "author": "www.pcguide.com"
+    },
+    {
+      "title": "How to Create Consistent Course Imagery Using Midjourney's Style References",
+      "type": "Article",
+      "url": "https://www.ruzuku.com/learn/tools/ai/midjourney-style-refs",
+      "level": 2,
+      "author": "www.ruzuku.com"
+    },
+    {
+      "title": "How to Control Midjourney: Style References, Image References, and Moodboards | Chase Jarvis",
+      "type": "Article",
+      "url": "https://chasejarvis.com/blog/how-to-control-midjourney-style-references-image-references-and-moodboards",
+      "level": 2,
+      "author": "chasejarvis.com"
+    },
+    {
+      "title": "How to Create a Midjourney Comic Book — Tokenized",
+      "type": "Article",
+      "url": "https://tokenizedhq.com/midjourney-comic-book",
+      "level": 2,
+      "author": "tokenizedhq.com"
+    },
+    {
+      "title": "Generating Consistent Characters in the Midjourney Web Interface - Experiencing Elearning",
+      "type": "Article",
+      "url": "https://christytuckerlearning.com/generating-consistent-characters-in-the-midjourney-web-interface",
+      "level": 2,
+      "author": "christytuckerlearning.com"
+    },
+    {
+      "title": "Using Midjourney To Learn About Photography Film Characteristics | Contrastly",
+      "type": "Article",
+      "url": "https://contrastly.com/using-midjourney-to-learn-about-photography-film-characteristics",
+      "level": 2,
+      "author": "contrastly.com"
+    },
+    {
+      "title": "How to Write Midjourney Prompts: A Practical Guide",
+      "type": "Article",
+      "url": "https://howdy.vercel.app/en/blog/how-to-write-midjourney-prompts",
+      "level": 2,
+      "author": "howdy.vercel.app"
+    },
+    {
+      "title": "How to Make AI Comics with Midjourney (2026 | V7)",
+      "type": "Article",
+      "url": "https://michaelbrig.com/how-to-make-ai-comics-with-midjourney-2026-v7",
+      "level": 2,
+      "author": "michaelbrig.com"
+    },
+    {
+      "title": "How to Create a Consistent Character in Midjourney – Promptsideas",
+      "type": "Article",
+      "url": "https://promptsideas.com/blog/how-to-create-a-consistent-character-in-midjourney",
+      "level": 2,
+      "author": "promptsideas.com"
+    },
+    {
+      "title": "5 Midjourney Tips for Prompting Cinematic Lighting (+Free PDF) — Curious Refuge",
+      "type": "Article",
+      "url": "https://curiousrefuge.com/blog/midjourney-tips-for-cinematic-lighting",
+      "level": 2,
+      "author": "curiousrefuge.com"
+    },
+    {
+      "title": "How To Use tile Parameter in Midjourney - Guidady",
+      "type": "Article",
+      "url": "https://guidady.com/tile-parameter",
+      "level": 2,
+      "author": "guidady.com"
+    },
+    {
+      "title": "How to Create Cyberpunk Neon Cities in Midjourney",
+      "type": "Article",
+      "url": "https://midjourney.wang/blog/midjourney-cyberpunk-neon-city-prompt",
+      "level": 2,
+      "author": "midjourney.wang"
+    },
+    {
+      "title": "Explained: Midjourney Negative Prompting — Tokenized",
+      "type": "Article",
+      "url": "https://tokenizedhq.com/midjourney-negative-prompt",
+      "level": 2,
+      "author": "tokenizedhq.com"
+    },
+    {
+      "title": "TUTORIAL | Creating Mood Boards & Style References | Midjourney",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fiXhz4HmXnU",
+      "level": 2,
+      "author": "Atomik"
+    },
+    {
+      "title": "Midjourney Prompt Tutorial for Consistent Styles | AI Art Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=SnSg4BdRT7o",
+      "level": 2,
+      "author": "Carly AI"
+    },
+    {
+      "title": "Midjourney: Master the Prompt — Get Exactly What You Want (Part 2, 2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4VcO01aGZIs",
+      "level": 2,
+      "author": "ErrorFixer"
+    },
+    {
+      "title": "MidJourney AI Branding Tutorial for Client Images",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=P9ASskV2wUY",
+      "level": 2,
+      "author": "AI-Branding Academy"
+    },
+    {
+      "title": "Midjourney Tutorials: Storyboard A Blockbuster Movie",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=wcdo2bUP3vk",
+      "level": 2,
+      "author": "Polyform Studio"
+    },
+    {
+      "title": "Midjourney V8: Storyboard Hack to Customise Any Character | Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=inIPDknvI4s",
+      "level": 2,
+      "author": "Wonder Studios"
+    },
+    {
+      "title": "Original Midjourney Tutorial for Architects",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=KxIrqNNw5y4",
+      "level": 2,
+      "author": "SynthArch"
+    },
+    {
+      "title": "Photographer's Starter Guide to MidJourney AI - Why you have to know this!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4qVxmPSJzf4",
+      "level": 2,
+      "author": "PHOTIGY"
+    },
+    {
+      "title": "Midjourney Tutorial for Architects😱",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=aW7lkJWs2wY",
+      "level": 2,
+      "author": "The Architecture Grind"
+    },
+    {
+      "title": "How To Make Product Photos With Midjourney",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=v2br7z9uY2o",
+      "level": 2,
+      "author": "Easy Earl"
+    },
+    {
+      "title": "How to use Midjourney V6 for Print on Demand Text Logo Designs (2024)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=sg1xX6IyC6w",
+      "level": 2,
+      "author": "Guide Infinity"
+    },
+    {
+      "title": "Tutorial Mastering Midjourney Camera Angle",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_e_VDSFfoDo",
+      "level": 2,
+      "author": "DSTUDIOPROJECT"
+    },
+    {
+      "title": "How I Design My AI Outfits — Step-by-Step Tutorial (Midjourney + Nano Banana + Seadream)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=a1M2TPIOq18",
+      "level": 2,
+      "author": "Daisy Studios"
+    },
+    {
+      "title": "Anime Midjourney Tutorial for beginners (Anime AI Art!)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=KYAc0Gki6vs",
+      "level": 2,
+      "author": "Wade McMaster - Creator Impact"
+    },
+    {
+      "title": "Character Reference in Midjourney - Consistent Character Design Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=FeoEp0f7a5A",
+      "level": 2,
+      "author": "Joud Charafeddine"
+    },
+    {
+      "title": "🔥How to create consistent characters in MIDJOURNEY | 🔥Consistent character designs",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=QEihVLIoKcU",
+      "level": 2,
+      "author": "How to - Tech"
+    },
+    {
+      "title": "MidJourney Texture Tutorial for Beginners | Make Tileable Textures Easily!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mLwNHYq5Yw0",
+      "level": 2,
+      "author": "Creative Architecture with AI"
+    },
+    {
+      "title": "Advanced Character Design in Midjourney AI - [REMIX Scaffolding Tutorial]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=KutW2LZ0MeE",
+      "level": 2,
+      "author": "cyankatana"
+    },
+    {
+      "title": "Midjourney Tutorial- I spent 40 hours perfecting my Midjourney Workflow so you don’t have to!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4x-0k4WY45U",
+      "level": 2,
+      "author": "Ryze Design Studio"
+    },
+    {
+      "title": "Midjourney Consistent Character Tutorial: Breakthrough Method",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=RFF8B1G8MbI",
+      "level": 2,
+      "author": "AI Challenge Quest"
+    },
+    {
+      "title": "Negative Prompt in Midjourney",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=iyV615lcrM8",
+      "level": 2,
+      "author": "Brig Tutorials"
+    },
+    {
+      "title": "The ULTIMATE Beginner’s Guide to Midjourney in 2025",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=q2NP5M7FOL0",
+      "level": 2,
+      "author": "The Zinny Studio"
+    },
+    {
+      "title": "Civitai Beginners Guide To AI Art // #5 Prompting Principles // ft. Pookienumnums",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=cOoLtMvB6-I",
+      "level": 2,
+      "author": "Civitai"
+    },
+    {
+      "title": "Structuring Text to Image Prompts | Prompting for Generative AI | Adobe",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1gu5jS9kGB8",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "AI Series 01 - Tutorial 02: DALLE and Prompt Engineering (Introduction)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=3s9qlaDv_nc",
+      "level": 2,
+      "author": "DigitalFUTURES"
+    },
+    {
+      "title": "Midjourney V6 | Master the Art of Prompting | AI Art Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=TYKsR81lf9E",
+      "level": 2,
+      "author": "Carly AI"
+    },
+    {
+      "title": "Midjourney Parameters Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=YwzUxYdANos",
+      "level": 2,
+      "author": "Ship It With Shane"
+    },
+    {
+      "title": "MidJourney Cinematography Tutorial | How to Create Consistent Compositions",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Tq0G-cm6Bxs",
+      "level": 2,
+      "author": "Digital Director AI"
+    },
+    {
+      "title": "Stop STRUGGLING with AI Art Prompts | Basics to Advanced masterclass",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9H0oOexrupY",
+      "level": 2,
+      "author": "Not4Talent"
+    },
+    {
+      "title": "Advanced AI Lighting Prompts and Techniques to Improve Your Image Composition and Outputs",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=QT6mGsbJ42A",
+      "level": 2,
+      "author": "Invoke"
+    },
+    {
+      "title": "NightCafe 101: Creating Your First AI Image | Beginner Prompt Tips",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9UBIO9zwb_E",
+      "level": 2,
+      "author": "NightCafe"
+    },
+    {
+      "title": "Image Generation Prompts and Reference Images | Magnific Academy - AI Suite Fundamentals",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=EwRTB4qhWTc",
+      "level": 2,
+      "author": "Magnific"
+    },
+    {
+      "title": "How to Use MidJourney for FREE | Generate Ultra Realistic Images",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=meb6SqxvgPw",
+      "level": 2,
+      "author": "TECH BIDOO"
+    },
+    {
+      "title": "Midjourney Watercolor Prompts to create Printables and Graphical Assets #midjourney #midjourneyart",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=18MX41LIpBM",
+      "level": 2,
+      "author": "Web Odyssey"
+    },
+    {
+      "title": "Going Further with Additional Image Prompting Techniques | Prompting for Generative AI | Adobe",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=YDvOpx-XHYI",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Inpainting and Outpainting: Fix or Extend Part of an Image — Pixels.love",
+      "type": "Docs",
+      "url": "https://pixels.love/guides/inpainting-and-outpainting",
+      "level": 2,
+      "author": "pixels.love"
+    },
+    {
+      "title": "Attribute binding: stopping color & texture bleed in complex scenes — PromptShare Learn",
+      "type": "Docs",
+      "url": "https://promptshare.co/learn/expert-prompt-craft/attribute-binding-and-multi-subject/",
+      "level": 2,
+      "author": "promptshare.co"
+    },
+    {
+      "title": "Designing a Cartoon Mascot with AI Image Tools — Pixels.love",
+      "type": "Docs",
+      "url": "https://pixels.love/guides/cartoon-mascot-design",
+      "level": 2,
+      "author": "pixels.love"
+    },
+    {
+      "title": "Atmosphere, weather & non-photorealistic art direction — PromptShare Learn",
+      "type": "Docs",
+      "url": "https://promptshare.co/learn/photography-lighting-style/atmosphere-mediums-and-craft/",
+      "level": 2,
+      "author": "promptshare.co"
+    },
+    {
+      "title": "Colour Palettes in AI Art: Using Colour Theory in Prompts — Pixels.love",
+      "type": "Docs",
+      "url": "https://pixels.love/guides/colour-palettes-in-ai-art",
+      "level": 2,
+      "author": "pixels.love"
+    },
+    {
+      "title": "Cartoon AI Art: A Beginner's Guide to Style and Prompts — Pixels.love",
+      "type": "Docs",
+      "url": "https://pixels.love/guides/cartoon-ai-art",
+      "level": 2,
+      "author": "pixels.love"
+    },
+    {
+      "title": "How AI Image Generation Works: A Beginner's Guide — Pixels.love",
+      "type": "Docs",
+      "url": "https://pixels.love/guides/ai-image-generation",
+      "level": 2,
+      "author": "pixels.love"
+    },
+    {
+      "title": "Day 0: What a visual prompt is (and your first 5-minute test) — PromptShare Learn",
+      "type": "Docs",
+      "url": "https://promptshare.co/learn/ai-visual-foundations/your-first-prompt/",
+      "level": 2,
+      "author": "promptshare.co"
+    },
+    {
+      "title": "Image-to-Image Generation and Denoising Strength Explained — Pixels.love",
+      "type": "Docs",
+      "url": "https://pixels.love/guides/image-to-image-explained",
+      "level": 2,
+      "author": "pixels.love"
+    },
+    {
+      "title": "From noise to pixels: diffusion, latent space & flow matching — PromptShare Learn",
+      "type": "Docs",
+      "url": "https://promptshare.co/learn/ai-visual-foundations/from-noise-to-pixels/",
+      "level": 2,
+      "author": "promptshare.co"
+    },
+    {
+      "title": "Bias in AI Image Generators and How to Prompt Around It — Pixels.love",
+      "type": "Docs",
+      "url": "https://pixels.love/guides/ai-image-bias",
+      "level": 2,
+      "author": "pixels.love"
+    },
+    {
+      "title": "Text encoders, tokens, attention budgets, and word order — PromptShare Learn",
+      "type": "Docs",
+      "url": "https://promptshare.co/learn/ai-visual-foundations/how-models-read-prompts/",
+      "level": 2,
+      "author": "promptshare.co"
+    },
+    {
+      "title": "The 8 jobs every visual prompt phrase can do — PromptShare Learn",
+      "type": "Docs",
+      "url": "https://promptshare.co/learn/prompt-anatomy/the-eight-roles/",
+      "level": 2,
+      "author": "promptshare.co"
+    },
+    {
+      "title": "Guardrails: telling models what NOT to do without backfiring — PromptShare Learn",
+      "type": "Docs",
+      "url": "https://promptshare.co/learn/prompt-anatomy/guardrails-and-negatives/",
+      "level": 2,
+      "author": "promptshare.co"
+    },
+    {
+      "title": "Anime Prompt Vocabulary: Words That Shape the Style — Pixels.love",
+      "type": "Docs",
+      "url": "https://pixels.love/guides/anime-prompt-vocabulary",
+      "level": 2,
+      "author": "pixels.love"
+    },
+    {
+      "title": "The 3-pass prompt loop: block in, direct, polish — PromptShare Learn",
+      "type": "Docs",
+      "url": "https://promptshare.co/learn/prompt-anatomy/iterative-refinement/",
+      "level": 2,
+      "author": "promptshare.co"
+    },
+    {
+      "title": "Anime Hair and Eyes: Prompting the Signature Features — Pixels.love",
+      "type": "Docs",
+      "url": "https://pixels.love/guides/anime-hair-and-eyes",
+      "level": 2,
+      "author": "pixels.love"
+    },
+    {
+      "title": "Composition & visual grammar: framing, depth layers & negative space — PromptShare Learn",
+      "type": "Docs",
+      "url": "https://promptshare.co/learn/photography-lighting-style/composition-and-visual-grammar/",
+      "level": 2,
+      "author": "promptshare.co"
+    },
+    {
+      "title": "Seeds in AI Image Generation: Reproduce and Vary Results — Pixels.love",
+      "type": "Docs",
+      "url": "https://pixels.love/guides/ai-image-seeds",
+      "level": 2,
+      "author": "pixels.love"
+    },
+    {
+      "title": "Shot scale, camera angles & lens focal length (14mm to 200mm) — PromptShare Learn",
+      "type": "Docs",
+      "url": "https://promptshare.co/learn/photography-lighting-style/camera-angles-and-framing/",
+      "level": 2,
+      "author": "promptshare.co"
+    },
+    {
+      "title": "Motivated lighting, time of day & disciplined color palettes — PromptShare Learn",
+      "type": "Docs",
+      "url": "https://promptshare.co/learn/photography-lighting-style/lighting-and-color-direction/",
+      "level": 2,
+      "author": "promptshare.co"
+    },
+    {
+      "title": "Aspect Ratio, Resolution and Upscaling for AI Images — Pixels.love",
+      "type": "Docs",
+      "url": "https://pixels.love/guides/aspect-ratio-and-resolution",
+      "level": 2,
+      "author": "pixels.love"
+    },
+    {
+      "title": "Mastering the hardest image subjects: faces, hands, crowds & typography — PromptShare Learn",
+      "type": "Docs",
+      "url": "https://promptshare.co/learn/photography-lighting-style/portraits-hands-and-text/",
+      "level": 2,
+      "author": "promptshare.co"
+    },
+    {
+      "title": "Lighting Prompts: How to Describe Light in AI Images — Pixels.love",
+      "type": "Docs",
+      "url": "https://pixels.love/guides/lighting-prompts",
+      "level": 2,
+      "author": "pixels.love"
+    },
+    {
+      "title": "Character, wardrobe & world consistency across multiple shots — PromptShare Learn",
+      "type": "Docs",
+      "url": "https://promptshare.co/learn/advanced-control-workflows/character-and-style-consistency/",
+      "level": 2,
+      "author": "promptshare.co"
+    },
+    {
+      "title": "Composition and Camera Angles in AI Image Prompts — Pixels.love",
+      "type": "Docs",
+      "url": "https://pixels.love/guides/composition-and-camera-prompts",
+      "level": 2,
+      "author": "pixels.love"
+    },
+    {
+      "title": "Aspect ratios, seeds, Classifier-Free Guidance (CFG) & stylization — PromptShare Learn",
+      "type": "Docs",
+      "url": "https://promptshare.co/learn/advanced-control-workflows/parameters-seeds-and-ratios/",
+      "level": 2,
+      "author": "promptshare.co"
+    },
+    {
+      "title": "Negative Prompts: What They Do and How to Write Them — Pixels.love",
+      "type": "Docs",
+      "url": "https://pixels.love/guides/negative-prompts",
+      "level": 2,
+      "author": "pixels.love"
+    },
+    {
+      "title": "Fixing Common AI Image Problems: A Troubleshooting Guide — Pixels.love",
+      "type": "Docs",
+      "url": "https://pixels.love/guides/fix-common-ai-image-problems",
+      "level": 2,
+      "author": "pixels.love"
+    },
+    {
+      "title": "LLMs as visual prompt co-pilots, critique rubrics & scalable systems — PromptShare Learn",
+      "type": "Docs",
+      "url": "https://promptshare.co/learn/expert-prompt-craft/llms-as-prompt-copilots/",
+      "level": 2,
+      "author": "promptshare.co"
+    },
+    {
+      "title": "Steps, Guidance Scale and Samplers: Image Settings Explained — Pixels.love",
+      "type": "Docs",
+      "url": "https://pixels.love/guides/ai-image-generation-settings",
+      "level": 2,
+      "author": "pixels.love"
+    },
+    {
+      "title": "Guide to Adding Objects and People to Images with AI | getimg",
+      "type": "Docs",
+      "url": "https://getimg.ai/guides/guide-to-adding-objects-and-people-to-images",
+      "level": 2,
+      "author": "getimg.ai"
+    },
+    {
+      "title": "Use reference images to guide AI generation with Picsart",
+      "type": "Docs",
+      "url": "https://picsart.com/tutorials/how-to-use-reference-images-to-guide-ai-generation/",
+      "level": 2,
+      "author": "picsart.com"
+    },
+    {
+      "title": "Guide to Image Generation Basics | Learn to Create Images | getimg",
+      "type": "Docs",
+      "url": "https://getimg.ai/guides/guide-to-image-generation-basics",
+      "level": 2,
+      "author": "getimg.ai"
+    },
+    {
+      "title": "Guide to AI Image Editing Basics | getimg",
+      "type": "Docs",
+      "url": "https://getimg.ai/guides/guide-to-ai-image-editing-basics",
+      "level": 2,
+      "author": "getimg.ai"
+    },
+    {
+      "title": "Guide to Changing or Swapping Image Backgrounds with AI | getimg",
+      "type": "Docs",
+      "url": "https://getimg.ai/guides/guide-to-changing-image-background-with-ai",
+      "level": 2,
+      "author": "getimg.ai"
+    },
+    {
+      "title": "How to use Flux for AI image generation - Picsart Blog",
+      "type": "Article",
+      "url": "https://picsart.com/blog/how-to-use-flux/",
+      "level": 2,
+      "author": "picsart.com"
+    },
+    {
+      "title": "How to Generate High-Quality Album Covers with AI? | getimg",
+      "type": "Article",
+      "url": "https://getimg.ai/blog/how-to-generate-high-quality-album-covers-with-ai",
+      "level": 2,
+      "author": "getimg.ai"
+    },
+    {
+      "title": "How to create AI images: step-by-step guide | Picsart",
+      "type": "Article",
+      "url": "https://picsart.com/blog/how-to-create-ai-images/",
+      "level": 2,
+      "author": "picsart.com"
+    },
+    {
+      "title": "How to Relight a Photo with AI | Guide to AI Lighting Swaps | getimg",
+      "type": "Article",
+      "url": "https://getimg.ai/blog/how-to-relight-a-photo-with-ai",
+      "level": 2,
+      "author": "getimg.ai"
+    },
+    {
+      "title": "How to make an AI-generated story with Picsart Storyline",
+      "type": "Article",
+      "url": "https://picsart.com/blog/how-to-make-an-ai-generated-story/",
+      "level": 2,
+      "author": "picsart.com"
+    },
+    {
+      "title": "Why Does AI Skin Look Fake? How to Make It Look Real | getimg",
+      "type": "Article",
+      "url": "https://getimg.ai/blog/why-ai-skin-looks-fake-how-to-make-it-real",
+      "level": 2,
+      "author": "getimg.ai"
+    },
+    {
+      "title": "How to Create Professional Headshots with AI (2026 Guide) | getimg",
+      "type": "Article",
+      "url": "https://getimg.ai/blog/how-to-create-professional-headshots-with-ai",
+      "level": 2,
+      "author": "getimg.ai"
+    },
+    {
+      "title": "How to Put a Person into a Scene with AI (2026 Guide) | getimg",
+      "type": "Article",
+      "url": "https://getimg.ai/blog/how-to-swap-a-person-into-a-scene-with-ai",
+      "level": 2,
+      "author": "getimg.ai"
+    },
+    {
+      "title": "The BEST Midjourney Shortcut! Make Prompting Easier with Custom Options | Midjourney Tips",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=T4QYrLLD7So",
+      "level": 2,
+      "author": "Woollyfern"
+    },
+    {
+      "title": "Unlocking Midjourney Moodboards Mastery",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=C_fDwZruCx0",
+      "level": 2,
+      "author": "Midjourney Experience"
+    },
+    {
+      "title": "Getting Started with the Midjourney Website! - Updated 2024",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=N36oEnxD6QI",
+      "level": 2,
+      "author": "Tao Prompts"
+    },
+    {
+      "title": "Midjourney's DESCRIBE Feature | Turn Images Into Prompts | Website & Discord Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4oWyoMezJuQ",
+      "level": 2,
+      "author": "Woollyfern"
+    },
+    {
+      "title": "Power of Pink in Midjourney - Getting the Color Right",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=tFcj6ha9dtE",
+      "level": 2,
+      "author": "Midjourney Experience"
+    },
+    {
+      "title": "Inpainting In Midjourney Tutorial! - Amazing Control, Multiple Characters",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=EhK-5tPI2gc",
+      "level": 2,
+      "author": "Tao Prompts"
+    },
+    {
+      "title": "Midjourney ACTION Scene Tips | Simple Tricks for Dynamic Compositions | Prompt Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-sy1fX0nQn4",
+      "level": 2,
+      "author": "Woollyfern"
+    },
+    {
+      "title": "How to Create Multiple Consistent Characters in Midjourney V6!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=n4UIyb9Aln4",
+      "level": 2,
+      "author": "Tao Prompts"
+    },
+    {
+      "title": "Blend Style Codes for Unlimited Art Styles!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=NPREcL5_T1Y",
+      "level": 2,
+      "author": "Tao Prompts"
+    },
+    {
+      "title": "How To Stylize Selfies & Portraits In Midjourney Ai",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=WplmQsqrm24",
+      "level": 2,
+      "author": "Tao Prompts"
+    },
+    {
+      "title": "The Art of AI: Midjourney's Fine Pen Drawing Style",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=TYaxWYcTX2o",
+      "level": 2,
+      "author": "Midjourney Experience"
+    },
+    {
+      "title": "Using Images as a Mood Board in Midjourney with the —sref Command",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=wCeDvPrTq6w",
+      "level": 2,
+      "author": "Midjourney Experience"
+    },
+    {
+      "title": "Create Several Professional Product Variations with ONE Midjourney V7 Prompt",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Gs58Cku4rdA",
+      "level": 2,
+      "author": "Midjourney Experience"
+    },
+    {
+      "title": "AI Logo Design Made Simple Midjourney for Merch Creators",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=rEzZqcptk3I",
+      "level": 2,
+      "author": "Midjourney Experience"
+    },
+    {
+      "title": "Stop Letting Midjourney V7 Ruin Your Design",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=OPKrrHp0HxI",
+      "level": 2,
+      "author": "Midjourney Experience"
+    },
+    {
+      "title": "How to Delete Backgrounds in Midjourney V7 (The Smart Way)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=oB7FqmYBKl0",
+      "level": 2,
+      "author": "Midjourney Experience"
+    },
+    {
+      "title": "Mind Blowing MidJourney V7 Tricks That Will Change Your Art!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=k3mpA1mQ-Bc",
+      "level": 2,
+      "author": "Midjourney Experience"
+    },
+    {
+      "title": "Midjourney Next 50 Favorite SREF Codes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=DTcnHW3kI94",
+      "level": 2,
+      "author": "Midjourney Experience"
+    },
+    {
+      "title": "Midjourney’s Editor + SREF Codes: The Ultimate Editing Power Duo",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=snZObvNcPdU",
+      "level": 2,
+      "author": "Midjourney Experience"
+    },
+    {
+      "title": "Upload Your Art to Dial In Midjourney Image Creation",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=tZWwT3xZwPc",
+      "level": 2,
+      "author": "Midjourney Experience"
+    },
+    {
+      "title": "I Tried Thousands of Midjourney SREF Codes: Here Are My Top 5",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=5ihqsr52gTk",
+      "level": 2,
+      "author": "Midjourney Experience"
+    },
+    {
+      "title": "Midjourney Monochrome SREF Codes: The Ultimate Guide to Success",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=5lcrn8i360k",
+      "level": 2,
+      "author": "Midjourney Experience"
+    },
+    {
+      "title": "Cracking the Code: Midjourney SREF Mashups Revealed",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2Wvx-yGUeno",
+      "level": 2,
+      "author": "Midjourney Experience"
+    },
+    {
+      "title": "Top Curated Midjourney SREF Codes for Faces",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Whcy9oMVz6o",
+      "level": 2,
+      "author": "Midjourney Experience"
+    },
+    {
+      "title": "Midjourney SREF Code Library Vol 2 - Three Examples",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=FxXP5NRbgbY",
+      "level": 2,
+      "author": "Midjourney Experience"
+    },
+    {
+      "title": "Discover the Color Explosion in Midjourney SREF Codes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Hw0KoVN8B8Q",
+      "level": 2,
+      "author": "Midjourney Experience"
+    },
+    {
+      "title": "Midjourney Speed Enhancer: SREF Code Power Permutations",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=5fW5yUwOeak",
+      "level": 2,
+      "author": "Midjourney Experience"
+    },
+    {
+      "title": "New Midjourney Hack: SREF Code Library for Instant Image Ideas!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=eYXLZU1IMX0",
+      "level": 2,
+      "author": "Midjourney Experience"
+    },
+    {
+      "title": "5 Killer Midjourney Prompts You’re Not Using Yet",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ilwVBszuKJ4",
+      "level": 2,
+      "author": "Midjourney Experience"
+    },
+    {
+      "title": "Mind-Blowing Midjourney Prompts You Need to Try Today",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Lm8e32myvhM",
+      "level": 2,
+      "author": "Midjourney Experience"
+    },
+    {
+      "title": "Easy Midjourney Prompt Shortcuts",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=MVeOia75D4Y",
+      "level": 2,
+      "author": "Midjourney Experience"
+    },
+    {
+      "title": "Generate UGC-Style Ads With AI | getimg",
+      "type": "Article",
+      "url": "https://getimg.ai/blog/generate-ugc-style-ads-with-ai",
+      "level": 2,
+      "author": "getimg.ai"
+    },
+    {
+      "title": "How to Create a Full Visual Identity for a Brand With AI | getimg",
+      "type": "Article",
+      "url": "https://getimg.ai/blog/how-to-create-a-brand-visual-identity-with-ai",
+      "level": 2,
+      "author": "getimg.ai"
+    },
+    {
+      "title": "How to Create an Instagram Carousel With AI (2026 Guide) | getimg",
+      "type": "Article",
+      "url": "https://getimg.ai/blog/how-to-create-instagram-carousel-images-with-ai",
+      "level": 2,
+      "author": "getimg.ai"
+    },
+    {
+      "title": "How to Generate AI Images in Consistent Style (2026 Guide) | getimg",
+      "type": "Article",
+      "url": "https://getimg.ai/blog/how-to-generate-images-in-consistent-brand-style-with-ai",
+      "level": 2,
+      "author": "getimg.ai"
+    },
+    {
+      "title": "AI Product Photography: Build a Campaign From One Photo | getimg",
+      "type": "Article",
+      "url": "https://getimg.ai/blog/ai-product-photography-how-to-build-a-full-campaign-from-one-photo",
+      "level": 2,
+      "author": "getimg.ai"
+    },
+    {
+      "title": "How to Build an AI Image Workflow for Marketing (2026 Guide) | getimg",
+      "type": "Article",
+      "url": "https://getimg.ai/blog/how-to-build-an-ai-image-workflow-for-marketing",
+      "level": 2,
+      "author": "getimg.ai"
+    },
+    {
+      "title": "How to Generate Images with Legible Text Using FLUX.1? | getimg",
+      "type": "Article",
+      "url": "https://getimg.ai/blog/how-to-generate-images-with-legible-text-using-flux-1",
+      "level": 2,
+      "author": "getimg.ai"
+    },
+    {
+      "title": "How to Create Seasonal Product Images With AI (2026 Guide) | getimg",
+      "type": "Article",
+      "url": "https://getimg.ai/blog/how-to-create-seasonal-product-images-with-ai",
+      "level": 2,
+      "author": "getimg.ai"
+    },
+    {
+      "title": "Create Haunting Halloween Art with AI: Prompts & Examples | getimg",
+      "type": "Article",
+      "url": "https://getimg.ai/blog/create-haunting-halloween-art-with-ai-prompts-and-examples-inside",
+      "level": 2,
+      "author": "getimg.ai"
+    },
+    {
+      "title": "How to Generate Images With Readable Text (2026 Guide) | getimg",
+      "type": "Article",
+      "url": "https://getimg.ai/blog/how-to-generate-images-with-readable-text",
+      "level": 2,
+      "author": "getimg.ai"
+    },
+    {
+      "title": "How to Replace Product Photo Backgrounds With AI | A Guide | getimg",
+      "type": "Article",
+      "url": "https://getimg.ai/blog/how-to-replace-product-photo-backgrounds-with-ai",
+      "level": 2,
+      "author": "getimg.ai"
+    },
+    {
+      "title": "FLUX.1 Generating Blurry Images? Here's How to Fix It | getimg",
+      "type": "Article",
+      "url": "https://getimg.ai/blog/flux-1-generating-blurry-images-heres-how-to-fix-it",
+      "level": 2,
+      "author": "getimg.ai"
+    },
+    {
+      "title": "AI Halloween Photoshoot Ideas: 10 Gothic Editorial Concepts | getimg",
+      "type": "Article",
+      "url": "https://getimg.ai/blog/ai-halloween-photoshoot-ideas",
+      "level": 2,
+      "author": "getimg.ai"
+    },
+    {
+      "title": "Turn Clothing Photos Into AI Fashion Model Photos | getimg",
+      "type": "Article",
+      "url": "https://getimg.ai/blog/turn-clothing-photos-into-ai-fashion-model-photos",
+      "level": 2,
+      "author": "getimg.ai"
+    },
+    {
+      "title": "Low-Key Lighting for Product Photos: AI Prompts & Setups | getimg",
+      "type": "Article",
+      "url": "https://getimg.ai/blog/low-key-lighting-product-photography",
+      "level": 2,
+      "author": "getimg.ai"
+    },
+    {
+      "title": "How to Turn One AI Character Into a Full Brand Campaign | getimg",
+      "type": "Article",
+      "url": "https://getimg.ai/blog/how-to-turn-one-ai-character-into-a-brand-campaign",
+      "level": 2,
+      "author": "getimg.ai"
+    },
+    {
+      "title": "How to Make AI Product Photos Look Real | The Complete Guide | getimg",
+      "type": "Article",
+      "url": "https://getimg.ai/blog/how-to-make-ai-product-photos-look-real",
+      "level": 2,
+      "author": "getimg.ai"
+    },
+    {
+      "title": "Midjourney's Most Profitable Feature (That 90% of Designers Ignore)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=5v3c5XWzzlU",
+      "level": 2,
+      "author": "Midjourney Experience"
+    },
+    {
+      "title": "Stock Photography is Dead: AI Reigns",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=i-tVxX67gRc",
+      "level": 2,
+      "author": "Making AI Magic"
+    },
+    {
+      "title": "Upload Your Photo & Create a Cartoon Character in Midjourney V7",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_Im9U5yLsMU",
+      "level": 2,
+      "author": "Midjourney Experience"
+    },
+    {
+      "title": "Art styles for mind-blowing AI creations in Midjourney",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=XeLuL42S_v0",
+      "level": 2,
+      "author": "Making AI Magic"
+    },
+    {
+      "title": "How to Generate INSANE AI Art for Beginners (Midjourney V7)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=TQ62Fg4iNh4",
+      "level": 2,
+      "author": "Midjourney Experience"
+    },
+    {
+      "title": "AI Prompt Makeover: Boost Your Old Images with New Versions",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=TmyCe8Ue23M",
+      "level": 2,
+      "author": "Making AI Magic"
+    },
+    {
+      "title": "Easy to Create Textures for Design Pros in Midjourney V7",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9jNlg-I19xg",
+      "level": 2,
+      "author": "Midjourney Experience"
+    },
+    {
+      "title": "I Tested THOUSANDS of SREF Codes and This One is Amazing",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=KElyA8l73MM",
+      "level": 2,
+      "author": "Midjourney Experience"
+    },
+    {
+      "title": "How to Instantly Match Your Art to SREF Codes in Midjourney V7",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=3WV7vBaCdAI",
+      "level": 2,
+      "author": "Midjourney Experience"
+    },
+    {
+      "title": "Unlock the Secret Power of Midjourney’s SREF Code Explorer",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9p3dJp98D1k",
+      "level": 2,
+      "author": "Midjourney Experience"
+    },
+    {
+      "title": "Midjourney V7 Just Made Designers Dangerous",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=sLzi7THu2dI",
+      "level": 2,
+      "author": "Midjourney Experience"
+    },
+    {
+      "title": "Your SREF Codes Are Broken In Midjourney V7 (Here's The Fix)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=v-r4DL0q9b4",
+      "level": 2,
+      "author": "Midjourney Experience"
+    },
+    {
+      "title": "3 Hidden Secrets of Using Midjourney SREF Codes That Nobody Tells You",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=VfaY-k5lrtY",
+      "level": 2,
+      "author": "Midjourney Experience"
+    },
+    {
+      "title": "Jaw-dropping Consistent People Photography in Midjourney",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Yp7GBDng-uo",
+      "level": 2,
+      "author": "Midjourney Experience"
+    },
+    {
+      "title": "3 Techniques Every Designer Should Know: Next Level Midjourney",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2D6iswuHIWI",
+      "level": 2,
+      "author": "Midjourney Experience"
+    },
+    {
+      "title": "Prompt Masters with Tony Gamboa",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9gGIM_hDeSw",
+      "level": 2,
+      "author": "Midjourney Experience"
+    },
+    {
+      "title": "How to Create Consistent Characters from Real Photos in Midjourney V7",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2EgtdbMb4aw",
+      "level": 2,
+      "author": "Midjourney Experience"
+    },
+    {
+      "title": "Perfect Midjourney V7 Prompting Strategy for Creatives",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=S_QVbBiOOWE",
+      "level": 2,
+      "author": "Midjourney Experience"
+    },
+    {
+      "title": "Master Midjourney Prompts FAST V7 Tips You Need Now",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=p6wnMqCeZZM",
+      "level": 2,
+      "author": "Midjourney Experience"
+    },
+    {
+      "title": "How to Get Consistent Characters in Midjourney",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=BMhM_ZSFakE",
+      "level": 2,
+      "author": "Midjourney Experience"
+    },
+    {
+      "title": "Same Character Different Poses in Midjourney",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=rNO0hyVNNcA",
+      "level": 2,
+      "author": "Midjourney Experience"
+    },
+    {
+      "title": "Creating Matching Characters with Style Versions in Midjourney",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=U9ObnLYut0U",
+      "level": 2,
+      "author": "Midjourney Experience"
+    },
+    {
+      "title": "Amazing Consistent Midjourney Characters Using the  /cref Command",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-T3aTa_25PM",
+      "level": 2,
+      "author": "Midjourney Experience"
+    },
+    {
+      "title": "How To Use Nano Banana 3: Prompts & Workflows [2027] | fal",
+      "type": "Article",
+      "url": "https://fal.ai/learn/tools/how-to-use-nano-banana-3",
+      "level": 2,
+      "author": "fal.ai"
+    },
+    {
+      "title": "How to Design a Product Label With AI, With Examples | getimg",
+      "type": "Article",
+      "url": "https://getimg.ai/blog/how-to-design-a-product-label",
+      "level": 2,
+      "author": "getimg.ai"
+    },
+    {
+      "title": "Character Concept Art: Design an Original Character",
+      "type": "Article",
+      "url": "https://www.recraft.ai/blog/character-concept-art",
+      "level": 2,
+      "author": "recraft.ai"
+    },
+    {
+      "title": "AI Tools for Generating Lifestyle Product Shots - Krea",
+      "type": "Article",
+      "url": "https://www.krea.ai/blog/ai-tools-lifestyle-product-shots",
+      "level": 2,
+      "author": "krea.ai"
+    },
+    {
+      "title": "How to Make a Flyer With AI (Without the AI Slop Look) | getimg",
+      "type": "Article",
+      "url": "https://getimg.ai/blog/how-to-make-a-flyer-with-ai",
+      "level": 2,
+      "author": "getimg.ai"
+    },
+    {
+      "title": "AI Tools for Creating Product Mockups and Packaging Renders - Krea",
+      "type": "Article",
+      "url": "https://www.krea.ai/blog/ai-tools-product-mockups-packaging-renders",
+      "level": 2,
+      "author": "krea.ai"
+    },
+    {
+      "title": "How to Design a Logo With AI: Steps, Prompts and Tests | getimg",
+      "type": "Article",
+      "url": "https://getimg.ai/blog/how-to-design-a-logo-with-ai",
+      "level": 2,
+      "author": "getimg.ai"
+    },
+    {
+      "title": "AI Generated Ads That Don't Look AI: 4 Campaign Tests | getimg",
+      "type": "Article",
+      "url": "https://getimg.ai/blog/how-to-make-ai-generated-ads-that-dont-look-like-ai-4-campaign-tests",
+      "level": 2,
+      "author": "getimg.ai"
+    },
+    {
+      "title": "Brand Mascot Ideas: 8 Mascot Types to Make With AI | getimg",
+      "type": "Article",
+      "url": "https://getimg.ai/blog/brand-mascot-ideas",
+      "level": 2,
+      "author": "getimg.ai"
+    },
+    {
+      "title": "AI Color Palette Generators: The Designer's Guide",
+      "type": "Article",
+      "url": "https://www.recraft.ai/blog/ai-color-palettes-the-ultimate-guide-for-designers",
+      "level": 2,
+      "author": "recraft.ai"
+    },
+    {
+      "title": "MiniMax H3 Image Prompt Guide: Camera, Layout & Light Tips",
+      "type": "Article",
+      "url": "https://openart.ai/blog/minimax-h3-image-prompt-guide/",
+      "level": 2,
+      "author": "openart.ai"
+    },
+    {
+      "title": "How to Make a Restaurant Menu With AI (Without the AI Look) | getimg",
+      "type": "Article",
+      "url": "https://getimg.ai/blog/how-to-make-a-restaurant-menu-with-ai",
+      "level": 2,
+      "author": "getimg.ai"
+    },
+    {
+      "title": "How to Build a Brand Mascot with AI",
+      "type": "Article",
+      "url": "https://www.recraft.ai/blog/how-to-build-a-brand-mascot-with-ai",
+      "level": 2,
+      "author": "recraft.ai"
+    },
+    {
+      "title": "Anime AI Art Generator: How to Make AI Anime Images",
+      "type": "Article",
+      "url": "https://openart.ai/blog/anime-ai-art-generator-guide/",
+      "level": 2,
+      "author": "openart.ai"
+    },
+    {
+      "title": "How to Extract a Color Palette from an Image and Apply It",
+      "type": "Article",
+      "url": "https://www.recraft.ai/blog/how-to-generate-a-color-palette-from-an-image-for-free",
+      "level": 2,
+      "author": "recraft.ai"
+    },
+    {
+      "title": "How to Turn a Photo Into an Album Cover with AI",
+      "type": "Article",
+      "url": "https://openart.ai/blog/how-to-make-an-album-cover-with-ai/",
+      "level": 2,
+      "author": "openart.ai"
+    },
+    {
+      "title": "Krea for Illustrator: Generate Artwork, Vectorize It and Design with Krea Agent - Krea",
+      "type": "Article",
+      "url": "https://www.krea.ai/blog/krea-illustrator-plugin",
+      "level": 2,
+      "author": "krea.ai"
+    },
+    {
+      "title": "Resize and Crop Photos Like a Pro With Recraft",
+      "type": "Article",
+      "url": "https://www.recraft.ai/blog/resize-and-crop-photos-like-a-pro",
+      "level": 2,
+      "author": "recraft.ai"
+    },
+    {
+      "title": "AI Image Generator From Image – Guide to Image-to-Image AI",
+      "type": "Article",
+      "url": "https://openart.ai/blog/ai-image-generator-from-image/",
+      "level": 2,
+      "author": "openart.ai"
+    },
+    {
+      "title": "Krea Enhancer: How to Enhance Images with Magnific - Krea",
+      "type": "Article",
+      "url": "https://www.krea.ai/blog/how-to-enhance-images-with-magnific",
+      "level": 2,
+      "author": "krea.ai"
+    },
+    {
+      "title": "Extract Prompts From Any Image With Recraft (AI Tool)",
+      "type": "Article",
+      "url": "https://www.recraft.ai/blog/extract-prompts-from-any-image-with-recraft",
+      "level": 2,
+      "author": "recraft.ai"
+    },
+    {
+      "title": "2D Cartoon Image Prompts for AI Art | OpenArt",
+      "type": "Article",
+      "url": "https://openart.ai/blog/midjourney-prompts-for-2d-cartoon/",
+      "level": 2,
+      "author": "openart.ai"
+    },
+    {
+      "title": "How to Enhance Images with Topaz Generative in Krea - Krea",
+      "type": "Article",
+      "url": "https://www.krea.ai/blog/how-to-enhance-images-with-topaz-generative",
+      "level": 2,
+      "author": "krea.ai"
+    },
+    {
+      "title": "How to Remove Something From an Image With AI",
+      "type": "Article",
+      "url": "https://www.recraft.ai/blog/how-to-remove-something-from-an-image-with-ai",
+      "level": 2,
+      "author": "recraft.ai"
+    },
+    {
+      "title": "How to Remove an Image Background in Krea - Krea",
+      "type": "Article",
+      "url": "https://www.krea.ai/blog/how-to-remove-background-in-krea",
+      "level": 2,
+      "author": "krea.ai"
+    },
+    {
+      "title": "How to Create Product Page Images with Kling 4.0 Long Image",
+      "type": "Article",
+      "url": "https://openart.ai/blog/how-to-create-product-page-long-images/",
+      "level": 2,
+      "author": "openart.ai"
+    },
+    {
+      "title": "How to Make a Board Game With AI: Art, Cards and Trailer | getimg",
+      "type": "Article",
+      "url": "https://getimg.ai/blog/how-to-make-a-board-game-with-ai",
+      "level": 2,
+      "author": "getimg.ai"
+    },
+    {
+      "title": "Character Reference Sheet with AI: Step-by-Step | Recraft",
+      "type": "Article",
+      "url": "https://www.recraft.ai/blog/character-reference-sheet",
+      "level": 2,
+      "author": "recraft.ai"
+    },
+    {
+      "title": "Dark and Moody Food Photography With AI: Prompts & Setups | getimg",
+      "type": "Article",
+      "url": "https://getimg.ai/blog/dark-and-moody-ai-food-photography",
+      "level": 2,
+      "author": "getimg.ai"
+    },
+    {
+      "title": "How to Use Grok Imagine Image 2.0: Edit, Resize, Reference",
+      "type": "Article",
+      "url": "https://openart.ai/blog/how-to-use-grok-imagine-image-2/",
+      "level": 2,
+      "author": "openart.ai"
+    },
+    {
+      "title": "Recraft Style Creation Now Supports Prompt Engineering",
+      "type": "Article",
+      "url": "https://www.recraft.ai/blog/style-creation-in-recraft-now-supports-prompt-engineering",
+      "level": 2,
+      "author": "recraft.ai"
+    },
+    {
+      "title": "How to Make AI Images on OpenArt: Step-by-Step Guide",
+      "type": "Article",
+      "url": "https://openart.ai/blog/how-to-generate-an-ai-image/",
+      "level": 2,
+      "author": "openart.ai"
+    },
+    {
+      "title": "The Most Complete Guide to Stable Diffusion Parameters",
+      "type": "Article",
+      "url": "https://openart.ai/blog/the-most-complete-guide-to-stable-diffusion-parameters/",
+      "level": 2,
+      "author": "openart.ai"
+    },
+    {
+      "title": "How to Create 2D Anime Images with Nano Banana 2 Lite - OpenArt",
+      "type": "Article",
+      "url": "https://openart.ai/blog/create-anime-images-with-nano-banana-2-lite/",
+      "level": 2,
+      "author": "openart.ai"
+    },
+    {
+      "title": "The Nano Banana 2 Handbook",
+      "type": "Article",
+      "url": "https://openart.ai/blog/nano-banana-2-handbook/",
+      "level": 2,
+      "author": "openart.ai"
+    },
+    {
+      "title": "How to Remove a Person from a Product Photo with AI",
+      "type": "Article",
+      "url": "https://openart.ai/blog/remove-person-from-product-photo/",
+      "level": 2,
+      "author": "openart.ai"
+    },
+    {
+      "title": "How to Make Branded Images for Marketing",
+      "type": "Article",
+      "url": "https://openart.ai/blog/how-to-make-branded-images-for-marketing/",
+      "level": 2,
+      "author": "openart.ai"
+    },
+    {
+      "title": "How to Use Nano Banana 2 Lite: Gemini, Google AI Studio, & OpenArt",
+      "type": "Article",
+      "url": "https://openart.ai/blog/how-to-use-nano-banana-2-lite/",
+      "level": 2,
+      "author": "openart.ai"
+    },
+    {
+      "title": "How to Use Muse Image 2: Prompts & Multi-Image Editing",
+      "type": "Article",
+      "url": "https://openart.ai/blog/how-to-use-muse-image-2/",
+      "level": 2,
+      "author": "openart.ai"
+    },
+    {
+      "title": "AI Prompts to Enhance Image Quality: Tested Prompts",
+      "type": "Article",
+      "url": "https://openart.ai/blog/ai-prompts-to-enhance-image-quality/",
+      "level": 2,
+      "author": "openart.ai"
+    },
+    {
+      "title": "Seedream 5.5 Prompt Guide – Tips and Example Prompts",
+      "type": "Article",
+      "url": "https://openart.ai/blog/seedream-5-5-prompt-guide/",
+      "level": 2,
+      "author": "openart.ai"
+    },
+    {
+      "title": "17 Midjourney Car Prompts for AI Images & Photo Editing",
+      "type": "Article",
+      "url": "https://openart.ai/blog/midjourney-prompts-for-car/",
+      "level": 2,
+      "author": "openart.ai"
+    },
+    {
+      "title": "Photo to Chibi AI: Prompts, Templates & Style Guide",
+      "type": "Article",
+      "url": "https://openart.ai/blog/how-to-make-chibi-art-from-photo/",
+      "level": 2,
+      "author": "openart.ai"
+    },
+    {
+      "title": "AI Photoshoot: Create Fashion & Editorial Images",
+      "type": "Article",
+      "url": "https://openart.ai/blog/ai-fashion-photoshoot/",
+      "level": 2,
+      "author": "openart.ai"
+    },
+    {
+      "title": "FLUX 3.1 Image - Prompt Guide With Sample Prompts",
+      "type": "Article",
+      "url": "https://openart.ai/blog/flux-3-1-image-prompt-guide/",
+      "level": 2,
+      "author": "openart.ai"
+    },
+    {
+      "title": "Advanced Prompt Syntax | InvokeAI Documentation",
+      "type": "Docs",
+      "url": "https://invoke-ai.github.io/InvokeAI-7/users-guide/image-generation/advanced-prompt-syntax/",
+      "level": 2,
+      "author": "invoke-ai.github.io"
+    },
+    {
+      "title": "How to get prompts from images for Stable Diffusion - Stable Diffusion Art",
+      "type": "Docs",
+      "url": "https://stable-diffusion-art.com/prompts-from-images/",
+      "level": 2,
+      "author": "stable-diffusion-art.com"
+    },
+    {
+      "title": "Prompting Guide | InvokeAI Documentation",
+      "type": "Docs",
+      "url": "https://invoke-ai.github.io/InvokeAI-7/users-guide/image-generation/prompting-guide/",
+      "level": 2,
+      "author": "invoke-ai.github.io"
+    },
+    {
+      "title": "Basic Syntax Tips for ComfyUI Prompt Writing | ComfyUI Wiki",
+      "type": "Docs",
+      "url": "https://comfyui-wiki.com/en/tutorial/basic/stable-diffusion-prompt-basic",
+      "level": 2,
+      "author": "comfyui-wiki.com"
+    },
+    {
+      "title": "Prompt Tools | InvokeAI Documentation",
+      "type": "Docs",
+      "url": "https://invoke-ai.github.io/InvokeAI-7/users-guide/image-generation/prompt-tools/",
+      "level": 2,
+      "author": "invoke-ai.github.io"
+    },
+    {
+      "title": "How to Use FLUX AI: Prompts, Settings & Tips | fal",
+      "type": "Article",
+      "url": "https://fal.ai/learn/tools/how-to-use-flux",
+      "level": 2,
+      "author": "fal.ai"
+    },
+    {
+      "title": "How to prompt Nano Banana Pro – Replicate blog",
+      "type": "Article",
+      "url": "https://replicate.com/blog/how-to-prompt-nano-banana-pro",
+      "level": 2,
+      "author": "replicate.com"
+    },
+    {
+      "title": "Flux 2 [klein] Prompt Guide: Sub-Second Image Generation",
+      "type": "Article",
+      "url": "https://fal.ai/learn/devs/flux-2-klein-prompt-guide",
+      "level": 2,
+      "author": "fal.ai"
+    },
+    {
+      "title": "Generate consistent characters – Replicate blog",
+      "type": "Article",
+      "url": "https://replicate.com/blog/generate-consistent-characters/",
+      "level": 2,
+      "author": "replicate.com"
+    },
+    {
+      "title": "Flux.2 [MAX] Prompt Guide: Mastering AI Image Generation",
+      "type": "Article",
+      "url": "https://fal.ai/learn/devs/flux-2-max-prompt-guide",
+      "level": 2,
+      "author": "fal.ai"
+    },
+    {
+      "title": "FLUX 3 Image Prompt Guide: Tips and Example Prompts",
+      "type": "Article",
+      "url": "https://openart.ai/blog/flux-3-image-prompt-guide/",
+      "level": 2,
+      "author": "openart.ai"
+    },
+    {
+      "title": "How to Generate Images From Text Prompts: Beginner's Guide",
+      "type": "Article",
+      "url": "https://openart.ai/blog/how-to-generate-images-from-text-prompts/",
+      "level": 2,
+      "author": "openart.ai"
+    },
+    {
+      "title": "How to prompt Seedream 5.0 – Replicate blog",
+      "type": "Article",
+      "url": "https://replicate.com/blog/how-to-prompt-seedream-5",
+      "level": 2,
+      "author": "replicate.com"
+    },
+    {
+      "title": "Krea 2 Prompting Guide + Examples | fal",
+      "type": "Article",
+      "url": "https://fal.ai/learn/tools/krea-2-prompting-guide",
+      "level": 2,
+      "author": "fal.ai"
+    },
+    {
+      "title": "Nano Banana Pro Prompting Guide & Examples [2026] | fal",
+      "type": "Article",
+      "url": "https://fal.ai/learn/tools/nano-banana-pro-prompting-guide",
+      "level": 2,
+      "author": "fal.ai"
+    },
+    {
+      "title": "Can you DRAW!? Transform Your Doodles into Stunning AI Art!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=r-tCN5wkizA",
+      "level": 2,
+      "author": "Making AI Magic"
+    },
+    {
+      "title": "Your Ultimate Beginner’s Guide to Midjourney (with Prompt Examples)",
+      "type": "Course",
+      "url": "https://torybarber.com/get-started-with-midjourney/",
+      "level": 2,
+      "author": "Tory Barber"
+    },
+    {
+      "title": "Unlocking Infinite Art: Experience the Power of Midjourney's /Describe Tool",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zFpbtnwUtfY",
+      "level": 2,
+      "author": "Making AI Magic"
+    },
+    {
+      "title": "Unlocking Vintage Charm: AI-Generated Photos from MIDJOURNEY Prompts!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_HACVmLlvEE",
+      "level": 2,
+      "author": "Making AI Magic"
+    },
+    {
+      "title": "How to Make a Thumbnail for YouTube with AI (Tested Prompts)",
+      "type": "Article",
+      "url": "https://ideogram.ai/blog/how-to-make-youtube-thumbnail/",
+      "level": 2,
+      "author": "ideogram.ai"
+    },
+    {
+      "title": "How to Make a Character Reference Sheet with AI | Guide | getimg",
+      "type": "Article",
+      "url": "https://getimg.ai/blog/how-to-make-a-character-reference-sheet-with-ai",
+      "level": 2,
+      "author": "getimg.ai"
+    },
+    {
+      "title": "How to Make a Comic with Your Own Character | Recraft",
+      "type": "Article",
+      "url": "https://www.recraft.ai/blog/how-to-make-a-comic",
+      "level": 2,
+      "author": "recraft.ai"
+    },
+    {
+      "title": "AI Product Photography: From Packshot to Campaign | Ideogram",
+      "type": "Article",
+      "url": "https://ideogram.ai/blog/ai-product-photography-workflow/",
+      "level": 2,
+      "author": "ideogram.ai"
+    },
+    {
+      "title": "How to Create an Original Character with AI (2026 Guide) | getimg",
+      "type": "Article",
+      "url": "https://getimg.ai/blog/how-to-create-a-character-with-ai",
+      "level": 2,
+      "author": "getimg.ai"
+    },
+    {
+      "title": "GPT Image 2.6 Prompt Guide – Tips and Example Prompts",
+      "type": "Article",
+      "url": "https://openart.ai/blog/gpt-image-2-6-prompt-guide/",
+      "level": 2,
+      "author": "openart.ai"
+    },
+    {
+      "title": "Krea 2 Prompting Guide: Start Vague, Get Better Results - Krea",
+      "type": "Article",
+      "url": "https://www.krea.ai/blog/explorative-prompting-krea-2",
+      "level": 2,
+      "author": "krea.ai"
+    },
+    {
+      "title": "Generate AI Images in Your Own Design Style (Guide)",
+      "type": "Article",
+      "url": "https://www.recraft.ai/blog/how-to-generate-ai-images-in-your-own-design-style",
+      "level": 2,
+      "author": "recraft.ai"
+    },
+    {
+      "title": "How to Create Consistent Characters with AI (2026 Guide) | getimg",
+      "type": "Article",
+      "url": "https://getimg.ai/blog/how-to-create-consistent-characters-with-ai",
+      "level": 2,
+      "author": "getimg.ai"
+    },
+    {
+      "title": "How to Match Lighting in AI Image Inpainting – OpenArt",
+      "type": "Article",
+      "url": "https://openart.ai/blog/match-lighting-in-ai-image-inpainting/",
+      "level": 2,
+      "author": "openart.ai"
+    },
+    {
+      "title": "Crafting Prompts for Accurate AI-Generated Images",
+      "type": "Article",
+      "url": "https://www.recraft.ai/blog/how-to-craft-prompts-for-accurate-ai-generated-images",
+      "level": 2,
+      "author": "recraft.ai"
+    },
+    {
+      "title": "V4 Styles: The Ultimate Field Guide | Recraft",
+      "type": "Article",
+      "url": "https://www.recraft.ai/blog/v4-styles-the-ultimate-field-guide",
+      "level": 2,
+      "author": "recraft.ai"
+    },
+    {
+      "title": "How to use MidJourney to Create Amazing AI Images",
+      "type": "Course",
+      "url": "https://shotkit.com/midjourney/",
+      "level": 2,
+      "author": "Yatharth Gupta"
+    },
+    {
+      "title": "How to Write AI Art Prompts for Realistic Results",
+      "type": "Course",
+      "url": "https://shotkit.com/write-ai-art-prompts/",
+      "level": 2,
+      "author": "Jeff Collier"
+    },
+    {
+      "title": "Step-by-Step Guide: Prompt Creation in Midjourney",
+      "type": "Article",
+      "url": "https://ciguleva.substack.com/p/step-by-step-guide-prompt-creation",
+      "level": 2,
+      "author": "Publisher"
+    },
+    {
+      "title": "How to Prompt AI Design Tools: Prompt-to-Outcome Tutorial | Lucky Graphics",
+      "type": "Course",
+      "url": "https://lucky.graphics/learn/ai-design-prompting-tutorial-2026/",
+      "level": 2,
+      "author": "Lucky Graphics editorial team"
+    },
+    {
+      "title": "How to Generate Professional Stock Photos in Midjourney",
+      "type": "Course",
+      "url": "https://torybarber.com/stock-photos-midjourney/",
+      "level": 2,
+      "author": "Tory Barber"
+    },
+    {
+      "title": "How To Write AI Image Prompts | Figma",
+      "type": "Course",
+      "url": "https://www.figma.com/resource-library/how-to-write-ai-image-prompts/",
+      "level": 2,
+      "author": "Figma"
+    },
+    {
+      "title": "Image Generation Prompts: How to Write Better AI Image Prompts | Cloudinary",
+      "type": "Course",
+      "url": "https://cloudinary.com/guides/image-generation/image-generation-prompts",
+      "level": 2,
+      "author": "Cloudinary"
+    },
+    {
+      "title": "Prompting Logo Concepts That Survive: An AI Logo and Brand Mark Tutorial | Lucky Graphics",
+      "type": "Course",
+      "url": "https://lucky.graphics/learn/ai-logo-prompting-tutorial-2026/",
+      "level": 2,
+      "author": "Lucky Graphics editorial team"
+    },
+    {
+      "title": "Prompts, tips, tricks for photography with Midjourney | Raluca-Maria Sandu",
+      "type": "Course",
+      "url": "https://rmsandu.net/blog/2024-04-04-midjourney.html",
+      "level": 2,
+      "author": "Raluca-Maria Sandu"
+    },
+    {
+      "title": "Five photographic lighting prompts that create distinct effects",
+      "type": "Course",
+      "url": "https://mostsublime.substack.com/p/five-photographic-lighting-prompts",
+      "level": 2,
+      "author": "Joe Newman"
+    },
+    {
+      "title": "10 MUST-KNOW Fixes for AI Image Prompts | #AISolutions #TechTips",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=qEUmrCRxC1g",
+      "level": 2,
+      "author": "Making AI Magic"
+    },
+    {
+      "title": "Guide to generative AI image design in CorelDRAW",
+      "type": "Course",
+      "url": "https://www.coreldraw.com/en/learn/guide-to-ai-design/",
+      "level": 2,
+      "author": "CorelDRAW"
+    },
+    {
+      "title": "How to Write AI Image Prompts That Work | UIUX Studio",
+      "type": "Course",
+      "url": "https://uiux.studio/blog/ai-image-prompts",
+      "level": 2,
+      "author": "UIUX Studio"
+    },
+    {
+      "title": "Mastering Composition in Midjourney: A Guide to Camera Angles - Jakob Montrasio",
+      "type": "Course",
+      "url": "https://montras.io/posts/mastering-composition-in-midjourney-a-guide-to-camera-angles/",
+      "level": 2,
+      "author": "Jakob Montrasio"
+    },
+    {
+      "title": "014｜How to write AI image prompts: describe subject, scene, composition, light and style — SATIN SYNTAX",
+      "type": "Course",
+      "url": "https://satinsyntax.com/en/articles/image-prompts-are-like-a-shooting-brief/",
+      "level": 2,
+      "author": "SATIN SYNTAX"
+    },
+    {
+      "title": "Prompting Product Photos and Listing Image Sets: An AI Tutorial | Lucky Graphics",
+      "type": "Course",
+      "url": "https://lucky.graphics/learn/ai-product-photo-prompting-tutorial-2026/",
+      "level": 2,
+      "author": "Lucky Graphics editorial team"
+    },
+    {
+      "title": "Illuminate Your Art: The Impact of Lighting on Midjourney /w examples",
+      "type": "Course",
+      "url": "https://torybarber.com/lighting-prompts-midjourney/",
+      "level": 2,
+      "author": "Tory Barber"
+    },
+    {
+      "title": "Understanding basic lighting prompts - by Joe Newman",
+      "type": "Course",
+      "url": "https://mostsublime.substack.com/p/understanding-basic-lighting-prompts",
+      "level": 2,
+      "author": "Joe Newman"
+    },
+    {
+      "title": "10 AI Art Prompts for New Styles! #midjourneyv6 #aiart",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=O56BAx1mPq0",
+      "level": 2,
+      "author": "Making AI Magic"
+    },
+    {
+      "title": "Detecting and Editing Visual Objects with Gemini and Nano Banana  |  Google Codelabs",
+      "type": "Course",
+      "url": "https://codelabs.developers.google.com/gemini-object-detection-and-editing-notebook",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "The Future of Logo Design: Crafting Logos with ChatGPT & Midjourney",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Sm7GtjKvtrg",
+      "level": 2,
+      "author": "Making AI Magic"
+    },
+    {
+      "title": "Five film styles that can create a vintage look",
+      "type": "Course",
+      "url": "https://mostsublime.substack.com/p/five-analog-film-styles-to-prompt",
+      "level": 2,
+      "author": "Joe Newman"
+    },
+    {
+      "title": "Weird Midjourney Tricks with just One Prompt",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=SZE_vXOcCPo",
+      "level": 2,
+      "author": "Making AI Magic"
+    },
+    {
+      "title": "Generate images with Gemini  |  Gemini platform  |  Google Cloud Documentation",
+      "type": "Article",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/capabilities/image-generation",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "The ultimate Nano Banana prompting guide | Google Cloud Blog",
+      "type": "Article",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Breathtaking AI Black & White Architecture",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=yW-fWih2ifE",
+      "level": 2,
+      "author": "Making AI Magic"
+    },
+    {
+      "title": "Best Midjourney Pixel Art Prompts for Game Design - Aituts",
+      "type": "Docs",
+      "url": "https://aituts.com/midjourney-pixel-art/",
+      "level": 2,
+      "author": "Aituts"
+    },
+    {
+      "title": "50+ Midjourney Web Design Prompts: The Definitive Guide - Aituts",
+      "type": "Docs",
+      "url": "https://aituts.com/midjourney-web-design/",
+      "level": 2,
+      "author": "Aituts"
+    },
+    {
+      "title": "50+ Midjourney Isometric Prompts: Game Art, Sprites, Buildings - Aituts",
+      "type": "Docs",
+      "url": "https://aituts.com/midjourney-isometric/",
+      "level": 2,
+      "author": "Aituts"
+    },
+    {
+      "title": "Make book covers with Midjourney (prompts for 10 genres) - Aituts",
+      "type": "Docs",
+      "url": "https://aituts.com/midjourney-book-cover/",
+      "level": 2,
+      "author": "Aituts"
+    },
+    {
+      "title": "Midjourney's -seed explained, with examples - Aituts",
+      "type": "Docs",
+      "url": "https://aituts.com/midjourney-seeds/",
+      "level": 2,
+      "author": "Aituts"
+    },
+    {
+      "title": "How to use prompt weights In Midjourney (eg. '::2') - Aituts",
+      "type": "Docs",
+      "url": "https://aituts.com/midjourney-prompt-weights/",
+      "level": 2,
+      "author": "Aituts"
+    },
+    {
+      "title": "How to use Negative Prompts in Midjourney (with Examples) - Aituts",
+      "type": "Docs",
+      "url": "https://aituts.com/midjourney-negative-prompts/",
+      "level": 2,
+      "author": "Aituts"
+    },
+    {
+      "title": "Midjourney Image Prompt Guide (Transform your selfies with img2img and other examples) - Aituts",
+      "type": "Docs",
+      "url": "https://aituts.com/midjourney-image-to-image/",
+      "level": 2,
+      "author": "Aituts"
+    },
+    {
+      "title": "Img2Img in Midjourney: Why you should be using Image Prompts",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=IPx-XoOraD0",
+      "level": 2,
+      "author": "Making AI Magic"
+    },
+    {
+      "title": "MidJourney Personalization: How to Unlock YOUR Unique Style! 🎨✨”",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=MLnozycWgDU",
+      "level": 2,
+      "author": "Making AI Magic"
+    },
+    {
+      "title": "Image Weights & Multi-Prompts",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hFHb6IxLoc0",
+      "level": 2,
+      "author": "Making AI Magic"
+    },
+    {
+      "title": "Did MJ just break Prompting? Mastering Midjourney Style Tuner",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=asEGGzo28NQ",
+      "level": 2,
+      "author": "Making AI Magic"
+    },
+    {
+      "title": "Character Crafting in Midjourney | Storytelling Will Never Be the Same! --CREF",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=a4BbnK9W2zw",
+      "level": 2,
+      "author": "Making AI Magic"
+    },
+    {
+      "title": "Midjourney's NEW Secret Weapon - Style Reference",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7ICFtt9ffPE",
+      "level": 2,
+      "author": "Making AI Magic"
+    },
+    {
+      "title": "Ecommerce Product Photography Prompts for PDP, Packshots and Campaigns | Astria articles",
+      "type": "Article",
+      "url": "https://astriaai.github.io/articles/ecommerce-product-photography-prompts/",
+      "level": 2,
+      "author": "Astria"
+    },
+    {
+      "title": "AI Fashion Photography Prompts: A Production-Ready Guide | Astria articles",
+      "type": "Article",
+      "url": "https://astriaai.github.io/articles/ai-fashion-photography-prompts/",
+      "level": 2,
+      "author": "Astria"
+    },
+    {
+      "title": "AI Lookbook Guide: From Product Photos to a Collection | Astria articles",
+      "type": "Article",
+      "url": "https://astriaai.github.io/articles/ai-lookbook-guide/",
+      "level": 2,
+      "author": "Astria"
+    },
+    {
+      "title": "Beauty Product Photography Prompts: 8 Copy-Ready Setups | Astria articles",
+      "type": "Article",
+      "url": "https://astriaai.github.io/articles/beauty-product-photography-prompts/",
+      "level": 2,
+      "author": "Astria"
+    },
+    {
+      "title": "Jewelry Photography Prompts: Rings, Necklaces and Earrings | Astria articles",
+      "type": "Article",
+      "url": "https://astriaai.github.io/articles/jewelry-photography-prompts/",
+      "level": 2,
+      "author": "Astria"
+    },
+    {
+      "title": "AI Lookbook Prompts: Build a Cohesive Fashion Sequence | Astria articles",
+      "type": "Article",
+      "url": "https://astriaai.github.io/articles/ai-lookbook-prompts/",
+      "level": 2,
+      "author": "Astria"
+    },
+    {
+      "title": "Vitamin and Supplement Photography Prompts for E-commerce | Astria articles",
+      "type": "Article",
+      "url": "https://astriaai.github.io/articles/vitamin-supplement-photography-prompts/",
+      "level": 2,
+      "author": "Astria"
+    },
+    {
+      "title": "How to use Stable Diffusion - Stable Diffusion Art",
+      "type": "Docs",
+      "url": "https://stable-diffusion-art.com/beginners-guide/",
+      "level": 2,
+      "author": "Stable Diffusion Art"
+    },
+    {
+      "title": "Packaging Design with Ai (Midjourney) - Process",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=DxR8KRJwKhg",
+      "level": 2,
+      "author": "Techtrust"
+    },
+    {
+      "title": "How to Control Character Poses in Midjourney | Step-by-Step Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=C34isCaF2lg",
+      "level": 2,
+      "author": "CommLab India"
+    },
+    {
+      "title": "MidJourney Magic: Elevate Your Artistic Styles 🎨🖌️",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=VCwWUJ3D-sA",
+      "level": 2,
+      "author": "Creator in the Loop"
+    },
+    {
+      "title": "Perfect Prompts for Midjourney AI Art 🎨🖌️",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Nv25xLfPXXA",
+      "level": 2,
+      "author": "Creator in the Loop"
+    },
+    {
+      "title": "ChatGPT: How to generate prompts for Stable Diffusion - Stable Diffusion Art",
+      "type": "Docs",
+      "url": "https://stable-diffusion-art.com/chatgpt-prompt/",
+      "level": 2,
+      "author": "Stable Diffusion Art"
+    },
+    {
+      "title": "Midjourney Secrets: Create & Edit 2 Consistent Characters!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=tkerhkW7mM0",
+      "level": 2,
+      "author": "Creator in the Loop"
+    },
+    {
+      "title": "Text effect image using Stable Diffusion - Stable Diffusion Art",
+      "type": "Docs",
+      "url": "https://stable-diffusion-art.com/text-effect/",
+      "level": 2,
+      "author": "Stable Diffusion Art"
+    },
+    {
+      "title": "Lighting Techniques for Stunning AI Art in Midjourney",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=JczcpjeLKaw",
+      "level": 2,
+      "author": "Creator in the Loop"
+    },
+    {
+      "title": "Know these Important Parameters for stunning AI images - Stable Diffusion Art",
+      "type": "Docs",
+      "url": "https://stable-diffusion-art.com/know-these-important-parameters-for-stunning-ai-images/",
+      "level": 2,
+      "author": "Stable Diffusion Art"
+    },
+    {
+      "title": "Stable Diffusion prompt: a definitive guide - Stable Diffusion Art",
+      "type": "Docs",
+      "url": "https://stable-diffusion-art.com/prompt-guide/",
+      "level": 2,
+      "author": "Stable Diffusion Art"
+    },
+    {
+      "title": "How to use negative prompts? - Stable Diffusion Art",
+      "type": "Docs",
+      "url": "https://stable-diffusion-art.com/how-to-use-negative-prompts/",
+      "level": 2,
+      "author": "Stable Diffusion Art"
+    },
+    {
+      "title": "How to generate realistic people in Stable Diffusion - Stable Diffusion Art",
+      "type": "Docs",
+      "url": "https://stable-diffusion-art.com/realistic-people/",
+      "level": 2,
+      "author": "Stable Diffusion Art"
+    },
+    {
+      "title": "IP-Adapters: All you need to know - Stable Diffusion Art",
+      "type": "Docs",
+      "url": "https://stable-diffusion-art.com/ip-adapter/",
+      "level": 2,
+      "author": "Stable Diffusion Art"
+    },
+    {
+      "title": "How to create consistent character from different viewing angles - Stable Diffusion Art",
+      "type": "Docs",
+      "url": "https://stable-diffusion-art.com/consistent-character-view-angle/",
+      "level": 2,
+      "author": "Stable Diffusion Art"
+    },
+    {
+      "title": "SDXL Turbo: Real-time Prompting - Stable Diffusion Art",
+      "type": "Docs",
+      "url": "https://stable-diffusion-art.com/sdxl-turbo/",
+      "level": 2,
+      "author": "Stable Diffusion Art"
+    },
+    {
+      "title": "Instruct Pix2Pix: Edit and stylize photos with text - Stable Diffusion Art",
+      "type": "Docs",
+      "url": "https://stable-diffusion-art.com/instruct-pix2pix/",
+      "level": 2,
+      "author": "Stable Diffusion Art"
+    },
+    {
+      "title": "Face-to-many styles (ComfyUI) - Stable Diffusion Art",
+      "type": "Docs",
+      "url": "https://stable-diffusion-art.com/face-to-many/",
+      "level": 2,
+      "author": "Stable Diffusion Art"
+    },
+    {
+      "title": "How to change background in Stable Diffusion - Stable Diffusion Art",
+      "type": "Docs",
+      "url": "https://stable-diffusion-art.com/change-background/",
+      "level": 2,
+      "author": "Stable Diffusion Art"
+    },
+    {
+      "title": "Qwen Image Edit: Direct characters with prompts - Stable Diffusion Art",
+      "type": "Docs",
+      "url": "https://stable-diffusion-art.com/qwen-image-edit/",
+      "level": 2,
+      "author": "Stable Diffusion Art"
+    },
+    {
+      "title": "How to stylize images using Stable Diffusion AI - Stable Diffusion Art",
+      "type": "Docs",
+      "url": "https://stable-diffusion-art.com/stylize-images/",
+      "level": 2,
+      "author": "Stable Diffusion Art"
+    },
+    {
+      "title": "What is text-to-image (txt2img)? - Stable Diffusion Art",
+      "type": "Docs",
+      "url": "https://stable-diffusion-art.com/text-to-image/",
+      "level": 2,
+      "author": "Stable Diffusion Art"
+    },
+    {
+      "title": "How to use image prompt in Stable Diffusion - Stable Diffusion Art",
+      "type": "Docs",
+      "url": "https://stable-diffusion-art.com/image-prompt/",
+      "level": 2,
+      "author": "Stable Diffusion Art"
+    },
+    {
+      "title": "Qwen Image Edit: Multiple-image workflow - Stable Diffusion Art",
+      "type": "Docs",
+      "url": "https://stable-diffusion-art.com/qwen-image-edit-multiple-images/",
+      "level": 2,
+      "author": "Stable Diffusion Art"
+    },
+    {
+      "title": "How to use img2img in Stable Diffusion - Stable Diffusion Art",
+      "type": "Docs",
+      "url": "https://stable-diffusion-art.com/img2img/",
+      "level": 2,
+      "author": "Stable Diffusion Art"
+    },
+    {
+      "title": "How to use preset styles for Flux and Stable Diffusion - Stable Diffusion Art",
+      "type": "Docs",
+      "url": "https://stable-diffusion-art.com/style-presets/",
+      "level": 2,
+      "author": "Stable Diffusion Art"
+    },
+    {
+      "title": "Image nodes in Spaces | Magnific Docs",
+      "type": "Article",
+      "url": "https://www.magnific.com/ai/docs/image-nodes",
+      "level": 2,
+      "author": "Freepik / Magnific"
+    },
+    {
+      "title": "Image Editor | Magnific Docs",
+      "type": "Article",
+      "url": "https://www.magnific.com/ai/docs/image-editor",
+      "level": 2,
+      "author": "Freepik / Magnific"
+    },
+    {
+      "title": "Sketch to Image | Magnific Docs",
+      "type": "Article",
+      "url": "https://www.magnific.com/ai/docs/sketch-to-image",
+      "level": 2,
+      "author": "Freepik / Magnific"
+    },
+    {
+      "title": "How To Make Cute Matte Clay Isometric 3D In Midjourney - Prompts #2",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1Zjn0mhtuHQ",
+      "level": 2,
+      "author": "APCI Gaming"
+    },
+    {
+      "title": "Creating Movie Posters with MidJourney, Canva, & ChatGPT – Live Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=dvtf4pQfuwg",
+      "level": 2,
+      "author": "OrangeIsAi"
+    },
+    {
+      "title": "Create Eye-Popping Comic Illustrations w/ Midjourney",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=jBK8XiTVyzI",
+      "level": 2,
+      "author": "Evan Ezquer | AI Filmmaker"
+    },
+    {
+      "title": "Stable Diffusion Workflow (step-by-step example) - Stable Diffusion Art",
+      "type": "Docs",
+      "url": "https://stable-diffusion-art.com/workflow/",
+      "level": 2,
+      "author": "Stable Diffusion Art"
+    },
+    {
+      "title": "3 ways to control lighting in Stable Diffusion - Stable Diffusion Art",
+      "type": "Docs",
+      "url": "https://stable-diffusion-art.com/control-lighting/",
+      "level": 2,
+      "author": "Stable Diffusion Art"
+    },
+    {
+      "title": "Style customization  |  Generative AI on Vertex AI  |  Google Cloud Documentation",
+      "type": "Article",
+      "url": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/image/style-customization",
+      "level": 2,
+      "author": "Google Cloud"
+    },
+    {
+      "title": "How to Generate Images with Leonardo.Ai | Leonardo.Ai Help Center",
+      "type": "Article",
+      "url": "https://intercom.help/leonardo-ai/en/articles/8942360-how-to-generate-images-with-leonardo-ai",
+      "level": 2,
+      "author": "Leonardo.Ai"
+    },
+    {
+      "title": "Remix | Ideogram Docs",
+      "type": "Article",
+      "url": "https://docs.ideogram.ai/edit/remix",
+      "level": 2,
+      "author": "Ideogram"
+    },
+    {
+      "title": "Prompt and image attribute guide  |  Generative AI on Vertex AI  |  Google Cloud Documentation",
+      "type": "Article",
+      "url": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/image/img-gen-prompt-guide",
+      "level": 2,
+      "author": "Google Cloud"
+    },
+    {
+      "title": "Edit Images | Ideogram Docs",
+      "type": "Article",
+      "url": "https://docs.ideogram.ai/edit/edit",
+      "level": 2,
+      "author": "Ideogram"
+    },
+    {
+      "title": "Generate images using text prompts with Imagen on Vertex AI  |  Generative AI on Vertex AI  |  Google Cloud Documentation",
+      "type": "Article",
+      "url": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/image/generate-images",
+      "level": 2,
+      "author": "Google Cloud"
+    },
+    {
+      "title": "Prompt Structure | Ideogram Docs",
+      "type": "Article",
+      "url": "https://docs.ideogram.ai/prompting/prompt-structure",
+      "level": 2,
+      "author": "Ideogram"
+    },
+    {
+      "title": "Use prompt rewriter  |  Generative AI on Vertex AI  |  Google Cloud Documentation",
+      "type": "Article",
+      "url": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/image/use-prompt-rewriter",
+      "level": 2,
+      "author": "Google Cloud"
+    },
+    {
+      "title": "Make a Logo | Ideogram Docs",
+      "type": "Article",
+      "url": "https://docs.ideogram.ai/create/logos",
+      "level": 2,
+      "author": "Ideogram"
+    },
+    {
+      "title": "Omit content using a negative prompt  |  Generative AI on Vertex AI  |  Google Cloud Documentation",
+      "type": "Article",
+      "url": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/image/omit-content-using-a-negative-prompt",
+      "level": 2,
+      "author": "Google Cloud"
+    },
+    {
+      "title": "MidJourney Prompt Lab: Framing vs. Direction",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8_HWzla1jFc",
+      "level": 2,
+      "author": "Creator in the Loop"
+    },
+    {
+      "title": "Consistent Characters in MidJourney AI - The Pan & VR Method",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2klDgkK2YUs",
+      "level": 2,
+      "author": "Atomic Gains"
+    },
+    {
+      "title": "Midjourney Image Organization: Folders, Tags, Smart Tips!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=pumCFHAhYYg",
+      "level": 2,
+      "author": "Creator in the Loop"
+    },
+    {
+      "title": "Character Consistency in Midjourney AI - The Face Swap Method",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=wqtoyjIWjpk",
+      "level": 2,
+      "author": "Atomic Gains"
+    },
+    {
+      "title": "INSANE Midjourney Character Consistency - PRO TIPS",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=az32LYGqmGQ",
+      "level": 2,
+      "author": "Atomic Gains"
+    },
+    {
+      "title": "How to Prompt MidJourney Like a Photographer",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=DX7JdKJ63Ig",
+      "level": 2,
+      "author": "Creator in the Loop"
+    },
+    {
+      "title": "Create Consistent Characters In Midjourney - Including Some Awesome Tips",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=DZSXk30JrvE",
+      "level": 2,
+      "author": "Atomic Gains"
+    },
+    {
+      "title": "How to train a great custom style in Krea - Krea",
+      "type": "Article",
+      "url": "https://www.krea.ai/docs/user-guide/features/style-training-guide",
+      "level": 2,
+      "author": "Krea"
+    },
+    {
+      "title": "Midjourney Beginners #3: Practical and useful things you can create with Midjourney",
+      "type": "Article",
+      "url": "https://geekycuriosity.substack.com/p/midjourney-beginners-3-practical",
+      "level": 2,
+      "author": "geekycuriosity (Substack)"
+    },
+    {
+      "title": "Midjourney Prompts #2: Camera angles - by Geeky Animals",
+      "type": "Article",
+      "url": "https://geekycuriosity.substack.com/p/midjourney-prompts-2-camera-angles",
+      "level": 2,
+      "author": "geekycuriosity (Substack)"
+    },
+    {
+      "title": "Midjourney Prompts #1: Portrait Photography and Poses",
+      "type": "Article",
+      "url": "https://geekycuriosity.substack.com/p/midjourney-prompts-1-portrait-photography",
+      "level": 2,
+      "author": "geekycuriosity (Substack)"
+    },
+    {
+      "title": "Midjourney Prompts #3: Creative Camera Effects",
+      "type": "Article",
+      "url": "https://geekycuriosity.substack.com/p/midjourney-prompts-3-creative-camera",
+      "level": 2,
+      "author": "geekycuriosity (Substack)"
+    },
+    {
+      "title": "Midjourney Prompts #4: Film Stocks - by Geeky Animals",
+      "type": "Article",
+      "url": "https://geekycuriosity.substack.com/p/midjourney-prompts-4-film-stocks",
+      "level": 2,
+      "author": "geekycuriosity (Substack)"
+    },
+    {
+      "title": "New to Midjourney? CREATE AI ART in 5 Minutes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=AIjld48v3qE",
+      "level": 2,
+      "author": "AI Evolved"
+    },
+    {
+      "title": "How I Use Notion for Better Midjourney Art! (500+ Design Elements) 💻✨",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ddiCurrbMEQ",
+      "level": 2,
+      "author": "AI Foundations"
+    },
+    {
+      "title": "Cinematic Prompting Just Got EASIER in Midjourney V6!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=QUKjZ3mt3EA",
+      "level": 2,
+      "author": "AI Evolved"
+    },
+    {
+      "title": "A Cinematic Prompt Battle - Midjourney V6 vs. DALLE 3",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zvp8IYHgYeM",
+      "level": 2,
+      "author": "AI Evolved"
+    },
+    {
+      "title": "Midjourney - UNLOCK Powerful Results by Understanding Multi Prompting",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=UqjSLT9zpI8",
+      "level": 2,
+      "author": "AI Evolved"
+    },
+    {
+      "title": "Shorten PROMPTS in Midjourney V6 with EASE",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_FMGyI1oVEs",
+      "level": 2,
+      "author": "AI Evolved"
+    },
+    {
+      "title": "How to Get Started Using Midjourney - COSMO WENMAN",
+      "type": "Article",
+      "url": "https://cosmowenman.substack.com/p/how-to-get-started-using-midjourney?action=share",
+      "level": 2,
+      "author": "cosmowenman (Substack)"
+    },
+    {
+      "title": "Midjourney AI Personalization: Unlock Your Own Unique AI Style",
+      "type": "Article",
+      "url": "https://mjtipsandtricks.substack.com/p/midjourney-ai-personalization-unlock",
+      "level": 2,
+      "author": "mjtipsandtricks (Substack)"
+    },
+    {
+      "title": "How I blend and mix multiple reference styles (sref) with Midjourney",
+      "type": "Article",
+      "url": "https://neuronomicon.substack.com/p/how-i-blend-and-mix-multiple-reference-styles-sref-with-midjourney-df2d3085f222",
+      "level": 2,
+      "author": "neuronomicon (Substack)"
+    },
+    {
+      "title": "The Ultimate Prompt for Crafting Stunning Coloring Book Covers with MidJourney",
+      "type": "Article",
+      "url": "https://claudioautiero.substack.com/p/the-ultimate-prompt-for-crafting",
+      "level": 2,
+      "author": "claudioautiero (Substack)"
+    },
+    {
+      "title": "10 Essential Techniques for Crafting Powerful Midjourney Prompts",
+      "type": "Article",
+      "url": "https://midjourney.substack.com/p/10-essential-techniques-for-crafting",
+      "level": 2,
+      "author": "midjourney (Substack)"
+    },
+    {
+      "title": "How to Use Canva AI Image Generator | Magic Media for Stunning Designs | BYOL",
+      "type": "Article",
+      "url": "https://bringyourownlaptop.com/blog/how-to-use-canva-ai-image-generator",
+      "level": 2,
+      "author": "bringyourownlaptop.com"
+    },
+    {
+      "title": "Krea  3 Prompting Guide | Reference Driven Editing | fal",
+      "type": "Article",
+      "url": "https://fal.ai/learn/tools/krea-3-prompting-guide",
+      "level": 2,
+      "author": "fal.ai"
+    },
+    {
+      "title": "Recraft V4.1 Vector: Prompt to Editable SVG in 5 Steps | each::labs",
+      "type": "Article",
+      "url": "https://www.eachlabs.ai/blog/recraft-v4-1-vector",
+      "level": 2,
+      "author": "eachlabs.ai"
+    },
+    {
+      "title": "Midjourney Beginners #2: Power Tips for Image Editing with the Web Editor",
+      "type": "Article",
+      "url": "https://geekycuriosity.substack.com/p/midjourney-beginners-2-power-tips",
+      "level": 2,
+      "author": "geekycuriosity (Substack)"
+    },
+    {
+      "title": "10 Mediums for Midjourney Masterpieces - by Justin Hart",
+      "type": "Article",
+      "url": "https://helloai.substack.com/p/10-mediums-for-memorizing-midjourney",
+      "level": 2,
+      "author": "helloai (Substack)"
+    },
+    {
+      "title": "From Idea To Illustrated Storybook: My 5 Steps With ChatGPT And Midjourney",
+      "type": "Article",
+      "url": "https://harshalpatil.substack.com/p/storybook-scaffold-midjourney-chatgpt-p1",
+      "level": 2,
+      "author": "harshalpatil (Substack)"
+    },
+    {
+      "title": "Canva AI Image Generation: Magic Media Prompts That Work",
+      "type": "Article",
+      "url": "https://www.dreamdrive.ai/learn/canva/canva-ai-image-generation-guide/",
+      "level": 2,
+      "author": "dreamdrive.ai"
+    },
+    {
+      "title": "How To Create Consistent Visuals With Recraft",
+      "type": "Article",
+      "url": "https://www.whytryai.com/p/recraft-custom-style",
+      "level": 2,
+      "author": "whytryai.com"
+    },
+    {
+      "title": "How to use Midjourney: Ultimate guide for beginners",
+      "type": "Article",
+      "url": "https://neuronomicon.substack.com/p/mastering-midjourney-beginners-guide-f6d4087a2b40",
+      "level": 2,
+      "author": "neuronomicon (Substack)"
+    },
+    {
+      "title": "Creating Your Own Midjourney Style  - by Andy Wood",
+      "type": "Article",
+      "url": "https://aiartdaily.substack.com/p/how-to-create-your-own-midjourney-style",
+      "level": 2,
+      "author": "aiartdaily (Substack)"
+    },
+    {
+      "title": "Here's How I Made This Image With Midjourney - by Erik Kain",
+      "type": "Article",
+      "url": "https://diabolical.substack.com/p/heres-how-i-made-this-image-with",
+      "level": 2,
+      "author": "diabolical (Substack)"
+    },
+    {
+      "title": "Character consistency - Recraft",
+      "type": "Article",
+      "url": "https://recraft.mintlify.app/docs/best-practices/character-consistency",
+      "level": 2,
+      "author": "Recraft"
+    },
+    {
+      "title": "Midjourney: The Art of Perfecting Style References Codes",
+      "type": "Article",
+      "url": "https://geekycuriosity.substack.com/p/midjourney-the-art-of-perfecting",
+      "level": 2,
+      "author": "geekycuriosity (Substack)"
+    },
+    {
+      "title": "Midjourney AI - Aspect Ratios - by HungryMinded",
+      "type": "Article",
+      "url": "https://mjtipsandtricks.substack.com/p/midjourney-ai-aspect-ratios",
+      "level": 2,
+      "author": "mjtipsandtricks (Substack)"
+    },
+    {
+      "title": "Midjourney Prompts: How to use References Styles 11 to 30",
+      "type": "Article",
+      "url": "https://neuronomicon.substack.com/p/midjourney-prompts-how-to-use-references-styles-11-to-30-e19ed1f333aa",
+      "level": 2,
+      "author": "neuronomicon (Substack)"
+    },
+    {
+      "title": "Midjourney Beginners #8: Blending images - by Geeky Animals",
+      "type": "Article",
+      "url": "https://geekycuriosity.substack.com/p/midjourney-beginners-8-blending-images",
+      "level": 2,
+      "author": "geekycuriosity (Substack)"
+    },
+    {
+      "title": "Create amazing text overlays by combining Midjourney and Ideogram",
+      "type": "Article",
+      "url": "https://geekycuriosity.substack.com/p/create-amazing-text-overlays-by-combining",
+      "level": 2,
+      "author": "geekycuriosity (Substack)"
+    },
+    {
+      "title": "Midjourney Beginners #4: Making sense of Multi-Prompts",
+      "type": "Article",
+      "url": "https://geekycuriosity.substack.com/p/midjourney-beginners-4-making-sense",
+      "level": 2,
+      "author": "geekycuriosity (Substack)"
+    },
+    {
+      "title": "Building a sci-fi ticket shop: How Claude Design and Midjourney work together",
+      "type": "Article",
+      "url": "https://geekycuriosity.substack.com/p/building-a-sci-fi-ticket-shop-how",
+      "level": 2,
+      "author": "geekycuriosity (Substack)"
+    },
+    {
+      "title": "From Vector Flat to Real Garment in Minutes — A Step-by-Step Tutorial with ChatGPT + MidJourney",
+      "type": "Article",
+      "url": "https://rosagranados.substack.com/p/from-vector-flat-to-real-garment",
+      "level": 2,
+      "author": "rosagranados (Substack)"
+    },
+    {
+      "title": "Midjourney Image Prompts - Tatiana Tsiguleva",
+      "type": "Article",
+      "url": "https://ciguleva.substack.com/p/midjourney-image-prompts",
+      "level": 2,
+      "author": "ciguleva (Substack)"
+    },
+    {
+      "title": "AI Art: My Beginners Guide for MidJourney, Ideogram & ChatGPT (For Fiction Authors)",
+      "type": "Article",
+      "url": "https://legendfiction.substack.com/p/ai-art-my-beginners-guide-for-midjourney",
+      "level": 2,
+      "author": "legendfiction (Substack)"
+    },
+    {
+      "title": "Midjourney: How to use Moodboard - by Geeky Animals",
+      "type": "Article",
+      "url": "https://geekycuriosity.substack.com/p/midjourney-how-to-use-moodboard",
+      "level": 2,
+      "author": "geekycuriosity (Substack)"
+    },
+    {
+      "title": "The Ultimate Midjourney Guide - by Ayush Mongia",
+      "type": "Article",
+      "url": "https://ayushmongia.substack.com/p/the-ultimate-midjourney-guide",
+      "level": 2,
+      "author": "ayushmongia (Substack)"
+    },
+    {
+      "title": "Edit | Krea Documentation",
+      "type": "Article",
+      "url": "https://www.krea.ai/docs/user-guide/features/edit",
+      "level": 2,
+      "author": "Krea"
+    },
+    {
+      "title": "Beginner’s Guide to MidJourney - Hayk Simonyan",
+      "type": "Article",
+      "url": "https://hayksimonyan.substack.com/p/beginners-guide-to-midjourney-de8",
+      "level": 2,
+      "author": "hayksimonyan (Substack)"
+    },
+    {
+      "title": "Web Developer's Guide to Midjourney - skeptrune's corner",
+      "type": "Article",
+      "url": "https://skeptrune.substack.com/p/how-to-use-midjourney",
+      "level": 2,
+      "author": "skeptrune (Substack)"
+    },
+    {
+      "title": "A Beginner's Guide to MidJourney for Architectural Visualization",
+      "type": "Article",
+      "url": "https://haninesalman.substack.com/p/a-beginners-guide-to-midjourney-for",
+      "level": 2,
+      "author": "haninesalman (Substack)"
+    },
+    {
+      "title": "Midjourney Masterclass - Landscape Photography Pt 1",
+      "type": "Article",
+      "url": "https://aiartdaily.substack.com/p/landscape-photography-pt-1-midjourney",
+      "level": 2,
+      "author": "aiartdaily (Substack)"
+    },
+    {
+      "title": "How to make your OC in niji・journey / Midjourney",
+      "type": "Article",
+      "url": "https://nijijourney.substack.com/p/how-to-make-your-oc-in-nijijourney",
+      "level": 2,
+      "author": "nijijourney (Substack)"
+    },
+    {
+      "title": "How to use different poses for your consistent character in Midjourney",
+      "type": "Article",
+      "url": "https://neuronomicon.substack.com/p/how-to-use-different-poses-for-your-consistent-character-in-midjourney-d7754024787b",
+      "level": 2,
+      "author": "neuronomicon (Substack)"
+    },
+    {
+      "title": "How I Used Midjourney to Create a Consistent Visual Style for this Substack",
+      "type": "Article",
+      "url": "https://almostmagic.substack.com/p/how-i-used-midjourney-to-create-a",
+      "level": 2,
+      "author": "almostmagic (Substack)"
+    },
+    {
+      "title": "Image generation - Krea",
+      "type": "Article",
+      "url": "https://www.krea.ai/docs/user-guide/features/krea-image",
+      "level": 2,
+      "author": "Krea"
+    },
+    {
+      "title": "Directing Perspective: Changing Camera Angles with AI (Nano Banana + Midjourney). PART 2",
+      "type": "Article",
+      "url": "https://rosagranados.substack.com/p/directing-perspective-changing-camera",
+      "level": 2,
+      "author": "rosagranados (Substack)"
+    },
+    {
+      "title": "Step-by-Step Guide: Consistent Characters & Screens with Midjourney + Nano Banana",
+      "type": "Article",
+      "url": "https://ciguleva.substack.com/p/step-by-step-guide-consistent-characters",
+      "level": 2,
+      "author": "ciguleva (Substack)"
+    },
+    {
+      "title": "Turn Any Image Into a Prompt - Krea",
+      "type": "Article",
+      "url": "https://www.krea.ai/blog/image-to-prompt",
+      "level": 2,
+      "author": "Krea"
+    },
+    {
+      "title": "How to Make an App Icon with AI: iOS and Android Sizes",
+      "type": "Article",
+      "url": "https://www.recraft.ai/blog/how-to-make-an-app-icon",
+      "level": 2,
+      "author": "Recraft"
+    },
+    {
+      "title": "How to generate a logo - Recraft",
+      "type": "Article",
+      "url": "https://www.recraft.ai/docs/recraft-studio/image-generation/how-to-generate-a-logo",
+      "level": 2,
+      "author": "Recraft"
+    },
+    {
+      "title": "Prompting with Recraft V4 - Recraft",
+      "type": "Article",
+      "url": "https://www.recraft.ai/docs/prompt-engineering-guide/prompting-with-recraft-v4",
+      "level": 2,
+      "author": "Recraft"
+    },
+    {
+      "title": "AI Outpainting: Expand & Reframe Any Image With AI",
+      "type": "Article",
+      "url": "https://www.recraft.ai/blog/ai-outpainting-how-to-expand-images",
+      "level": 2,
+      "author": "Recraft"
+    },
+    {
+      "title": "How to Create Sets of Consistent Images With Recraft",
+      "type": "Article",
+      "url": "https://www.recraft.ai/blog/how-to-create-image-sets",
+      "level": 2,
+      "author": "Recraft"
+    },
+    {
+      "title": "How to Generate AI Images in Specific Brand Colors",
+      "type": "Article",
+      "url": "https://www.recraft.ai/blog/how-to-generate-ai-images-in-specific-colors",
+      "level": 2,
+      "author": "Recraft"
+    },
+    {
+      "title": "Inpainting With AI: Edit Images With Precision",
+      "type": "Article",
+      "url": "https://www.recraft.ai/blog/inpainting-with-ai-how-to-edit-images-with-precision-using-recraft",
+      "level": 2,
+      "author": "Recraft"
+    },
+    {
+      "title": "How to Use a Specific Font in AI Images | Recraft",
+      "type": "Article",
+      "url": "https://www.recraft.ai/blog/how-to-use-a-specific-font-in-ai-images",
+      "level": 2,
+      "author": "Recraft"
+    },
+    {
+      "title": "How to Make an AI Avatar From a Photo | Recraft",
+      "type": "Article",
+      "url": "https://www.recraft.ai/blog/how-to-make-ai-avatar-from-photo",
+      "level": 2,
+      "author": "Recraft"
+    },
+    {
+      "title": "How to Modify an Image Using AI (Lasso Tool Guide)",
+      "type": "Article",
+      "url": "https://www.recraft.ai/blog/how-to-modify-an-image-with-ai",
+      "level": 2,
+      "author": "Recraft"
+    },
+    {
+      "title": "Editing images with natural language - Recraft",
+      "type": "Article",
+      "url": "https://www.recraft.ai/docs/recraft-studio/image-editing/editing-images-with-natural-language",
+      "level": 2,
+      "author": "Recraft"
+    },
+    {
+      "title": "Agentic mode - Recraft",
+      "type": "Article",
+      "url": "https://www.recraft.ai/docs/recraft-studio/image-generation/agentic-mode",
+      "level": 2,
+      "author": "Recraft"
+    },
+    {
+      "title": "Context panel - Recraft",
+      "type": "Article",
+      "url": "https://www.recraft.ai/docs/recraft-studio/image-generation/context-panel",
+      "level": 2,
+      "author": "Recraft"
+    },
+    {
+      "title": "Prompt panel - Recraft",
+      "type": "Article",
+      "url": "https://www.recraft.ai/docs/recraft-studio/image-generation/prompt-panel",
+      "level": 2,
+      "author": "Recraft"
+    },
+    {
+      "title": "Adding text to an image - Recraft",
+      "type": "Article",
+      "url": "https://www.recraft.ai/docs/recraft-studio/image-generation/working-with-text-and-prompts/adding-text-to-an-image",
+      "level": 2,
+      "author": "Recraft"
+    },
+    {
+      "title": "Generation modes - Recraft",
+      "type": "Article",
+      "url": "https://www.recraft.ai/docs/recraft-studio/image-generation/generation-modes",
+      "level": 2,
+      "author": "Recraft"
+    },
+    {
+      "title": "STOP Manual Editing! Photoshop AI Does This In 1 Prompt | FREE AI Series - Day 1",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=CD1tvn6scLw&pp=ygUwUGhvdG9zaG9wIHByb21wdCB0byBlZGl0IGltYWdlIHR1dG9yaWFsIGV4YW1wbGVz0gcJCfMIAYcqIYzv",
+      "level": 2,
+      "author": "PHLEARN"
+    },
+    {
+      "title": "Midjourney 5.1 Tutorial: 10 Unique Styles for Stunning AI Art! ✨🎨",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=LviRew_Zfcg",
+      "level": 2,
+      "author": "AI Foundations"
+    },
+    {
+      "title": "Why Consistent Characters WIN in Marketing (Midjourney V6)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=uQF0qNqbQ2I",
+      "level": 2,
+      "author": "AI Evolved"
+    },
+    {
+      "title": "Midjourney 5.1 Tutorial: 10 Color Palettes for Amazing AI Art! ✨🎨",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2s_W0ElKOIg",
+      "level": 2,
+      "author": "AI Foundations"
+    },
+    {
+      "title": "Midjourney 5.2: Cinematic Photography with ONE prompt! (Full Guide) ✨",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=OSuUfDLFocg",
+      "level": 2,
+      "author": "AI Foundations"
+    },
+    {
+      "title": "Adobe Firefly Image: Prompting & Controls Guide | Community",
+      "type": "Article",
+      "url": "https://community.adobe.com/p/firefly-image-guide",
+      "level": 2,
+      "author": "Publisher"
+    },
+    {
+      "title": "How to Edit a Photo With a Text Prompt: AI Tutorial",
+      "type": "Article",
+      "url": "https://www.recraft.ai/blog/how-to-edit-a-photo-with-a-text-prompt",
+      "level": 2,
+      "author": "Recraft"
+    },
+    {
+      "title": "Photo Blue: Midjourney - How I Created a Novel Cover for My Friend with Midjourney",
+      "type": "Article",
+      "url": "https://blog.photoblue.net/2023/05/midjourney-how-i-created-novel-cover.html",
+      "level": 2,
+      "author": "Publisher"
+    },
+    {
+      "title": "Freepik AI Image Generator: How To Use & What’s Included",
+      "type": "Article",
+      "url": "https://www.softwaretestinghelp.com/freepik-ai-image-generator/",
+      "level": 2,
+      "author": "softwaretestinghelp.com"
+    },
+    {
+      "title": "Your Ultimate Guide To Using Freepik AI Image Generator",
+      "type": "Article",
+      "url": "https://www.capcut.com/resource/freepik-ai-image-generator",
+      "level": 2,
+      "author": "capcut.com"
+    },
+    {
+      "title": "Krea 2 Prompting Guide: Exploration, Style References, Moodboards - Krea",
+      "type": "Article",
+      "url": "https://www.krea.ai/blog/krea-2-deep-dive-walkthrough",
+      "level": 2,
+      "author": "Krea"
+    },
+    {
+      "title": "Freepik AI Image Generator Guide: Models, Styles, Settings",
+      "type": "Article",
+      "url": "https://www.dreamdrive.ai/learn/magnific/freepik-ai-image-generator-guide/",
+      "level": 2,
+      "author": "dreamdrive.ai"
+    },
+    {
+      "title": "Practical Prompt Engineering: A Recraft V4 Guide",
+      "type": "Article",
+      "url": "https://www.recraft.ai/blog/prompt-engineering-guide",
+      "level": 2,
+      "author": "Recraft"
+    },
+    {
+      "title": "How to write AI art prompts | Zapier",
+      "type": "Article",
+      "url": "https://zapier.com/blog/ai-art-prompts/",
+      "level": 2,
+      "author": "Publisher"
+    },
+    {
+      "title": "How to Generate Images With a Style Reference in Krea (5 Steps) - Krea",
+      "type": "Article",
+      "url": "https://www.krea.ai/blog/how-to-generate-images-with-style-references-in-krea",
+      "level": 2,
+      "author": "Krea"
+    },
+    {
+      "title": "AI Image Generator from Image: How to Do It in 4 Steps",
+      "type": "Article",
+      "url": "https://www.recraft.ai/blog/ai-image-from-another-image",
+      "level": 2,
+      "author": "Recraft"
+    },
+    {
+      "title": "How to use Midjourney | Zapier",
+      "type": "Article",
+      "url": "https://zapier.com/blog/how-to-use-midjourney/",
+      "level": 2,
+      "author": "Publisher"
+    },
+    {
+      "title": "Prompting Is A Design Act: How To Brief, Guide And Iterate With AI — Smashing Magazine",
+      "type": "Article",
+      "url": "https://www.smashingmagazine.com/2025/08/prompting-design-act-brief-guide-iterate-ai/",
+      "level": 2,
+      "author": "Publisher"
+    },
+    {
+      "title": "Prompt Design for Artists: How to Get Better Results From AI Tools | Design Shack",
+      "type": "Article",
+      "url": "https://designshack.net/articles/graphics/ai-prompt-design-for-artists/",
+      "level": 2,
+      "author": "Publisher"
+    },
+    {
+      "title": "Midjourney for Beginners: How to Start | Noryvello",
+      "type": "Article",
+      "url": "https://noryvello.github.io/midjourney-for-beginners/",
+      "level": 2,
+      "author": "Publisher"
+    },
+    {
+      "title": "A MidJourney Prompting Guide - by Patrick McGuinness",
+      "type": "Article",
+      "url": "https://patmcguinness.substack.com/p/a-midjourney-prompting-guide",
+      "level": 2,
+      "author": "Publisher"
+    },
+    {
+      "title": "Building a Good Prompt",
+      "type": "Article",
+      "url": "https://docs.bfl.ml/guides/prompting_unified_building",
+      "level": 2,
+      "author": "Black Forest Labs"
+    },
+    {
+      "title": "Inspiration Images",
+      "type": "Article",
+      "url": "https://docs.midjourney.com/hc/en-us/articles/32040250122381-Inspiration-Images",
+      "level": 2,
+      "author": "Midjourney"
+    },
+    {
+      "title": "Match image composition with a reference image in Firefly on mobile",
+      "type": "Article",
+      "url": "https://helpx.adobe.com/firefly/mobile/generate-images-with-text-to-image/customize-generated-images/match-image-composition-to-reference-image.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Set styles for image generation with Firefly on mobile",
+      "type": "Article",
+      "url": "https://helpx.adobe.com/firefly/mobile/generate-images-with-text-to-image/customize-generated-images/set-styles-for-image-generation.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Image Guidance",
+      "type": "Article",
+      "url": "https://intercom.help/leonardo-ai/en/articles/8497988-image-guidance",
+      "level": 2,
+      "author": "Leonardo.Ai"
+    },
+    {
+      "title": "How to prompt Gemini 2.5 Flash Image Generation for the best results\n            \n            \n            - Google Developers Blog",
+      "type": "Article",
+      "url": "https://developers.googleblog.com/how-to-prompt-gemini-2-5-flash-image-generation-for-the-best-results/",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Reference Images",
+      "type": "Article",
+      "url": "https://docs.ideogram.ai/create/reference-images",
+      "level": 2,
+      "author": "Ideogram"
+    },
+    {
+      "title": "Introduction to Prompting",
+      "type": "Article",
+      "url": "https://help.runwayml.com/hc/en-us/articles/46182941379347-Introduction-to-Prompting",
+      "level": 2,
+      "author": "Runway"
+    },
+    {
+      "title": "Amazon Nova Canvas prompting best practices - Amazon Nova",
+      "type": "Article",
+      "url": "https://docs.aws.amazon.com/nova/latest/userguide/prompting-image-generation.html",
+      "level": 2,
+      "author": "Amazon Web Services"
+    },
+    {
+      "title": "Prompting Tips & Tricks",
+      "type": "Article",
+      "url": "https://intercom.help/leonardo-ai/en/articles/8067671-prompting-tips-tricks",
+      "level": 2,
+      "author": "Leonardo.Ai"
+    },
+    {
+      "title": "Gemini image generation best practices  |  Gemini platform",
+      "type": "Article",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/capabilities/gemini-image-generation-best-practices",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Text in Images",
+      "type": "Article",
+      "url": "https://docs.ideogram.ai/prompting/text-in-images",
+      "level": 2,
+      "author": "Ideogram"
+    },
+    {
+      "title": "Style, Aesthetics & Text",
+      "type": "Article",
+      "url": "https://docs.bfl.ml/guides/prompting_unified_style",
+      "level": 2,
+      "author": "Black Forest Labs"
+    },
+    {
+      "title": "Inpainting prompts - Amazon Nova",
+      "type": "Article",
+      "url": "https://docs.aws.amazon.com/nova/latest/userguide/prompting-image-inpainting.html",
+      "level": 2,
+      "author": "Amazon Web Services"
+    },
+    {
+      "title": "JSON Prompting",
+      "type": "Article",
+      "url": "https://docs.ideogram.ai/prompting/json-prompting",
+      "level": 2,
+      "author": "Ideogram"
+    },
+    {
+      "title": "How to Write Great Text-to-Image Prompts",
+      "type": "Article",
+      "url": "https://intercom.help/leonardo-ai/en/articles/8942657-how-to-write-great-text-to-image-prompts",
+      "level": 2,
+      "author": "Leonardo.Ai"
+    },
+    {
+      "title": "Omni Reference",
+      "type": "Article",
+      "url": "https://docs.midjourney.com/hc/en-us/articles/36285124473997-Omni-Reference",
+      "level": 2,
+      "author": "Midjourney"
+    },
+    {
+      "title": "Multi-Reference Editing",
+      "type": "Article",
+      "url": "https://docs.bfl.ml/guides/prompting_editing_multi_reference",
+      "level": 2,
+      "author": "Black Forest Labs"
+    },
+    {
+      "title": "Fix Common Problems",
+      "type": "Article",
+      "url": "https://docs.ideogram.ai/prompting/fix-common-problems",
+      "level": 2,
+      "author": "Ideogram"
+    },
+    {
+      "title": "Single-Reference Editing",
+      "type": "Article",
+      "url": "https://docs.bfl.ml/guides/prompting_editing_single_reference",
+      "level": 2,
+      "author": "Black Forest Labs"
+    },
+    {
+      "title": "Style Reference",
+      "type": "Article",
+      "url": "https://docs.ideogram.ai/create/style-reference",
+      "level": 2,
+      "author": "Ideogram"
+    },
+    {
+      "title": "JSON Structured Prompting",
+      "type": "Article",
+      "url": "https://docs.bfl.ml/guides/usecases_t2i_json_prompting",
+      "level": 2,
+      "author": "Black Forest Labs"
+    },
+    {
+      "title": "How to Use Negative Prompts in Midjourney",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=YJk-RPffYYo",
+      "level": 2,
+      "author": "Tokenized AI by Christian Heidorn"
+    },
+    {
+      "title": "GLM-Image Prompt Guide: Mastering Text-to-Image Generation",
+      "type": "Course",
+      "url": "https://fal.ai/learn/devs/glm-image-prompt-guide",
+      "level": 3,
+      "author": "fal"
+    },
+    {
+      "title": "How to Remix Artwork with ControlNet + Stable Diffusion",
+      "type": "Course",
+      "url": "https://www.runpod.io/blog/remix-art-controlnet-stable-diffusion",
+      "level": 3,
+      "author": "Runpod"
+    },
+    {
+      "title": "Z-Image Turbo Prompt Guide: Master AI Image Generation in 2025",
+      "type": "Course",
+      "url": "https://fal.ai/learn/devs/z-image-turbo-prompt-guide",
+      "level": 3,
+      "author": "fal"
+    },
+    {
+      "title": "Qwen Image 2512 Text to Image Prompt Guide | fal",
+      "type": "Course",
+      "url": "https://fal.ai/learn/devs/qwen-image-2512-text-to-image-prompt-guide",
+      "level": 3,
+      "author": "fal"
+    },
+    {
+      "title": "Flux 2 Turbo Prompt Guide | fal",
+      "type": "Course",
+      "url": "https://fal.ai/learn/devs/flux-2-turbo-prompt-guide",
+      "level": 3,
+      "author": "fal"
+    },
+    {
+      "title": "Tattoo Design With Midjourney | Guide | Andrei Kovalev’s Midguide",
+      "type": "Article",
+      "url": "https://midlibrary.io/midguide/tattoo-design-with-midjourney-v4",
+      "level": 2,
+      "author": "Midlibrary"
+    },
+    {
+      "title": "Animation Styles: Nano Banana vs ChatGPT, 92 Prompts | Guides · Midlibrary",
+      "type": "Article",
+      "url": "https://midlibrary.io/midguide/animation-styles-nano-banana-vs-chatgpt",
+      "level": 2,
+      "author": "Midlibrary"
+    },
+    {
+      "title": "Midjourney vs. ChatGPT | Guides · Midlibrary",
+      "type": "Article",
+      "url": "https://midlibrary.io/midguide/midjourney-vs-chatgpt",
+      "level": 2,
+      "author": "Midlibrary"
+    },
+    {
+      "title": "A Deep Dive into Midjourney SREF codes | SREF Codes Library | Midlibrary",
+      "type": "Article",
+      "url": "https://midlibrary.io/midguide/deep-dive-into-midjourney-sref-codes",
+      "level": 2,
+      "author": "Midlibrary"
+    },
+    {
+      "title": "Holiday Postcards in Midjourney | Guide | Midlibrary",
+      "type": "Article",
+      "url": "https://midlibrary.io/midguide/designing-holiday-postcards-with-midjourney-ai",
+      "level": 2,
+      "author": "Midlibrary"
+    },
+    {
+      "title": "Midjourney --stylize Explained | Guide | Andrei Kovalev’s Midguide",
+      "type": "Article",
+      "url": "https://midlibrary.io/midguide/midjourney-v4-stylize-breakdown",
+      "level": 2,
+      "author": "Midlibrary"
+    },
+    {
+      "title": "Midjourney Remaster Explained | Guide | Andrei Kovalev’s Midguide",
+      "type": "Article",
+      "url": "https://midlibrary.io/midguide/how-midjourney-ai-remaster-works",
+      "level": 2,
+      "author": "Midlibrary"
+    },
+    {
+      "title": "Midjourney --chaos Explained | Guide | Andrei Kovalev’s Midguide",
+      "type": "Article",
+      "url": "https://midlibrary.io/midguide/midjourney-ai-chaos-explained",
+      "level": 2,
+      "author": "Midlibrary"
+    },
+    {
+      "title": "Midjourney's Super-Tiling Technique | Guides · Midlibrary",
+      "type": "Article",
+      "url": "https://midlibrary.io/midguide/super-tiling-technique-in-midjourney-ai",
+      "level": 2,
+      "author": "Midlibrary"
+    },
+    {
+      "title": "The Midjourney Halloween: AI art of designing postcards, making masks, and Halloween decorations | Midguide",
+      "type": "Article",
+      "url": "https://midlibrary.io/midguide/midjourney-halloween-postcards-posters-masks",
+      "level": 2,
+      "author": "Midlibrary"
+    },
+    {
+      "title": "Midjourney's Style Reference (--sref) for Photographers | In-depth Guide | Andrei Kovalev's Midlibrary",
+      "type": "Article",
+      "url": "https://midlibrary.io/midguide/midjourney-style-reference-sref-for-photographers",
+      "level": 2,
+      "author": "Midlibrary"
+    },
+    {
+      "title": "Mimetic Style Emulation: constructing your own Midjourney styles | Andrei Kovalev's Midguide",
+      "type": "Article",
+      "url": "https://midlibrary.io/midguide/mimetic-style-emulation-in-midjourney",
+      "level": 2,
+      "author": "Midlibrary"
+    },
+    {
+      "title": "Midjourney Style Tuner Explained: How to create your own Midjourney styles | Andrei Kovalev's Midguide",
+      "type": "Article",
+      "url": "https://midlibrary.io/midguide/midjourney-style-tuner-explained",
+      "level": 2,
+      "author": "Midlibrary"
+    },
+    {
+      "title": "Midjourney /describe vs. CLIP Interrogator 2 | Guide | Andrei Kovalev’s Midguide",
+      "type": "Article",
+      "url": "https://midlibrary.io/midguide/midjounrey-ai-describe-vs-clip-interrogator-image-to-text-ai",
+      "level": 2,
+      "author": "Midlibrary"
+    },
+    {
+      "title": "Midjourney for Photographers | Guide | Andrei Kovalev’s Midguide",
+      "type": "Article",
+      "url": "https://midlibrary.io/midguide/midjourney-ai-for-photographers",
+      "level": 2,
+      "author": "Midlibrary"
+    },
+    {
+      "title": "How to Apply Any Style to Any Prompt in Midjourney V4 | Guide | Andrei Kovalev’s Midguide",
+      "type": "Article",
+      "url": "https://midlibrary.io/midguide/how-to-apply-any-style-to-any-prompt-in-midjourney-ai",
+      "level": 2,
+      "author": "Midlibrary"
+    },
+    {
+      "title": "--niji — the \"Anime version\" of Midjourney V4 | Guide | Andrei Kovalev’s Midguide",
+      "type": "Article",
+      "url": "https://midlibrary.io/midguide/niji-anime-version-of-midjourney-v4",
+      "level": 2,
+      "author": "Midlibrary"
+    },
+    {
+      "title": "Midjourney V6. Part 2: Prompting and Image Prompts | In-depth Guide | Andrei Kovalev's Midlibrary",
+      "type": "Article",
+      "url": "https://midlibrary.io/midguide/midjourney-v6-in-depth-review-part-2-prompting",
+      "level": 2,
+      "author": "Midlibrary"
+    },
+    {
+      "title": "The Midjourney Codex: Manuscripts, Codices & Bestiaries in Midjourney AI | Midlibrary",
+      "type": "Article",
+      "url": "https://midlibrary.io/midguide/manuscripts-codices-bestiaries-in-midjourney-ai",
+      "level": 2,
+      "author": "Midlibrary"
+    },
+    {
+      "title": "In-depth look at niji 5—Midjourney's Anime version | Midlibrary",
+      "type": "Article",
+      "url": "https://midlibrary.io/midguide/in-depth-look-at-midjourney-niji-5",
+      "level": 2,
+      "author": "Midlibrary"
+    },
+    {
+      "title": "Image-to-text AI as Creative Technique for AI Artists | Guide | Andrei Kovalev’s Midguide",
+      "type": "Article",
+      "url": "https://midlibrary.io/midguide/image-to-text-ai-creative-technique-for-ai-artists",
+      "level": 2,
+      "author": "Midlibrary"
+    },
+    {
+      "title": "Midjourney /blend Explained | Guide | Andrei Kovalev’s Midguide",
+      "type": "Article",
+      "url": "https://midlibrary.io/midguide/how-to-blend-images-together-with-midjourney-ai",
+      "level": 2,
+      "author": "Midlibrary"
+    },
+    {
+      "title": "Midjourney V6. Part 4. Upscalers: Subtle, Creative + Midjourney vs. Gigapixel AI | In-depth Guide | Andrei Kovalev's Midlibrary",
+      "type": "Article",
+      "url": "https://midlibrary.io/midguide/midjourney-v6-in-depth-review-part-4-upscalers",
+      "level": 2,
+      "author": "Midlibrary"
+    },
+    {
+      "title": "The Many Masks Of Midjourney: Masks and Mask Design with Midjourney AI | Andrei Kovalev's Midguide",
+      "type": "Article",
+      "url": "https://midlibrary.io/midguide/masks-and-mask-design-in-midjourney-ai",
+      "level": 2,
+      "author": "Midlibrary"
+    },
+    {
+      "title": "Midjourney V4 Concept Car Prompt Ideas",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_PEmvTcjn78",
+      "level": 2,
+      "author": "Monzon Media"
+    },
+    {
+      "title": "Mastering Image Prompts in Stable Diffusion AI with IP-Adapter",
+      "type": "Course",
+      "url": "https://learn.thinkdiffusion.com/mastering-image-prompts-in-stable-diffusion-ai/",
+      "level": 3,
+      "author": "ThinkDiffusion"
+    },
+    {
+      "title": "Masks and Inpainting | Ideogram Docs",
+      "type": "Docs",
+      "url": "https://docs.ideogram.ai/edit/masks-and-inpainting",
+      "level": 2,
+      "author": "Ideogram"
+    },
+    {
+      "title": "Midjourney Product Sketch to Product Photography",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=r9NN-Ljb8X4",
+      "level": 2,
+      "author": "Midjourney Experience"
+    },
+    {
+      "title": "ControlNet for Guided Image Generation",
+      "type": "Course",
+      "url": "https://learnopencv.com/controlnet/",
+      "level": 3,
+      "author": "LearnOpenCV"
+    },
+    {
+      "title": "Qwen Image Edit 2511 Developer Guide | fal",
+      "type": "Course",
+      "url": "https://fal.ai/learn/devs/qwen-image-edit-2511-developer-guide",
+      "level": 3,
+      "author": "fal"
+    },
+    {
+      "title": "Creative AI Generated QR Codes with Stable Diffusion & ControlNet",
+      "type": "Course",
+      "url": "https://learn.thinkdiffusion.com/creating-qr-codes-with-controlnet/",
+      "level": 3,
+      "author": "ThinkDiffusion"
+    },
+    {
+      "title": "SDXL inpainting with HuggingFace Diffusers",
+      "type": "Course",
+      "url": "https://learnopencv.com/sdxl-inpainting/",
+      "level": 3,
+      "author": "LearnOpenCV"
+    },
+    {
+      "title": "ControlNet Reference Pre-processors",
+      "type": "Course",
+      "url": "https://learn.thinkdiffusion.com/controlnet-reference-pre-processors/",
+      "level": 2,
+      "author": "ThinkDiffusion"
+    },
+    {
+      "title": "Bria Eraser, Expand Image, and GenFill in ComfyUI - ComfyUI",
+      "type": "Docs",
+      "url": "https://docs.comfy.org/tutorials/partner-nodes/bria/image-editing",
+      "level": 2,
+      "author": "ComfyUI"
+    },
+    {
+      "title": "Luma Image to Image in ComfyUI: Prompt-Driven Image Editing - ComfyUI",
+      "type": "Docs",
+      "url": "https://docs.comfy.org/tutorials/partner-nodes/luma/luma-image-to-image",
+      "level": 2,
+      "author": "ComfyUI"
+    },
+    {
+      "title": "GPT Image 2 Prompting Guide and Examples | fal",
+      "type": "Course",
+      "url": "https://fal.ai/learn/tools/prompting-gpt-image-2",
+      "level": 3,
+      "author": "fal"
+    },
+    {
+      "title": "Figma Weave Basics #5 - Masks and Image Editing",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=rjaUEX5bC_8&pp=ygUyaW1hZ2UgZWRpdGluZyBBSSBwcm9tcHQgbWFzayBzdGVwIGJ5IHN0ZXAgdHV0b3JpYWw%3D",
+      "level": 2,
+      "author": "Ken Vreman"
+    },
+    {
+      "title": "How to Use Adobe Firefly AI Assistant for Photo Editing",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=wQP1-iGRyHA&pp=ygU4QWRvYmUgRmlyZWZseSBlZGl0IGltYWdlIHVzaW5nIHJlZmVyZW5jZSBwcm9tcHQgdHV0b3JpYWw%3D",
+      "level": 2,
+      "author": "Jason Gandy"
+    },
+    {
+      "title": "Adobe Firefly AI Photo Editing: Fix One Thing, Keep the Rest!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Zk8gi6Dinl0&t=40s&pp=ygU4QWRvYmUgRmlyZWZseSBlZGl0IGltYWdlIHVzaW5nIHJlZmVyZW5jZSBwcm9tcHQgdHV0b3JpYWw%3D",
+      "level": 2,
+      "author": "Nicky Pasquier"
+    },
+    {
+      "title": "Full Control AI Image Editing with JSON Prompting (Gemini Nano Banana 2)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=gbnmDRcKM0Q&pp=ygUyaW1hZ2UgZWRpdGluZyBBSSBwcm9tcHQgbWFzayBzdGVwIGJ5IHN0ZXAgdHV0b3JpYWw%3D",
+      "level": 3,
+      "author": "Hongzhao"
+    },
+    {
+      "title": "Midjourney Inpainting & Outpainting Tutorial (Fix & Expand Your AI Art!)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=udb5uXMQD2U",
+      "level": 2,
+      "author": "CreativeDNA"
+    },
+    {
+      "title": "Create Perfect Images - How to use MidJourney Inpaint [AI Art Tutorial 2024]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=h3YQ9xE8fFE",
+      "level": 2,
+      "author": "cyankatana"
+    },
+    {
+      "title": "Midjourney Zoom Out | Characters in Different Environments | How-To Midjourney AI Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=z3tsqqniaHg",
+      "level": 2,
+      "author": "Woollyfern"
+    },
+    {
+      "title": "Midjourney Tutorial - Chaos Parameter - Prompts Included - Beginner Friendly",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=NmA0LhE1AWo",
+      "level": 2,
+      "author": "Alie Jules"
+    },
+    {
+      "title": "12 more colorful styles and aesthetics for prompting in Midjourney. Part 3",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2Y0L96twm18",
+      "level": 2,
+      "author": "Thaeyne"
+    },
+    {
+      "title": "Create Your Own Moodboard in Midjourney: Tutorial 101",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=gHTg4qHNzBM",
+      "level": 2,
+      "author": "gcwalther"
+    },
+    {
+      "title": "Getting seamless patterns in Midjourney",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mxMXHB00m14",
+      "level": 2,
+      "author": "Mortalandwild"
+    },
+    {
+      "title": "How to Create Seamless Patterns in MidJourney",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=BzRtMdKYDx8",
+      "level": 2,
+      "author": "Technically Trent"
+    },
+    {
+      "title": "MidJourney Prompts for Cut Out Art - Create It Easily",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=EKDY8cdIVII",
+      "level": 2,
+      "author": "A Cup of Zen"
+    },
+    {
+      "title": "Design Stunning Album Covers in Midjourney | Step-by-Step AI Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_JCTP1qMo7o",
+      "level": 2,
+      "author": "Danial Roshanfekr • AI"
+    },
+    {
+      "title": "Midjourney Creatures - How to generate creepy creatures in Midjourney 5? AI art",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=MCaocy681LQ",
+      "level": 2,
+      "author": "Kamil Kopecký"
+    },
+    {
+      "title": "Using Midjourney AI with my existing photography as reference",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=vrRm48imQrA",
+      "level": 2,
+      "author": "Moe Zainal"
+    },
+    {
+      "title": "Midjourney Ultra Realistic Photography Prompts Tips & Tricks (Full Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=wN6o4Rr03wU",
+      "level": 2,
+      "author": "PromoAmbitions"
+    },
+    {
+      "title": "How to Create Stunning Coloring Book Pages in Midjourney",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=d0nJsOzuuqc",
+      "level": 2,
+      "author": "Midjourney Experience"
+    },
+    {
+      "title": "Midjourney Ai: Turn Image to Sketch with just One Prompt",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=YjcRZinr3VI",
+      "level": 2,
+      "author": "Unhack Ai"
+    },
+    {
+      "title": "Realistic portrait from photo in MidJourney, secrets revealed",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=d3admOhTeYA",
+      "level": 2,
+      "author": "Vladimir Chopine [GeekatPlay]"
+    },
+    {
+      "title": "Create Consistent MidJourney Characters Like This",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=qsxWrGm8ox8",
+      "level": 2,
+      "author": "Maximize"
+    },
+    {
+      "title": "How to illustrate a children’s book using Midjourney AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=bB2LUM3S_oI",
+      "level": 2,
+      "author": "Scott Swanson"
+    },
+    {
+      "title": "How to Control Character Poses in Midjourney",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=lSeHZSZD7WM",
+      "level": 2,
+      "author": "Evan Ezquer | AI Filmmaker"
+    },
+    {
+      "title": "Lighting in Midjourney",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=EgvOs9zpmAg",
+      "level": 2,
+      "author": "Brig Tutorials"
+    },
+    {
+      "title": "Create Dramatic Portraits Quickly with Midjourney and Simple Lighting Techniques",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=moZNmzJwWhc",
+      "level": 2,
+      "author": "CTRL + AI"
+    },
+    {
+      "title": "Midjourney Camera Angles & Lenses Explained",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=SqdYaU4KIDo",
+      "level": 2,
+      "author": "Creator in the Loop"
+    },
+    {
+      "title": "--no Midjourney: Mastering Negative prompts",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=trTCqTysMHo",
+      "level": 2,
+      "author": "Making AI Magic"
+    },
+    {
+      "title": "Midjourney V5.1 For Interior Designers - Design Spaces Like A Pro!  Prompts Included!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=YvKv1-rf_II",
+      "level": 2,
+      "author": "Kingy AI"
+    },
+    {
+      "title": "The Midjourney Prompt No One's Talking About",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=LC3KOOGNnIA",
+      "level": 2,
+      "author": "Midjourney Experience"
+    },
+    {
+      "title": "How to Create Vector Illustrations with Midjourney",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8XWIBNpaMPg",
+      "level": 2,
+      "author": "Brig Tutorials"
+    },
+    {
+      "title": "25 Color Pair Prompts to Transform Your Midjourney v7 Images",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=GO6fiTy0zxA",
+      "level": 2,
+      "author": "Thaeyne"
+    },
+    {
+      "title": "Use Generative Fill in Photoshop on desktop | Photoshop",
+      "type": "Course",
+      "url": "https://helpx.adobe.com/photoshop/desktop/create-open-import-images/create-images/edit-images-with-generative-fill.html",
+      "level": 1,
+      "author": "Adobe"
+    },
+    {
+      "title": "ComfyUI Tutorial Series Ep 59: Qwen Edit Workflows for Smarter Image Edits",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=myuV6vjkGIw",
+      "level": 2,
+      "author": "pixaroma"
+    },
+    {
+      "title": "Stable Diffusion Inpainting Tutorial - Step By Step With Settings",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=wG8uYIdHHgc",
+      "level": 2,
+      "author": "David Tatera"
+    },
+    {
+      "title": "ControlNet: A Complete Guide - Stable Diffusion Art",
+      "type": "Course",
+      "url": "https://stable-diffusion-art.com/controlnet/",
+      "level": 3,
+      "author": "Stable Diffusion Art"
+    },
+    {
+      "title": "How to Make Hyper-Realistic Product Ads with Midjourney (Step-by-Step Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=rQqkygLKilY",
+      "level": 2,
+      "author": "AI Academy"
+    },
+    {
+      "title": "How I Was Created in Midjourney — Full Step-by-Step AI Character Design Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=umm7cxlpWa4",
+      "level": 2,
+      "author": "Daisy Studios"
+    },
+    {
+      "title": "Character Consistency in Midjourney AI - The Character Sheet Method",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4nxmKPR2cv4",
+      "level": 2,
+      "author": "Atomic Gains"
+    },
+    {
+      "title": "How to Create Consistent Characters in Midjourney - EASY Step by Step AI Tutorial for Amazon KDP",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zdSIPkbvsek",
+      "level": 2,
+      "author": "Ivy Hang"
+    },
+    {
+      "title": "Create and Sell Seamless Patterns With Midjourney v5 (Beginner's Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=AIoab0gc_is",
+      "level": 2,
+      "author": "The Zinny Studio"
+    },
+    {
+      "title": "How to Master Pen & Ink Art in Midjourney",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_GrdNyqrj6g",
+      "level": 2,
+      "author": "Thaebrym Media"
+    },
+    {
+      "title": "AI Art Tutorial | Illustration Styles | Midjourney v5.2",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=T8dN0tn0Us0",
+      "level": 2,
+      "author": "Carly AI"
+    },
+    {
+      "title": "Create Cinematic Images With Color Grading In Midjourney! - Photorealistic Prompt Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=tMFwLxvd0QA",
+      "level": 2,
+      "author": "Tao Prompts"
+    },
+    {
+      "title": "Midjourney Tutorial: 7 Steps to AMAZING AI Art Prompts",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=GPznITHgTuE",
+      "level": 2,
+      "author": "CreativeDNA"
+    },
+    {
+      "title": "Midjourney's NEW SREF Random Style & Upcoming Model Personalization | Midjourney v6 Tips",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ndou30IMmQA",
+      "level": 2,
+      "author": "Woollyfern"
+    },
+    {
+      "title": "Edit images with Prompt to edit in Photoshop | Photoshop",
+      "type": "Course",
+      "url": "https://helpx.adobe.com/photoshop/desktop/create-open-import-images/create-images/edit-images-with-prompt-to-edit.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Flux (Fill) Inpainting with SwarmUI Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=09UsITSDJmA",
+      "level": 2,
+      "author": "Kleebz Tech AI"
+    },
+    {
+      "title": "The Easy Way to Outpaint in Stable Diffusion! Outpainting that actually Works!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=g-7xI6gMbfA",
+      "level": 2,
+      "author": "Artificially Intelligent"
+    },
+    {
+      "title": "Refining your vision: A guide to AI image editing",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=E_7P2SIdkIg",
+      "level": 2,
+      "author": "Google Cloud Tech"
+    },
+    {
+      "title": "Flux Kontext - 20 Creative Use Cases To Try - Text Based Image Editing",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8L_nFZGp-ho",
+      "level": 2,
+      "author": "Astrovah"
+    },
+    {
+      "title": "Cinematic PROMPTING with Midjourney V6 + GUIDE",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Jay1U41vSXk",
+      "level": 2,
+      "author": "AI Evolved"
+    },
+    {
+      "title": "How to Create Oil Paintings with AI. Learn the prompt terms and engineering to start creating them.",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6PmTbVyxkmQ",
+      "level": 2,
+      "author": "AI Artist TV"
+    },
+    {
+      "title": "TAKE CONTROL of Layout & Composition of Midjourney AI Art Images!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=sY2IaIMoaXk",
+      "level": 2,
+      "author": "Wade McMaster - Creator Impact"
+    },
+    {
+      "title": "Midjourney - Abstract Art Use",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Xr9fG6rcqt4",
+      "level": 2,
+      "author": "Techtrust"
+    },
+    {
+      "title": "Midjourney Portraits - My End-to-End Walkthrough",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8ao0FfuhDmI",
+      "level": 2,
+      "author": "AI John"
+    },
+    {
+      "title": "“How to make a consistent style for all my characters?” (Midjourney + ImageRAG)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=cGjHUhZv7-E",
+      "level": 2,
+      "author": "Glibatree"
+    },
+    {
+      "title": "Midjourney's Amazing New Command - Diving into Describe / Prompts / Tokens!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=cH8UdeaYQls",
+      "level": 2,
+      "author": "Theoretically Media"
+    },
+    {
+      "title": "ChatGPT-4 + Midjourney v5: Engineered AI Art Prompts in Seconds!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=WPy4Rd8XVyg",
+      "level": 2,
+      "author": "AI Foundations"
+    },
+    {
+      "title": "Generate Images Using Image Guidance",
+      "type": "Docs",
+      "url": "https://docs.leonardo.ai/docs/generate-images-using-image-to-image-guidance",
+      "level": 2,
+      "author": "Leonardo AI"
+    },
+    {
+      "title": "NEW Midjourney Consistent STYLE Feature | Style Reference (--sref) | Midjourney v6 AI Mini Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=nkZwirJpqIg",
+      "level": 2,
+      "author": "Woollyfern"
+    },
+    {
+      "title": "Complete Guide to Lighting In Midjourney! - Ai Photography Prompt Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=uEBihQiuxzY",
+      "level": 2,
+      "author": "Tao Prompts"
+    },
+    {
+      "title": "The Most Creative Midjourney & ChatGPT Prompt Method!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7ttBvM8i9_o",
+      "level": 2,
+      "author": "Theoretically Media"
+    },
+    {
+      "title": "Beginner's guide to inpainting (step-by-step examples) - Stable Diffusion Art",
+      "type": "Course",
+      "url": "https://stable-diffusion-art.com/inpainting_basics/",
+      "level": 2,
+      "author": "Stable Diffusion Art"
+    },
+    {
+      "title": "How to Create SEAMLESS Repeating Patterns in Midjourney | --tile Parameter Guide & Tips",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zZo9RCm4EdQ",
+      "level": 2,
+      "author": "Woollyfern"
+    },
+    {
+      "title": "How to remove extra limbs with Stable Diffusion inpainting - Stable Diffusion Art",
+      "type": "Course",
+      "url": "https://stable-diffusion-art.com/inpainting-remove-extra-limbs/",
+      "level": 3,
+      "author": "Stable Diffusion Art"
+    },
+    {
+      "title": "Midjourney BATCH Prompts Explained | Advanced Permutations + Productivity Tips | Complete Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=FxQ-ajBEn9g",
+      "level": 2,
+      "author": "Woollyfern"
+    },
+    {
+      "title": "How to use outpainting to extend images - Stable Diffusion Art",
+      "type": "Course",
+      "url": "https://stable-diffusion-art.com/outpainting/",
+      "level": 2,
+      "author": "Stable Diffusion Art"
+    },
+    {
+      "title": "Mastering Midjourney's Image Prompts: 4 Key Methods | Midjourney Guide & Tips",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Kyr-nWtp1z8",
+      "level": 2,
+      "author": "Woollyfern"
+    },
+    {
+      "title": "How to use Flux.1 Fill model for inpainting - Stable Diffusion Art",
+      "type": "Course",
+      "url": "https://stable-diffusion-art.com/flux1-fill-inpaint/",
+      "level": 3,
+      "author": "Stable Diffusion Art"
+    },
+    {
+      "title": "FLUX 3 Image Klein in ComfyUI: Fast Local Text-to-Image and Editing - Stable Diffusion Art",
+      "type": "Course",
+      "url": "https://stable-diffusion-art.com/flux-3-image-klein-comfyui/",
+      "level": 3,
+      "author": "Stable Diffusion Art"
+    },
+    {
+      "title": "Img2img and inpainting with Flux AI model - Stable Diffusion Art",
+      "type": "Course",
+      "url": "https://stable-diffusion-art.com/flux-img2img-inpainting/",
+      "level": 2,
+      "author": "Stable Diffusion Art"
+    },
+    {
+      "title": "ControlNet ComfyUI workflows - Stable Diffusion Art",
+      "type": "Course",
+      "url": "https://stable-diffusion-art.com/controlnet-comfyui/",
+      "level": 3,
+      "author": "Stable Diffusion Art"
+    },
+    {
+      "title": "15 Incredible SREF Random STYLES | Midjourney Style Reference | Tips & Tricks",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=oA1owhvckOo",
+      "level": 2,
+      "author": "Woollyfern"
+    },
+    {
+      "title": "Ultimate Guide to Midjourney Camera Angles | Beginner's Prompting Guide and Tips",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4vLU6KM9KdQ",
+      "level": 2,
+      "author": "Woollyfern"
+    },
+    {
+      "title": "How to remove undesirable objects with AI inpainting - Stable Diffusion Art",
+      "type": "Course",
+      "url": "https://stable-diffusion-art.com/how-to-remove-a-person-with-ai-inpainting/",
+      "level": 2,
+      "author": "Stable Diffusion Art"
+    },
+    {
+      "title": "15 Amazing SREF Styles + NEW Blending Technique | Midjourney Style Reference | Midjourney v6 Tips",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=RhhgukQGWu8",
+      "level": 2,
+      "author": "Woollyfern"
+    },
+    {
+      "title": "How to Get MULTIPLE Characters in Midjourney | OREF + Editor Methods | Complete V7 Guide (2025)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9LQa3jpRs2M",
+      "level": 2,
+      "author": "Woollyfern"
+    },
+    {
+      "title": "Midjourney's SEED Parameter EXPLAINED | Master Prompt Testing & Experimentation | Advanced Tips",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=e62RCa5bxAY",
+      "level": 2,
+      "author": "Woollyfern"
     }
   ]
 }

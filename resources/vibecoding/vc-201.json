@@ -6539,20 +6539,6 @@
       "author": "github"
     },
     {
-      "title": "Prerequisites",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/get-started/sdk-quickstart.md",
-      "level": 1,
-      "author": "github"
-    },
-    {
-      "title": "How {% data variables.product.prodname_copilot_short %} works",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/get-started/about-github-copilot.md",
-      "level": 1,
-      "author": "github"
-    },
-    {
       "title": "{% data variables.product.prodname_copilot %} plans",
       "type": "Docs",
       "url": "https://github.com/github/docs/blob/HEAD/content/copilot/get-started/plans.md",
@@ -6560,44 +6546,9 @@
       "author": "github"
     },
     {
-      "title": "What changed for administrators?",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/get-started/whats-changing-with-copilot-in-the-cloud.md",
-      "level": 1,
-      "author": "github"
-    },
-    {
-      "title": "Compare billing models",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/get-started/whats-changing-with-github-enterprise-and-copilot.md",
-      "level": 1,
-      "author": "github"
-    },
-    {
-      "title": "Where you can use {% data variables.product.prodname_copilot_short %}",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/get-started/where-to-use-github-copilot.md",
-      "level": 1,
-      "author": "github"
-    },
-    {
-      "title": "Understand {% data variables.product.prodname_copilot_short %}'s strengths and weaknesses",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/get-started/best-practices.md",
-      "level": 1,
-      "author": "github"
-    },
-    {
       "title": "Supported clients",
       "type": "Docs",
       "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/administer-copilot/manage-for-enterprise/use-managed-settings/get-started.md",
-      "level": 1,
-      "author": "github"
-    },
-    {
-      "title": "General software questions",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/copilot-on-github/chat-with-copilot/get-started-with-chat.md",
       "level": 1,
       "author": "github"
     },
@@ -7539,13 +7490,6 @@
       "author": "github"
     },
     {
-      "title": "Types of memories",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/concepts/prompting-and-context/copilot-memory.md",
-      "level": 2,
-      "author": "github"
-    },
-    {
       "title": "About customizing {% data variables.product.prodname_copilot_short %} responses",
       "type": "Docs",
       "url": "https://github.com/github/docs/blob/HEAD/content/copilot/concepts/prompting-and-context/custom-instructions.md",
@@ -7609,153 +7553,6 @@
       "author": "github"
     },
     {
-      "title": "Types of custom instructions",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/copilot-cli/customize-copilot/add-custom-instructions.md",
-      "level": 2,
-      "author": "github"
-    },
-    {
-      "title": "Custom instructions",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/copilot-cli/customize-copilot/overview.md",
-      "level": 2,
-      "author": "github"
-    },
-    {
-      "title": "Changing the AI model",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/copilot-in-your-ide/chat-with-copilot/change-the-chat-model.md",
-      "level": 2,
-      "author": "github"
-    },
-    {
-      "title": "Creating custom instructions",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/copilot-in-your-ide/customize-copilot/configure-custom-instructions/add-repository-instructions-in-your-ide.md",
-      "level": 2,
-      "author": "github"
-    },
-    {
-      "title": "Using {% data variables.copilot.copilot_spaces %} in your IDE",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/copilot-in-your-ide/customize-copilot/extend-copilot-with-tools-and-context/use-copilot-spaces.md",
-      "level": 2,
-      "author": "github"
-    },
-    {
-      "title": "Configuring proxy settings for {% data variables.product.prodname_copilot_short %}",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/copilot-in-your-ide/set-up-copilot/configure-network-settings.md",
-      "level": 2,
-      "author": "github"
-    },
-    {
-      "title": "About {% data variables.product.prodname_copilot %} in JetBrains IDEs",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/copilot-in-your-ide/set-up-copilot/configure-in-ide.md",
-      "level": 2,
-      "author": "github"
-    },
-    {
-      "title": "Requesting a review",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/copilot-in-your-ide/use-copilot-agents/agentic-code-review.md",
-      "level": 2,
-      "author": "github"
-    },
-    {
-      "title": "Prerequisite",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/copilot-in-your-ide/set-up-copilot/install-copilot-extension.md",
-      "level": 2,
-      "author": "github"
-    },
-    {
-      "title": "About browser use",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/copilot-in-your-ide/use-copilot-agents/browser-use.md",
-      "level": 2,
-      "author": "github"
-    },
-    {
-      "title": "Creating a {% data variables.copilot.copilot_custom_agent_short %} profile",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/copilot-in-your-ide/use-copilot-agents/use-custom-agents.md",
-      "level": 2,
-      "author": "github"
-    },
-    {
-      "title": "Starting a session",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/copilot-in-your-ide/use-copilot-agents/use-cloud-agent-in-your-ide.md",
-      "level": 2,
-      "author": "github"
-    },
-    {
-      "title": "Install a plugin from a source",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/copilot-in-your-ide/customize-copilot/extend-copilot-with-tools-and-context/using-plugins.md",
-      "level": 2,
-      "author": "github"
-    },
-    {
-      "title": "Authenticating from {% data variables.product.prodname_vscode_shortname %}",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/copilot-in-your-ide/set-up-copilot/authenticate-to-ghecom.md",
-      "level": 2,
-      "author": "github"
-    },
-    {
-      "title": "About personal custom instructions for {% data variables.copilot.copilot_chat_short %}",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/copilot-on-github/customize-copilot/add-custom-instructions/add-personal-instructions.md",
-      "level": 2,
-      "author": "github"
-    },
-    {
-      "title": "Creating a {% data variables.copilot.copilot_custom_agent_short %} profile in a repository on {% data variables.product.github %}",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/copilot-on-github/customize-copilot/customize-cloud-agent/create-custom-agents.md",
-      "level": 2,
-      "author": "github"
-    },
-    {
-      "title": "Adding organization custom instructions",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/copilot-on-github/customize-copilot/add-custom-instructions/add-organization-instructions.md",
-      "level": 2,
-      "author": "github"
-    },
-    {
-      "title": "Repository settings",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/copilot-sdk/features/customization-locations.md",
-      "level": 2,
-      "author": "github"
-    },
-    {
-      "title": "Define a context-clearing tool",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/copilot-sdk/features/context-management.md",
-      "level": 2,
-      "author": "github"
-    },
-    {
-      "title": "Setting global and repository instructions",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/github-copilot-app/customize-github-copilot-app.md",
-      "level": 2,
-      "author": "github"
-    },
-    {
-      "title": "Unable to use the {% data variables.product.prodname_copilot %} extension in the IDE",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/troubleshoot-copilot/troubleshoot-common-issues.md",
-      "level": 2,
-      "author": "github"
-    },
-    {
       "title": "Features by IDE",
       "type": "Docs",
       "url": "https://github.com/github/docs/blob/HEAD/content/copilot/reference/copilot-feature-matrix.md",
@@ -7766,13 +7563,6 @@
       "title": "Summary signals",
       "type": "Docs",
       "url": "https://github.com/github/docs/blob/HEAD/content/copilot/reference/copilot-usage-metrics/repository-insights-metrics.md",
-      "level": 2,
-      "author": "github"
-    },
-    {
-      "title": "{% data variables.product.prodname_dotcom_the_website %}",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/reference/custom-instructions-support.md",
       "level": 2,
       "author": "github"
     },
@@ -7791,79 +7581,9 @@
       "author": "github"
     },
     {
-      "title": "Bug Report Essentials",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/tutorials/customization-library/custom-instructions/issue-manager.md",
-      "level": 2,
-      "author": "github"
-    },
-    {
-      "title": "Test Structure Essentials",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/tutorials/customization-library/custom-instructions/testing-automation.md",
-      "level": 2,
-      "author": "github"
-    },
-    {
-      "title": "Configure essential security features",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/tutorials/copilot-cookbook/analyze-security/secure-your-repository.md",
-      "level": 2,
-      "author": "github"
-    },
-    {
-      "title": "Security Critical Issues",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/tutorials/customization-library/custom-instructions/code-reviewer.md",
-      "level": 2,
-      "author": "github"
-    },
-    {
-      "title": "Start Simple, Build Up",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/tutorials/customization-library/custom-instructions/concept-explainer.md",
-      "level": 2,
-      "author": "github"
-    },
-    {
       "title": "Systematic Approach",
       "type": "Docs",
       "url": "https://github.com/github/docs/blob/HEAD/content/copilot/tutorials/customization-library/custom-instructions/debugging-tutor.md",
-      "level": 2,
-      "author": "github"
-    },
-    {
-      "title": "Security First",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/tutorials/customization-library/custom-instructions/github-actions-helper.md",
-      "level": 2,
-      "author": "github"
-    },
-    {
-      "title": "About customizations",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/tutorials/customization-library/custom-instructions/your-first-custom-instructions.md",
-      "level": 2,
-      "author": "github"
-    },
-    {
-      "title": "Semantic HTML First",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/tutorials/customization-library/custom-instructions/accessibility-auditor.md",
-      "level": 2,
-      "author": "github"
-    },
-    {
-      "title": "PR Description Template",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/tutorials/customization-library/custom-instructions/pull-request-assistant.md",
-      "level": 2,
-      "author": "github"
-    },
-    {
-      "title": "Continue a conversation when the context is still relevant",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/tutorials/optimize-chat-usage.md",
       "level": 2,
       "author": "github"
     },
@@ -9504,20 +9224,6 @@
       "author": "github"
     },
     {
-      "title": "About agent skills",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/concepts/customizations/agent-skills.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
-      "title": "Authentication and billing options",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/copilot-cli-in-github-actions.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
       "title": "Rate limits",
       "type": "Docs",
       "url": "https://github.com/github/docs/blob/HEAD/content/copilot/concepts/billing-and-usage/individuals/usage-limits.md",
@@ -9563,13 +9269,6 @@
       "title": "Where you can use extensions",
       "type": "Docs",
       "url": "https://github.com/github/docs/blob/HEAD/content/copilot/concepts/customizations/extensions.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
-      "title": "Overview of Model Context Protocol (MCP)",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/concepts/customizations/mcp.md",
       "level": 3,
       "author": "github"
     },
@@ -9854,13 +9553,6 @@
       "author": "github"
     },
     {
-      "title": "About local sandbox configuration",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/cloud-and-local-sandboxes/configuring-local-sandbox-settings.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
       "title": "Enabling {% data variables.product.prodname_copilot_short %} features and models in your organization",
       "type": "Docs",
       "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/administer-copilot/manage-for-organization/manage-policies.md",
@@ -9889,51 +9581,9 @@
       "author": "github"
     },
     {
-      "title": "About managing cloud sandboxes",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/cloud-and-local-sandboxes/enabling-or-disabling-cloud-sandboxes-for-your-organization.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
-      "title": "Model requirements",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/copilot-cli/customize-copilot/add-llm-models.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
-      "title": "Using agent skills",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/copilot-cli/customize-copilot/add-skills.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
-      "title": "Browsing, uploading, and downloading files",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/cloud-and-local-sandboxes/inspecting-and-testing-copilots-work-in-a-cloud-sandbox.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
       "title": "Enabling or disabling {% data variables.copilot.copilot_cli_short %}",
       "type": "Docs",
       "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/copilot-cli/administer-copilot-cli-for-your-enterprise.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
-      "title": "Recommended approach: {% data variables.product.github %} Agentic Workflows",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/copilot-cli/automate-copilot-cli/automate-with-actions.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
-      "title": "Scheduling a recurring prompt with `/every`",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/copilot-cli/automate-copilot-cli/schedule-prompts.md",
       "level": 3,
       "author": "github"
     },
@@ -9945,160 +9595,6 @@
       "author": "github"
     },
     {
-      "title": "Connecting services",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/copilot-cli/customize-copilot/add-mcp-servers.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
-      "title": "Opening the settings dashboard",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/copilot-cli/customize-copilot/change-settings.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
-      "title": "Find plugins",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/copilot-cli/customize-copilot/plugins-finding-installing.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
-      "title": "Plugin structure",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/copilot-cli/customize-copilot/plugins-creating.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
-      "title": "Get autopilot to complete tasks autonomously on your local machine",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/copilot-cli/use-copilot-cli/delegate-tasks-to-cca.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
-      "title": "About authentication",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/copilot-cli/set-up-copilot-cli/authenticate-copilot-cli.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
-      "title": "Authentication errors",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/copilot-cli/set-up-copilot-cli/troubleshoot-copilot-cli-auth.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
-      "title": "Enabling the policy",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/copilot-cli/use-copilot-cli-in-actions.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
-      "title": "Asking a quick question",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/copilot-cli/use-copilot-cli/ask-a-side-question.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
-      "title": "Switching between tabs",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/copilot-cli/use-copilot-cli/browse-issues-prs-gists.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
-      "title": "Resuming a previous session",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/copilot-cli/use-copilot-cli/chronicle.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
-      "title": "Connecting to {% data variables.product.prodname_vscode_shortname %}",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/copilot-cli/use-copilot-cli/connecting-vs-code.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
-      "title": "About research in {% data variables.copilot.copilot_cli_short %}",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/copilot-cli/use-copilot-cli/research-with-copilot-cli.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
-      "title": "Setting an {% data variables.product.prodname_ai_credit_singular %} session limit",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/copilot-cli/use-copilot-cli/set-session-limit.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
-      "title": "Using the `/fleet` slash command",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/copilot-cli/use-copilot-cli/speed-up-task-completion.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
-      "title": "Steer the conversation while {% data variables.product.prodname_copilot_short %} is thinking",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/copilot-cli/use-copilot-cli/steer-agents.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
-      "title": "Use {% data variables.copilot.custom_agents_short %}",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/copilot-cli/use-copilot-cli/invoke-custom-agents.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
-      "title": "Configuring toolsets for the remote MCP server",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/copilot-in-your-ide/customize-copilot/extend-copilot-with-tools-and-context/configure-toolsets.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
-      "title": "About enterprise MCP server configuration",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/copilot-in-your-ide/customize-copilot/extend-copilot-with-tools-and-context/enterprise-configuration.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
-      "title": "Submitting a question to {% data variables.product.prodname_copilot_short %}",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/copilot-on-github/chat-with-copilot/chat-in-github.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
-      "title": "Generate a pull request summary",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/copilot-on-github/copilot-for-github-tasks/create-a-pr-summary.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
-      "title": "Use cases for collaboration",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/copilot-on-github/customize-copilot/copilot-spaces/collaborate-with-others.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
       "title": "Creating a space",
       "type": "Docs",
       "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/copilot-on-github/customize-copilot/copilot-spaces/create-copilot-spaces.md",
@@ -10106,345 +9602,9 @@
       "author": "github"
     },
     {
-      "title": "Security considerations",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/copilot-integrations/integrate-cloud-agent-with-teams.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
-      "title": "Limitations",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/copilot-on-github/chat-with-copilot/chat-in-mobile.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
-      "title": "Managing skills with {% data variables.product.prodname_cli %}",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/copilot-on-github/customize-copilot/customize-cloud-agent/add-skills.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
-      "title": "Use the {% data variables.product.github %} MCP server",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/copilot-on-github/copilot-for-github-tasks/using-the-github-mcp-server-from-copilot-chat.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
-      "title": "About customizing {% data variables.copilot.copilot_cloud_agent %}'s development environment",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/copilot-on-github/customize-copilot/customize-cloud-agent/customize-the-agent-environment.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
-      "title": "About personalizing cloud sessions",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/copilot-on-github/customize-copilot/customize-cloud-agent/personalize-cloud-sessions.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
-      "title": "About secrets and variables for {% data variables.copilot.copilot_cloud_agent %}",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/copilot-on-github/customize-copilot/customize-cloud-agent/configure-secrets-and-variables.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
-      "title": "Using a Linux machine",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/copilot-on-github/customize-copilot/customize-cloud-agent/create-a-custom-environment.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
-      "title": "Create an issue",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/copilot-on-github/copilot-for-github-tasks/use-copilot-to-create-or-update-issues.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
       "title": "About connecting to a private network",
       "type": "Docs",
       "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/copilot-on-github/customize-copilot/customize-cloud-agent/connect-to-a-private-network.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
-      "title": "About free {% data variables.copilot.copilot_pro %} access",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/copilot-on-github/set-up-copilot/enable-copilot/set-up-for-teachers-and-os-maintainers.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
-      "title": "Request a review from {% data variables.product.prodname_copilot_short %}",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/copilot-on-github/use-copilot-agents/copilot-code-review.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
-      "title": "Review {% data variables.product.prodname_copilot_short %}'s changes",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/copilot-on-github/use-copilot-agents/review-copilot-output.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
-      "title": "About {% data variables.product.prodname_actions %} usage for code review tools",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/copilot-on-github/set-up-copilot/configure-runners.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
-      "title": "Create an enterprise account",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/copilot-on-github/set-up-copilot/enable-copilot/set-up-a-dedicated-enterprise-for-copilot-business.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
-      "title": "Choose a billing model",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/copilot-on-github/set-up-copilot/enable-copilot/set-up-for-enterprise.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
-      "title": "Enable {% data variables.product.prodname_copilot %}",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/copilot-on-github/set-up-copilot/enable-copilot/set-up-for-organization.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
-      "title": "Get access to {% data variables.product.prodname_copilot %}",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/copilot-on-github/set-up-copilot/enable-copilot/set-up-for-self.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
-      "title": "About {% data variables.copilot.copilot_student_short %} access",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/copilot-on-github/set-up-copilot/enable-copilot/set-up-for-students.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
-      "title": "Assign an issue to {% data variables.product.prodname_copilot_short %}",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/copilot-on-github/use-copilot-agents/kick-off-a-task.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
-      "title": "Monitor agent activity",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/copilot-on-github/use-copilot-agents/manage-and-track-agents.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
-      "title": "Setup for individual plans",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/copilot-on-github/set-up-copilot/configure-access-to-ai-models.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
-      "title": "Perform deep research",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/copilot-on-github/use-copilot-agents/research-plan-iterate.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
-      "title": "About {% data variables.copilot.agent_merge %}",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/copilot-on-github/use-copilot-agents/watch-and-fix-pull-requests.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
-      "title": "Supported providers",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/copilot-sdk/auth/byok.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
-      "title": "What is MCP?",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/copilot-sdk/features/mcp.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
-      "title": "GitHub Actions",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/copilot-sdk/auth/server-to-server-tokens.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
-      "title": "Architecture",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/copilot-sdk/features/agent-loop.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
-      "title": "How citations work",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/copilot-sdk/features/citations.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
-      "title": "When to set client info",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/copilot-sdk/features/client-info.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
-      "title": "When to use fleet mode",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/copilot-sdk/features/fleet-mode.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
-      "title": "When to use plugin directories",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/copilot-sdk/features/plugin-directories.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
-      "title": "Configure a session limit",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/copilot-sdk/features/session-limits.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
-      "title": "Replace this client's tools",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/copilot-sdk/features/changing-tools.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
-      "title": "How sessions work",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/copilot-sdk/features/session-persistence.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
-      "title": "Architecture at a glance",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/copilot-sdk/setup/choosing-a-setup-path.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
-      "title": "How it works",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/copilot-sdk/setup/github-oauth.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
-      "title": "Authentication methods",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/copilot-sdk/auth/authenticate.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
-      "title": "Table of contents",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/copilot-sdk/troubleshooting/mcp-debugging.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
-      "title": "Built-in telemetry support",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/copilot-sdk/observability/opentelemetry.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
-      "title": "Adding models using BYOK",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/github-copilot-app/add-llm-models.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
-      "title": "When to use in-process hosting",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/copilot-sdk/setup/in-process-runtime.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
-      "title": "Use this guide when",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/copilot-sdk/setup/multi-tenancy.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
-      "title": "Core concepts",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/copilot-sdk/setup/scaling.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
-      "title": "About the {% data variables.product.github %} security extension",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/github-copilot-app/view-and-fix-security-alerts.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
-      "title": "About creating {% data variables.copilot.github_agentic_workflows %}",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/github-agentic-workflows/creating-github-agentic-workflows.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
-      "title": "Browsing your issues and pull requests",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/github-copilot-app/managing-issues-and-pull-requests.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
-      "title": "Why use deep links",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/github-copilot-app/open-with-deep-links.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
-      "title": "About canvas extensions",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/github-copilot-app/working-with-canvas-extensions.md",
       "level": 3,
       "author": "github"
     },
@@ -10459,48 +9619,6 @@
       "title": "About {% data variables.product.prodname_copilot %} settings on {% data variables.product.github %}",
       "type": "Docs",
       "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/manage-your-account/manage-policies.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
-      "title": "About the problem",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/troubleshoot-copilot/troubleshoot-copilot-slowness.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
-      "title": "Asking {% data variables.product.prodname_copilot_short %} to remember a fact or preference",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/use-copilot-agents/copilot-memory/create-memories.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
-      "title": "Collecting log files",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/troubleshoot-copilot/view-logs.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
-      "title": "Enabling {% data variables.copilot.copilot_memory %}",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/use-copilot-agents/copilot-memory/manage-as-administrator.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
-      "title": "Configuring plugins for {% data variables.copilot.copilot_in_the_cloud_short %}",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/use-copilot-agents/cloud-agent/configuring-agent-settings.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
-      "title": "About secret detection in security reviews",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/use-copilot-agents/use-secret-scanning-in-security-review.md",
       "level": 3,
       "author": "github"
     },
@@ -10533,27 +9651,6 @@
       "author": "github"
     },
     {
-      "title": "Using the agent tasks API",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/use-copilot-agents/cloud-agent/use-cloud-agent-via-the-api.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
-      "title": "Diagnosing network issues",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/troubleshoot-copilot/troubleshoot-network-errors.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
-      "title": "Disabling or enabling {% data variables.copilot.copilot_memory %}",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/use-copilot-agents/copilot-memory/manage-for-yourself.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
       "title": "What are premium requests?",
       "type": "Docs",
       "url": "https://github.com/github/docs/blob/HEAD/content/copilot/reference/copilot-billing/request-based-billing-legacy/github-copilot-premium-requests.md",
@@ -10561,23 +9658,9 @@
       "author": "github"
     },
     {
-      "title": "{% data variables.product.prodname_copilot_short %} is not available in the \"Assignees\" list on my issue",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/use-copilot-agents/cloud-agent/troubleshoot-cloud-agent.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
       "title": "Viewing your {% data variables.product.prodname_copilot_short %} plan",
       "type": "Docs",
       "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/manage-your-account/view-and-change-your-copilot-plan.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
-      "title": "Starting a {% data variables.copilot.copilot_in_the_cloud_short %} session",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/use-copilot-agents/cloud-agent/use-cloud-agent-on-mobile.md",
       "level": 3,
       "author": "github"
     },
@@ -10592,13 +9675,6 @@
       "title": "{% data variables.product.prodname_copilot_short %} on {% data variables.product.prodname_dotcom_the_website %}",
       "type": "Docs",
       "url": "https://github.com/github/docs/blob/HEAD/content/copilot/reference/copilot-allowlist-reference.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
-      "title": "Command-line commands",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/reference/copilot-cli-reference/cli-command-reference.md",
       "level": 3,
       "author": "github"
     },
@@ -10648,27 +9724,6 @@
       "title": "What is a {% data variables.product.prodname_copilot_short %} seat?",
       "type": "Docs",
       "url": "https://github.com/github/docs/blob/HEAD/content/copilot/reference/copilot-billing/seat-assignment.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
-      "title": "CLI commands",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/reference/copilot-cli-reference/cli-plugin-reference.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
-      "title": "Directory overview",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/reference/copilot-cli-reference/cli-config-dir-reference.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
-      "title": "Command line options",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/reference/copilot-cli-reference/cli-programmatic-reference.md",
       "level": 3,
       "author": "github"
     },
@@ -10750,13 +9805,6 @@
       "author": "github"
     },
     {
-      "title": "Supported surfaces",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/reference/enterprise-administrators/mcp-private-registry-enforcement.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
       "title": "What is an Application Card?",
       "type": "Docs",
       "url": "https://github.com/github/docs/blob/HEAD/content/copilot/responsible-use/inline-suggestions.md",
@@ -10767,13 +9815,6 @@
       "title": "Available slash commands",
       "type": "Docs",
       "url": "https://github.com/github/docs/blob/HEAD/content/copilot/reference/github-copilot-app-reference/slash-commands.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
-      "title": "YAML frontmatter properties",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/reference/custom-agents-configuration.md",
       "level": 3,
       "author": "github"
     },
@@ -10883,13 +9924,6 @@
       "author": "github"
     },
     {
-      "title": "{% data variables.copilot.agent_profile_caps %}",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/tutorials/customization-library/custom-agents/implementation-planner.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
       "title": "About {% data variables.copilot.custom_agents_short %}",
       "type": "Docs",
       "url": "https://github.com/github/docs/blob/HEAD/content/copilot/tutorials/customization-library/custom-agents/your-first-custom-agent.md",
@@ -10911,23 +9945,9 @@
       "author": "github"
     },
     {
-      "title": "Code review prompt",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/tutorials/customization-library/prompt-files/review-code.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
       "title": "OpenAPI specification prompt",
       "type": "Docs",
       "url": "https://github.com/github/docs/blob/HEAD/content/copilot/tutorials/customization-library/prompt-files/document-api.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
-      "title": "Unit test generation prompt",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/tutorials/customization-library/prompt-files/generate-unit-tests.md",
       "level": 3,
       "author": "github"
     },
@@ -10942,20 +9962,6 @@
       "title": "1. Identify barriers to success",
       "type": "Docs",
       "url": "https://github.com/github/docs/blob/HEAD/content/copilot/tutorials/roll-out-at-scale/drive-downstream-impact/accelerate-pull-requests.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
-      "title": "About {% data variables.product.prodname_copilot_short %}'s agentic capabilities and MCP",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/tutorials/enhance-agent-mode-with-mcp.md",
-      "level": 3,
-      "author": "github"
-    },
-    {
-      "title": "1. Start with functional checks",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/tutorials/review-ai-generated-code.md",
       "level": 3,
       "author": "github"
     },
@@ -11049,13 +10055,6 @@
       "url": "https://github.com/anthropics/anthropic-cookbook/blob/HEAD/capabilities/content_moderation/README.md",
       "level": 3,
       "author": "anthropics"
-    },
-    {
-      "title": "Developing a new feature",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/tutorials/speed-up-development-work.md",
-      "level": 3,
-      "author": "github"
     },
     {
       "title": "Knowledge Graph Extraction Evaluation",
@@ -13601,48 +12600,6 @@
       "url": "https://learn.chatgpt.com/docs/cyber-safety",
       "level": 4,
       "author": "OpenAI"
-    },
-    {
-      "title": "What are hooks?",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/concepts/customizations/hooks.md",
-      "level": 4,
-      "author": "github"
-    },
-    {
-      "title": "Creating a hook in a repository on {% data variables.product.github %}",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/copilot-on-github/customize-copilot/customize-cloud-agent/use-hooks.md",
-      "level": 4,
-      "author": "github"
-    },
-    {
-      "title": "Hook signature",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/copilot-sdk/hooks/error-handling.md",
-      "level": 4,
-      "author": "github"
-    },
-    {
-      "title": "Input and output",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/copilot-sdk/hooks/user-prompt-transformed.md",
-      "level": 4,
-      "author": "github"
-    },
-    {
-      "title": "Session start hook",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/copilot-sdk/hooks/session-lifecycle.md",
-      "level": 4,
-      "author": "github"
-    },
-    {
-      "title": "Available hooks",
-      "type": "Docs",
-      "url": "https://github.com/github/docs/blob/HEAD/content/copilot/how-tos/copilot-sdk/hooks/hooks-overview.md",
-      "level": 4,
-      "author": "github"
     },
     {
       "title": "Application-managed client delegation",
@@ -27110,6 +26067,3814 @@
       "url": "https://awesome-copilot.github.com/learning-hub/agentic-workflows/",
       "author": "GitHub",
       "level": 2
+    },
+    {
+      "title": "Build a Spring Boot App with AI Assistant",
+      "type": "Article",
+      "url": "https://blog.jetbrains.com/idea/2024/02/build-a-spring-boot-app-with-ai-assistant/",
+      "level": 2,
+      "author": "JetBrains"
+    },
+    {
+      "title": "Code like a PIRATE with Junie and GoLand",
+      "type": "Article",
+      "url": "https://blog.jetbrains.com/go/2026/04/02/code-like-a-pirate-with-junie-and-goland/",
+      "level": 2,
+      "author": "JetBrains"
+    },
+    {
+      "title": "Discover Junie for PhpStorm: A Game-Changing AI Coding Agent for PHP Development",
+      "type": "Article",
+      "url": "https://blog.jetbrains.com/phpstorm/2025/06/discover-junie-for-phpstorm/",
+      "level": 2,
+      "author": "JetBrains"
+    },
+    {
+      "title": "Boosting Your Coding Projects With JetBrains AI Assistant: My Journey to Build a Flask Web App",
+      "type": "Article",
+      "url": "https://blog.jetbrains.com/ai/2024/11/boosting-your-coding-projects-with-jetbrains-ai-assistant/",
+      "level": 2,
+      "author": "JetBrains"
+    },
+    {
+      "title": "GitHub Copilot Custom Agents Explained | Build Your Own AI Teammate",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=yb_W8f4mulk",
+      "level": 2,
+      "author": "CodeSnippet by Chetan"
+    },
+    {
+      "title": "Get started with vibe coding using GitHub Copilot Agent",
+      "type": "Article",
+      "url": "https://microsoftlearning.github.io/mslearn-github-copilot-dev/Instructions/Labs/LAB_AK_06_vibe_coding_prototype_ecommerce_app.html",
+      "level": 2,
+      "author": "Microsoft Learn"
+    },
+    {
+      "title": "06: Coding Agents",
+      "type": "Article",
+      "url": "https://codelabs.cs.pdx.edu/labs/A06_CodingAgents/index.html?index=..%2F..ai112",
+      "level": 2,
+      "author": "Portland State University"
+    },
+    {
+      "title": "Implement a product feature using GitHub Spec Kit",
+      "type": "Article",
+      "url": "https://microsoftlearning.github.io/mslearn-github-copilot-dev/Instructions/Labs/LAB_AK_14_implement-spec-driven-development.html",
+      "level": 2,
+      "author": "Microsoft Learn"
+    },
+    {
+      "title": "Consolidate duplicate code using GitHub Copilot",
+      "type": "Article",
+      "url": "https://microsoftlearning.github.io/mslearn-github-copilot-dev/Instructions/Labs/LAB_AK_07_consolidate_duplicate_code.html",
+      "level": 2,
+      "author": "Microsoft Learn"
+    },
+    {
+      "title": "Refactor large functions using GitHub Copilot",
+      "type": "Article",
+      "url": "https://microsoftlearning.github.io/mslearn-github-copilot-dev/Instructions/Labs/LAB_AK_08_refactor_large_functions.html",
+      "level": 2,
+      "author": "Microsoft Learn"
+    },
+    {
+      "title": "Simplify complex conditionals using GitHub Copilot",
+      "type": "Article",
+      "url": "https://microsoftlearning.github.io/mslearn-github-copilot-dev/Instructions/Labs/LAB_AK_09_simplify_complex_conditionals.html",
+      "level": 2,
+      "author": "Microsoft Learn"
+    },
+    {
+      "title": "Implement performance profiling using GitHub Copilot",
+      "type": "Article",
+      "url": "https://microsoftlearning.github.io/mslearn-github-copilot-dev/Instructions/Labs/LAB_AK_10_implement_performance_profiling.html",
+      "level": 2,
+      "author": "Microsoft Learn"
+    },
+    {
+      "title": "Develop a greenfield application using GitHub Spec Kit",
+      "type": "Article",
+      "url": "https://microsoftlearning.github.io/mslearn-github-copilot-dev/Instructions/Labs/LAB_AK_13_get-started-spec-driven-development.html",
+      "level": 2,
+      "author": "Microsoft Learn"
+    },
+    {
+      "title": "Activity: study-room bookings",
+      "type": "Article",
+      "url": "https://ncsu-libraries.github.io/agentic-coding-with-claude/activity/study-rooms.html",
+      "level": 2,
+      "author": "NC State University Libraries"
+    },
+    {
+      "title": "Activity: campus café sales",
+      "type": "Article",
+      "url": "https://ncsu-libraries.github.io/agentic-coding-with-claude/activity/cafe.html",
+      "level": 2,
+      "author": "NC State University Libraries"
+    },
+    {
+      "title": "Develop new code features using GitHub Copilot",
+      "type": "Article",
+      "url": "https://microsoftlearning.github.io/mslearn-github-copilot-dev/Instructions/Labs/LAB_AK_03_develop_code_features.html",
+      "level": 2,
+      "author": "Microsoft Learn"
+    },
+    {
+      "title": "Develop unit tests using GitHub Copilot",
+      "type": "Article",
+      "url": "https://microsoftlearning.github.io/mslearn-github-copilot-dev/Instructions/Labs/LAB_AK_04_develop_unit_tests_xunit.html",
+      "level": 2,
+      "author": "Microsoft Learn"
+    },
+    {
+      "title": "Steering - Features - Docs - Kiro",
+      "type": "Docs",
+      "url": "https://kiro.dev/docs/steering/",
+      "level": 2,
+      "author": "Kiro"
+    },
+    {
+      "title": "Hooks - Agent Capabilities - Crew - Docs - Kiro",
+      "type": "Docs",
+      "url": "https://kiro.dev/docs/crew/capabilities/hooks/",
+      "level": 2,
+      "author": "Kiro"
+    },
+    {
+      "title": "Task Runner - Features - Crew - Docs - Kiro",
+      "type": "Docs",
+      "url": "https://kiro.dev/docs/crew/features/task-runner/",
+      "level": 2,
+      "author": "Kiro"
+    },
+    {
+      "title": "Your first project - Get Started - Docs - Kiro",
+      "type": "Docs",
+      "url": "https://kiro.dev/docs/getting-started/first-project/",
+      "level": 2,
+      "author": "Kiro"
+    },
+    {
+      "title": "Running Kiro in the cloud - Guides - Docs - Kiro",
+      "type": "Docs",
+      "url": "https://kiro.dev/docs/guides/running-kiro-in-the-cloud/",
+      "level": 2,
+      "author": "Kiro"
+    },
+    {
+      "title": "TypeScript and JavaScript - Language support - Guides - Docs - Kiro",
+      "type": "Docs",
+      "url": "https://kiro.dev/docs/guides/languages-and-frameworks/typescript-javascript-guide/",
+      "level": 2,
+      "author": "Kiro"
+    },
+    {
+      "title": "Python - Language support - Guides - Docs - Kiro",
+      "type": "Docs",
+      "url": "https://kiro.dev/docs/guides/languages-and-frameworks/python-guide/",
+      "level": 2,
+      "author": "Kiro"
+    },
+    {
+      "title": "Java - Language support - Guides - Docs - Kiro",
+      "type": "Docs",
+      "url": "https://kiro.dev/docs/guides/languages-and-frameworks/java-guide/",
+      "level": 2,
+      "author": "Kiro"
+    },
+    {
+      "title": "Steering - Agent Capabilities - Crew - Docs - Kiro",
+      "type": "Docs",
+      "url": "https://kiro.dev/docs/crew/capabilities/steering/",
+      "level": 2,
+      "author": "Kiro"
+    },
+    {
+      "title": "Knowledge - Features - Crew - Docs - Kiro",
+      "type": "Docs",
+      "url": "https://kiro.dev/docs/crew/features/knowledge/",
+      "level": 2,
+      "author": "Kiro"
+    },
+    {
+      "title": "Best practices - Specs - Features - Docs - Kiro",
+      "type": "Docs",
+      "url": "https://kiro.dev/docs/specs/best-practices/",
+      "level": 2,
+      "author": "Kiro"
+    },
+    {
+      "title": "Correctness - Specs - Features - Docs - Kiro",
+      "type": "Docs",
+      "url": "https://kiro.dev/docs/specs/correctness/",
+      "level": 2,
+      "author": "Kiro"
+    },
+    {
+      "title": "Hooks - Features - Docs - Kiro",
+      "type": "Docs",
+      "url": "https://kiro.dev/docs/hooks/",
+      "level": 2,
+      "author": "Kiro"
+    },
+    {
+      "title": "Subagents - Features - Crew - Docs - Kiro",
+      "type": "Docs",
+      "url": "https://kiro.dev/docs/crew/features/subagents/",
+      "level": 2,
+      "author": "Kiro"
+    },
+    {
+      "title": "Workflows - Features - Crew - Docs - Kiro",
+      "type": "Docs",
+      "url": "https://kiro.dev/docs/crew/features/workflows/",
+      "level": 2,
+      "author": "Kiro"
+    },
+    {
+      "title": "Requirements-First - Feature Specs - Specs - Features - Docs - Kiro",
+      "type": "Docs",
+      "url": "https://kiro.dev/docs/specs/feature-specs/requirements-first/",
+      "level": 2,
+      "author": "Kiro"
+    },
+    {
+      "title": "Plan mode - Specs - Features - Docs - Kiro",
+      "type": "Docs",
+      "url": "https://kiro.dev/docs/specs/plan/",
+      "level": 2,
+      "author": "Kiro"
+    },
+    {
+      "title": "Examples - Hooks - Features - Docs - Kiro",
+      "type": "Docs",
+      "url": "https://kiro.dev/docs/hooks/examples/",
+      "level": 2,
+      "author": "Kiro"
+    },
+    {
+      "title": "Bugfix Specs - Specs - Features - Docs - Kiro",
+      "type": "Docs",
+      "url": "https://kiro.dev/docs/specs/bugfix-specs/",
+      "level": 2,
+      "author": "Kiro"
+    },
+    {
+      "title": "Analyze Requirements - Specs - Features - Docs - Kiro",
+      "type": "Docs",
+      "url": "https://kiro.dev/docs/specs/analyze-requirements/",
+      "level": 2,
+      "author": "Kiro"
+    },
+    {
+      "title": "From OpenAPI/Swagger specifications to test suite in seconds with Kiro - Kiro",
+      "type": "Article",
+      "url": "https://kiro.dev/blog/from-openapi-swagger-to-test-suite-in-seconds-with-kiro/",
+      "level": 2,
+      "author": "Kiro"
+    },
+    {
+      "title": "How Kiro helped me code a game - Kiro",
+      "type": "Article",
+      "url": "https://kiro.dev/blog/how-kiro-helped-me-code-a-game/",
+      "level": 2,
+      "author": "Kiro"
+    },
+    {
+      "title": "Multimodal development with Kiro: from design to done - Kiro",
+      "type": "Article",
+      "url": "https://kiro.dev/blog/multimodal-development-with-kiro-from-design-to-done/",
+      "level": 2,
+      "author": "Kiro"
+    },
+    {
+      "title": "New spec types: fix bugs and build on top of existing apps - Kiro",
+      "type": "Article",
+      "url": "https://kiro.dev/blog/specs-bugfix-and-design-first/",
+      "level": 2,
+      "author": "Kiro"
+    },
+    {
+      "title": "Unlock your development productivity with Kiro and Model Context Protocol (MCP) - Kiro",
+      "type": "Article",
+      "url": "https://kiro.dev/blog/unlock-your-development-productivity-with-kiro-and-mcp/",
+      "level": 2,
+      "author": "Kiro"
+    },
+    {
+      "title": "IntelliJ IDEA + JetBrains Air = IDE and ADE (Agentic Development Environment)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=UplE4SLsHxg",
+      "level": 2,
+      "author": "SivaLabs"
+    },
+    {
+      "title": "JetBrains Air Tutorial: Run AI Coding Agents Inside Your JetBrains IDE",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Mc59Ek-ZycE",
+      "level": 2,
+      "author": "Devpost"
+    },
+    {
+      "title": "Cursor AI + Playwright | Use Cursor Agent for Test Automation",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Nuhws5qMaWo",
+      "level": 2,
+      "author": "Script and Execute"
+    },
+    {
+      "title": "Want to Build Apps in MINUTES?  Coding with Cursor AI and Python",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fSssHBPUlHU",
+      "level": 2,
+      "author": "Tiff In Tech"
+    },
+    {
+      "title": "Developing Browser Games Bots with Python, Cursor AI and ChatGPT - Episode 1",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=EVE5JJP2dqc",
+      "level": 2,
+      "author": "Badger Honey"
+    },
+    {
+      "title": "L-13 | Testing using Cursor AI | ✅ #cursor #aicoding",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Z_MD9pcfm9Q",
+      "level": 2,
+      "author": "CTO Bhaiya"
+    },
+    {
+      "title": "How to Build Playwright Tests Faster Using Cursor AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=K-PyVcDLM6s",
+      "level": 2,
+      "author": "Qa For Sure"
+    },
+    {
+      "title": "Write Your Unit Tests with Cursor AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=174cq3v8IVI",
+      "level": 2,
+      "author": "Ben MFK"
+    },
+    {
+      "title": "Part 3: How to Use Cursor AI Tool in Automation Testing | #cursor #cursorai",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=MsAAsxC7314",
+      "level": 2,
+      "author": "Testing Tutorialspoint"
+    },
+    {
+      "title": "Cursor AI Tutorial 2026 | Agent Mode & Build a Python API with AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=bbuCrW94g9g",
+      "level": 2,
+      "author": "Tech Guruji: AI & DevOps"
+    },
+    {
+      "title": "Can Cursor AI build my React Native App?",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=5Y_t6NRl_xI",
+      "level": 2,
+      "author": "Simon Grimm"
+    },
+    {
+      "title": "Cursor + Browser control = Self improving coding agent",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=3tYBbH_nFcE",
+      "level": 2,
+      "author": "AI Jason"
+    },
+    {
+      "title": "Cursor Agent Tutorial for Beginners: Workflows, Modes & AI Tools | Cursor AI Mastery #3",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=sR3u5Uuq1qg",
+      "level": 2,
+      "author": "StatLearn Tech"
+    },
+    {
+      "title": "Build your first AI agent in under 23 minutes (Cursor, no code)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=aJ2P9i3tBRk",
+      "level": 2,
+      "author": "Alex Finn"
+    },
+    {
+      "title": "Cursor vs Conductor vs Superset — Which Agentic Code Editor Is The Best?",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=EJX9Ckqt0YU",
+      "level": 2,
+      "author": "Your Average Tech Bro"
+    },
+    {
+      "title": "Intellij withJetBrains AI Assistent  and Keycloak setup with Docker and Spring Boot",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=G7zvZi7Sdkc",
+      "level": 2,
+      "author": "MissButterfly777"
+    },
+    {
+      "title": "Junie Livestream #1: Meet Junie, the Coding Agent by JetBrains | Live Demo + Tips from Anton Arhipov",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=oUGIcp2Iph0",
+      "level": 2,
+      "author": "JetBrains"
+    },
+    {
+      "title": "Junie - The New AI Coding Agent from JetBrains - Can it build a Compose Desktop app?",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=XZuwlXNMm04",
+      "level": 2,
+      "author": "Dave Leeds"
+    },
+    {
+      "title": "Beyond Auto-Complete: Junie Is Your Autonomous Coding Partner in JetBrains IDEs",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fcbSG8lm7So",
+      "level": 2,
+      "author": "Dan Vega"
+    },
+    {
+      "title": "AI-Driven Test Automation with Playwright + Cursor + MCP Server",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=cNh3_r6UjKk",
+      "level": 2,
+      "author": "JoanMedia"
+    },
+    {
+      "title": "Refactoring a Next.js & Tailwind app with Cursor",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=oLEzzM5DzoU",
+      "level": 2,
+      "author": "leerob"
+    },
+    {
+      "title": "Refactoring a Real App with Agent Skills in Cursor",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=khekVi1PK3o",
+      "level": 2,
+      "author": "Antoine van der Lee"
+    },
+    {
+      "title": "Convert Figma to ReactJS Code Instantly with Cursor AI + MCP (Complete Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=GROGB2DekY0",
+      "level": 2,
+      "author": "I Dev"
+    },
+    {
+      "title": "Build your own MCP server and connect it to Cursor",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=XMVzT8X0QTA",
+      "level": 2,
+      "author": "Akshay Pachaar"
+    },
+    {
+      "title": "How I actually use MCP servers in Cursor",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Zvjgrx2OIF4",
+      "level": 2,
+      "author": "Aftermyth"
+    },
+    {
+      "title": "Setup Playwright MCP Server in Cursor IDE 🔥 | AI-Powered Test Automation from Scratch!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=RwVmEWeGt14",
+      "level": 2,
+      "author": "WishInfinite"
+    },
+    {
+      "title": "Wow! Refactoring with JetBrains AI Assistant",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=t5WVfbSs_dw",
+      "level": 2,
+      "author": "Pairing with Duncan"
+    },
+    {
+      "title": "Cursor IDE Quickstart Tutorial: Explain Codebases & Make AI Changes | Cursor AI Mastery #2",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=WOl0l9RVwcE",
+      "level": 2,
+      "author": "StatLearn Tech"
+    },
+    {
+      "title": "L-12 | Code Review and Rules with Cursor AI | ✅ #cursor #aicoding",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ed0ymMUvbQk",
+      "level": 2,
+      "author": "CTO Bhaiya"
+    },
+    {
+      "title": "L-16 | Git Features with Cursor AI | ✅ #cursor #aicoding",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_C0bF_f9NTk",
+      "level": 2,
+      "author": "CTO Bhaiya"
+    },
+    {
+      "title": "How to Install Cursor (AI Code Editor) on Mac | How to Use Cursor Ai on macOS",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=pIJwVmGXEAg",
+      "level": 2,
+      "author": "ProgrammingKnowledge"
+    },
+    {
+      "title": "Visualize Grafana data with MCP Server | Cursor AI | Claude | Zed | Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=UNyYgCNpx4A",
+      "level": 2,
+      "author": "Free Linux Tutorials"
+    },
+    {
+      "title": "GitHub Copilot Tutorial for Beginners — Key Features Explained",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=muRx0y1-wr8",
+      "level": 2,
+      "author": "Elegant Code"
+    },
+    {
+      "title": "GitHub Copilot Agent Hooks Explained | Automate & Secure Dev Workflows",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=wid6Uh4EhAo",
+      "level": 2,
+      "author": "TechRill by Ambily"
+    },
+    {
+      "title": "Bring the whole team into what agents build | GitHub Copilot Day",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9fk-50GTFsk",
+      "level": 2,
+      "author": "GitHub"
+    },
+    {
+      "title": "Cursor Rules, Skills, Agents & MCP — All In One",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=TPXbwLNi9jA",
+      "level": 2,
+      "author": "MozesCodes"
+    },
+    {
+      "title": "AI-Powered Test Automation with Playwright MCP, GitHub Copilot & VSCode (Playwright + TypeScript)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=paSwmp-z9wc",
+      "level": 2,
+      "author": "SDET- QA"
+    },
+    {
+      "title": "Automate Like a Pro: Playwright MCP + GitHub Copilot Integration",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=h3lPYb6SfQM",
+      "level": 2,
+      "author": "Testing Funda by Zeeshan Asghar"
+    },
+    {
+      "title": "Cross-Project AI Code Assistance using Cursor Workspaces",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=E_kOAvmeTJ0",
+      "level": 2,
+      "author": "Dataminded"
+    },
+    {
+      "title": "Fast-track your coding workflow: Cursor AI + Next.js 🚀",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=e6Ys2Kmwq0Q",
+      "level": 2,
+      "author": "Tiran Dagan"
+    },
+    {
+      "title": "How to refactor PHP with AI (Cursor, Gemini, Copilot, Claude)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=KrhEdb8vLJg",
+      "level": 2,
+      "author": "Code with Nevyan"
+    },
+    {
+      "title": "Build your own Cursor IDE",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=yFIF5O7daHI",
+      "level": 2,
+      "author": "Piyush Garg"
+    },
+    {
+      "title": "NEW: Cursor AI IDE + Clerk Authentication Setup🤖 OpenAI o1 + Claude Sonnet 3.5 Next.JS App (Python)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0Lxvy8dw-5M",
+      "level": 2,
+      "author": "Josh Pocock"
+    },
+    {
+      "title": "AI Coding Crash Course: Build Your First MVP with Cursor, Next.js and Supabase",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fPVWHWsJOZ4",
+      "level": 2,
+      "author": "CurioCity"
+    },
+    {
+      "title": "Build a Powerful REST API with Cursor Pagination in Node.js",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=cmg4Hmtufec",
+      "level": 2,
+      "author": "Alex Rusin"
+    },
+    {
+      "title": "The fastest Way to Build NodeJs (ExpressJS) APIs with Cursor AI #nodejs #cursorai #expressjs",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=q3q8By1ucxQ",
+      "level": 2,
+      "author": "Prograamer (A Programmer)"
+    },
+    {
+      "title": "CURSOR AI BEGINNER COURSE: Building business apps",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=60kV_aLHrlQ",
+      "level": 2,
+      "author": "Matthew Sandys"
+    },
+    {
+      "title": "How to Build an App with AI using Cursor - (FULL TUTORIAL)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=U1Lvdt8X4q8",
+      "level": 2,
+      "author": "CodeWithChris"
+    },
+    {
+      "title": "I Built a Scalable Flutter App with ZERO Coding (Cursor AI)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=PFczIZ6RFyI",
+      "level": 2,
+      "author": "Clean Flutter"
+    },
+    {
+      "title": "Xcode AI Coding with Cursor: Swift Dev Setup (2025)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=NUIvQQdbuvs",
+      "level": 2,
+      "author": "Noah Does Coding"
+    },
+    {
+      "title": "How I Built my First macOS app with Cursor - 34-min Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=AQrnwXd1l0o",
+      "level": 2,
+      "author": "DesignCode"
+    },
+    {
+      "title": "Cursor AI + Playwright | Build Automation Framework in 5 Minutes + AI Coding",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=RvFQIkrVVBk",
+      "level": 2,
+      "author": "Script and Execute"
+    },
+    {
+      "title": "How to use Cursor AI for iOS App Development (5 Techniques)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1whvTugenL4",
+      "level": 2,
+      "author": "CodeWithChris"
+    },
+    {
+      "title": "How to Build an App with AI using Cursor - (Lesson 2)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6i_p4svFSKk",
+      "level": 2,
+      "author": "CodeWithChris"
+    },
+    {
+      "title": "How to use Github Copilot + ChatGPT in Microsoft Visual Studio Code - GIS & Remote Sensing - AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=r_IfwCW6EJU",
+      "level": 2,
+      "author": "Parth Bhatt"
+    },
+    {
+      "title": "Vibe Coding with Django, React and Cursor: My Experience and Takeaways",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ELiiMX_o2LI",
+      "level": 2,
+      "author": "Cory Zue"
+    },
+    {
+      "title": "Coding With Cursor AI: Lets Build a Full-Stack Web App feat Stripe | Full Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=jnaeB6LjoQs",
+      "level": 2,
+      "author": "All About AI"
+    },
+    {
+      "title": "Build your first Web App with Cursor AI, Python, Virtual Machines, and Neon Postgres",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ESrWYoXZc8s",
+      "level": 2,
+      "author": "CodingEntrepreneurs"
+    },
+    {
+      "title": "Cursor AI Full Course For Beginners | Build Apps Without Coding",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Ts4ohUGg63s",
+      "level": 2,
+      "author": "WsCube AI & Tech School"
+    },
+    {
+      "title": "🔥 Complete Cursor AI Tutorial | How to Use Cursor AI | Intellipaat",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=nIK2UxECBi0",
+      "level": 2,
+      "author": "Intellipaat"
+    },
+    {
+      "title": "How to Use Cursor to Build an App 2026 (Step-By-Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=amk94YcrXxo",
+      "level": 2,
+      "author": "Emma's Productivity Lab"
+    },
+    {
+      "title": "Full Cursor 3.0 Tutorial for Beginners : Zero to Hero in 20 minutes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Qf48xLv9m4Y",
+      "level": 2,
+      "author": "Arsh Goyal"
+    },
+    {
+      "title": "How to Build a Website with Cursor AI (Step-by-Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2xo2j5yH_KM",
+      "level": 2,
+      "author": "Braydon Carter"
+    },
+    {
+      "title": "React 19 & Tailwind: Vibe Coding with Cursor 😎 | احترف بناء الفرونت اند باستخدام كورسور",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=3GtpkHw5FEA",
+      "level": 2,
+      "author": "Yehia Tech يحيى تك"
+    },
+    {
+      "title": "How to build your own Agent Skills in Vs Code for Github Copilot #agentskills",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=go9WLCAe_FY",
+      "level": 2,
+      "author": "AI and Technology Simplified"
+    },
+    {
+      "title": "Build a React Component library using Cursor AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=cuRApANH5cQ",
+      "level": 2,
+      "author": "Max Sandelin"
+    },
+    {
+      "title": "Cursor AI Tutorial for Beginners: Build an App with AI (2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=U8adC1MePpI",
+      "level": 2,
+      "author": "Braydon Carter"
+    },
+    {
+      "title": "Building a Three.js Project from Scratch (ChatGPT + GitHub Copilot Workflow)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=UUEM-KdTUX4",
+      "level": 2,
+      "author": "Doctor No Does Science"
+    },
+    {
+      "title": "Build a Spring Boot Backend Using AI | GitHub Copilot Full Project |Spring Boot Hotel Booking System",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=u5XXeYFucCs",
+      "level": 2,
+      "author": "Dip Developer"
+    },
+    {
+      "title": "Create Complete Angular website using Github copilot and fixes bugs | Angular dothet AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=x_HTV8yOlvk",
+      "level": 2,
+      "author": "Fixer Of Every Code"
+    },
+    {
+      "title": "Coding with AI: Using GitHub Copilot + Angular in Visual Studio Code",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Z93zu6uzTnw",
+      "level": 2,
+      "author": "The Eclectic Dev"
+    },
+    {
+      "title": "Hands-On with GitHub Copilot: Agents, Automation, and MCP Integration | Festive Tech Calendar 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=nAOiVhebwcw",
+      "level": 2,
+      "author": "Achraf Ben Alaya"
+    },
+    {
+      "title": "Build a To-Do App Using GitHub Copilot Chat in Visual Studio Code! (No Manual Coding)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=TlxjdHhIP0k",
+      "level": 2,
+      "author": "WebGentle"
+    },
+    {
+      "title": "GitHub Copilot Crash Course: Ultimate Guide for Developers",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=yFzMwsuAkr8",
+      "level": 2,
+      "author": "KodeKloud"
+    },
+    {
+      "title": "GitHub Copilot Tutorial: Save Prompts, Create Custom Instructions, and Build Reusable Commands",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1r7qTcZHwmo",
+      "level": 2,
+      "author": "Maria Sukhareva"
+    },
+    {
+      "title": "Build and Share a GitHub Copilot Plugin in VS Code",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Pupit_4h2gA",
+      "level": 2,
+      "author": "Mickey Gousset"
+    },
+    {
+      "title": "GitHub Copilot in Visual Studio | Microsoft Build 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=sGWELUKUrqA",
+      "level": 2,
+      "author": "Microsoft Visual Studio"
+    },
+    {
+      "title": "Build Reusable Copilot Workflows with Skills and Agents",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=5062_E26pJE",
+      "level": 2,
+      "author": "Microsoft Developer"
+    },
+    {
+      "title": "How to Create your First Next.JS 15 Project in Cursor AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=RNi8QbSacS4",
+      "level": 2,
+      "author": "The Metaverse Guy"
+    },
+    {
+      "title": "Build Your First Full Stack Project with Cursor AI + TestSprite | Step-by-Step Node.js Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fRTECEtMW74",
+      "level": 2,
+      "author": "Hello World"
+    },
+    {
+      "title": "Advanced Expense Tracker with GitHub Copilot in VS Code | Step-by-Step AI Project #githubcopilot",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=q4e_guECXP0",
+      "level": 2,
+      "author": "Unreal Ankush"
+    },
+    {
+      "title": "Cursor AI Tutorial: Build Full Stack App in 15 Minutes | Spring Boot & React",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=a_KWMtkuoJk",
+      "level": 2,
+      "author": "TecnoTab AI"
+    },
+    {
+      "title": "How to vibe code and launch your Next.js + Supabase app on Vercel (Cursor AI)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=m_GypKCJn0E",
+      "level": 2,
+      "author": "GritAI Studio"
+    },
+    {
+      "title": "Cursor AI Tutorial – Create a Full Stack Budget App with Next.js & Firebase",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=bHnTSWkwDPA",
+      "level": 2,
+      "author": "Beau Carnes"
+    },
+    {
+      "title": "Cursor AI Tutorial For Beginners - Build A FULL STACK Web App With Me!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=uSgeH_02VRA",
+      "level": 2,
+      "author": "Astro K Joseph"
+    },
+    {
+      "title": "Build an Expense Tracker Using Copilot From a Design (Step-by-Step Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=T6MArOrbTug",
+      "level": 2,
+      "author": "Kgolo Manyosa"
+    },
+    {
+      "title": "Power BI Desktop for Apps: Build a Full Report App with One Prompt (AI + GitHub Copilot)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Y1yyKz6ARrw",
+      "level": 2,
+      "author": "RADACAD"
+    },
+    {
+      "title": "Github Copilot for Vue Developers",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=HgdWrMrILrs",
+      "level": 2,
+      "author": "Vue School"
+    },
+    {
+      "title": "Build a Todo List App in Vue JS | With the Help Of Github Copilot",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=MiimW8AZo6A",
+      "level": 2,
+      "author": "Aliakbar Zohour"
+    },
+    {
+      "title": "GitHub Copilot Coding Agent Builds Angular UI from Figma",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=I7Pa8vT7qlU",
+      "level": 2,
+      "author": "TechRill by Ambily"
+    },
+    {
+      "title": "Level Up Your Coding: Complete GitHub Copilot CLI Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Mnbhf05uE24",
+      "level": 2,
+      "author": "Stephen W. Thomas | AI, Agents & Azure Integration"
+    },
+    {
+      "title": "GitHub Copilot CLI Hands-On: Development Workflows and Specialized AI Assistants",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=AB1o8ZbGS4Q",
+      "level": 2,
+      "author": "Microsoft Reactor"
+    },
+    {
+      "title": "Build an App in a Day with GitHub Copilot CLI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=W95y1idwkrY",
+      "level": 2,
+      "author": "Armely, LLC"
+    },
+    {
+      "title": "Generative AI for Testers: Using GitHub Copilot in IntelliJ IDE",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hCbttdHokXM",
+      "level": 2,
+      "author": "SDET- QA"
+    },
+    {
+      "title": "Building a Python/Flask TODO app to show you how I use Copilot every day",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=TiBHhIvMVDE",
+      "level": 2,
+      "author": "Burke Holland"
+    },
+    {
+      "title": "Cursor AI Editor (Vibe Coding) - Create Selenium Projects, Frameworks and Scripts with Just Prompts",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=cdLGUr6bbY4",
+      "level": 2,
+      "author": "QAFox"
+    },
+    {
+      "title": "Using GitHub Copilot with Angular Like a Pro | Write Code, Tests & Refactor with AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_xDZv-l_7hQ",
+      "level": 2,
+      "author": "LEARNING PARTNER"
+    },
+    {
+      "title": "Build & Deploy a fullstack JavaScript App with GitHub Copilot CLI and Azure MCP",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_P3V07_rg-M",
+      "level": 2,
+      "author": "Microsoft Azure Developers"
+    },
+    {
+      "title": "Github copilot agent mode to create APIs using python fastAPI framework",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=EEqH_dc0Jdg",
+      "level": 2,
+      "author": "VarCrypt"
+    },
+    {
+      "title": "How to Develop Mobile Apps for Android and iOS using Cursor AI Coding in React Native and Expo 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fSJj16UM990",
+      "level": 2,
+      "author": "The Metaverse Guy"
+    },
+    {
+      "title": "The Complete App Development Tutorial for Beginners in React Native Expo using Cursor AI Coding",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Ta3LeXZ9FcY",
+      "level": 2,
+      "author": "The Metaverse Guy"
+    },
+    {
+      "title": "What is GitHub Copilot Spaces? Centralize your project’s context | GitHub Checkout",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=a0LWEWLUt48",
+      "level": 2,
+      "author": "GitHub"
+    },
+    {
+      "title": "🚀GitHub Copilot in Action: Code Smarter & Faster in IntelliJ (Setup, Chat, Agent & More!)🤖",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ap_aTqpL3Ik",
+      "level": 2,
+      "author": "CodeSnippet by Chetan"
+    },
+    {
+      "title": "GitHub Copilot for IntelliJ IDEA: Complete Tutorial (2025) - Master AI Coding, Chat, and Agent Mode",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=yP1Hi_uWLQw",
+      "level": 2,
+      "author": "RoboticQA Academy"
+    },
+    {
+      "title": "GitHub Copilot Tutorial: AI Coding Workflows for .NET Developers & Software Teams",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=g-WpBK9Ha8Q",
+      "level": 2,
+      "author": "Xebia"
+    },
+    {
+      "title": "Build SQL-Powered Apps with GitHub Copilot Agent Mode (MSSQL Extension v1.34)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6sqpAbJTaKk",
+      "level": 2,
+      "author": "Microsoft SQL"
+    },
+    {
+      "title": "How to use AI in SQL Server (SSMS Tool With Github and Microsoft CoPilot)?",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=tB5y4KrqT_o",
+      "level": 2,
+      "author": "SQL School"
+    },
+    {
+      "title": "GitHub Developer Copilot in SQL Server Management Studio 22!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=98EXnKfBabE",
+      "level": 2,
+      "author": "Tales From The Field"
+    },
+    {
+      "title": "VS Code Live - Boost Your SQL Development in VS Code: GitHub Copilot, Containers, and More",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=pq2drN2Qw5w",
+      "level": 2,
+      "author": "Visual Studio Code"
+    },
+    {
+      "title": "Create Professional Architecture Diagrams using AI for Free using Python and Github Copilot",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=m7EuZ7GhinE",
+      "level": 2,
+      "author": "MadeForCloud"
+    },
+    {
+      "title": "Create Custom AI Agents in GitHub Copilot for QA,DEV & CI/CD 🤖",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=XoLH00AJnX4",
+      "level": 2,
+      "author": "Execute Automation"
+    },
+    {
+      "title": "Build Self-Healing CI/CD Pipelines with GitHub Copilot SDK",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=px8ADMPe-II",
+      "level": 2,
+      "author": "Kubesimplify"
+    },
+    {
+      "title": "GitHub Copilot: The Complete Guide | AI-Powered Coding & SDLC Workflow Automation 🚀",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=DsxrXLSHpKA",
+      "level": 2,
+      "author": "The Calm Engineer"
+    },
+    {
+      "title": "6. Create Custom Agents in GitHub Copilot CLI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2zvhEXlGAjc",
+      "level": 2,
+      "author": "WafaStudies"
+    },
+    {
+      "title": "Build NEXT-LEVEL Copilot Agents with VS Code & GitHub Copilot",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=TrZ6fKBENB8",
+      "level": 2,
+      "author": "Collaboration Simplified"
+    },
+    {
+      "title": "How to Use GitHub Copilot Agent Mode - Visual Studio 2026 | Tips & Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=wBgNflnfIEA",
+      "level": 2,
+      "author": "Codeless Developer"
+    },
+    {
+      "title": "How to Build with GitHub Copilot Agent Orchestration",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mgL39jWm0o0",
+      "level": 2,
+      "author": "Achraf Ben Alaya"
+    },
+    {
+      "title": "GitHub Copilot in Visual Studio Code for Power BI Developers. Part 1.",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=__PrstrIr2A",
+      "level": 2,
+      "author": "Data Visualization in Power BI and Beyond"
+    },
+    {
+      "title": "Introducing SQL Developer Copilot Integration in Microsoft VSCode & MCP Support for Oracle Database",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hj6WoZVGUBg",
+      "level": 2,
+      "author": "Oracle Developers"
+    },
+    {
+      "title": "GitHub Copilot Guide for DevOps Engineers | IaC, Scripting and Programming",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fqLhU9vTfJg",
+      "level": 2,
+      "author": "Abhishek.Veeramalla"
+    },
+    {
+      "title": "Jira Ticket ➡️ GitHub Pull Request (Automatically!) with Custom Copilot Agents and Agentic Workflows",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=kaIz0X_YByE",
+      "level": 2,
+      "author": "Mickey Gousset"
+    },
+    {
+      "title": "How to Create Custom AI Agents in GitHub Copilot | UI Design | Coding & Code Review Agents",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=vVNT3-OEHvw",
+      "level": 2,
+      "author": "Frontend to AI"
+    },
+    {
+      "title": "Salesforce DX MCP Servers Setup | GitHub Copilot + Salesforce MCP Integration Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8L3lCpxfRRc",
+      "level": 2,
+      "author": "Mission AI 3.0"
+    },
+    {
+      "title": "Power BI with MCP Server - AI Data Modeling and DAX - Visual Studio Code - GitHub Copilot Chat",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=iyhmmJvI1_0",
+      "level": 2,
+      "author": "RahimZulfiqarAli - Quantum Dataverse Intelligence"
+    },
+    {
+      "title": "#playwright - 20 | Playwright MCP Server Setup with GitHub Copilot (Step-by-Step Guide) | #mcp",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=f3HkhkZsL0Q",
+      "level": 2,
+      "author": "NATASA Tech"
+    },
+    {
+      "title": "🚀Connect GitHub Copilot to Azure DevOps with ADO MCP Server |Setup & Use Cases #githubcopilot",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=h1OiHxIwFY8",
+      "level": 2,
+      "author": "SDET Sanjay"
+    },
+    {
+      "title": "How Copilot Spaces gives your AI the right project context | GitHub Checkout",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=noVdaj7sEWA",
+      "level": 2,
+      "author": "GitHub"
+    },
+    {
+      "title": "GitHub Copilot Beyond Autocomplete | Full Setup + Ask, Plan & Agent Modes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mD9Sz8cKyM8",
+      "level": 2,
+      "author": "CodeSnippet by Chetan"
+    },
+    {
+      "title": "Azure MCP server using Visual Studio Code GitHub Copilot",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=3ofyOV1OfkY",
+      "level": 2,
+      "author": "WafaStudies"
+    },
+    {
+      "title": "GitHub Copilot Skills Explained | Build Your Own Custom Skills  🚀",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=cczPBzhijdw",
+      "level": 2,
+      "author": "CodeSnippet by Chetan"
+    },
+    {
+      "title": "🚀 Building Dynamic FAQ with GitHub Copilot | Real Agency Laravel Project #8",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=psVVyssYIHs",
+      "level": 2,
+      "author": "Progo – Coding Sikhna Ab Hua Easy"
+    },
+    {
+      "title": "GitHub Copilot App - Add Your First Project",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ssKeOvGcw1A",
+      "level": 2,
+      "author": "Dan Wahlin"
+    },
+    {
+      "title": "iOS Development in VSCode Powered by GitHub Copilot – Easy Setup",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ElG2BNjtpww",
+      "level": 2,
+      "author": "SwiftLab"
+    },
+    {
+      "title": "GitHub Copilot In Xcode | How To Add GitHub Copilot In Xcode| Github Copilot For Xcode | Simplilearn",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8mBEVSN6xoA",
+      "level": 2,
+      "author": "Simplilearn"
+    },
+    {
+      "title": "Supercharging iOS Development with GitHub Copilot in Xcode",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=wdBPfVwXhj4",
+      "level": 2,
+      "author": "InRhythm"
+    },
+    {
+      "title": "GitHub Copilot Day live: new releases, real workflows, and live coding",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=BGAVxG5_ybs",
+      "level": 2,
+      "author": "GitHub"
+    },
+    {
+      "title": "GitHub Copilot for Database Projects",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=59KarMZAOA4",
+      "level": 2,
+      "author": "Artis Consulting"
+    },
+    {
+      "title": "GitHub Copilot for Xcode - Agent Mode + Model Context Protocol (MCP) Servers Getting Started Guide!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=gZYxtHtPSFY",
+      "level": 2,
+      "author": "James Montemagno"
+    },
+    {
+      "title": "Fixing Real-World Flaky Playwright Tests with GitHub Copilot",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=KpvngaAP6-s",
+      "level": 2,
+      "author": "QA Automation & SQL Hub"
+    },
+    {
+      "title": "Real World Development with GitHub Copilot and VS Code — Harald Kirschner, Christopher Harrison",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=eOxOzcw70f0",
+      "level": 2,
+      "author": "AI Engineer"
+    },
+    {
+      "title": "Automate Unity Build & Test with GitHub Copilot CLI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=xdVTF_gUPNQ",
+      "level": 2,
+      "author": "Stacey Haffner"
+    },
+    {
+      "title": "Write Your First AI Automation Test | GitHub Copilot + Playwright Java Tutorial 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=TIMRaHAWAUI",
+      "level": 2,
+      "author": "QA ENGINEER Waqas"
+    },
+    {
+      "title": "Build a Full App From Scratch Using GitHub Copilot Agent Mode 🤯",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Cm362DFaK18",
+      "level": 2,
+      "author": "Sakshi Jolly Gupta"
+    },
+    {
+      "title": "Build Your First Custom GitHub Copilot Agent",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Qf2KZQrHlTI",
+      "level": 2,
+      "author": "Mickey Gousset"
+    },
+    {
+      "title": "A Beginner's Guide to GitHub Copilot App Canvases: Two-Way Agent Session UI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=nO-BLN2X7Jg",
+      "level": 2,
+      "author": "James Montemagno"
+    },
+    {
+      "title": "Coding with AI: Using GitHub Copilot + Blazor in Visual Studio",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=jagnwPHcWkE",
+      "level": 2,
+      "author": "The Eclectic Dev"
+    },
+    {
+      "title": "I Asked Copilot To Write Unit Tests – It Wasn’t Great",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=kp6PQQSdT6k",
+      "level": 2,
+      "author": "Zoran on C#"
+    },
+    {
+      "title": "Develop unit tests using GitHub Copilot tools AZ-2007 | Episode 4",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=CbssDK-1BXM",
+      "level": 2,
+      "author": "Microsoft Learn"
+    },
+    {
+      "title": "Using GitHub Copilot to Build a C++ Terminal App – How Good Is It?",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=uoA_bybiV9g",
+      "level": 2,
+      "author": "SquaredAcademy"
+    },
+    {
+      "title": "Build To-Do List App in React JS with GitHub Copilot AI Assistant",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-JsaMj7Fl8Y",
+      "level": 2,
+      "author": "DevWebApp"
+    },
+    {
+      "title": "🚀 Crear una aplicación con Node.js, Express y React usando GitHub Copilot Edits Agent Mode 🤖",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=cSxkYIXYXKY",
+      "level": 2,
+      "author": "return(GiS);"
+    },
+    {
+      "title": "Create an API Automation Framework from Scratch Using GitHub Copilot Agent",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fup6SGu2c_A",
+      "level": 2,
+      "author": "Script and Execute"
+    },
+    {
+      "title": "MCP for coding agents: how agents plug into your stack · Cursor",
+      "type": "Article",
+      "url": "https://cursor.com/guides/coding-agent-mcp",
+      "level": 2,
+      "author": "Cursor"
+    },
+    {
+      "title": "JUnit, Mockito & GitHub Copilot in IntelliJ, Explained | LMS Series | Project #06",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=MTAyQB_MPhM",
+      "level": 2,
+      "author": "hosiyar"
+    },
+    {
+      "title": "L-11 | Making Changes in a Big Project using Cursor AI | ✅ #cursor #aicoding",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=YVdJpBpTGw0",
+      "level": 2,
+      "author": "CTO Bhaiya"
+    },
+    {
+      "title": "GitHub Copilot app - Beginner's Guide to Multi-Agent, Multi-Session Development",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=HSJSSNaWlzc",
+      "level": 2,
+      "author": "James Montemagno"
+    },
+    {
+      "title": "Building a REST API with GitHub Copilot: A beginner's guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=CJUbQ1QiBUY",
+      "level": 2,
+      "author": "GitHub"
+    },
+    {
+      "title": "GitHub Copilot Full Course 2025 | Become Coding Master",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=HEbxwdtsbRg",
+      "level": 2,
+      "author": "Top Courses"
+    },
+    {
+      "title": "Data Pipelines with Python and GitHub Copilot: The Ultimate Guide for Data Engineers",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=5JxCGc9g8UM",
+      "level": 2,
+      "author": "itversity"
+    },
+    {
+      "title": "Complete GitHub Copilot Tutorial for Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=yqVmuENb1NE",
+      "level": 2,
+      "author": "Sweet Codey"
+    },
+    {
+      "title": "Build Complete AI Business Dashboard in Streamlit with GitHub Copilot Agent | End-to-End Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=vHsF_f3gPos",
+      "level": 2,
+      "author": "DataSpeaks"
+    },
+    {
+      "title": "Master Python Unit Testing with GitHub Copilot | TechRill Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=BVfDK2DSyXo",
+      "level": 2,
+      "author": "TechRill by Ambily"
+    },
+    {
+      "title": "GitHub Copilot App: Setup, Features & Spring Boot Demo 🚀",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=FwIA0RjLm_I",
+      "level": 2,
+      "author": "CodeSnippet by Chetan"
+    },
+    {
+      "title": "Create ASP.NET Core Web API Without Writing Code! 🤖 | GitHub Copilot AI Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=biighEsN08I",
+      "level": 2,
+      "author": "TechCorners"
+    },
+    {
+      "title": "The Next Generation of Developer Productivity with GitHub Copilot & Visual Studio",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=uRExHmmwtE8",
+      "level": 2,
+      "author": "Microsoft Visual Studio"
+    },
+    {
+      "title": "How to write unit tests using GitHub Copilot",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=TQmmoLT5dNw",
+      "level": 2,
+      "author": "Suhas Rao"
+    },
+    {
+      "title": "What's New for C++ in VS Code: CMake Improvements and GitHub Copilot Agents - Alexandra Kemper",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=cJNp3IhUCIM",
+      "level": 2,
+      "author": "CppCon"
+    },
+    {
+      "title": "GitHub Copilot App Tutorial #1 - Intro & Setup",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hzqF-vJdjg0",
+      "level": 2,
+      "author": "Net Ninja"
+    },
+    {
+      "title": "From Idea to Code: Build a Full-Stack App with GitHub Copilot | Vibe Coding Explained",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=I0VVU_DRBTE",
+      "level": 2,
+      "author": "CloudThat"
+    },
+    {
+      "title": "GitHub Copilot Custom Agents for Manual Testing | Step-by-Step Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=sLR6fGNKZRk",
+      "level": 2,
+      "author": "Script and Execute"
+    },
+    {
+      "title": "Build Full Stack AI Job Application Agent SaaS App with Next.js, React & Cursor",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=YbUJpaOlUbk",
+      "level": 2,
+      "author": "TubeGuruji"
+    },
+    {
+      "title": "🔴 Let’s build a Professional Networking App 2.0 with NEXT.JS 14! (Azure, GitHub Copilot, MongoDB)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=efCgsdc9eAA",
+      "level": 2,
+      "author": "Sonny Sangha"
+    },
+    {
+      "title": "Generate a test suite with GitHub Copilot and PDD",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=f-4NNlIQzQw",
+      "level": 2,
+      "author": "Visual Studio Code"
+    },
+    {
+      "title": "Building rails application using copilot - I",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=TmJ-iOAld-o",
+      "level": 2,
+      "author": "APPSIMPACT Academy"
+    },
+    {
+      "title": "How to Create an Android App with Copilot AI Agent and Visual Studio 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-c0F8c0R2xY",
+      "level": 2,
+      "author": "Hacked"
+    },
+    {
+      "title": "Build Android Apps Faster with GitHub Copilot",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=T9-t8x3ZDM0",
+      "level": 2,
+      "author": "AshishMobileDev"
+    },
+    {
+      "title": "How To Get Started with Github Copilot for Xcode",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=wJ0ifScHh6k",
+      "level": 2,
+      "author": "Just Another Dang How To Channel"
+    },
+    {
+      "title": "Cursor Tutorial for Beginners - Build Your First iOS App",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Jw90zx08CMU",
+      "level": 2,
+      "author": "CodeWithChris"
+    },
+    {
+      "title": "AI-Powered SQL Development in VS Code — GitHub Copilot (MSSQL Extension v1.32)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=biJywQPbqn0",
+      "level": 2,
+      "author": "Microsoft SQL"
+    },
+    {
+      "title": "GitHub Copilot Agents in Action: From One Issue to a Live Azure App",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=qwa6kpp2Aac",
+      "level": 2,
+      "author": "Achraf Ben Alaya"
+    },
+    {
+      "title": "GitHub Copilot Tutorial | How useful is it for Cloud and DevOps?",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9JGONx_X4ho",
+      "level": 2,
+      "author": "TechWorld with Nana"
+    },
+    {
+      "title": "From Your Laptop to the Pipeline: Scaling Custom Agents with GitHub Copilot",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=b9UhZkKjX_A",
+      "level": 2,
+      "author": "AI Engineer"
+    },
+    {
+      "title": "10x your productivity using this guide in VS Code (GitHub Copilot Chat)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=x9t1ZkmlLw8",
+      "level": 2,
+      "author": "Tulasidas Biradar"
+    },
+    {
+      "title": "Building applications with GitHub Copilot agent mode",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=XnC6cF1v5OY",
+      "level": 2,
+      "author": "Microsoft Learn"
+    },
+    {
+      "title": "GitHub Copilot Plan Mode & Cloud Agent: Full Developer Walkthrough",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=huV1geywkkc",
+      "level": 2,
+      "author": "Swami Nawale"
+    },
+    {
+      "title": "MASTER Cursor AI in 20 Minutes - Full Beginner Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=EN-GRMGV38E",
+      "level": 2,
+      "author": "Internet Made Coder"
+    },
+    {
+      "title": "Build a Cursor Clone from Scratch (AI IDE) | Next.js 16 & Convex",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Xf9rHPNBMyQ",
+      "level": 2,
+      "author": "Code With Antonio"
+    },
+    {
+      "title": "How To Use Cursor AI to Build an App For Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=tvquJI-v8ys",
+      "level": 2,
+      "author": "corbin"
+    },
+    {
+      "title": "Build a Full Stack Website Without Code | Figma to Next.js + Strapi CMS with Cursor AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=O4IxAjkaNJo",
+      "level": 2,
+      "author": "Arroact Technologies"
+    },
+    {
+      "title": "Cursor: coding agents tutorial (2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=kF2WQgk1LtY",
+      "level": 2,
+      "author": "leerob"
+    },
+    {
+      "title": "Cursor Crash Course & AI Coding For Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=5zR1ZE5aqho",
+      "level": 2,
+      "author": "Traversy Media"
+    },
+    {
+      "title": "Coordinating Agents on Large-Scale Work with Cursor Projects",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=m1TbcQjPhNw",
+      "level": 2,
+      "author": "Grok Build"
+    },
+    {
+      "title": "How to Handle Large Codebases in Cursor AI Without Running Out of Tokens",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-91m_os0tPs",
+      "level": 2,
+      "author": "OBX"
+    },
+    {
+      "title": "Complete Cursor Tutorial: 7 Cursor Features Every Developer Should Know",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=PCSs20EITsc",
+      "level": 2,
+      "author": "Alkademy Learning"
+    },
+    {
+      "title": "Cursor CLI Tutorial for Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ywz8cNJvM5Y",
+      "level": 2,
+      "author": "KodeKloud"
+    },
+    {
+      "title": "Cursor 2.0 - Full Tutorial for Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=l30Eb76Tk5s",
+      "level": 2,
+      "author": "Tech With Tim"
+    },
+    {
+      "title": "How to Use Grok Build as a Designer (Cursor)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=SDhOpwVv25c",
+      "level": 2,
+      "author": "Griffin Wooldridge"
+    },
+    {
+      "title": "How to Use Cursor AI to Build a Complete Website in Minutes - Beginner Tutorial 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=pNWROnLhRk4",
+      "level": 2,
+      "author": "Prompt To Code"
+    },
+    {
+      "title": "Live Vibe Coding Battle: Build a Java App with GitHub Copilot",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=emA_olJE6AU",
+      "level": 2,
+      "author": "Johannes Rabauer"
+    },
+    {
+      "title": "Supercharging Developer Productivity with GitHub Copilot | DEM504",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=z9528I7aSJM",
+      "level": 2,
+      "author": "Microsoft Developer"
+    },
+    {
+      "title": "I Built Complete API Endpoints in Minutes with GitHub Copilot 🚀 | Full Tutorial | AI | csharp dotnet",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=NvVc1JWHoZY",
+      "level": 2,
+      "author": "Fixer Of Every Code"
+    },
+    {
+      "title": "Master GitHub Copilot: The Ultimate Setup Guide (.NET, Angular, React, Azure)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=B24rYMRfdM0",
+      "level": 2,
+      "author": "Sandeep | AI Solutions"
+    },
+    {
+      "title": "Vibe Code Your First C# App: GitHub Copilot Tutorial in VS Code",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ARxg4frgeVI",
+      "level": 2,
+      "author": "Stephen W. Thomas | AI, Agents & Azure Integration"
+    },
+    {
+      "title": "Coding with AI: Using GitHub Copilot Agent Mode to Enhance a Blazor Application",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=YMTdboDqFc8",
+      "level": 2,
+      "author": "The Eclectic Dev"
+    },
+    {
+      "title": "How to Use GitHub Copilot for Data Science (Python + VS Code)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=alMEtTzsDu8",
+      "level": 2,
+      "author": "Dave Ebbelaar"
+    },
+    {
+      "title": "GitHub Copilot Agent Mode for pytest: Do AI-Written Tests Catch Bugs? | Lesson 8",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6cUW-H1pcU8",
+      "level": 2,
+      "author": "Anuradha Agarwal | Modern QA & AI Testing"
+    },
+    {
+      "title": "Smart Java Debugging 2026: IntelliJ & GitHub Copilot Workflow",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=DsXamr1bByU",
+      "level": 2,
+      "author": "Rejkom"
+    },
+    {
+      "title": "GitHub Copilot Masterclass: Build, Debug & Generate Code Using AI (Full Course) #githubcopilot #ai",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=870BKNYF8rQ",
+      "level": 2,
+      "author": "The AML Strategist"
+    },
+    {
+      "title": "0–3 Yrs Devs:Master GitHub Copilot AI Agents | MCP, Skills, Hooks & Custom Agents | LIVE VSCode Demo",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=GL2qySBVhtM",
+      "level": 2,
+      "author": "Tausief S"
+    },
+    {
+      "title": "Using GitHub Copilot to help refactor Rails",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=lzRnc_1A1rw",
+      "level": 2,
+      "author": "thoughtbot"
+    },
+    {
+      "title": "GitHub Copilot Code Review for Pull Requests in Azure DevOps | Step-by-Step Setup & Demo",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zPP2s0pz194",
+      "level": 2,
+      "author": "GoDigits"
+    },
+    {
+      "title": "LEARN CURSOR IN 1 HOUR: Rules, Agents, Skills, MCP & More",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=lIMcL6mWHZo",
+      "level": 2,
+      "author": "Vibe Coding with Naman"
+    },
+    {
+      "title": "Cursor 3.0 Ultimate Guide: Beginner to Pro in 60 min",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=5DnOOa-5dTU",
+      "level": 2,
+      "author": "Riley Brown"
+    },
+    {
+      "title": "Build Your Own MCP Server: Practical Guide with Python SDK and Cursor IDE",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=YNe5aYutEPU",
+      "level": 2,
+      "author": "GrabDuck!"
+    },
+    {
+      "title": "Build an MCP Server in Cursor IDE with Python | Step-by-Step Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=cks-I-eDyTY",
+      "level": 2,
+      "author": "Code with Moe"
+    },
+    {
+      "title": "Cursor Full Course – From Beginner to Expert (2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9lkepjJ76bk",
+      "level": 2,
+      "author": "Maxwell ADN"
+    },
+    {
+      "title": "Cursor Crash Course for Beginners 2026 | Learn to Use Cursor FAST",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=eMyTGLq_NJQ",
+      "level": 2,
+      "author": "Emma's Productivity Lab"
+    },
+    {
+      "title": "Debugging Code with GitHub Copilot | Full Introduction & Strategies",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=B5lWzFrBoEU",
+      "level": 2,
+      "author": "Bitovi"
+    },
+    {
+      "title": "Building a self-testing web app with GitHub Copilot automations",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=lXG4i35W9-E",
+      "level": 2,
+      "author": "GitHub"
+    },
+    {
+      "title": "Build Modern and AI-Ready Apps with SQL and GitHub Copilot in VS Code",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2del5oC2jkA",
+      "level": 2,
+      "author": "Visual Studio Code"
+    },
+    {
+      "title": "Build and Deploy an AI Coding Agent | Cursor Clone with Next.js 16 | Full Course 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_y_ixdk9aRg",
+      "level": 2,
+      "author": "Code With Antonio"
+    },
+    {
+      "title": "GitHub Copilot One Shot 2026 | Master Instructions, Skills, MCP, Hooks & Agents",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ZzMr9TeJoTs",
+      "level": 2,
+      "author": "CodeSnippet by Chetan"
+    },
+    {
+      "title": "Unit Test Generation using GitHub Copilot - XUnit & .NET Core",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=56rYq4EmCmc",
+      "level": 2,
+      "author": "TechRill by Ambily"
+    },
+    {
+      "title": "GitHub Copilot in Visual Studio: Agents That Debug, Profile, and Test | BRK207",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Nt87zSqfk-o",
+      "level": 2,
+      "author": "Microsoft Developer"
+    },
+    {
+      "title": "GitHub Copilot AI for Software Testing |Automated Tests Test-Driven Development (TDD)& Refactor Code",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7r1YY9HAEsc",
+      "level": 2,
+      "author": "The AML Strategist"
+    },
+    {
+      "title": "Fuel Your Fixes: Visual Studio Debugging, Powered by Copilot",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=BF4ZPk391xs",
+      "level": 2,
+      "author": "Microsoft Visual Studio"
+    },
+    {
+      "title": "I Made Claude & GitHub Copilot Call My C# Code 🤯 | Build an MCP Server in .NET | EP12",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=wHuPUi3k9Ko",
+      "level": 2,
+      "author": "Sandeep | AI Solutions"
+    },
+    {
+      "title": "Building factories on the Copilot SDK | GitHub Copilot Day",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=YFESqMTwimQ",
+      "level": 2,
+      "author": "GitHub"
+    },
+    {
+      "title": "Ultimate GitHub Copilot CLI tutorial for beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=rheqk-L7Yes",
+      "level": 2,
+      "author": "GitHub"
+    },
+    {
+      "title": "25 agent skills to improve your workflow in GitHub Copilot | Matt Pocock | GitHub Copilot Day",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9yPyoxlyc5Q",
+      "level": 2,
+      "author": "GitHub"
+    },
+    {
+      "title": "How to use GitHub Copilot (the complete beginner's guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=SJqGYwRq0uc",
+      "level": 2,
+      "author": "GitHub"
+    },
+    {
+      "title": "How to close pull requests faster with Copilot code review | GitHub Checkout",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8hyvYP5PCks",
+      "level": 2,
+      "author": "GitHub"
+    },
+    {
+      "title": "Reverse Engineering: Teaching GitHub Copilot to Configure Vitest Unit Testing for your SPFx apps",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=VjukLIgE860",
+      "level": 2,
+      "author": "Microsoft Community Learning"
+    },
+    {
+      "title": "GitHub Copilot + Automated Unit Tests: Generate Test Cases, Validate PRs & Check Code Coverage",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=yfA24JR3-QQ",
+      "level": 2,
+      "author": "Nits"
+    },
+    {
+      "title": "Test like a pro with Playwright and GitHub Copilot",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=rjbaIVOGfyo",
+      "level": 2,
+      "author": "Visual Studio Code"
+    },
+    {
+      "title": "Github Copilot | Build Spring Boot Microservice in Java",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-30om8x6ocQ",
+      "level": 2,
+      "author": "Grow 360 AI"
+    },
+    {
+      "title": "GitHub Copilot Tutorial for Beginners | AI Coding Assistant Explained with IntelliJ and VS CODE IDEs",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=d9gxC459H84",
+      "level": 2,
+      "author": "Ashok IT"
+    },
+    {
+      "title": "Debugging GitHub Action Workflows with GitHub Copilot",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=G-nwRnITh1c",
+      "level": 2,
+      "author": "Mickey Gousset"
+    },
+    {
+      "title": "GitHub Copilot can help with Debugging, Exceptions, Testing, Profiling, & more in Visual Studio!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=VVnOU3iCuOU",
+      "level": 2,
+      "author": "Microsoft Visual Studio"
+    },
+    {
+      "title": "Build Your First Python Project with GitHub Copilot in Minutes!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6QY05JRf9cY",
+      "level": 2,
+      "author": "KodeKloud"
+    },
+    {
+      "title": "GitHub Copilot Web development with Python, Django, and WagtailCMS",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=SOTgysXB9cA",
+      "level": 2,
+      "author": "Tech with Brylie"
+    },
+    {
+      "title": "Build a Game Using Python and GitHub Copilot | GitHub Copilot Tutorial For Beginners | Simplilearn",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=eGpNMBKzPPY",
+      "level": 2,
+      "author": "Simplilearn"
+    },
+    {
+      "title": "Create a Custom Agent in GitHub Copilot (Agent Files Explained)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=bRBflrvzg8I",
+      "level": 2,
+      "author": "Barbara Forbes | Ba4bes"
+    },
+    {
+      "title": "How I Use ChatGPT & GitHub Copilot in My Projects | #SQL Course 44",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=XGKyX_hH3Pc",
+      "level": 2,
+      "author": "Data with Baraa"
+    },
+    {
+      "title": "Learning Mock in PyTest using Github Copilot Part-1!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=nnBtW7XJwzY",
+      "level": 2,
+      "author": "TheTerribleTutor"
+    },
+    {
+      "title": "MCP Servers in VS Code and GitHub Copilot",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=vUQfqW5GKAQ",
+      "level": 2,
+      "author": "Visual Studio Code"
+    },
+    {
+      "title": "Run Claude apps gateway on Cloud Run for Claude Code  |  Google Codelabs",
+      "type": "Course",
+      "url": "https://codelabs.developers.google.com/claude/claude-apps-gateway-cloud-run",
+      "level": 3,
+      "author": "Google Cloud"
+    },
+    {
+      "title": "GitHub - markporter/opencode_tutorial · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/markporter/opencode_tutorial",
+      "level": 2,
+      "author": "markporter"
+    },
+    {
+      "title": "GitHub - emarco177/claude-code-crash-course: Hands-on crash course for Claude Code with branch-based projects on MCP, subagents, hooks, and automation. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/emarco177/claude-code-crash-course",
+      "level": 2,
+      "author": "emarco177"
+    },
+    {
+      "title": "Claude Code Tutorial: Install, First Project and Skills",
+      "type": "Article",
+      "url": "https://blog.abdullah-g.com/en/claude-code-tutorial/",
+      "level": 2,
+      "author": "blog.abdullah-g.com"
+    },
+    {
+      "title": "How To Add Observability With Claude Code In Django (2026 Guide) — Claude Locker",
+      "type": "Article",
+      "url": "https://claude.locker/how-to-add-observability-with-claude-code-in-django",
+      "level": 2,
+      "author": "claude.locker"
+    },
+    {
+      "title": "Claude Code: Replace Yourself with Specialized AI Developers - DEV Community",
+      "type": "Article",
+      "url": "https://dev.to/ownlife/claude-code-replace-yourself-with-specialized-ai-developers-802",
+      "level": 2,
+      "author": "dev.to"
+    },
+    {
+      "title": "How to Build an App with Claude Code: A Practical Guide - 22 Software",
+      "type": "Article",
+      "url": "https://22software.com/blog/how-to-build-an-app-with-claude-code/",
+      "level": 2,
+      "author": "22software.com"
+    },
+    {
+      "title": "Claude Code Tutorial for Beginners, Build Your First App on Mac",
+      "type": "Article",
+      "url": "https://bridge-terminal.com/atlas/learn-claude-code-crash-course.html",
+      "level": 2,
+      "author": "bridge-terminal.com"
+    },
+    {
+      "title": "7 Easy Steps to Set Up Automatic Code Reviews With Claude Code - KDnuggets",
+      "type": "Article",
+      "url": "https://www.kdnuggets.com/7-easy-steps-to-set-up-automatic-code-reviews-with-claude-code",
+      "level": 2,
+      "author": "www.kdnuggets.com"
+    },
+    {
+      "title": "6 easy ways to level up Claude Code - LogRocket Blog",
+      "type": "Article",
+      "url": "https://blog.logrocket.com/6-easy-ways-to-level-up-claude-code",
+      "level": 2,
+      "author": "blog.logrocket.com"
+    },
+    {
+      "title": "Claude Code: Build Your First App – MOUHIMEN.DEV",
+      "type": "Article",
+      "url": "https://mouhimen.dev/2026/12/16/claude-code-tutorial-for-beginners/",
+      "level": 2,
+      "author": "mouhimen.dev"
+    },
+    {
+      "title": "Build an iOS App with Claude Code, Start to Finish — QUARE",
+      "type": "Article",
+      "url": "https://getquare.com/guides/claude-code/ios-app-tutorial/",
+      "level": 2,
+      "author": "getquare.com"
+    },
+    {
+      "title": "The Claude Code Setup I Wish I Had on Day One - DEV Community",
+      "type": "Article",
+      "url": "https://dev.to/tarunagarwal1981/the-claude-code-setup-i-wish-i-had-on-day-one-383j",
+      "level": 2,
+      "author": "dev.to"
+    },
+    {
+      "title": "Claude Code Tutorial for Beginners 2026: From Installation to Building Your First Project - DEV Community",
+      "type": "Article",
+      "url": "https://dev.to/ayyazzafar/claude-code-tutorial-for-beginners-2026-from-installation-to-building-your-first-project-1lma",
+      "level": 2,
+      "author": "dev.to"
+    },
+    {
+      "title": "Claude Code Memory Explained: How to Set Up CLAUDE.md with /init (and Keep It Short) - DEV Community",
+      "type": "Article",
+      "url": "https://dev.to/satyajit/claude-code-memory-explained-how-to-set-up-claudemd-with-init-and-keep-it-short-1afj",
+      "level": 2,
+      "author": "dev.to"
+    },
+    {
+      "title": "Review Your Code Locally With Claude Code's /code-review | AI Parabellum",
+      "type": "Article",
+      "url": "https://aiparabellum.com/claude-code-code-review/",
+      "level": 2,
+      "author": "aiparabellum.com"
+    },
+    {
+      "title": "What Happens When You Give AI Agents the Map of Your Code’s Coverage? - The JetBrains Blog",
+      "type": "Article",
+      "url": "https://blog.jetbrains.com/dotnet/2026/05/22/claude-codex-ai-agent-skill-for-writing-tests/",
+      "level": 2,
+      "author": "blog.jetbrains.com"
+    },
+    {
+      "title": "Claude Code Tips and Tricks: Sessions, Context and the Shortcuts You'll Use Every Day - DEV Community",
+      "type": "Article",
+      "url": "https://dev.to/satyajit/claude-code-tips-and-tricks-sessions-context-and-the-shortcuts-youll-use-every-day-478d",
+      "level": 2,
+      "author": "dev.to"
+    },
+    {
+      "title": "I Built a Complete Django Blog Website with Claude Code",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=jvi7bOXmb-g",
+      "level": 2,
+      "author": "Web Tech Knowledge"
+    },
+    {
+      "title": "Build & Deploy Apps with Claude Code + Vercel in 15 Minutes!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=oA7ttvBWSXg",
+      "level": 2,
+      "author": "Josh Uses Ai"
+    },
+    {
+      "title": "How I Vibe Coded a $400K/mo App with Claude Code (Full Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hDOUzlJwM1E",
+      "level": 2,
+      "author": "Jason Lee"
+    },
+    {
+      "title": "Build and Publish an App with Claude Code (Complete Beginner Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=M3dO417o7-U",
+      "level": 2,
+      "author": "Code with Beto"
+    },
+    {
+      "title": "Master 95% of Claude Code Skills in 28 Minutes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zKBPwDpBfhs",
+      "level": 2,
+      "author": "Nate Herk | AI Automation"
+    },
+    {
+      "title": "Codex CLI Tutorial: Install, Build & Ship Apps with AI (Full Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zc-_AxRowRY",
+      "level": 2,
+      "author": "CodeWithChris"
+    },
+    {
+      "title": "Build an AI agent with Gemini CLI and Agent Development Kit",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=YXOipluh87g",
+      "level": 2,
+      "author": "Google Cloud Tech"
+    },
+    {
+      "title": "CLAUDE CODE Full Course For Beginners (DATA DOMAIN Edition)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=lkc-F5I8gFE",
+      "level": 2,
+      "author": "Ansh Lamba"
+    },
+    {
+      "title": "Claude Code Full Course | Beginner to Expert",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=lDAdc0w2kAk",
+      "level": 2,
+      "author": "DataBeli"
+    },
+    {
+      "title": "Build with AI: A guide to Gemini CLI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=se1GHqqVslE",
+      "level": 2,
+      "author": "Google Cloud Tech"
+    },
+    {
+      "title": "Build pong with aider and pygame. | aider",
+      "type": "Article",
+      "url": "https://aider.chat/examples/pong.html",
+      "level": 2,
+      "author": "Aider"
+    },
+    {
+      "title": "Complete a css exercise with aider | aider",
+      "type": "Article",
+      "url": "https://aider.chat/examples/css-exercises.html",
+      "level": 2,
+      "author": "Aider"
+    },
+    {
+      "title": "Configure AI for your codebase",
+      "type": "Docs",
+      "url": "https://code.visualstudio.com/docs/agents/guides/customize-copilot-guide",
+      "level": 2,
+      "author": "Microsoft"
+    },
+    {
+      "title": "Using tools with agents",
+      "type": "Course",
+      "url": "https://code.visualstudio.com/learn/agents/1-using-tools-with-agents",
+      "level": 2,
+      "author": "Microsoft"
+    },
+    {
+      "title": "Extending agents with MCP servers",
+      "type": "Course",
+      "url": "https://code.visualstudio.com/learn/agents/2-extending-agents-with-mcp-servers",
+      "level": 2,
+      "author": "Microsoft"
+    },
+    {
+      "title": "Move from the Local to the Copilot harness",
+      "type": "Docs",
+      "url": "https://code.visualstudio.com/docs/agents/run/move-to-copilot",
+      "level": 2,
+      "author": "Microsoft"
+    },
+    {
+      "title": "Work on tasks in parallel with agents",
+      "type": "Docs",
+      "url": "https://code.visualstudio.com/docs/agents/guides/parallel-agent-tasks",
+      "level": 2,
+      "author": "Microsoft"
+    },
+    {
+      "title": "Use canvases with agents",
+      "type": "Docs",
+      "url": "https://code.visualstudio.com/docs/agents/run/canvases",
+      "level": 2,
+      "author": "Microsoft"
+    },
+    {
+      "title": "Configure the Agents window",
+      "type": "Docs",
+      "url": "https://code.visualstudio.com/docs/agents/run/agents-window-configuration",
+      "level": 2,
+      "author": "Microsoft"
+    },
+    {
+      "title": "Using third-party agents in VS Code",
+      "type": "Course",
+      "url": "https://code.visualstudio.com/learn/agents/4-using-third-party-agents-in-vs-code",
+      "level": 2,
+      "author": "Microsoft"
+    },
+    {
+      "title": "Agent plugins",
+      "type": "Course",
+      "url": "https://code.visualstudio.com/learn/agents/3-agent-plugins",
+      "level": 2,
+      "author": "Microsoft"
+    },
+    {
+      "title": "Choose an agent harness",
+      "type": "Docs",
+      "url": "https://code.visualstudio.com/docs/agents/run/agent-harnesses",
+      "level": 2,
+      "author": "Microsoft"
+    },
+    {
+      "title": "Add context to chat",
+      "type": "Docs",
+      "url": "https://code.visualstudio.com/docs/chat/copilot-chat-context",
+      "level": 2,
+      "author": "Microsoft"
+    },
+    {
+      "title": "AI smart actions in Visual Studio Code",
+      "type": "Docs",
+      "url": "https://code.visualstudio.com/docs/editing/copilot-smart-actions",
+      "level": 2,
+      "author": "Microsoft"
+    },
+    {
+      "title": "Inline chat and Quick Chat",
+      "type": "Docs",
+      "url": "https://code.visualstudio.com/docs/chat/inline-chat",
+      "level": 2,
+      "author": "Microsoft"
+    },
+    {
+      "title": "Connect services with Copilot connectors in VS Code",
+      "type": "Docs",
+      "url": "https://code.visualstudio.com/docs/agent-customization/copilot-connectors",
+      "level": 2,
+      "author": "Microsoft"
+    },
+    {
+      "title": "Use GitHub Copilot agents in Visual Studio - Visual Studio (Windows) | Microsoft Learn",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/visualstudio/ide/copilot-specialized-agents?view=visualstudio",
+      "level": 2,
+      "author": "Microsoft"
+    },
+    {
+      "title": "Use the GitHub Copilot plan agent - Visual Studio (Windows) | Microsoft Learn",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/visualstudio/ide/copilot-plan-agent?view=visualstudio",
+      "level": 2,
+      "author": "Microsoft"
+    },
+    {
+      "title": "Customize chat responses - Visual Studio (Windows) | Microsoft Learn",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/visualstudio/ide/copilot-chat-context?view=visualstudio",
+      "level": 2,
+      "author": "Microsoft"
+    },
+    {
+      "title": "Use Agent Mode - Visual Studio (Windows) | Microsoft Learn",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/visualstudio/ide/copilot-agent-mode?view=visualstudio",
+      "level": 2,
+      "author": "Microsoft"
+    },
+    {
+      "title": "Manage chat context in GitHub Copilot Chat - Visual Studio (Windows) | Microsoft Learn",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/visualstudio/ide/copilot-chat-context-references?view=visualstudio",
+      "level": 2,
+      "author": "Microsoft"
+    },
+    {
+      "title": "Get Started with GitHub Copilot in Visual Studio - Visual Studio (Windows) | Microsoft Learn",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/visualstudio/ide/visual-studio-github-copilot-get-started?view=visualstudio",
+      "level": 2,
+      "author": "Microsoft"
+    },
+    {
+      "title": "Using AI models in Copilot Chat - Visual Studio (Windows) | Microsoft Learn",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/visualstudio/ide/copilot-select-add-models?view=visualstudio",
+      "level": 2,
+      "author": "Microsoft"
+    },
+    {
+      "title": "Use Agent Skills with GitHub Copilot - Visual Studio (Windows) | Microsoft Learn",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/visualstudio/ide/copilot-agent-skills?view=visualstudio",
+      "level": 2,
+      "author": "Microsoft"
+    },
+    {
+      "title": "Troubleshoot GitHub Copilot state - Visual Studio (Windows) | Microsoft Learn",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/visualstudio/ide/visual-studio-github-copilot-troubleshoot?view=visualstudio",
+      "level": 2,
+      "author": "Microsoft"
+    },
+    {
+      "title": "Spec-Driven Development: Build a Python CLI From Spec to Code - DEV Community",
+      "type": "Article",
+      "url": "https://dev.to/dmaxdev/spec-driven-development-build-a-python-cli-from-spec-to-code-2bef",
+      "level": 2,
+      "author": "DEV Community"
+    },
+    {
+      "title": "Me and My Coding Partner, Agent Claude: Our Journey to Building a Classifieds Web App - DEV Community",
+      "type": "Article",
+      "url": "https://dev.to/sunil_makwana_0ddf8129ea6/me-and-my-coding-partner-agent-claude-our-journey-to-building-a-classifieds-web-app-8n0",
+      "level": 2,
+      "author": "DEV Community"
+    },
+    {
+      "title": "Claude Code Mods Explained: What a Mod Is, How It Differs From Hooks, and How to Create Your First Mod - DEV Community",
+      "type": "Article",
+      "url": "https://dev.to/hisashispace/claude-code-mods-explained-what-a-mod-is-how-it-differs-from-hooks-and-how-to-create-your-first-5gf6",
+      "level": 2,
+      "author": "DEV Community"
+    },
+    {
+      "title": "Build a Real-Time AI Analytics Dashboard with InsForge, FastAPI, and Claude Code - DEV Community",
+      "type": "Article",
+      "url": "https://dev.to/astrodevil/build-a-real-time-ai-analytics-dashboard-with-insforge-fastapi-and-claude-code-5h3i",
+      "level": 2,
+      "author": "DEV Community"
+    },
+    {
+      "title": "The Complete Guide to Building an iOS App with Claude Code (No Xcode Required) - DEV Community",
+      "type": "Article",
+      "url": "https://dev.to/marypiakovski/the-complete-guide-to-building-an-ios-app-with-claude-code-no-xcode-required-o5b",
+      "level": 2,
+      "author": "DEV Community"
+    },
+    {
+      "title": "Lessons from Building My First Claude Skill - a code tutorial generator - DEV Community",
+      "type": "Article",
+      "url": "https://dev.to/sshaaf/lessons-from-building-my-first-claude-skill-a-code-tutorial-generator-3onm",
+      "level": 2,
+      "author": "DEV Community"
+    },
+    {
+      "title": "Your Claude Code wrapper isn't broken. It's waiting for your answer - DEV Community",
+      "type": "Article",
+      "url": "https://dev.to/anbowork/build-your-own-chat-ui-for-claude-code-the-stdin-control-protocol-with-a-runnable-host-3npe",
+      "level": 2,
+      "author": "DEV Community"
+    },
+    {
+      "title": "Claude Code plugins: install, build and publish - DEV Community",
+      "type": "Article",
+      "url": "https://dev.to/skillgild/claude-code-plugins-install-build-and-publish-372f",
+      "level": 2,
+      "author": "DEV Community"
+    },
+    {
+      "title": "I Built a Claude Code Plugin That Ships a Production-Ready SaaS Product - DEV Community",
+      "type": "Article",
+      "url": "https://dev.to/chaoming/i-built-a-claude-code-plugin-that-ships-a-production-ready-saas-product-5c60",
+      "level": 2,
+      "author": "DEV Community"
+    },
+    {
+      "title": "Multi-agent Mastery: Building integrated analytics features with Claude Code and Tinybird Code - DEV Community",
+      "type": "Article",
+      "url": "https://dev.to/tinybirdco/multi-agent-mastery-building-integrated-analytics-features-with-claude-code-and-tinybird-code-32o4",
+      "level": 2,
+      "author": "DEV Community"
+    },
+    {
+      "title": "GitHub - Apexa1810/claude-code-in-action-project · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/Apexa1810/claude-code-in-action-project",
+      "level": 2,
+      "author": "github.com"
+    },
+    {
+      "title": "claude-code-quickstart/docs/workshop-guide.md at main · EduardPetraeus/claude-code-quickstart · GitHub",
+      "type": "Course",
+      "url": "https://github.com/EduardPetraeus/claude-code-quickstart/blob/main/docs/workshop-guide.md",
+      "level": 2,
+      "author": "github.com"
+    },
+    {
+      "title": "OpenAI Codex CLI Hands-On Implementation: From Project Setup to Production Operations [August 2025] - SmartScope",
+      "type": "Article",
+      "url": "https://smartscope.blog/en/generative-ai/chatgpt/openai-codex-cli-hands-on-implementation/",
+      "level": 2,
+      "author": "smartscope.blog"
+    },
+    {
+      "title": "Context Engineering for Coding Agents",
+      "type": "Article",
+      "url": "https://martinfowler.com/articles/exploring-gen-ai/context-engineering-coding-agents.html",
+      "level": 2,
+      "author": "martinfowler.com"
+    },
+    {
+      "title": "Working with OpenAI’s Codex CLI - DEV Community",
+      "type": "Article",
+      "url": "https://dev.to/kevinlearynet/working-with-openais-codex-cli-2pkj",
+      "level": 2,
+      "author": "dev.to"
+    },
+    {
+      "title": "The Claude Code Handbook: A Professional Introduction to Building with AI-Assisted Development",
+      "type": "Article",
+      "url": "https://www.freecodecamp.org/news/claude-code-handbook//",
+      "level": 2,
+      "author": "www.freecodecamp.org"
+    },
+    {
+      "title": "How I used Gemini CLI to orchestrate a complex RAG migration - DEV Community",
+      "type": "Article",
+      "url": "https://dev.to/googleai/how-i-used-gemini-cli-to-orchestrate-a-complex-rag-migration-43ga",
+      "level": 3,
+      "author": "Google AI"
+    },
+    {
+      "title": "A Free 20-Page Guide That Turns Claude Code Into a Working Project - DEV Community",
+      "type": "Article",
+      "url": "https://dev.to/bishal_paul_ai/a-free-20-page-guide-that-turns-claude-code-into-a-working-project-3cpi",
+      "level": 2,
+      "author": "DEV Community"
+    },
+    {
+      "title": "How to Build an Invoice App with Next.js and Firebase Using Claude (With Prompts Included) - DEV Community",
+      "type": "Article",
+      "url": "https://dev.to/python_and_beyond/how-to-build-an-invoice-app-with-nextjs-and-firebase-using-claude-with-prompts-included-31ko",
+      "level": 2,
+      "author": "DEV Community"
+    },
+    {
+      "title": "I Read OpenAI Codex's Source and Built My Workflow Around It - DEV Community",
+      "type": "Article",
+      "url": "https://dev.to/ji_ai/i-read-openai-codexs-source-and-built-my-workflow-around-it-51mc",
+      "level": 2,
+      "author": "DEV Community"
+    },
+    {
+      "title": "How to Run End-to-End Tests with Claude Code - DEV Community",
+      "type": "Article",
+      "url": "https://dev.to/eivindkjosbakken/how-to-run-end-to-end-tests-with-claude-code-3af9",
+      "level": 2,
+      "author": "DEV Community"
+    },
+    {
+      "title": "Unlocking Gemini CLI with Skills, Hooks & Plan Mode - DEV Community",
+      "type": "Article",
+      "url": "https://dev.to/googleai/unlocking-gemini-cli-with-skills-hooks-plan-mode-2bgf",
+      "level": 2,
+      "author": "DEV Community"
+    },
+    {
+      "title": "How to Build Custom Commands for Gemini CLI and Antigravity - DEV Community",
+      "type": "Article",
+      "url": "https://dev.to/volodymyr_nehir/how-to-build-custom-commands-for-gemini-cli-and-antigravity-49mb",
+      "level": 2,
+      "author": "DEV Community"
+    },
+    {
+      "title": "Claude Code `--resume` and Session Persistence in 2026: Picking Up Long Refactors Where You Left Off - DEV Community",
+      "type": "Article",
+      "url": "https://dev.to/jsmanifest/claude-code-resume-and-session-persistence-in-2026-picking-up-long-refactors-where-you-left-off-5fei",
+      "level": 2,
+      "author": "DEV Community"
+    },
+    {
+      "title": "Using Claude To Automate Regression Testing - DEV Community",
+      "type": "Article",
+      "url": "https://dev.to/keploy/using-claude-to-automate-regression-testing-2pga",
+      "level": 2,
+      "author": "DEV Community"
+    },
+    {
+      "title": "How I Automate API Testing Using Claude Code - DEV Community",
+      "type": "Article",
+      "url": "https://dev.to/therealmrmumba/how-i-automate-api-testing-using-claude-code-16ka",
+      "level": 2,
+      "author": "DEV Community"
+    },
+    {
+      "title": "How to Host an App Built with Codex (2026) - DEV Community",
+      "type": "Article",
+      "url": "https://dev.to/kaden_huang_af7de3a1ed44f/how-to-host-an-app-built-with-codex-2026-4f2l",
+      "level": 2,
+      "author": "DEV Community"
+    },
+    {
+      "title": "I asked Claude Code to refactor a feature it built last week. It hated its own code. - DEV Community",
+      "type": "Article",
+      "url": "https://dev.to/alvarito1983/i-asked-claude-code-to-refactor-a-feature-it-built-last-week-it-hated-its-own-code-ep8",
+      "level": 2,
+      "author": "DEV Community"
+    },
+    {
+      "title": "Claude for Regression Testing: Write Tests, Then Break Them - DEV Community",
+      "type": "Article",
+      "url": "https://dev.to/abdulwadood03/claude-for-regression-testing-write-tests-then-break-them-2pmf",
+      "level": 2,
+      "author": "DEV Community"
+    },
+    {
+      "title": "Safe Refactoring with Claude Code: Diagnose First, Change Minimum, Verify Always - DEV Community",
+      "type": "Article",
+      "url": "https://dev.to/myougatheaxo/safe-refactoring-with-claude-code-diagnose-first-change-minimum-verify-always-2aae",
+      "level": 2,
+      "author": "DEV Community"
+    },
+    {
+      "title": "What I Learned Using Free AI Coding Agents on a Real Portfolio (OpenCode and Kilo) - DEV Community",
+      "type": "Article",
+      "url": "https://dev.to/ritika_rajput/what-i-learned-using-free-ai-coding-agents-on-a-real-portfolio-opencode-and-kilo-210h",
+      "level": 2,
+      "author": "DEV Community"
+    },
+    {
+      "title": "Specifying coding conventions | aider",
+      "type": "Docs",
+      "url": "https://aider.chat/docs/usage/conventions.html",
+      "level": 2,
+      "author": "Aider"
+    },
+    {
+      "title": "GitHub - kousen/claude-code-training: Slides and demos for a training course on Claude Code · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/kousen/claude-code-training",
+      "level": 2,
+      "author": "kousen"
+    },
+    {
+      "title": "GitHub - naizhengtan/codex-learning: Learn OpenAI Codex by doing — a hands-on course covering every Codex feature. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/naizhengtan/codex-learning",
+      "level": 2,
+      "author": "naizhengtan"
+    },
+    {
+      "title": "GitHub - cocoshka/ai-coding-crash-course · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/cocoshka/ai-coding-crash-course",
+      "level": 2,
+      "author": "cocoshka"
+    },
+    {
+      "title": "GitHub - david-is-back/claude-code-skills-course: A practical course on building Claude Code skills: 8 hands-on lessons from first SKILL.md to published plugin, with working examples · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/david-is-back/claude-code-skills-course",
+      "level": 2,
+      "author": "david-is-back"
+    },
+    {
+      "title": "Scripting aider | aider",
+      "type": "Docs",
+      "url": "https://aider.chat/docs/scripting.html",
+      "level": 2,
+      "author": "aider.chat"
+    },
+    {
+      "title": "Download, analyze and plot US Census data | aider",
+      "type": "Article",
+      "url": "https://aider.chat/examples/census.html",
+      "level": 2,
+      "author": "aider.chat"
+    },
+    {
+      "title": "Drawing graphs with aider, GPT-4o and matplotlib | aider",
+      "type": "Article",
+      "url": "https://aider.chat/2024/05/13/models-over-time.html",
+      "level": 2,
+      "author": "aider.chat"
+    },
+    {
+      "title": "Create a simple flask app with aider | aider",
+      "type": "Article",
+      "url": "https://aider.chat/examples/hello-world-flask.html",
+      "level": 2,
+      "author": "aider.chat"
+    },
+    {
+      "title": "Create a “black box” test case | aider",
+      "type": "Article",
+      "url": "https://aider.chat/examples/add-test.html",
+      "level": 2,
+      "author": "aider.chat"
+    },
+    {
+      "title": "A complex multi-file change, with debugging | aider",
+      "type": "Article",
+      "url": "https://aider.chat/examples/complex-change.html",
+      "level": 2,
+      "author": "aider.chat"
+    },
+    {
+      "title": "Modify an open source 2048 game with aider | aider",
+      "type": "Article",
+      "url": "https://aider.chat/examples/2048-game.html",
+      "level": 2,
+      "author": "aider.chat"
+    },
+    {
+      "title": "Build a Match 3 Arcade Game With Gemini CLI  |  Google Codelabs",
+      "type": "Course",
+      "url": "https://codelabs.developers.google.com/next26/gemini-cli-match3-golang?continue=https%3A%2F%2Fcodelabs.developers.google.com%2Fcloud",
+      "level": 2,
+      "author": "codelabs.developers.google.com"
+    },
+    {
+      "title": "GitHub - sileod/opencode-tutorial: Hands-on tutorial: use a coding agent (OpenCode), loop it, write a subagent, measure it · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/sileod/opencode-tutorial",
+      "level": 2,
+      "author": "github.com"
+    },
+    {
+      "title": "docs/cookbook/coding-agents/opencode-integration.mdx at main · OpenRouterTeam/docs · GitHub",
+      "type": "Docs",
+      "url": "https://github.com/OpenRouterTeam/docs/blob/main/cookbook/coding-agents/opencode-integration.mdx",
+      "level": 2,
+      "author": "github.com"
+    },
+    {
+      "title": "Build Production-Ready SaaS with Claude Code",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=pZzQOMNmx4c",
+      "level": 2,
+      "author": "Leon van Zyl"
+    },
+    {
+      "title": "Claude Code — Explore & Debug: Navigate Codebases and Fix Bugs",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=rWYB_iT3vTs",
+      "level": 2,
+      "author": "AI Terminal"
+    },
+    {
+      "title": "How to Build Custom Hooks for Codex and Claude Code",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=kXxd4MiiaVg",
+      "level": 2,
+      "author": "Pretty Printed"
+    },
+    {
+      "title": "Claude Code Sub-Agents: Step-by-Step Beginner Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=MbKUeufUZIY",
+      "level": 2,
+      "author": "Thetips4you"
+    },
+    {
+      "title": "Claude Code GitHub Action: Automated PR Reviews Setup",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=R1MvBwoyHxw",
+      "level": 2,
+      "author": "The Gray Cat"
+    },
+    {
+      "title": "How I Vibe Coded a Recipe App using Claude Code (Full Build + Marketing)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9atd5lczG2k",
+      "level": 2,
+      "author": "Jason Lee"
+    },
+    {
+      "title": "Claude Code + Next.js Full Course | Build a Full-Stack AI Agentic Notebook",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=OR2jE4FMGc4",
+      "level": 2,
+      "author": "TubeGuruji"
+    },
+    {
+      "title": "Build a Django Site with Claude Code",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ubicvQ1ykY4",
+      "level": 2,
+      "author": "Michigan Python"
+    },
+    {
+      "title": "Build a Powerful CMS in Django Using Claude Code (Step-by-Step Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=lGYFonunYn8",
+      "level": 2,
+      "author": "Web Tech Knowledge"
+    },
+    {
+      "title": "NextWork - Tame Your File Chaos with Codex CLI",
+      "type": "Course",
+      "url": "https://nextwork.ai/projects/610ec07b-fe3b-4156-ab28-beb1a72881d6",
+      "level": 2,
+      "author": "nextwork.ai"
+    },
+    {
+      "title": "Accelerating Development with Gemini CLI  |  Google Codelabs",
+      "type": "Course",
+      "url": "https://codelabs.developers.google.com/genai-for-dev-cli-dev-use-cases",
+      "level": 2,
+      "author": "codelabs.developers.google.com"
+    },
+    {
+      "title": "Claude Code + GitHub Actions: Automate Build, Test, and Deploy Workflows",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=r_XVJnYe6bg",
+      "level": 2,
+      "author": "MLTut"
+    },
+    {
+      "title": "Building a Full-Stack App with Claude Code (Ep 1: Getting Started)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=erKHnjVQD1k",
+      "level": 2,
+      "author": "Tekwetu"
+    },
+    {
+      "title": "GitHub - ctanski/codex-training · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/ctanski/codex-training",
+      "level": 2,
+      "author": "github.com"
+    },
+    {
+      "title": "Build a Full ERP System in Django with Claude Code",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=yRkAgR6kjEo",
+      "level": 2,
+      "author": "Web Tech Knowledge"
+    },
+    {
+      "title": "GitHub - aiflowlearn/zero2codex: Zero to hero: Learn OpenAI Codex CLI from scratch — 5-stage hands-on course · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/aiflowlearn/zero2codex",
+      "level": 2,
+      "author": "github.com"
+    },
+    {
+      "title": "Build a Complete Inventory Management System in Django with Claude Code",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=yoAsD4dfnMw",
+      "level": 2,
+      "author": "Web Tech Knowledge"
+    },
+    {
+      "title": "OpenAI Codex Tutorial: Free Full Course with Python",
+      "type": "Article",
+      "url": "https://istranin.dev/blog/openai-codex-full-course/",
+      "level": 2,
+      "author": "istranin.dev"
+    },
+    {
+      "title": "Developing features and iterating with Amazon Q Developer in GitHub - Amazon Q Developer",
+      "type": "Docs",
+      "url": "https://docs.aws.amazon.com/amazonq/latest/qdeveloper-ug/github-feature-development.html",
+      "level": 2,
+      "author": "AWS"
+    },
+    {
+      "title": "Chatting with Amazon Q Developer about code - Amazon Q Developer",
+      "type": "Docs",
+      "url": "https://docs.aws.amazon.com/amazonq/latest/qdeveloper-ug/q-in-IDE-chat.html",
+      "level": 2,
+      "author": "AWS"
+    },
+    {
+      "title": "Generating inline suggestions with Amazon Q Developer - Amazon Q Developer",
+      "type": "Docs",
+      "url": "https://docs.aws.amazon.com/amazonq/latest/qdeveloper-ug/inline-suggestions.html",
+      "level": 2,
+      "author": "AWS"
+    },
+    {
+      "title": "Reviewing code with Amazon Q Developer in GitHub - Amazon Q Developer",
+      "type": "Docs",
+      "url": "https://docs.aws.amazon.com/amazonq/latest/qdeveloper-ug/github-code-reviews.html",
+      "level": 2,
+      "author": "AWS"
+    },
+    {
+      "title": "Reviewing code with Amazon Q Developer - Amazon Q Developer",
+      "type": "Docs",
+      "url": "https://docs.aws.amazon.com/amazonq/latest/qdeveloper-ug/code-reviews.html",
+      "level": 2,
+      "author": "AWS"
+    },
+    {
+      "title": "Transforming Java applications with Amazon Q Developer - Amazon Q Developer",
+      "type": "Docs",
+      "url": "https://docs.aws.amazon.com/amazonq/latest/qdeveloper-ug/transform-java.html",
+      "level": 2,
+      "author": "AWS"
+    },
+    {
+      "title": "Terminal - Devin Docs",
+      "type": "Docs",
+      "url": "https://docs.devin.ai/desktop/terminal",
+      "level": 2,
+      "author": "Devin"
+    },
+    {
+      "title": "Welcome to Devin Desktop - Devin Docs",
+      "type": "Docs",
+      "url": "https://docs.devin.ai/desktop/getting-started",
+      "level": 2,
+      "author": "Devin"
+    },
+    {
+      "title": "Quick Review - Devin Docs",
+      "type": "Docs",
+      "url": "https://docs.devin.ai/desktop/quick-review",
+      "level": 2,
+      "author": "Devin"
+    },
+    {
+      "title": "Devin Local Worktrees",
+      "type": "Docs",
+      "url": "https://docs.devin.ai/desktop/devin-local/worktrees",
+      "level": 2,
+      "author": "Devin"
+    },
+    {
+      "title": "Use third-party and local models | AI Assistant Documentation",
+      "type": "Docs",
+      "url": "https://www.jetbrains.com/help/ai-assistant/use-custom-models.html",
+      "level": 2,
+      "author": "JetBrains"
+    },
+    {
+      "title": "Configure project rules | AI Assistant Documentation",
+      "type": "Docs",
+      "url": "https://www.jetbrains.com/help/ai-assistant/configure-project-rules.html",
+      "level": 2,
+      "author": "JetBrains"
+    },
+    {
+      "title": "Model Context Protocol (MCP) | AI Assistant Documentation",
+      "type": "Docs",
+      "url": "https://www.jetbrains.com/help/ai-assistant/mcp.html",
+      "level": 2,
+      "author": "JetBrains"
+    },
+    {
+      "title": "GitHub Copilot | AI Assistant Documentation",
+      "type": "Docs",
+      "url": "https://www.jetbrains.com/help/ai-assistant/copilot-agent.html",
+      "level": 2,
+      "author": "JetBrains"
+    },
+    {
+      "title": "Junie by JetBrains | AI Assistant Documentation",
+      "type": "Docs",
+      "url": "https://www.jetbrains.com/help/ai-assistant/junie-agent.html",
+      "level": 2,
+      "author": "JetBrains"
+    },
+    {
+      "title": "Convert code to another language | AI Assistant Documentation",
+      "type": "Docs",
+      "url": "https://www.jetbrains.com/help/ai-assistant/convert-files-to-another-language-with-ai.html",
+      "level": 2,
+      "author": "JetBrains"
+    },
+    {
+      "title": "Explain code with AI | AI Assistant Documentation",
+      "type": "Docs",
+      "url": "https://www.jetbrains.com/help/ai-assistant/explain-code-with-ai.html",
+      "level": 2,
+      "author": "JetBrains"
+    },
+    {
+      "title": "Next edit suggestions | AI Assistant Documentation",
+      "type": "Docs",
+      "url": "https://www.jetbrains.com/help/ai-assistant/next-edit-suggestions.html",
+      "level": 2,
+      "author": "JetBrains"
+    },
+    {
+      "title": "Write effective prompts | AI Assistant Documentation",
+      "type": "Docs",
+      "url": "https://www.jetbrains.com/help/ai-assistant/write-effective-prompts.html",
+      "level": 2,
+      "author": "JetBrains"
+    },
+    {
+      "title": "Add and customize prompts | AI Assistant Documentation",
+      "type": "Docs",
+      "url": "https://www.jetbrains.com/help/ai-assistant/prompt-library.html",
+      "level": 2,
+      "author": "JetBrains"
+    },
+    {
+      "title": "NextWork - Build a Task Manager API with Claude Code",
+      "type": "Docs",
+      "url": "https://nextwork.ai/projects/5418fc5a-0c6c-42cc-ac27-3065a3efd122",
+      "level": 2,
+      "author": "nextwork.ai"
+    },
+    {
+      "title": "Hands-On with Claude Code: Automating Git Workflows and Legacy Refactoring",
+      "type": "Docs",
+      "url": "https://www.sitepoint.com/handson-with-claude-code-automating-git-workflows-and-legacy-refactoring/",
+      "level": 2,
+      "author": "www.sitepoint.com"
+    },
+    {
+      "title": "NextWork - Build a REST API with Claude Code",
+      "type": "Docs",
+      "url": "https://nextwork.ai/projects/0c5fae7c-bd3d-4896-b5b3-525524e6bc60",
+      "level": 2,
+      "author": "nextwork.ai"
+    },
+    {
+      "title": "Claude Code Plan Mode for Complex Refactoring",
+      "type": "Docs",
+      "url": "https://www.sitepoint.com/claude-code-plan-mode-the-readfirst-workflow-for-complex-refactors/",
+      "level": 2,
+      "author": "www.sitepoint.com"
+    },
+    {
+      "title": "How to configure Claude Code to run your pytest suite | pydevtools",
+      "type": "Docs",
+      "url": "https://pydevtools.com/handbook/how-to/how-to-configure-claude-code-for-pytest/",
+      "level": 2,
+      "author": "pydevtools.com"
+    },
+    {
+      "title": "Skills | AI Assistant Documentation",
+      "type": "Docs",
+      "url": "https://www.jetbrains.com/help/ai-assistant/agent-skills.html",
+      "level": 2,
+      "author": "JetBrains"
+    },
+    {
+      "title": "NextWork - Build an AI Coding Loop with Claude Code",
+      "type": "Docs",
+      "url": "https://nextwork.ai/projects/b3cfc04b-3609-4bb3-bc7c-949840d31f0a",
+      "level": 2,
+      "author": "nextwork.ai"
+    },
+    {
+      "title": "Claude Code Agent Teams: Coordinate Multiple AI Agents | DataCamp",
+      "type": "Docs",
+      "url": "https://www.datacamp.com/tutorial/claude-code-agent-teams",
+      "level": 2,
+      "author": "www.datacamp.com"
+    },
+    {
+      "title": "Chat with AI | AI Assistant Documentation",
+      "type": "Docs",
+      "url": "https://www.jetbrains.com/help/ai-assistant/chat-mode.html",
+      "level": 2,
+      "author": "JetBrains"
+    },
+    {
+      "title": "Claude Code Refactoring: A Practical Workflow",
+      "type": "Docs",
+      "url": "https://www.sitepoint.com/claude-code-refactoring-workflow/",
+      "level": 2,
+      "author": "www.sitepoint.com"
+    },
+    {
+      "title": "Activate agents | AI Assistant Documentation",
+      "type": "Docs",
+      "url": "https://www.jetbrains.com/help/ai-assistant/activate-agents.html",
+      "level": 2,
+      "author": "JetBrains"
+    },
+    {
+      "title": "AI Chat | AI Assistant Documentation",
+      "type": "Docs",
+      "url": "https://www.jetbrains.com/help/ai-assistant/ai-chat.html",
+      "level": 2,
+      "author": "JetBrains"
+    },
+    {
+      "title": "AI Assistant in Jupyter notebooks | AI Assistant Documentation",
+      "type": "Docs",
+      "url": "https://www.jetbrains.com/help/ai-assistant/ai-in-jupyter-notebooks.html",
+      "level": 2,
+      "author": "JetBrains"
+    },
+    {
+      "title": "Cloud agents | AI Assistant Documentation",
+      "type": "Docs",
+      "url": "https://www.jetbrains.com/help/ai-assistant/cloud-agents.html",
+      "level": 2,
+      "author": "JetBrains"
+    },
+    {
+      "title": "Agents | AI Assistant Documentation",
+      "type": "Docs",
+      "url": "https://www.jetbrains.com/help/ai-assistant/agents.html",
+      "level": 2,
+      "author": "JetBrains"
+    },
+    {
+      "title": "Build Your First CRUD API with Node.js, MongoDB, and Claude Code - DEV Community",
+      "type": "Article",
+      "url": "https://dev.to/reverentgeek/build-your-first-crud-api-with-nodejs-mongodb-and-claude-code-9bm",
+      "level": 2,
+      "author": "dev.to"
+    },
+    {
+      "title": "From uv init to gh pr merge: My 10-Step Mac Workflow for Building a FastAPI API with Claude Code in 2026 - DEV Community",
+      "type": "Article",
+      "url": "https://dev.to/jeff_feldman_7ab3898/from-uv-init-to-gh-pr-merge-my-10-step-mac-workflow-for-building-a-fastapi-api-with-claude-code-in-321",
+      "level": 2,
+      "author": "dev.to"
+    },
+    {
+      "title": "Claude Code for testing: write, run, and fix tests without leaving your terminal - DEV Community",
+      "type": "Article",
+      "url": "https://dev.to/subprime2010/claude-code-for-testing-write-run-and-fix-tests-without-leaving-your-terminal-2gkh",
+      "level": 2,
+      "author": "dev.to"
+    },
+    {
+      "title": "Mastering Agentic AI DevOps with Claude Code: My First Full Pipeline Deployment - DEV Community",
+      "type": "Article",
+      "url": "https://dev.to/ebelechukwu_lucyokafor/mastering-agentic-ai-devops-with-claude-code-my-first-full-pipeline-deployment-3o6l",
+      "level": 2,
+      "author": "dev.to"
+    },
+    {
+      "title": "Accelerate TDD with Claude Code: Auto-Generate Tests Using /test-gen Skill - DEV Community",
+      "type": "Article",
+      "url": "https://dev.to/myougatheaxo/accelerate-tdd-with-claude-code-auto-generate-tests-using-test-gen-skill-4lbd",
+      "level": 2,
+      "author": "dev.to"
+    },
+    {
+      "title": "How I Used Claude Code's Multi-Agent Orchestration and Laravel to Rebuild a Backend Overnight - DEV Community",
+      "type": "Article",
+      "url": "https://dev.to/tessak22/how-i-used-claude-codes-multi-agent-orchestration-and-laravel-to-rebuild-a-backend-overnight-174",
+      "level": 2,
+      "author": "dev.to"
+    },
+    {
+      "title": "How I Ran a Zero-Downtime Postgres Migration on a 180M-Row Table With Claude Code - DEV Community",
+      "type": "Article",
+      "url": "https://dev.to/yureki_lab/how-i-ran-a-zero-downtime-postgres-migration-on-a-180m-row-table-with-claude-code-10k2",
+      "level": 2,
+      "author": "dev.to"
+    },
+    {
+      "title": "Test-Driven Development with Claude Code: Write Tests First, Then Make Them Pass - DEV Community",
+      "type": "Article",
+      "url": "https://dev.to/myougatheaxo/test-driven-development-with-claude-code-write-tests-first-then-make-them-pass-2a6m",
+      "level": 2,
+      "author": "dev.to"
+    },
+    {
+      "title": "Build and deploy a full app with Claude Code in 2026 (full tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=sKBuSaaoN1Y",
+      "level": 2,
+      "author": "No Code MBA"
+    },
+    {
+      "title": "Building a Real App with Claude Code (Start to Finish)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=misjUj4Q_ho",
+      "level": 2,
+      "author": "Tech With Tim"
+    },
+    {
+      "title": "Building Python App End-to-End with Claude Code",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=AuQMLfeHWe8",
+      "level": 2,
+      "author": "Janakiram MSV"
+    },
+    {
+      "title": "I built my entire business dashboard live in Claude Code (full tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Oxs-92odpVE",
+      "level": 2,
+      "author": "Sebastian Dziura | AI automation"
+    },
+    {
+      "title": "How to Build a Real Game With Claude Code (Full Workflow)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=HaEZgh2RadQ",
+      "level": 2,
+      "author": "Leon van Zyl"
+    },
+    {
+      "title": "How I Built a Unity Game with Claude Code for Free — Full Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=pGXn2lLcNTo",
+      "level": 2,
+      "author": "Real World Devs"
+    },
+    {
+      "title": "Claude Code Tutorial: Build Your First Skill in 10 Minutes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7fNOpyke2kw",
+      "level": 2,
+      "author": "Damian Galarza"
+    },
+    {
+      "title": "Build Your Own MCP Server for Claude Code",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=DTtFvYbaMi8",
+      "level": 2,
+      "author": "AyyazTech"
+    },
+    {
+      "title": "Make Claude Code Do Anything - Custom MCP Server Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=eXqSmNS-QtM",
+      "level": 2,
+      "author": "Shweta Lodha"
+    },
+    {
+      "title": "Stop Using Spreadsheets: Build Live Dashboards With Claude Code",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=oMzcvYcsPXM",
+      "level": 2,
+      "author": "Ev Chapman"
+    },
+    {
+      "title": "Test-driven development (TDD) with Claude Code",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=i3nPpRzPvU4",
+      "level": 2,
+      "author": "James Murdza"
+    },
+    {
+      "title": "Refactoring an old App | Claude Code | Full Senior Developer Workflow",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=PAPq2UypkFk",
+      "level": 2,
+      "author": "Stefan Rows"
+    },
+    {
+      "title": "Code Actions | Roo Code Documentation",
+      "type": "Docs",
+      "url": "https://roocodeinc.github.io/Roo-Code/features/code-actions",
+      "level": 2,
+      "author": "Roo Code"
+    },
+    {
+      "title": "Prompt Structure | Roo Code Documentation",
+      "type": "Docs",
+      "url": "https://roocodeinc.github.io/Roo-Code/advanced-usage/prompt-structure",
+      "level": 2,
+      "author": "Roo Code"
+    },
+    {
+      "title": "Tackling technical debt at scale with autonomous mode in Kiro Web - Kiro",
+      "type": "Article",
+      "url": "https://kiro.dev/blog/tackling-technical-debt-at-scale-with-autonomous-mode/",
+      "level": 2,
+      "author": "Kiro"
+    },
+    {
+      "title": "How to use a coding agent in an unfamiliar codebase - Kiro",
+      "type": "Article",
+      "url": "https://kiro.dev/blog/unfamiliar-codebase/",
+      "level": 2,
+      "author": "Kiro"
+    },
+    {
+      "title": "Refactoring made right: how program analysis makes AI agents safe and reliable - Kiro",
+      "type": "Article",
+      "url": "https://kiro.dev/blog/refactoring-made-right/",
+      "level": 2,
+      "author": "Kiro"
+    },
+    {
+      "title": "Stop repeating yourself: why global steering is the AI context layer you’ve been missing - Kiro",
+      "type": "Article",
+      "url": "https://kiro.dev/blog/stop-repeating-yourself/",
+      "level": 2,
+      "author": "Kiro"
+    },
+    {
+      "title": "Automate your development workflow with Kiro’s AI agent hooks - Kiro",
+      "type": "Article",
+      "url": "https://kiro.dev/blog/automate-your-development-workflow-with-agent-hooks/",
+      "level": 2,
+      "author": "Kiro"
+    },
+    {
+      "title": "Empowering Kiro with IDE diagnostics - Kiro",
+      "type": "Article",
+      "url": "https://kiro.dev/blog/empowering-kiro-with-ide-diagnostics/",
+      "level": 2,
+      "author": "Kiro"
+    },
+    {
+      "title": "From chat to specs: a deep dive into AI-assisted development with Kiro - Kiro",
+      "type": "Article",
+      "url": "https://kiro.dev/blog/from-chat-to-specs-deep-dive/",
+      "level": 2,
+      "author": "Kiro"
+    },
+    {
+      "title": "Test Driven Development (TDD) with Kiro: this is how it should feel - Kiro",
+      "type": "Article",
+      "url": "https://kiro.dev/blog/how-tdd-should-feel/",
+      "level": 2,
+      "author": "Kiro"
+    },
+    {
+      "title": "Teaching Kiro new tricks with agent steering and MCP - Kiro",
+      "type": "Article",
+      "url": "https://kiro.dev/blog/teaching-kiro-new-tricks-with-agent-steering-and-mcp/",
+      "level": 2,
+      "author": "Kiro"
+    },
+    {
+      "title": "How to Setup MCP Servers on Cursor | MCP Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=RkPU7eCG_FM",
+      "level": 2,
+      "author": "DSwithBappy"
+    },
+    {
+      "title": "VS Code Live: Coding with Gemini in GitHub Copilot",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=anVJ3tktOh4",
+      "level": 2,
+      "author": "Visual Studio Code"
+    },
+    {
+      "title": "AI for Android Devs: Getting Started with GitHub Copilot",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zOc-jsPl-5Y",
+      "level": 2,
+      "author": "AshishMobileDev"
+    },
+    {
+      "title": "Smaller prompts, better answers with GitHub Copilot Custom Instructions",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zwIlqbTHjac",
+      "level": 2,
+      "author": "Visual Studio Code"
+    },
+    {
+      "title": "GitHub - johnlindquist/claude-workshop-live · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/johnlindquist/claude-workshop-live",
+      "level": 2,
+      "author": "johnlindquist"
+    },
+    {
+      "title": "Installing GitHub Copilot PHPStorm - Laravel Application",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=MbluU9CG4U8",
+      "level": 2,
+      "author": "Juan Rangel"
+    },
+    {
+      "title": "GitHub - lucab85/Claude-Code-Bootcamp: Claude Code Extended: Build 10 Real-World Projects with Claude Code · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/lucab85/Claude-Code-Bootcamp",
+      "level": 2,
+      "author": "lucab85"
+    },
+    {
+      "title": "GitHub - himanshusaleria/claude-code-workshop: Workshop materials for hands-on Claude Code workshop — build your own AI agent in 2 hours, no coding required · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/himanshusaleria/claude-code-workshop",
+      "level": 2,
+      "author": "himanshusaleria"
+    },
+    {
+      "title": "GitHub - benniehaelen/claude-architect-labs · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/benniehaelen/claude-architect-labs",
+      "level": 2,
+      "author": "benniehaelen"
+    },
+    {
+      "title": "GitHub - juliannichollsc/claude-workshop: Immersive 3D SPA about Claude Code — built entirely by Claude Code through doc-driven, skill-loaded,  agent-orchestrated vibecoding. React 19 · R3F · Tailwind v4. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/juliannichollsc/claude-workshop",
+      "level": 2,
+      "author": "juliannichollsc"
+    },
+    {
+      "title": "GitHub - travcjohnson/claude-chicago-workshop: Resources, session guides, and advanced recipes from the Chicago Claude Workshop (Claude Community, June 2026) · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/travcjohnson/claude-chicago-workshop",
+      "level": 2,
+      "author": "travcjohnson"
+    },
+    {
+      "title": "GitHub - kenhyou/learn-java-spring-with-claude: Learn Java Spring Boot by building a REST API, one lesson at a time, with Claude Code as your tutor. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/kenhyou/learn-java-spring-with-claude",
+      "level": 2,
+      "author": "kenhyou"
+    },
+    {
+      "title": "GitHub - wesammustafa/claude-code-practice: Practice repository for Claude Code: Everything You Need to Know, with a check for every exercise · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/wesammustafa/claude-code-practice",
+      "level": 2,
+      "author": "wesammustafa"
+    },
+    {
+      "title": "GitHub - sysdr/hands-on-claude-code: Hands-On Claude Code & Claude Skills: From Zero to Production-Ready AI Workflows — 3 free lessons, code included. Full course at systemdrd.com · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/sysdr/hands-on-claude-code",
+      "level": 2,
+      "author": "sysdr"
+    },
+    {
+      "title": "GitHub - illfirin/claude-code-practice · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/illfirin/claude-code-practice",
+      "level": 2,
+      "author": "illfirin"
+    },
+    {
+      "title": "GitHub - jameskruck/claude-code-workshop · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/jameskruck/claude-code-workshop",
+      "level": 2,
+      "author": "jameskruck"
+    },
+    {
+      "title": "GitHub - delbaoliveira/learn-claude-code · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/delbaoliveira/learn-claude-code",
+      "level": 2,
+      "author": "delbaoliveira"
+    },
+    {
+      "title": "GitHub - kenken64/Learn-Claude-Code: This is the main document for the curriculum of learning Claude Code. It outlines a comprehensive learning path for mastering Claude Code - Anthropic's command-line tool for agentic coding. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/kenken64/Learn-Claude-Code",
+      "level": 2,
+      "author": "kenken64"
+    },
+    {
+      "title": "Create Python Django apps with GitHub Copilot",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=HDsJQVa0R94",
+      "level": 2,
+      "author": "GitHub"
+    },
+    {
+      "title": "Create WebAPI with GitHub Copilot and .NET Core 8 | Development with GitHub Copilot",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hjlWE_99LMQ",
+      "level": 2,
+      "author": "Our Cloud School"
+    },
+    {
+      "title": "Zero to Blazor Apps with GitHub Copilot | Visual Studio Live! Las Vegas 2026",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=qihYP-NNN-s",
+      "level": 2,
+      "author": "Microsoft Visual Studio"
+    },
+    {
+      "title": "C++ Setup and Installation Tools – CMake, vcpkg, Docker & Copilot",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0ffwhxW-uyw",
+      "level": 2,
+      "author": "freeCodeCamp.org"
+    },
+    {
+      "title": "GitHub - speedcat/working-with-claude-lab-1 · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/speedcat/working-with-claude-lab-1",
+      "level": 2,
+      "author": "speedcat"
+    },
+    {
+      "title": "GitHub - mchamoudadev/claude-code-course-examples: Example projects from the Claude Code course — planning, skills, agents, and full app builds with Claude Code. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/mchamoudadev/claude-code-course-examples",
+      "level": 2,
+      "author": "mchamoudadev"
+    },
+    {
+      "title": "Unit Test Generation using GitHub Copilot - JUnit, Mockito & Java",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7C266My-w3Q",
+      "level": 2,
+      "author": "TechRill by Ambily"
+    },
+    {
+      "title": "GitHub - Betterfit-ca/claude-code-workshop-starter: Build & deploy an MVP in 2 hours with Claude Code. Next.js + Tailwind + Supabase + Vercel starter template. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/Betterfit-ca/claude-code-workshop-starter",
+      "level": 2,
+      "author": "Betterfit-ca"
+    },
+    {
+      "title": "GitHub - emdashcodes/ai-workshop-extending-claude-code: Interactive examples for the Extending Claude Code workshop — hooks, plugins, status line, and more · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/emdashcodes/ai-workshop-extending-claude-code",
+      "level": 2,
+      "author": "emdashcodes"
+    },
+    {
+      "title": "GitHub - kodenvibekenya/claude-fix-and-test-lab: Claude Code lab for reproducing a bug, approving a minimal fix, adding a boundary test, and reviewing the diff. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/kodenvibekenya/claude-fix-and-test-lab",
+      "level": 2,
+      "author": "kodenvibekenya"
+    },
+    {
+      "title": "Building a React app with GitHub Copilot: A beginner's frontend guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Nw4y5XQyugc",
+      "level": 2,
+      "author": "GitHub"
+    },
+    {
+      "title": "GitHub - tshenolo/claude-code-course: Claude Code Course · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/tshenolo/claude-code-course",
+      "level": 2,
+      "author": "tshenolo"
+    },
+    {
+      "title": "Generate .NET Unit Tests with GitHub Copilot",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=q_7G4LYVz9o",
+      "level": 2,
+      "author": "Microsoft Visual Studio"
+    },
+    {
+      "title": "Claude Code for Beginners: Build Your First Project in 30 Minutes - DEV Community",
+      "type": "Docs",
+      "url": "https://dev.to/jennyouyang/claude-code-for-beginners-build-your-first-project-in-30-minutes-3fp",
+      "level": 2,
+      "author": "dev.to"
+    },
+    {
+      "title": "How to Install & Use Cursor IDE on Windows + Build Your First Project",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=HoXVH7YmAPE",
+      "level": 2,
+      "author": "Web Tech Knowledge"
+    },
+    {
+      "title": "Spec-Driven Development with Claude Code: A Guided Tutorial | DataCamp",
+      "type": "Docs",
+      "url": "https://www.datacamp.com/tutorial/spec-driven-development-with-claude-code",
+      "level": 2,
+      "author": "www.datacamp.com"
+    },
+    {
+      "title": "Let's try GitHub Copilot Agent mode in VS Code to build a FULL app!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=pUK7MRzoTDc",
+      "level": 2,
+      "author": "James Montemagno"
+    },
+    {
+      "title": "Cursor Rules guide for lazy devs. Setup rules in minutes with this quick tutorial!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=FpJ48a5S5lU",
+      "level": 2,
+      "author": "Morning Maker Show with Sandra and Dan"
+    },
+    {
+      "title": "How to use MCP in cursor ? Step-By-Step Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=J_OSlWqaVo0",
+      "level": 2,
+      "author": "PROROZ"
+    },
+    {
+      "title": "GitHub Copilot For IntelliJ | GitHub Copilot tutorial with IntelliJ | GitHub Copilot | Simplilearn",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ZReDQLDThbs",
+      "level": 2,
+      "author": "Simplilearn"
+    },
+    {
+      "title": "VS Code Learn: Spring Boot with Copilot: Build, Debug, MCP & Playwright",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ghh5VGouRVI",
+      "level": 2,
+      "author": "Visual Studio Code"
+    },
+    {
+      "title": "FULL Cursor AI Tutorial for Beginners (2025) | NO CODING experience required!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=QzY9DlGQ4DM",
+      "level": 2,
+      "author": "Jeremy Devz"
+    },
+    {
+      "title": "Supercharge your development with Claude Code and Amazon Bedrock prompt caching | Artificial Intelligence",
+      "type": "Docs",
+      "url": "https://aws.amazon.com/blogs/machine-learning/supercharge-your-development-with-claude-code-and-amazon-bedrock-prompt-caching/",
+      "level": 2,
+      "author": "aws.amazon.com"
+    },
+    {
+      "title": "Next-Level Debugging with GitHub Copilot in Visual Studio",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=iFjQghRbJUw",
+      "level": 2,
+      "author": "Microsoft Visual Studio"
+    },
+    {
+      "title": "Generating Unit Tests in Visual Studio Code with GitHub Copilot",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=bDtFMpJDs7Y",
+      "level": 2,
+      "author": "Will Velida"
+    },
+    {
+      "title": "Run Claude Code in a sandbox · Cloudflare Sandboxes docs",
+      "type": "Docs",
+      "url": "https://developers.cloudflare.com/sandbox/coding-agents/claude-code/",
+      "level": 2,
+      "author": "developers.cloudflare.com"
+    },
+    {
+      "title": "Get Started with GitHub Copilot in VS Code (2025)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=vdBxfFVXnc0",
+      "level": 2,
+      "author": "Visual Studio Code"
+    },
+    {
+      "title": "Intro to C# with GitHub Copilot in Visual Studio 2022",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=35DWTrMeseo",
+      "level": 2,
+      "author": "Microsoft Visual Studio"
+    },
+    {
+      "title": "Get Started with Claude Code: A Developer's First Look at AI-Powered Coding - DEV Community",
+      "type": "Docs",
+      "url": "https://dev.to/btechnik/get-started-with-claude-code-a-developers-first-look-at-ai-powered-coding-4jdp",
+      "level": 2,
+      "author": "dev.to"
+    },
+    {
+      "title": "Claude Code Tutorial: Syncing Web Sessions to Local CLI - DEV Community",
+      "type": "Docs",
+      "url": "https://dev.to/proflead/claude-code-tutorial-syncing-web-sessions-to-local-cli-34e0",
+      "level": 2,
+      "author": "dev.to"
+    },
+    {
+      "title": "How to teach GitHub Copilot about your codebase | Tutorial for Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=QGakvawJc2M",
+      "level": 2,
+      "author": "GitHub"
+    },
+    {
+      "title": "Reimagining mainframe applications with AWS Transform and Claude Code | Migration & Modernization",
+      "type": "Docs",
+      "url": "https://aws.amazon.com/blogs/migration-and-modernization/reimagining-mainframe-applications-with-aws-transform-and-claude-code/",
+      "level": 2,
+      "author": "aws.amazon.com"
+    },
+    {
+      "title": "Claude Code · Cloudflare Agents docs",
+      "type": "Docs",
+      "url": "https://developers.cloudflare.com/agents/harnesses/claude-code/",
+      "level": 2,
+      "author": "developers.cloudflare.com"
+    },
+    {
+      "title": "GitHub - microsoft/github-copilot-vibe-coding-workshop: Let's build a social media website with GitHub Copilot! · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/microsoft/github-copilot-vibe-coding-workshop",
+      "level": 2,
+      "author": "Microsoft"
+    },
+    {
+      "title": "Test-driven development with GitHub Copilot: A beginner's practical guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=arn6hqERKn4",
+      "level": 2,
+      "author": "GitHub"
+    },
+    {
+      "title": "Copilot agent mode new features in Visual Studio Code | GitHub Checkout",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=aKx5I0Mrr9g",
+      "level": 2,
+      "author": "GitHub"
+    },
+    {
+      "title": "Before/After Customization Examples | GitHub Copilot Learning Hub",
+      "type": "Course",
+      "url": "https://awesome-copilot.github.com/learning-hub/before-after-customization-examples/",
+      "level": 2,
+      "author": "GitHub"
+    },
+    {
+      "title": "Understanding Copilot Context | GitHub Copilot Learning Hub",
+      "type": "Course",
+      "url": "https://awesome-copilot.github.com/learning-hub/understanding-copilot-context/",
+      "level": 2,
+      "author": "GitHub"
+    },
+    {
+      "title": "GitHub - skills/build-applications-w-copilot-agent-mode: GitHub Copilot: The agent awakens - Building applications with GitHub Copilot Agent Mode · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/skills/build-applications-w-copilot-agent-mode",
+      "level": 2,
+      "author": "GitHub"
+    },
+    {
+      "title": "GitHub - skills/getting-started-with-github-copilot: Learn, build, debug, and ship faster than ever with your favorite AI pair programmer. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/skills/getting-started-with-github-copilot",
+      "level": 2,
+      "author": "GitHub"
+    },
+    {
+      "title": "GitHub - skills/test-and-debug-with-github-copilot: GitHub Skills exercise: test and debug with GitHub Copilot · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/skills/test-and-debug-with-github-copilot",
+      "level": 2,
+      "author": "GitHub"
+    },
+    {
+      "title": "Context windows, Plan agent, and TDD: What I learned building a countdown app with GitHub Copilot - The GitHub Blog",
+      "type": "Article",
+      "url": "https://blog.github.com/developer-skills/application-development/context-windows-plan-agent-and-tdd-what-i-learned-building-a-countdown-app-with-github-copilot/",
+      "level": 2,
+      "author": "GitHub"
+    },
+    {
+      "title": "How to build a GPT-3 App with Nextjs, React, and GitHub Copilot - The GitHub Blog",
+      "type": "Article",
+      "url": "https://blog.github.com/developer-skills/github/how-to-build-a-gpt-3-app-with-nextjs-react-and-github-copilot/",
+      "level": 2,
+      "author": "GitHub"
+    },
+    {
+      "title": "How I used GitHub Copilot to build a browser extension - The GitHub Blog",
+      "type": "Article",
+      "url": "https://blog.github.com/developer-skills/github/how-i-used-github-copilot-to-build-a-browser-extension/",
+      "level": 2,
+      "author": "GitHub"
+    },
+    {
+      "title": "AI code review: more context, fewer bugs · Cursor",
+      "type": "Article",
+      "url": "https://cursor.com/guides/ai-code-review",
+      "level": 2,
+      "author": "Cursor"
+    },
+    {
+      "title": "How I used GitHub Copilot Chat to build a ReactJS gallery prototype - The GitHub Blog",
+      "type": "Article",
+      "url": "https://blog.github.com/developer-skills/github/how-i-used-github-copilot-chat-to-build-a-reactjs-gallery-prototype/",
+      "level": 2,
+      "author": "GitHub"
+    },
+    {
+      "title": "How to use Comments to Prompt GitHub Copilot for Visual Studio - Visual Studio Blog",
+      "type": "Article",
+      "url": "https://devblogs.microsoft.com/visualstudio/how-to-use-comments-to-prompt-github-copilot-visual-studio/",
+      "level": 2,
+      "author": "Microsoft"
+    },
+    {
+      "title": "How to use GitHub Copilot Chat in Visual Studio - Visual Studio Blog",
+      "type": "Article",
+      "url": "https://devblogs.microsoft.com/visualstudio/how-to-use-github-copilot-chat-in-visual-studio/",
+      "level": 2,
+      "author": "Microsoft"
+    },
+    {
+      "title": "Using Copilot Chat with C++ in Visual Studio: Generate code, fix functions, and more.. - Visual Studio Blog",
+      "type": "Article",
+      "url": "https://devblogs.microsoft.com/visualstudio/using-copilot-chat-with-c-in-visual-studio-generate-code-fix-functions-and-more/",
+      "level": 2,
+      "author": "Microsoft"
+    },
+    {
+      "title": "Using GitHub Copilot as your Coding GPS - Visual Studio Blog",
+      "type": "Article",
+      "url": "https://devblogs.microsoft.com/visualstudio/using-github-copilot-as-your-coding-gps/",
+      "level": 2,
+      "author": "Microsoft"
+    },
+    {
+      "title": "Using GitHub Copilot in your IDE: Tips, tricks, and best practices - The GitHub Blog",
+      "type": "Article",
+      "url": "https://blog.github.com/developer-skills/github/how-to-use-github-copilot-in-your-ide-tips-tricks-and-best-practices/",
+      "level": 2,
+      "author": "GitHub"
+    },
+    {
+      "title": "Transform your debugging experience with GitHub Copilot - Visual Studio Blog",
+      "type": "Article",
+      "url": "https://devblogs.microsoft.com/visualstudio/transform-your-debugging-experience-with-github-copilot/",
+      "level": 2,
+      "author": "Microsoft"
+    },
+    {
+      "title": "Using the GitHub Copilot SDK for Java - The GitHub Blog",
+      "type": "Article",
+      "url": "https://blog.github.com/engineering/using-the-github-copilot-sdk-for-java/",
+      "level": 2,
+      "author": "GitHub"
+    },
+    {
+      "title": "Upgrade MSVC, improve C++ build performance, and refactor C++ code with GitHub Copilot - Visual Studio Blog",
+      "type": "Article",
+      "url": "https://devblogs.microsoft.com/visualstudio/upgrade-msvc-improve-c-build-performance-and-refactor-c-code-with-github-copilot/",
+      "level": 2,
+      "author": "Microsoft"
+    },
+    {
+      "title": "How to write better prompts for GitHub Copilot - The GitHub Blog",
+      "type": "Article",
+      "url": "https://blog.github.com/developer-skills/github/how-to-write-better-prompts-for-github-copilot/",
+      "level": 2,
+      "author": "GitHub"
     }
   ]
 }

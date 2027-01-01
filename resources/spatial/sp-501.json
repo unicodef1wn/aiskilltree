@@ -972,6 +972,328 @@
       "url": "https://www.youtube.com/watch?v=suvTObn0Roc",
       "author": "PageKey",
       "level": 2
+    },
+    {
+      "title": "Blender Tutorial - How to import a python script",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=j96Ddru2hdQ",
+      "level": 2,
+      "author": "Blender Study"
+    },
+    {
+      "title": "Blender Python Tutorial : Importing Modules [learn python for beginners]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=K88a1kXCY5M",
+      "level": 2,
+      "author": "Darkfall"
+    },
+    {
+      "title": "How to apply HDRIs with a Blender Python script",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=xz9Tn6rUzzg",
+      "level": 2,
+      "author": "CG Python"
+    },
+    {
+      "title": "Blender, Batches, and Python: OH MY! - Saving time with a little scripting",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=EOQlWP4WV24",
+      "level": 2,
+      "author": "Johnny Matthews"
+    },
+    {
+      "title": "Blender Python Scripting: Modify all material texture interpolation settings at once",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=BSfX4ZqP92A",
+      "level": 2,
+      "author": "qubodupDev"
+    },
+    {
+      "title": "Python Scripting in Blender 3d // For Selected Objects: Do Anything!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=RcROOsUziN4",
+      "level": 2,
+      "author": "Alex Pearce"
+    },
+    {
+      "title": "How to use Python lists in Blender",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-Gc3UHGoxgc",
+      "level": 2,
+      "author": "CG Python"
+    },
+    {
+      "title": "Beginner Blender Python Exercise: Easy cube rotation animation",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=tBPuEWh88Lo",
+      "level": 2,
+      "author": "CG Python"
+    },
+    {
+      "title": "Listing Objects With Blender Scripting is EASY!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=b_Aaf0pA9Sc",
+      "level": 2,
+      "author": "Mina Pêcheux"
+    },
+    {
+      "title": "Blender Python - Transformations",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=IyBdqIVdxkc",
+      "level": 2,
+      "author": "Prospero Coder"
+    },
+    {
+      "title": "Blender 3D: Noob to Pro/Advanced Tutorials/Blender Scripting/Anatomy Of An Addon - Wikibooks, open books for an open world",
+      "type": "Course",
+      "url": "https://en.wikibooks.org/wiki/Blender_3D:_Noob_to_Pro/Advanced_Tutorials/Python_Scripting/Addon_Anatomy",
+      "level": 2,
+      "author": "Wikibooks contributors"
+    },
+    {
+      "title": "Blender 3D: Noob to Pro/Advanced Tutorials/Blender Scripting/A User Interface For Your Addon - Wikibooks, open books for an open world",
+      "type": "Course",
+      "url": "https://en.wikibooks.org/wiki/Blender_3D:_Noob_to_Pro/Advanced_Tutorials/Python_Scripting/Addon_User_Interface",
+      "level": 2,
+      "author": "Wikibooks contributors"
+    },
+    {
+      "title": "Blender 3D: Noob to Pro/Advanced Tutorials/Blender Scripting/Adding A Custom Property - Wikibooks, open books for an open world",
+      "type": "Course",
+      "url": "https://en.wikibooks.org/wiki/Blender_3D:_Noob_to_Pro/Advanced_Tutorials/Python_Scripting/Addon_Custom_Property",
+      "level": 2,
+      "author": "Wikibooks contributors"
+    },
+    {
+      "title": "Blender 3D: Noob to Pro/Advanced Tutorials/Blender Scripting/A Separately Installable Addon - Wikibooks, open books for an open world",
+      "type": "Course",
+      "url": "https://en.wikibooks.org/wiki/Blender_3D:_Noob_to_Pro/Advanced_Tutorials/Python_Scripting/Separately_Installable_Addon",
+      "level": 2,
+      "author": "Wikibooks contributors"
+    },
+    {
+      "title": "A Quick Intro to Blender Creative Coding – part 3 of 3",
+      "type": "Article",
+      "url": "https://tabreturn.github.io/code/blender/python/2020/11/01/a_quick_intro_to_blender_creative_coding-part_3_of_3.html",
+      "level": 2,
+      "author": "Tabreturn"
+    },
+    {
+      "title": "A Quick Intro to Blender Creative Coding – part 1 of 3",
+      "type": "Article",
+      "url": "https://tabreturn.github.io/code/blender/python/2020/06/06/a_quick_intro_to_blender_creative_coding-part_1_of_3.html",
+      "level": 2,
+      "author": "Tabreturn"
+    },
+    {
+      "title": "A Quick Intro to Blender Creative Coding – part 2 of 3",
+      "type": "Article",
+      "url": "https://tabreturn.github.io/code/blender/python/2020/07/14/a_quick_intro_to_blender_creative_coding-part_2_of_3.html",
+      "level": 2,
+      "author": "Tabreturn"
+    },
+    {
+      "title": "Blender Tutorial Introduction to Python Scripting Writing a Script That Makes a Simple 3D Model",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=K0yb4sZ7B4g",
+      "level": 2,
+      "author": "Ian Scott 3D Games and Movies"
+    },
+    {
+      "title": "Beginner Blender Python Exercise: Repeating code with for loops",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=tj1ZmEdf9sA",
+      "level": 2,
+      "author": "CG Python"
+    },
+    {
+      "title": "Blender Python Tutorial : How to create and assign a Material Shader [learn python for beginners]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=eo7UjKFiagk",
+      "level": 2,
+      "author": "Darkfall"
+    },
+    {
+      "title": "Textured Triangle with Noise & Rotation Animation | Blender Python API Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ETCG33WjxIM",
+      "level": 2,
+      "author": "ojamboshop"
+    },
+    {
+      "title": "Blender 2.8 Scripting Render Settings",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=kcWUjkpaiGU",
+      "level": 2,
+      "author": "Blender Know How"
+    },
+    {
+      "title": "The Trick to Embedding Scripts in Blender Geometry Node Assets",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Q5xNWQ_ssZM",
+      "level": 2,
+      "author": "Johnny Matthews"
+    },
+    {
+      "title": "Blender 2.5 Introduction to Python Scripting Displaying 'Hello World' Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=D-pTF3KrTOQ",
+      "level": 2,
+      "author": "Ian Scott 3D Games and Movies"
+    },
+    {
+      "title": "Blender Python Tutorial: How to Use Geometry Nodes to Split and Animate Mesh Faces",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hlZ_cFSlaMs",
+      "level": 2,
+      "author": "CG Python"
+    },
+    {
+      "title": "Blender Python Tutorial : Create Custom Node Group [learn python for beginners]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=tQW2EnId1Ks",
+      "level": 2,
+      "author": "Darkfall"
+    },
+    {
+      "title": "Make a 3D Glass Bottle with Blender Python - Display It on Your Website!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=PVayT4-2RF0",
+      "level": 2,
+      "author": "ojamboshop"
+    },
+    {
+      "title": "Blender Materials with Python Code: Adding detail with noise",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6Az9Hg2lC3Q",
+      "level": 2,
+      "author": "CG Python"
+    },
+    {
+      "title": "Blender Python Scripting, Bmesh Example Scripts Explained & Assigning Different Colors To Faces",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Mwap1W-6o7k",
+      "level": 2,
+      "author": "Ian Scott 3D Games and Movies"
+    },
+    {
+      "title": "Blender Python: Brainstorming Reverse Key Lighting setups",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=KZCgBDfgtpo",
+      "level": 2,
+      "author": "CG Python"
+    },
+    {
+      "title": "Mesh Editing in Blender with Python: I Wish I'd Learned THIS Sooner",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=LasB_NMmvyA",
+      "level": 2,
+      "author": "CG Python"
+    },
+    {
+      "title": "The Ultimate Guide to Reading and Writing JSON Files for Blender Python Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=f6UoW5rtrw0",
+      "level": 2,
+      "author": "CG Python"
+    },
+    {
+      "title": "Blender Tutorial: How to Make Your First Custom Addon in Blender",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=dm5T5aOIO8Y",
+      "level": 2,
+      "author": "Olav3D Tutorials"
+    },
+    {
+      "title": "Python for Blender - Modifiers",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Jo6ZNE2JT2M",
+      "level": 2,
+      "author": "Simon Van Den Hende"
+    },
+    {
+      "title": "Geo Nodes and Python - Blender Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=xWwoWi_vPTg",
+      "level": 2,
+      "author": "Erindale"
+    },
+    {
+      "title": "Beginner Python Exercise in Blender: Make a cube from a list of vertices",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mN3n9b98HMk",
+      "level": 2,
+      "author": "CG Python"
+    },
+    {
+      "title": "Creating Procedural Cities in Blender: Geometry Nodes vs Python Script",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=n0i9RHMypfo",
+      "level": 2,
+      "author": "Lone Developer"
+    },
+    {
+      "title": "Blender+Python: Color Slices Tutorial Series, Part 4: Animating a Shape Key",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=e3eH1bq1D_U",
+      "level": 2,
+      "author": "CG Python"
+    },
+    {
+      "title": "How to add objects to collections with Python in Blender",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=rWt-SY0NAHs",
+      "level": 2,
+      "author": "CG Python"
+    },
+    {
+      "title": "How to Make Meshes with Python in Blender!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mljWBuj0Gho",
+      "level": 2,
+      "author": "Curtis Holt"
+    },
+    {
+      "title": "Procedural Landscapes in Blender with Python API Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=GIdPQYWShSk",
+      "level": 2,
+      "author": "ojamboshop"
+    },
+    {
+      "title": "Learning Blender 2.8: Scripting a tool to help rig a physics simulation",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hSgUqwYztk4",
+      "level": 2,
+      "author": "Colin freeman"
+    },
+    {
+      "title": "Importing CSV Data  Using Blender Python",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=utNayZsIleA",
+      "level": 2,
+      "author": "Mr Ben Pi"
+    },
+    {
+      "title": "Beginner Blender Python Exercise: Track an empty with a camera",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=uDtEkjbD_-g",
+      "level": 2,
+      "author": "CG Python"
+    },
+    {
+      "title": "Creating a Basic Material in Blender Using Python Code",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=TdBYf8orLA4",
+      "level": 2,
+      "author": "CG Python"
+    },
+    {
+      "title": "Abstract Animation Loop with Python in Blender",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zRZn0VjsdH4",
+      "level": 2,
+      "author": "CG Python"
     }
   ]
 }

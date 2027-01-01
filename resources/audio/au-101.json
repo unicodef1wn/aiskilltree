@@ -1883,6 +1883,335 @@
       "url": "https://github.com/YatingMusic/MusiConGen",
       "author": "YatingMusic",
       "level": 2
+    },
+    {
+      "title": "GitHub - cristianmtr/master_thesis_symbolic_music_generation: Master thesis project in symbolic music generation. Pretrained models included · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/cristianmtr/master_thesis_symbolic_music_generation",
+      "level": 2,
+      "author": "cristianmtr"
+    },
+    {
+      "title": "GitHub - LongerVision/riffusion: Stable diffusion for real-time music generation · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/LongerVision/riffusion",
+      "level": 2,
+      "author": "LongerVision"
+    },
+    {
+      "title": "GitHub - ajitashwath/music-magenta-rnn: A music generation allowing users to create MIDI files by specifying preferred genre and tempo. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/ajitashwath/music-magenta-rnn",
+      "level": 2,
+      "author": "ajitashwath"
+    },
+    {
+      "title": "GitHub - bearpelican/musicautobot: Using deep learning to generate music in MIDI format. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/bearpelican/musicautobot",
+      "level": 2,
+      "author": "bearpelican"
+    },
+    {
+      "title": "GitHub - amar-nath-bhat/melody-craft: An Android application to generate music. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/amar-nath-bhat/melody-craft",
+      "level": 2,
+      "author": "amar-nath-bhat"
+    },
+    {
+      "title": "Instruments of cyanide beta version (suno ai v4.5 cover)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1CzJkEjoWpo",
+      "level": 2,
+      "author": "Draw Goi"
+    },
+    {
+      "title": "GitHub - janoschsimon/NotaGen-JS: NotaGen: Advancing Musicality in Symbolic Music Generation with Large Language Model Training Paradigms · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/janoschsimon/NotaGen-JS",
+      "level": 2,
+      "author": "janoschsimon"
+    },
+    {
+      "title": "GitHub - marcoppasini/musika: Fast Infinite Waveform Music Generation · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/marcoppasini/musika",
+      "level": 2,
+      "author": "marcoppasini"
+    },
+    {
+      "title": "GitHub - Tanishq-Soni77/musicgen-indian-classical: Fine-tuning Meta's MusicGen on the Saraga dataset of Indian classical music using LoRA. Generates raga-conditioned audio (Hindustani & Carnatic) with 47% FAD improvement over the pretrained baseline. Includes full training pipeline, 4 analysis notebooks, and evaluation metrics for raga adherence. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/Tanishq-Soni77/musicgen-indian-classical",
+      "level": 2,
+      "author": "Tanishq-Soni77"
+    },
+    {
+      "title": "GitHub - Audiofool934/WeaveWave: Towards multimodal music generation · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/Audiofool934/WeaveWave",
+      "level": 2,
+      "author": "Audiofool934"
+    },
+    {
+      "title": "GitHub - ACE-Music/ACE-Step: ACE-Step: A Step Towards Music Generation Foundation Model · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/ACE-Music/ACE-Step",
+      "level": 2,
+      "author": "ACE-Music"
+    },
+    {
+      "title": "How to Create Perfect Outros with Suno's Extend Feature",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=HdLloDA9F4I",
+      "level": 2,
+      "author": "AI With TechZnap"
+    },
+    {
+      "title": "GitHub - IS-FIELD/Tango: A family of diffusion models for text-to-audio generation. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/IS-FIELD/Tango",
+      "level": 2,
+      "author": "IS-FIELD"
+    },
+    {
+      "title": "GitHub - peanutcocktail/audiocraft_plus: Audiocraft is a library for audio processing and generation with deep learning. It features the state-of-the-art EnCodec audio compressor / tokenizer, along with MusicGen, a simple and controllable music generation LM with textual and melodic conditioning. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/peanutcocktail/audiocraft_plus",
+      "level": 2,
+      "author": "peanutcocktail"
+    },
+    {
+      "title": "GitHub - sakemin/cog-musicgen-chord: Chord conditioning implemented MusicGen · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/sakemin/cog-musicgen-chord",
+      "level": 2,
+      "author": "sakemin"
+    },
+    {
+      "title": "GitHub - andrade0/musicgen-mlx: Text-to-music generation with MusicGen on Apple Silicon (MLX) · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/andrade0/musicgen-mlx",
+      "level": 2,
+      "author": "andrade0"
+    },
+    {
+      "title": "GitHub - archinetai/audio-diffusion-pytorch: Audio generation using diffusion models, in PyTorch. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/archinetai/audio-diffusion-pytorch",
+      "level": 2,
+      "author": "archinetai"
+    },
+    {
+      "title": "GitHub - aime-labs/MusicGen: Audiocraft is a library for audio processing and generation with deep learning. It features the state-of-the-art EnCodec audio compressor / tokenizer, along with MusicGen, a simple and controllable music generation LM with textual and melodic conditioning. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/aime-labs/MusicGen",
+      "level": 2,
+      "author": "aime-labs"
+    },
+    {
+      "title": "Suno AI Part 3: Edit & Finish Songs in Suno Studio 2.0 (Stems, Warp, Export)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=gSrLIfleRNE",
+      "level": 2,
+      "author": "ErrorFixer"
+    },
+    {
+      "title": "MIDI in Studio",
+      "type": "Article",
+      "url": "https://help.suno.com/en/articles/13670593",
+      "level": 2,
+      "author": "help.suno.com"
+    },
+    {
+      "title": "The Wavetable Synth in Studio",
+      "type": "Article",
+      "url": "https://help.suno.com/en/articles/13670657",
+      "level": 2,
+      "author": "help.suno.com"
+    },
+    {
+      "title": "Mixing in Studio",
+      "type": "Article",
+      "url": "https://help.suno.com/en/articles/8082241",
+      "level": 2,
+      "author": "help.suno.com"
+    },
+    {
+      "title": "Suno Sounds: Generate Custom Audio Samples",
+      "type": "Article",
+      "url": "https://help.suno.com/en/articles/10625537",
+      "level": 2,
+      "author": "help.suno.com"
+    },
+    {
+      "title": "Recording in Studio",
+      "type": "Article",
+      "url": "https://help.suno.com/en/articles/13671041",
+      "level": 2,
+      "author": "help.suno.com"
+    },
+    {
+      "title": "Editing in Studio",
+      "type": "Article",
+      "url": "https://help.suno.com/en/articles/8041473",
+      "level": 2,
+      "author": "help.suno.com"
+    },
+    {
+      "title": "KillerM’s Lyrics Guide | Udio Help Center",
+      "type": "Article",
+      "url": "https://help.udio.com/en/articles/12015484-killerm-s-lyrics-guide",
+      "level": 2,
+      "author": "help.udio.com"
+    },
+    {
+      "title": "How to Use: Song Editor",
+      "type": "Article",
+      "url": "https://help.suno.com/en/articles/6141505",
+      "level": 2,
+      "author": "help.suno.com"
+    },
+    {
+      "title": "Magenta Studio - Ableton Live Plugin",
+      "type": "Article",
+      "url": "https://magenta.tensorflow.org/studio",
+      "level": 2,
+      "author": "magenta.tensorflow.org"
+    },
+    {
+      "title": "Using MIDI files in Create",
+      "type": "Article",
+      "url": "https://help.suno.com/en/articles/14594177",
+      "level": 2,
+      "author": "help.suno.com"
+    },
+    {
+      "title": "How to Replace Lyrics in Suno (2025): Replace Phrases, Add Words, Replace Chorus/Repeated Sections",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=eB0xn12M9hA",
+      "level": 2,
+      "author": "Cam Dean"
+    },
+    {
+      "title": "Suno Studio Tutorial (Use Your Voice, Create Harmonies, MIDI)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ItL_FceGfic",
+      "level": 2,
+      "author": "Master AI Fast"
+    },
+    {
+      "title": "From Suno to Your DAW: MIDI Export Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_kE5Zo7FEj8",
+      "level": 2,
+      "author": "Suno Music"
+    },
+    {
+      "title": "2 Years of SUNO AI Secrets in 80 Minutes! (Generation to Mixing)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8UPKxBEmsIU",
+      "level": 2,
+      "author": "ChillPanic"
+    },
+    {
+      "title": "Udio UPDATE! Extend your OWN Audio  -  MUST See!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=r150oOIrMCQ",
+      "level": 2,
+      "author": "Bob Doyle Media"
+    },
+    {
+      "title": "How to use Suno GPT for INFINITE Prompts!! (Ai Music Prompt Generator)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Bq24R3oEKHM",
+      "level": 2,
+      "author": "ChillPanic"
+    },
+    {
+      "title": "The Udio 1.5 REMIX Feature Changes Everything - Literally!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=B5SwWFIqh3U",
+      "level": 2,
+      "author": "Bob Doyle Media"
+    },
+    {
+      "title": "How to Replace Lyrics in Suno (Replace Section)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1ZYJhqYMCp8",
+      "level": 2,
+      "author": "Cam Dean"
+    },
+    {
+      "title": "GitHub - praxstack/0xShug0-audio.cpp: An all-in-one, pure C++ inference engine for audio models, powered by ggml. Supports TTS, STT, VAD, voice conversion, music generation, and more, with highly optimized performance. No Python dependency. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/praxstack/0xShug0-audio.cpp",
+      "level": 2,
+      "author": "praxstack"
+    },
+    {
+      "title": "How to Use SUNO AI (Free Course)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=UCpqD0HgD9w",
+      "level": 2,
+      "author": "ChillPanic"
+    },
+    {
+      "title": "How to Produce High Quality Music with AI [Suno Tutorial]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=RQ8L2locPyo",
+      "level": 2,
+      "author": "Timothy Alexis Vass"
+    },
+    {
+      "title": "GitHub - lorenzoorsingher/EvoMusic: Project for Bio-Inspired Artificial Intelligence @ UniTN 2024-25 · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/lorenzoorsingher/EvoMusic",
+      "level": 2,
+      "author": "lorenzoorsingher"
+    },
+    {
+      "title": "GitHub - MiniMax-AI/MiniMax-Music3 · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/minimax-ai/minimax-music3",
+      "level": 2,
+      "author": "minimax-ai"
+    },
+    {
+      "title": "GitHub - voodoohop/musicgen-remixer · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/voodoohop/musicgen-remixer",
+      "level": 2,
+      "author": "voodoohop"
+    },
+    {
+      "title": "GitHub - EmilianPostolache/stable-audio-controlnet: Fine-tune Stable Audio Open with DiT ControlNet. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/EmilianPostolache/stable-audio-controlnet",
+      "level": 2,
+      "author": "EmilianPostolache"
+    },
+    {
+      "title": "GitHub - Stability-AI/stable-audio-3 · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/Stability-AI/stable-audio-3",
+      "level": 2,
+      "author": "Stability-AI"
+    },
+    {
+      "title": "GitHub - smejak/vistune: Image-to-music generation. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/smejak/vistune",
+      "level": 2,
+      "author": "smejak"
+    },
+    {
+      "title": "GitHub - mrjuice01/riffusion-app: Stable diffusion for real-time music generation (web app) · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/mrjuice01/riffusion-app",
+      "level": 2,
+      "author": "mrjuice01"
     }
   ]
 }

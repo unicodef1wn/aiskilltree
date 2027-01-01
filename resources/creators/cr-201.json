@@ -7653,6 +7653,3947 @@
       "url": "https://n8n.io/workflows/8222-turn-ideas-into-movies-with-deepseek-runwayml-elevenlabs-and-creatomate/",
       "author": "n8n",
       "level": 2
+    },
+    {
+      "title": "Video in email: GIF previews, play buttons and personalized GIFs — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/video-in-email/",
+      "level": 2,
+      "author": "Shotstack"
+    },
+    {
+      "title": "Can Gemini make videos? What it makes and how to finish them — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/can-gemini-make-videos/",
+      "level": 2,
+      "author": "Shotstack"
+    },
+    {
+      "title": "Video sizes and aspect ratios by platform (updated) — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/video-sizes-aspect-ratios-by-platform/",
+      "level": 2,
+      "author": "Shotstack"
+    },
+    {
+      "title": "How an Agentic Video Editing Pipeline Works — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/how-an-agentic-video-editing-pipeline-works/",
+      "level": 2,
+      "author": "Shotstack"
+    },
+    {
+      "title": "Render up to 100 videos at once on Shotstack Volume — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/concurrency-and-priority-rendering/",
+      "level": 2,
+      "author": "Shotstack"
+    },
+    {
+      "title": "How to Build an OpenClaw Skill for Video Generation (Step-by-Step) — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/openclaw-skill-for-video-generation/",
+      "level": 2,
+      "author": "Shotstack"
+    },
+    {
+      "title": "How to automate video editing with 3 methods — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/automating-video-editing/",
+      "level": 2,
+      "author": "Shotstack"
+    },
+    {
+      "title": "How to automate shortform videos? — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/how-to-automate-shortform-videos/",
+      "level": 2,
+      "author": "Shotstack"
+    },
+    {
+      "title": "How to use FFmpeg: Installation, commands & examples — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/how-to-use-ffmpeg/",
+      "level": 2,
+      "author": "Shotstack"
+    },
+    {
+      "title": "YouTube automation with AI: a step-by-step guide (2026) — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/youtube-automation-ai/",
+      "level": 2,
+      "author": "Shotstack"
+    },
+    {
+      "title": "How to watermark videos using PHP — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/watermark-videos-php/",
+      "level": 2,
+      "author": "Shotstack"
+    },
+    {
+      "title": "How to trim videos using PHP — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/trim-videos-using-php/",
+      "level": 2,
+      "author": "Shotstack"
+    },
+    {
+      "title": "How to compress video using FFmpeg — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/compress-video-ffmpeg/",
+      "level": 2,
+      "author": "Shotstack"
+    },
+    {
+      "title": "Create car slideshow videos using Make (Integromat) and Google Sheets — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/automatically-generate-car-slideshow-videos-integromat/",
+      "level": 2,
+      "author": "Shotstack"
+    },
+    {
+      "title": "How to convert a YouTube video to MP3 — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/youtube-video-to-mp3/",
+      "level": 2,
+      "author": "Shotstack"
+    },
+    {
+      "title": "FFmpeg: MP4 to GIF guide — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/convert-video-gif-ffmpeg/",
+      "level": 2,
+      "author": "Shotstack"
+    },
+    {
+      "title": "A beginner’s guide to basic video editing terms (part 1) — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/guide-to-video-editing-part-one/",
+      "level": 2,
+      "author": "Shotstack"
+    },
+    {
+      "title": "Turn images into a slideshow videos using PHP — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/turn-images-to-slideshow-video-using-php/",
+      "level": 2,
+      "author": "Shotstack"
+    },
+    {
+      "title": "Convert MP4 video to GIF using Python — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/convert-mp4-to-gif-python/",
+      "level": 2,
+      "author": "Shotstack"
+    },
+    {
+      "title": "Amazon Transcribe: Tutorial and Example — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/transcribe-video-with-aws-transcribe/",
+      "level": 2,
+      "author": "Shotstack"
+    },
+    {
+      "title": "How to watermark video using Node.js — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/add-watermarks-to-your-videos-using-code/",
+      "level": 2,
+      "author": "Shotstack"
+    },
+    {
+      "title": "Localized Video: Strategy, Tools, and Automation — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/localized-video/",
+      "level": 2,
+      "author": "Shotstack"
+    },
+    {
+      "title": "Use FFmpeg to speed up and slow down videos — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/ffmpeg-speed-up-video-slow-down-videos/",
+      "level": 2,
+      "author": "Shotstack"
+    },
+    {
+      "title": "Use FFmpeg to blur videos — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/ffmpeg-blur-video/",
+      "level": 2,
+      "author": "Shotstack"
+    },
+    {
+      "title": "Automate sports video highlights using an API — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/automated-sports-highlight-video-api/",
+      "level": 2,
+      "author": "Shotstack"
+    },
+    {
+      "title": "Scaling videos and images using the fit property — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/image-video-fit-property/",
+      "level": 2,
+      "author": "Shotstack"
+    },
+    {
+      "title": "Use FFmpeg to extract frames from video — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/ffmpeg-extract-frames/",
+      "level": 2,
+      "author": "Shotstack"
+    },
+    {
+      "title": "How to extract audio from video with FFmpeg — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/convert-video-mp3-ffmpeg/",
+      "level": 2,
+      "author": "Shotstack"
+    },
+    {
+      "title": "Create dynamic videos using Shotstack Studio — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/create-dynamic-videos-studio/",
+      "level": 2,
+      "author": "Shotstack"
+    },
+    {
+      "title": "The ultimate guide to dynamic videos 2023 — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/guide-dynamic-videos-2023/",
+      "level": 2,
+      "author": "Shotstack"
+    },
+    {
+      "title": "Speed up and slow down videos using the Edit API — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/speed-up-slow-down-video/",
+      "level": 2,
+      "author": "Shotstack"
+    },
+    {
+      "title": "A beginner’s guide to basic video editing terms (part 2) — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/guide-to-video-editing-part-two/",
+      "level": 2,
+      "author": "Shotstack"
+    },
+    {
+      "title": "How we personalised newsreel videos for industry events — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/make-tutorial-video/",
+      "level": 2,
+      "author": "Shotstack"
+    },
+    {
+      "title": "Programmatically view video, image and audio metadata — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/how-to-inspect-media-metadata/",
+      "level": 2,
+      "author": "Shotstack"
+    },
+    {
+      "title": "Use FFmpeg to skip frames — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/ffmpeg-skip-frames/",
+      "level": 2,
+      "author": "Shotstack"
+    },
+    {
+      "title": "Wow your customers with Spotify Wrapped style videos — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/wow-customers-spotify-wrapped-videos/",
+      "level": 2,
+      "author": "Shotstack"
+    },
+    {
+      "title": "Create real estate video listings using Zapier and Google Sheets — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/automated-real-estate-video-listings/",
+      "level": 2,
+      "author": "Shotstack"
+    },
+    {
+      "title": "Build an audience with how-to videos\n            \n          \n           - YouTube Insider",
+      "type": "Article",
+      "url": "https://blog.youtube/news-and-events/build-audience-with-how-to-videos/",
+      "level": 2,
+      "author": "YouTube"
+    },
+    {
+      "title": "Great videos on a budget: how to fake a zombie attack\n            \n          \n           - YouTube Insider",
+      "type": "Article",
+      "url": "https://blog.youtube/creator-and-artist-stories/great-videos-on-budget-how-to-fake/",
+      "level": 2,
+      "author": "YouTube"
+    },
+    {
+      "title": "Encode/H.264     – FFmpeg",
+      "type": "Course",
+      "url": "https://trac.ffmpeg.org/wiki/Encode/H.264",
+      "level": 2,
+      "author": "FFmpeg Wiki"
+    },
+    {
+      "title": "FFMPEG: How to add audio to video",
+      "type": "Course",
+      "url": "https://json2video.com/how-to/ffmpeg-course/ffmpeg-add-audio-to-video.html",
+      "level": 2,
+      "author": "JSON2Video"
+    },
+    {
+      "title": "Encode/AV1     – FFmpeg",
+      "type": "Course",
+      "url": "https://trac.ffmpeg.org/wiki/Encode/AV1",
+      "level": 2,
+      "author": "FFmpeg Wiki"
+    },
+    {
+      "title": "Create voiceover MP3s and karaoke subtitles using Edge TTS and FFmpeg | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/17184-create-voiceover-mp3s-and-karaoke-subtitles-using-edge-tts-and-ffmpeg/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "What FFMPEG is?",
+      "type": "Course",
+      "url": "https://json2video.com/how-to/ffmpeg-course/what-ffmpeg-is.html",
+      "level": 2,
+      "author": "JSON2Video"
+    },
+    {
+      "title": "Encode/VFX     – FFmpeg",
+      "type": "Course",
+      "url": "https://trac.ffmpeg.org/wiki/Encode/VFX",
+      "level": 2,
+      "author": "FFmpeg Wiki"
+    },
+    {
+      "title": "Mapping FFMPEG streams to the output file",
+      "type": "Course",
+      "url": "https://json2video.com/how-to/ffmpeg-course/ffmpeg-mapping-streams.html",
+      "level": 2,
+      "author": "JSON2Video"
+    },
+    {
+      "title": "Encode/VP9     – FFmpeg",
+      "type": "Course",
+      "url": "https://trac.ffmpeg.org/wiki/Encode/VP9",
+      "level": 2,
+      "author": "FFmpeg Wiki"
+    },
+    {
+      "title": "FFMPEG: How to extract audio from video",
+      "type": "Course",
+      "url": "https://json2video.com/how-to/ffmpeg-course/ffmpeg-extract-audio.html",
+      "level": 2,
+      "author": "JSON2Video"
+    },
+    {
+      "title": "Encode/AAC     – FFmpeg",
+      "type": "Course",
+      "url": "https://trac.ffmpeg.org/wiki/Encode/AAC",
+      "level": 2,
+      "author": "FFmpeg Wiki"
+    },
+    {
+      "title": "FilteringGuide     – FFmpeg",
+      "type": "Course",
+      "url": "https://trac.ffmpeg.org/wiki/FilteringGuide",
+      "level": 2,
+      "author": "FFmpeg Wiki"
+    },
+    {
+      "title": "Create a mosaic out of several input videos using xstack     – FFmpeg",
+      "type": "Course",
+      "url": "https://trac.ffmpeg.org/wiki/Create%20a%20mosaic%20out%20of%20several%20input%20videos%20using%20xstack",
+      "level": 2,
+      "author": "FFmpeg Wiki"
+    },
+    {
+      "title": "Waveform     – FFmpeg",
+      "type": "Course",
+      "url": "https://trac.ffmpeg.org/wiki/Waveform",
+      "level": 2,
+      "author": "FFmpeg Wiki"
+    },
+    {
+      "title": "Concatenate     – FFmpeg",
+      "type": "Course",
+      "url": "https://trac.ffmpeg.org/wiki/Concatenate",
+      "level": 2,
+      "author": "FFmpeg Wiki"
+    },
+    {
+      "title": "Encode/H.265     – FFmpeg",
+      "type": "Course",
+      "url": "https://trac.ffmpeg.org/wiki/Encode/H.265",
+      "level": 2,
+      "author": "FFmpeg Wiki"
+    },
+    {
+      "title": "Slideshow     – FFmpeg",
+      "type": "Course",
+      "url": "https://trac.ffmpeg.org/wiki/Slideshow",
+      "level": 2,
+      "author": "FFmpeg Wiki"
+    },
+    {
+      "title": "Create a mosaic out of several input videos     – FFmpeg",
+      "type": "Course",
+      "url": "https://trac.ffmpeg.org/wiki/Create%20a%20mosaic%20out%20of%20several%20input%20videos",
+      "level": 2,
+      "author": "FFmpeg Wiki"
+    },
+    {
+      "title": "Encode/MPEG-4     – FFmpeg",
+      "type": "Course",
+      "url": "https://trac.ffmpeg.org/wiki/Encode/MPEG-4",
+      "level": 2,
+      "author": "FFmpeg Wiki"
+    },
+    {
+      "title": "Encode/VP8     – FFmpeg",
+      "type": "Course",
+      "url": "https://trac.ffmpeg.org/wiki/Encode/VP8",
+      "level": 2,
+      "author": "FFmpeg Wiki"
+    },
+    {
+      "title": "Encode/MP3     – FFmpeg",
+      "type": "Course",
+      "url": "https://trac.ffmpeg.org/wiki/Encode/MP3",
+      "level": 2,
+      "author": "FFmpeg Wiki"
+    },
+    {
+      "title": "Encode/YouTube     – FFmpeg",
+      "type": "Course",
+      "url": "https://trac.ffmpeg.org/wiki/Encode/YouTube",
+      "level": 2,
+      "author": "FFmpeg Wiki"
+    },
+    {
+      "title": "Capture/Desktop     – FFmpeg",
+      "type": "Course",
+      "url": "https://trac.ffmpeg.org/wiki/Capture/Desktop",
+      "level": 2,
+      "author": "FFmpeg Wiki"
+    },
+    {
+      "title": "Encode/PremierePro     – FFmpeg",
+      "type": "Course",
+      "url": "https://trac.ffmpeg.org/wiki/Encode/PremierePro",
+      "level": 2,
+      "author": "FFmpeg Wiki"
+    },
+    {
+      "title": "AudioVolume     – FFmpeg",
+      "type": "Course",
+      "url": "https://trac.ffmpeg.org/wiki/AudioVolume",
+      "level": 2,
+      "author": "FFmpeg Wiki"
+    },
+    {
+      "title": "HowToBurnSubtitlesIntoVideo     – FFmpeg",
+      "type": "Course",
+      "url": "https://trac.ffmpeg.org/wiki/HowToBurnSubtitlesIntoVideo",
+      "level": 2,
+      "author": "FFmpeg Wiki"
+    },
+    {
+      "title": "ExtractSubtitles     – FFmpeg",
+      "type": "Course",
+      "url": "https://trac.ffmpeg.org/wiki/ExtractSubtitles",
+      "level": 2,
+      "author": "FFmpeg Wiki"
+    },
+    {
+      "title": "How to speed up / slow down a video     – FFmpeg",
+      "type": "Course",
+      "url": "https://trac.ffmpeg.org/wiki/How%20to%20speed%20up%20/%20slow%20down%20a%20video",
+      "level": 2,
+      "author": "FFmpeg Wiki"
+    },
+    {
+      "title": "4 creators share tips on how to use YouTube Shopping\n            \n          \n           - YouTube Insider",
+      "type": "Article",
+      "url": "https://blog.youtube/creator-and-artist-stories/creator-tips-youtube-shopping-merch/",
+      "level": 2,
+      "author": "YouTube"
+    },
+    {
+      "title": "How-to videos put more sexy golf carts on the road\n            \n          \n           - YouTube Insider",
+      "type": "Article",
+      "url": "https://blog.youtube/creator-and-artist-stories/how-to-videos-put-more-sexy-golf-carts/",
+      "level": 2,
+      "author": "YouTube"
+    },
+    {
+      "title": "Between two creators: Sydney Morgan and Taty Cokley dishes on life as Gen Z creators\n            \n          \n           - YouTube Insider",
+      "type": "Article",
+      "url": "https://blog.youtube/creator-and-artist-stories/sydney-morgan-taty-cokley-gen-z-creators-tips/",
+      "level": 2,
+      "author": "YouTube"
+    },
+    {
+      "title": "How to get started as a YouTube creator\n            \n          \n           - YouTube Insider",
+      "type": "Article",
+      "url": "https://blog.youtube/creator-and-artist-stories/youtube-creator-how-to-start/",
+      "level": 2,
+      "author": "YouTube"
+    },
+    {
+      "title": "Five ways to find inspiration for your first YouTube Short\n            \n          \n           - YouTube Insider",
+      "type": "Article",
+      "url": "https://blog.youtube/creator-and-artist-stories/youtube-shorts-inspiration-tips-beginners/",
+      "level": 2,
+      "author": "YouTube"
+    },
+    {
+      "title": "How YouTube creators can get the most from Ask Studio\n            \n          \n           - YouTube Insider",
+      "type": "Article",
+      "url": "https://blog.youtube/creator-and-artist-stories/youtube-ask-studio-creator-guide/",
+      "level": 2,
+      "author": "YouTube"
+    },
+    {
+      "title": "How to use YouTube Create \n            \n          \n           - YouTube Insider",
+      "type": "Article",
+      "url": "https://blog.youtube/inside-youtube/how-to-use-youtube-create/",
+      "level": 2,
+      "author": "YouTube"
+    },
+    {
+      "title": "How to Make a YouTube Short (With Tips to Help You Go Viral)",
+      "type": "Course",
+      "url": "https://www.veed.io/learn/how-to-make-a-youtube-short",
+      "level": 2,
+      "author": "VEED"
+    },
+    {
+      "title": "Claude Code Videos at Scale: 50 Product Videos from 1 Sheet",
+      "type": "Course",
+      "url": "https://json2video.com/how-to/claude-code/50-product-videos-google-sheet/",
+      "level": 2,
+      "author": "JSON2Video"
+    },
+    {
+      "title": "How to Automatically Create New Podcast Episode Cover Art (with Make.com) - Bannerbear",
+      "type": "Course",
+      "url": "https://www.bannerbear.com/blog/how-to-automatically-create-new-podcast-episode-cover-art/",
+      "level": 2,
+      "author": "Bannerbear"
+    },
+    {
+      "title": "How to Translate YouTube Subtitles in 2026 (Full Guide)",
+      "type": "Course",
+      "url": "https://www.veed.io/learn/how-to-translate-youtube-subtitles",
+      "level": 2,
+      "author": "VEED"
+    },
+    {
+      "title": "Generate AI voiceovers from scripts with Gemini TTS and upload to Google Drive | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/10649-generate-ai-voiceovers-from-scripts-with-gemini-tts-and-upload-to-google-drive/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "How to create a video from images with FFMPEG and PHP",
+      "type": "Course",
+      "url": "https://json2video.com/how-to/php/ffmpeg-images-to-video-php.html",
+      "level": 2,
+      "author": "JSON2Video"
+    },
+    {
+      "title": "Create a Fully Automated Podcast Clip Studio with Airtable and Zapier - Bannerbear",
+      "type": "Course",
+      "url": "https://www.bannerbear.com/blog/create-a-fully-automated-podcast-clip-studio-with-airtable-and-zapier/",
+      "level": 2,
+      "author": "Bannerbear"
+    },
+    {
+      "title": "How to Automatically Produce LinkedIn Podcast Quote Carousel Graphics - Bannerbear",
+      "type": "Course",
+      "url": "https://www.bannerbear.com/blog/how-to-automatically-produce-linkedin-podcast-quote-carousel-graphics/",
+      "level": 2,
+      "author": "Bannerbear"
+    },
+    {
+      "title": "FFMPEG: How to remove audio from video",
+      "type": "Course",
+      "url": "https://json2video.com/how-to/ffmpeg-course/ffmpeg-remove-audio.html",
+      "level": 2,
+      "author": "JSON2Video"
+    },
+    {
+      "title": "How to Convert Audio to Video for Youtube Upload Using FFmpeg - Bannerbear",
+      "type": "Course",
+      "url": "https://www.bannerbear.com/blog/how-to-convert-audio-to-video-for-youtube-upload-using-ffmpeg/",
+      "level": 2,
+      "author": "Bannerbear"
+    },
+    {
+      "title": "How to crop videos using ffmpeg: A step-by-step guide",
+      "type": "Course",
+      "url": "https://json2video.com/how-to/ffmpeg-course/ffmpeg-crop-video.html",
+      "level": 2,
+      "author": "JSON2Video"
+    },
+    {
+      "title": "How to Repurpose Blog Posts into TikToks, Reels and Shorts Automatically with AI and Bannerbear - Bannerbear",
+      "type": "Course",
+      "url": "https://www.bannerbear.com/blog/how-to-repurpose-blog-posts-into-tiktoks-reels-and-shorts-automatically-with-ai-and-bannerbear/",
+      "level": 2,
+      "author": "Bannerbear"
+    },
+    {
+      "title": "How to create a PHP video editing script",
+      "type": "Course",
+      "url": "https://json2video.com/how-to/php/php-video-editing-script.html",
+      "level": 2,
+      "author": "JSON2Video"
+    },
+    {
+      "title": "How to Auto-Generate Multilingual Subtitles for Podcast Clips with AI and Bannerbear Workflow - Bannerbear",
+      "type": "Course",
+      "url": "https://www.bannerbear.com/blog/video-how-to-auto-generate-multilingual-subtitles-for-podcast-clips-with-ai-and-bannerbear-workflow/",
+      "level": 2,
+      "author": "Bannerbear"
+    },
+    {
+      "title": "FFMPEG Course: Self evaluation",
+      "type": "Course",
+      "url": "https://json2video.com/how-to/ffmpeg-course/self-evaluation.html",
+      "level": 2,
+      "author": "JSON2Video"
+    },
+    {
+      "title": "Automate Branded Shorts in Minutes (With Bannerbear Workflows) - Bannerbear",
+      "type": "Course",
+      "url": "https://www.bannerbear.com/blog/video-automate-branded-shorts-in-minutes-with-bannerbear-workflows/",
+      "level": 2,
+      "author": "Bannerbear"
+    },
+    {
+      "title": "Getting started with JSON2Video and Make.com",
+      "type": "Course",
+      "url": "https://json2video.com/video-automation/make-com/getting-started.html",
+      "level": 2,
+      "author": "JSON2Video"
+    },
+    {
+      "title": "How to Auto-Trim Podcast Highlights with AI and Bannerbear Workflows - Bannerbear",
+      "type": "Course",
+      "url": "https://www.bannerbear.com/blog/how-to-auto-trim-podcast-highlights-with-ai-and-bannerbear-workflows/",
+      "level": 2,
+      "author": "Bannerbear"
+    },
+    {
+      "title": "How to add automatic subtitles with Make.com",
+      "type": "Course",
+      "url": "https://json2video.com/video-automation/make-com/add-automatic-subtitles-with-make.html",
+      "level": 2,
+      "author": "JSON2Video"
+    },
+    {
+      "title": "How to Automate Branded Shorts in Minutes (Bannerbear Workflows Tutorial) - Bannerbear",
+      "type": "Course",
+      "url": "https://www.bannerbear.com/blog/how-to-automate-branded-shorts-in-minutes-bannerbear-workflows-tutorial/",
+      "level": 2,
+      "author": "Bannerbear"
+    },
+    {
+      "title": "Make.com basic modules for video creation",
+      "type": "Course",
+      "url": "https://json2video.com/video-automation/make-com/basic-modules.html",
+      "level": 2,
+      "author": "JSON2Video"
+    },
+    {
+      "title": "How to Generate Youtube Thumbnails on Demand with Bannerbear and Airtable - Bannerbear",
+      "type": "Course",
+      "url": "https://www.bannerbear.com/blog/how-to-generate-youtube-thumbnails-on-demand-with-bannerbear-and-airtable/",
+      "level": 2,
+      "author": "Bannerbear"
+    },
+    {
+      "title": "Style Your Subtitles Like YouTube, Netflix & Crunchyroll Using FFmpeg - Bannerbear",
+      "type": "Course",
+      "url": "https://www.bannerbear.com/blog/video-style-your-subtitles-like-youtube-netflix-crunchyroll-using-ffmpeg/",
+      "level": 2,
+      "author": "Bannerbear"
+    },
+    {
+      "title": "Turn videos into Twitter threads, LinkedIn posts, and blogs with WayinVideo and GPT-4o-mini | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/15618-turn-videos-into-twitter-threads-linkedin-posts-and-blogs-with-wayinvideo-and-gpt-4o-mini/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "How to Make Faceless YouTube Videos with AI + Make | Make",
+      "type": "Course",
+      "url": "https://www.make.com/blog/faceless-youtube-videos-make-ai",
+      "level": 2,
+      "author": "Make"
+    },
+    {
+      "title": "Turn support calls into Zendesk tickets with WayinVideo, GPT-4o-mini, and Google Sheets | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/15664-turn-support-calls-into-zendesk-tickets-with-wayinvideo-gpt-4o-mini-and-google-sheets/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Save Instagram Reels as structured Notion pages with Telegram, Apify, and OpenAI | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/21770-save-instagram-reels-as-structured-notion-pages-with-telegram-apify-and-openai/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Generate weekly Instagram Reels ideas from Google News with OpenAI and Notion | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/15808-generate-weekly-instagram-reels-ideas-from-google-news-with-openai-and-notion/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Manage podcast guest pipeline with Google Sheets, Gmail, Calendar, Telegram and DeepSeek | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/18364-manage-podcast-guest-pipeline-with-google-sheets-gmail-calendar-telegram-and-deepseek/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Rebuild product-focused reels shot by shot with Apify, Gemini, and fal.ai | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/19399-rebuild-product-focused-reels-shot-by-shot-with-apify-gemini-and-falai/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create podcast-style audio overviews from links and RSS with Gemini Notebook | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/20476-create-podcast-style-audio-overviews-from-links-and-rss-with-gemini-notebook/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Turn Instagram Reels into content strategy insights with Telegram, Apify, and OpenAI | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/20912-turn-instagram-reels-into-content-strategy-insights-with-telegram-apify-and-openai/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Score and pitch podcast guest leads with Apify, OpenAI, Google Sheets and Gmail | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/21118-score-and-pitch-podcast-guest-leads-with-apify-openai-google-sheets-and-gmail/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Turn changed docs pages into a weekly podcast with Apify, DeepSeek & ElevenLabs | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/22005-turn-changed-docs-pages-into-a-weekly-podcast-with-apify-deepseek-and-elevenlabs/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Send podcast sponsor and guest outreach with Apify, OpenAI and Gmail | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/24836-send-podcast-sponsor-and-guest-outreach-with-apify-openai-and-gmail/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Notify and manage podcast edit status with WizCut and Slack | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/16555-notify-and-manage-podcast-edit-status-with-wizcut-and-slack/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Answer WhatsApp text, voice, image and video messages with OpenAI and Gemini | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/17377-answer-whatsapp-text-voice-image-and-video-messages-with-openai-and-gemini/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Answer WhatsApp sales queries from text, voice, photos, and video with OpenAI and Gemini | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/17765-answer-whatsapp-sales-queries-from-text-voice-photos-and-video-with-openai-and-gemini/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create 15 podcast content assets with OpenAI, Notion, and Gmail | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/20091-create-15-podcast-content-assets-with-openai-notion-and-gmail/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Schedule Instagram posts and reels from Google Sheets with PostWire | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/20650-schedule-instagram-posts-and-reels-from-google-sheets-with-postwire/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Analyze competitor Instagram Reels with Apify, DeepSeek, and Google Sheets | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/20808-analyze-competitor-instagram-reels-with-apify-deepseek-and-google-sheets/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create UGC-style Instagram Reels from product URLs with OpenAI, Sisif, and Slack | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/21388-create-ugc-style-instagram-reels-from-product-urls-with-openai-sisif-and-slack/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Screen podcast guest pitches in Gmail and draft replies with GPT-4.1-mini | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/21996-screen-podcast-guest-pitches-in-gmail-and-draft-replies-with-gpt-41-mini/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Find high-performing Instagram Reels with Apify, OpenAI, Slack and Gmail | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/22049-find-high-performing-instagram-reels-with-apify-openai-slack-and-gmail/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Analyze Instagram reels and log transcripts and stats with Apify and Sheets | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/22540-analyze-instagram-reels-and-log-transcripts-and-stats-with-apify-and-sheets/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Turn product photos into Veo 3.1 videos with Tokenhot and form input | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/23641-turn-product-photos-into-veo-31-videos-with-tokenhot-and-form-input/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Dub WhatsApp voice and video messages with Murf AI and Google Drive | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/23902-dub-whatsapp-voice-and-video-messages-with-murf-ai-and-google-drive/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Export trending TikTok sounds and Instagram Reels audio to CSV with Apify | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/24740-export-trending-tiktok-sounds-and-instagram-reels-audio-to-csv-with-apify/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Post Instagram Reels and TikTok videos from iPhone with Manina AI | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/25207-post-instagram-reels-and-tiktok-videos-from-iphone-with-manina-ai/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Turn video recordings into Twitter (X) threads with WayinVideo, GPT-4o-mini and Google Sheets | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/15356-turn-video-recordings-into-twitter-x-threads-with-wayinvideo-gpt-4o-mini-and-google-sheets/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Turn TikTok videos into Facebook posts using WayinVideo and GPT-4o-mini | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/15404-turn-tiktok-videos-into-facebook-posts-using-wayinvideo-and-gpt-4o-mini/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Turn course videos into ClickUp learning tasks with WayinVideo and GPT‑4o‑mini | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/15553-turn-course-videos-into-clickup-learning-tasks-with-wayinvideo-and-gpt4omini/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create & auto-post Instagram reels with AI clones: Script-to-post (Heygen + Submagic + Blotato) | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/8918-create-and-auto-post-instagram-reels-with-ai-clones-script-to-post-heygen-submagic-blotato/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Turn text into cinematic videos using GPT-4, Dumpling FLUX.1 Pro, and Veo 3 | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/8564-turn-text-into-cinematic-videos-using-gpt-4-dumpling-flux1-pro-and-veo-3/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create Telegram podcast digests from Apple Podcasts with BrowserAct and Gemini | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/12434-create-telegram-podcast-digests-from-apple-podcasts-with-browseract-and-gemini/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Instagram AI Tracker — Automate Reels Analysis & Growth | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/15221-instagram-ai-tracker-automate-reels-analysis-and-growth/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Build and review product video storyboards with forms and manual Cicadas handoff | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/20982-build-and-review-product-video-storyboards-with-forms-and-manual-cicadas-handoff/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Convert documents to podcast audio with GPT-4o & OpenAI TTS | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/6138-convert-documents-to-podcast-audio-with-gpt-4o-and-openai-tts/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Transform text into AI videos with Google Veo3, Leonardo.ai and Claude 4 | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/5666-transform-text-into-ai-videos-with-google-veo3-leonardoai-and-claude-4/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create multi-speaker podcasts with Google Sheets, ElevenLabs v3, and Drive | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/7883-create-multi-speaker-podcasts-with-google-sheets-elevenlabs-v3-and-drive/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Morning briefing podcast: generate daily summaries with Gemini AI, weather, and calendar | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/8143-morning-briefing-podcast-generate-daily-summaries-with-gemini-ai-weather-and-calendar/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Automate video voiceover & subtitles with Whisper, OpenAI TTS & FFmpeg | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/9197-automate-video-voiceover-and-subtitles-with-whisper-openai-tts-and-ffmpeg/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create comedic marketing reels with Sora2, OpenAI & auto-post to social media | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/10786-create-comedic-marketing-reels-with-sora2-openai-and-auto-post-to-social-media/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Find top-performing Instagram Reels & save insights to Notion with Gemini & Apify | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/5795-find-top-performing-instagram-reels-and-save-insights-to-notion-with-gemini-and-apify/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Clone viral TikTok & Instagram reels with Apify and Gemini 2.5 Pro | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/6104-clone-viral-tiktok-and-instagram-reels-with-apify-and-gemini-25-pro/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Convert natural language to video JSON prompts with GPT and Gemini for Veo 3 | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/6832-convert-natural-language-to-video-json-prompts-with-gpt-and-gemini-for-veo-3/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Auto-create & post social media reels with Google Veo-3 AI and GPT | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/7287-auto-create-and-post-social-media-reels-with-google-veo-3-ai-and-gpt/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Multimodal Slack AI assistant with voice, image & video processing | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/9149-multimodal-slack-ai-assistant-with-voice-image-and-video-processing/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Transforming scripts into engaging Instagram Reels with Blotato: featuring unique human review | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/9858-transforming-scripts-into-engaging-instagram-reels-with-blotato-featuring-unique-human-review/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Automate podcast creation with GPT, Claude & Eleven Labs text-to-speech | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/10051-automate-podcast-creation-with-gpt-claude-and-eleven-labs-text-to-speech/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Automate Facebook reels publishing with Google Sheets and Drive | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/10122-automate-facebook-reels-publishing-with-google-sheets-and-drive/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "FFmpeg.wasm: What Is It and How to Use It — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/ffmpeg-wasm/",
+      "level": 2,
+      "author": "Shotstack"
+    },
+    {
+      "title": "Generate multispeaker podcast 🎙️ with AI natural-sounding 🤖🧠 & Google Sheets | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/2927-generate-multispeaker-podcast-with-ai-natural-sounding-and-google-sheets/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Convert Form Inputs to Cinematic Videos with GPT-4, Dumpling AI & ElevenLabs Audio | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/5393-convert-form-inputs-to-cinematic-videos-with-gpt-4-dumpling-ai-and-elevenlabs-audio/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Merge videos using the Edit API — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/merge-video-api/",
+      "level": 2,
+      "author": "Shotstack"
+    },
+    {
+      "title": "Upload & rename videos to Google Drive via Apps Script from URL | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/3815-upload-and-rename-videos-to-google-drive-via-apps-script-from-url/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Instagram reels creation with GPT-4o-mini and Sisif.ai | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/5452-instagram-reels-creation-with-gpt-4o-mini-and-sisifai/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Convert YouTube videos into SEO blog posts with GPT-4o, Dumpling AI, and Flux | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/3531-convert-youtube-videos-into-seo-blog-posts-with-gpt-4o-dumpling-ai-and-flux/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "AI video automation engine - generate & publish YT shorts with Veo-3 or Sora 2 | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/8429-ai-video-automation-engine-generate-and-publish-yt-shorts-with-veo-3-or-sora-2/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create viral videos from reference images with VIDU & upload to YouTube/TikTok | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/8709-create-viral-videos-from-reference-images-with-vidu-and-upload-to-youtubetiktok/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Generate AI videos with Sora2 Pro, save to Google Drive and upload to YouTube | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/9576-generate-ai-videos-with-sora2-pro-save-to-google-drive-and-upload-to-youtube/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create YouTube videos daily from Google Sheets using MagicHour + Gemini | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/9843-create-youtube-videos-daily-from-google-sheets-using-magichour-gemini/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Generate Funny AI Videos with Sora 2 and Auto-Publish to TikTok | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/10212-generate-funny-ai-videos-with-sora-2-and-auto-publish-to-tiktok/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Generate AI short-form videos with Creatomate, ElevenLabs & Pexels Stock | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/10308-generate-ai-short-form-videos-with-creatomate-elevenlabs-and-pexels-stock/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Generate UGC video ads from product images with Kie.ai Sora 2 + Tavily Research | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/10536-generate-ugc-video-ads-from-product-images-with-kieai-sora-2-tavily-research/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Generate Viral AI Motion Video 🤣🤖 using Kling 2.6 Kie AI & Auto-Post to TikTok | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/13888-generate-viral-ai-motion-video-using-kling-26-kie-ai-and-auto-post-to-tiktok/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Find and render podcast/video clips from transcripts with Google Drive and OpenAI | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/19506-find-and-render-podcastvideo-clips-from-transcripts-with-google-drive-and-openai/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create LinkedIn videos, X teasers and OG images from blog RSS with OpenAI and Zvid | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/20181-create-linkedin-videos-x-teasers-and-og-images-from-blog-rss-with-openai-and-zvid/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create event promo and countdown videos from Google Sheets or Eventbrite with Zvid | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/20198-create-event-promo-and-countdown-videos-from-google-sheets-or-eventbrite-with-zvid/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create email-approved product videos from photos with GenMagic and Google Sheets | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/22967-create-email-approved-product-videos-from-photos-with-genmagic-and-google-sheets/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Find top keywords for Youtube and Google and store them in NocoDB | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/2884-find-top-keywords-for-youtube-and-google-and-store-them-in-nocodb/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Auto-generate AI videos and publish to YouTube with Gemini, KIE AI & Blotato | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/10859-auto-generate-ai-videos-and-publish-to-youtube-with-gemini-kie-ai-and-blotato/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Generate & publish AI videos with Sora 2, Veo 3.1, Gemini & Blotato | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/11276-generate-and-publish-ai-videos-with-sora-2-veo-31-gemini-and-blotato/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Text-to-video generator & social media publisher with Fal.ai and Telegram approval | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/12128-text-to-video-generator-and-social-media-publisher-with-falai-and-telegram-approval/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create AI product video ad Shorts from Telegram photos with OpenAI and AtlasCloud | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/17058-create-ai-product-video-ad-shorts-from-telegram-photos-with-openai-and-atlascloud/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Generate vertical product video ads with OpenAI, Groq, Google Drive and JSON2Video | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/20177-generate-vertical-product-video-ads-with-openai-groq-google-drive-and-json2video/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create Veo 3.1 short-form videos from Telegram with Gemini and PostWire | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/20395-create-veo-31-short-form-videos-from-telegram-with-gemini-and-postwire/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create episodic Seedance 2.5 TikTok shorts with GPT-6 and Replicate | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/21079-create-episodic-seedance-25-tiktok-shorts-with-gpt-6-and-replicate/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "How to Create Real Estate Listing Videos using n8n - Creatomate",
+      "type": "Course",
+      "url": "https://creatomate.com/blog/how-to-create-real-estate-listing-videos-using-n8n",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "How to Create Product Videos for Shopify using n8n - Creatomate",
+      "type": "Course",
+      "url": "https://creatomate.com/blog/how-to-create-product-videos-for-shopify-using-n8n",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "How to Create Real Estate Listing Videos with Make.com - Creatomate",
+      "type": "Course",
+      "url": "https://creatomate.com/blog/how-to-create-real-estate-listing-videos-with-make",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "How To Create Prospecting Videos For Sales Outreach In Bulk - Creatomate",
+      "type": "Course",
+      "url": "https://creatomate.com/blog/how-to-create-prospecting-videos-for-sales-outreach-in-bulk",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "How to Automatically Create YouTube Shorts with n8n - Creatomate",
+      "type": "Course",
+      "url": "https://creatomate.com/blog/how-to-automatically-create-youtube-shorts-with-n8n",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "How to Automatically Turn Blogs and Articles into Videos using AI - Creatomate",
+      "type": "Course",
+      "url": "https://creatomate.com/blog/how-to-automatically-turn-blogs-and-articles-into-videos-using-ai",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "How to Build a Video Editor in JavaScript - Creatomate",
+      "type": "Course",
+      "url": "https://creatomate.com/blog/how-to-build-a-video-editor-in-javascript",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "How to Create AI-Generated Shorts with GPT Image and n8n - Creatomate",
+      "type": "Course",
+      "url": "https://creatomate.com/blog/how-to-create-ai-generated-shorts-with-gpt-image-and-n8n",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "How to Create AI-Generated Videos in Bulk - Creatomate",
+      "type": "Course",
+      "url": "https://creatomate.com/blog/how-to-create-ai-generated-videos-in-bulk",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "How to Create AI-Generated Videos using ChatGPT and Make.com - Creatomate",
+      "type": "Course",
+      "url": "https://creatomate.com/blog/how-to-create-ai-generated-videos-using-chatgpt-and-make",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "How to Create and Edit Video with PHP - Creatomate",
+      "type": "Course",
+      "url": "https://creatomate.com/blog/how-to-create-and-edit-video-with-php",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "How to Bulk-Create Shorts, Stories, & Reel Videos with ChatGPT - Creatomate",
+      "type": "Course",
+      "url": "https://creatomate.com/blog/how-to-create-videos-using-chatgpt",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "How to Create Videos using Text-to-Speech AI and Zapier - Creatomate",
+      "type": "Course",
+      "url": "https://creatomate.com/blog/how-to-create-videos-using-text-to-speech-ai-and-zapier",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "How to Create AI Voiceover Videos with n8n - Creatomate",
+      "type": "Course",
+      "url": "https://creatomate.com/blog/how-to-create-videos-with-ai-voice-overs-using-n8n",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "How to Create Videos with AI Voice Overs using Zapier - Creatomate",
+      "type": "Course",
+      "url": "https://creatomate.com/blog/how-to-create-videos-with-ai-voice-overs-using-zapier",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "How to Create AI Voice Over Videos using an API - Creatomate",
+      "type": "Course",
+      "url": "https://creatomate.com/blog/how-to-create-voice-over-videos-using-an-api",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "How to Generate Videos from JSON using an API - Creatomate",
+      "type": "Course",
+      "url": "https://creatomate.com/blog/how-to-generate-videos-from-json-using-an-api",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "How to use AI to Automate Videos for Shorts, Stories, and Reels - Creatomate",
+      "type": "Course",
+      "url": "https://creatomate.com/blog/how-to-use-ai-to-automate-videos-for-shorts-stories-and-reels",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "TikTok Automation: How to Create TikTok Videos using AI - Creatomate",
+      "type": "Course",
+      "url": "https://creatomate.com/blog/tiktok-automation-how-to-create-tiktok-videos-using-ai",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "Using Node.js to Generate Instagram, YouTube, or TikTok Videos - Creatomate",
+      "type": "Course",
+      "url": "https://creatomate.com/blog/use-nodejs-to-generate-instagram-youtube-or-tiktok-videos",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "Using ChatGPT's API to Auto-Create Social Media Videos by Code - Creatomate",
+      "type": "Course",
+      "url": "https://creatomate.com/blog/using-chatgpt-api-to-auto-create-social-media-videos-by-code",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "Video Automation: 3 Ways to Automate your Video Creation - Creatomate",
+      "type": "Course",
+      "url": "https://creatomate.com/blog/video-automation-3-ways-to-automate-video-creation",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "How to Create Videos from JSON using n8n - Creatomate",
+      "type": "Course",
+      "url": "https://creatomate.com/blog/how-to-create-videos-from-json-using-n8n",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "How to Create Videos from New RSS Feed Items using Zapier - Creatomate",
+      "type": "Course",
+      "url": "https://creatomate.com/blog/how-to-create-videos-from-new-rss-feed-items-using-zapier",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "How to Create Videos with AI Voice Overs using Node.js - Creatomate",
+      "type": "Course",
+      "url": "https://creatomate.com/blog/how-to-create-videos-with-ai-voice-overs-using-nodejs",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "How to Create Videos with AI Voice Overs using Python - Creatomate",
+      "type": "Course",
+      "url": "https://creatomate.com/blog/how-to-create-videos-with-ai-voice-overs-using-python",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "How to Create Videos with DALL·E Images using Make.com - Creatomate",
+      "type": "Course",
+      "url": "https://creatomate.com/blog/how-to-create-videos-with-dalle-images-using-make.com",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "How to Create Year-in-Review Videos with n8n - Creatomate",
+      "type": "Course",
+      "url": "https://creatomate.com/blog/how-to-create-year-in-review-videos-with-n8n",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "How to Turn Customer Reviews into Videos with n8n - Creatomate",
+      "type": "Course",
+      "url": "https://creatomate.com/blog/how-to-turn-customer-reviews-into-videos-with-n8n",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "How to Turn Text Into Videos using AI and Zapier - Creatomate",
+      "type": "Course",
+      "url": "https://creatomate.com/blog/how-to-turn-text-into-videos-using-ai-and-zapier",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "How to Use Stable Diffusion to Create Videos with Zapier - Creatomate",
+      "type": "Course",
+      "url": "https://creatomate.com/blog/how-to-use-stable-diffusion-to-create-videos-with-zapier",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "How to Automate Daily Quote Videos with n8n - Creatomate",
+      "type": "Course",
+      "url": "https://creatomate.com/blog/how-to-automate-daily-quote-videos-with-n8n",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "How to Automatically Crop & Resize Videos using Zapier - Creatomate",
+      "type": "Course",
+      "url": "https://creatomate.com/blog/how-to-automatically-crop-resize-videos-using-zapier",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "How to Automatically Trim Videos using Zapier - Creatomate",
+      "type": "Course",
+      "url": "https://creatomate.com/blog/how-to-automatically-trim-videos-using-zapier",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "How to Create Instagram Reels in Bulk - Creatomate",
+      "type": "Course",
+      "url": "https://creatomate.com/blog/how-to-batch-create-and-post-instagram-reels-using-make",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "How to Create Customer Review Videos using an API - Creatomate",
+      "type": "Course",
+      "url": "https://creatomate.com/blog/how-to-create-customer-review-videos-using-an-api",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "How to Create Many Videos in Bulk using a Spreadsheet - Creatomate",
+      "type": "Course",
+      "url": "https://creatomate.com/blog/how-to-create-many-videos-in-bulk-using-a-spreadsheet",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "How to Create Videos with Airtable - Creatomate",
+      "type": "Course",
+      "url": "https://creatomate.com/blog/how-to-create-videos-with-airtable",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "How to Create Year-in-Review Videos with Make.com - Creatomate",
+      "type": "Course",
+      "url": "https://creatomate.com/blog/how-to-create-year-in-review-videos-with-make",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "How to Send Personalized Videos by Email with Make.com - Creatomate",
+      "type": "Course",
+      "url": "https://creatomate.com/blog/how-to-send-personalized-videos-by-email-with-make",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "How to Send Personalized Videos by Email with n8n - Creatomate",
+      "type": "Course",
+      "url": "https://creatomate.com/blog/how-to-send-personalized-videos-by-email-with-n8n",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "How to Use AI Images from DALL·E to Create Videos with Zapier - Creatomate",
+      "type": "Course",
+      "url": "https://creatomate.com/blog/how-to-use-ai-images-from-dalle-to-create-videos-with-zapier",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "How to Use Stock Videos and Photos from Pexels with Zapier - Creatomate",
+      "type": "Course",
+      "url": "https://creatomate.com/blog/how-to-use-stock-videos-and-photos-from-pexels-with-zapier",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "How to Create Videos from JSON - Creatomate",
+      "type": "Course",
+      "url": "https://creatomate.com/blog/json-to-video-how-to-create-videos-from-json",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "Using AI and Automation to Create Social Media Videos Every Day - Creatomate",
+      "type": "Course",
+      "url": "https://creatomate.com/blog/using-ai-and-automation-to-create-social-media-videos-every-day",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "How to Automatically Merge Videos using Zapier - Creatomate",
+      "type": "Course",
+      "url": "https://creatomate.com/blog/how-to-automatically-merge-videos-using-zapier",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "How to Batch-Create Videos for Shorts, Stories, and Reels - Creatomate",
+      "type": "Course",
+      "url": "https://creatomate.com/blog/how-to-batch-create-videos-for-shorts-stories-and-reels",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "How To Create E-commerce Product Videos In Bulk - Creatomate",
+      "type": "Course",
+      "url": "https://creatomate.com/blog/how-to-create-e-commerce-product-videos-in-bulk",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "How To Create Personalized Videos At Scale - Creatomate",
+      "type": "Course",
+      "url": "https://creatomate.com/blog/how-to-create-personalized-videos-at-scale",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "How to Create TikTok Videos in Bulk - Creatomate",
+      "type": "Course",
+      "url": "https://creatomate.com/blog/how-to-create-tiktok-videos-in-bulk",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "How to Create Twitter Videos using Zapier and (Google) Forms - Creatomate",
+      "type": "Course",
+      "url": "https://creatomate.com/blog/how-to-create-twitter-videos-using-zapier-and-google-forms",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "How to Create Video Slideshows using Zapier - Creatomate",
+      "type": "Course",
+      "url": "https://creatomate.com/blog/how-to-create-video-slideshows-using-zapier",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "How To Create Videos From Google Spreadsheets - Creatomate",
+      "type": "Course",
+      "url": "https://creatomate.com/blog/how-to-create-videos-from-google-spreadsheets",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "How To Create Videos From Images Using Zapier - Creatomate",
+      "type": "Course",
+      "url": "https://creatomate.com/blog/how-to-create-videos-from-images-using-zapier",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "How to Create YouTube Shorts in Bulk - Creatomate",
+      "type": "Course",
+      "url": "https://creatomate.com/blog/how-to-create-youtube-shorts-in-bulk",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "How to Generate Subtitles using Whisper and Zapier - Creatomate",
+      "type": "Course",
+      "url": "https://creatomate.com/blog/how-to-generate-subtitles-using-whisper-and-zapier",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "How to Turn Podcast Clips into Short Videos with n8n - Creatomate",
+      "type": "Course",
+      "url": "https://creatomate.com/blog/how-to-turn-podcast-clips-into-short-videos-with-n8n",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "How to Tweet a Video for New WordPress Posts using Zapier - Creatomate",
+      "type": "Course",
+      "url": "https://creatomate.com/blog/how-to-tweet-a-video-for-new-wordpress-posts-using-zapier",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "How to Crop a Video to a Specific Width and Height using FFmpeg - Creatomate",
+      "type": "Course",
+      "url": "https://creatomate.com/blog/how-to-crop-a-video-to-a-specific-width-and-height-using-ffmpeg",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "How to Generate Marketing Videos using a Simple Form - Creatomate",
+      "type": "Course",
+      "url": "https://creatomate.com/blog/how-to-generate-marketing-videos-using-a-simple-form",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "How to Transcribe Video & Audio Files using Whisper and Make - Creatomate",
+      "type": "Course",
+      "url": "https://creatomate.com/blog/how-to-transcribe-video-and-audio-files-using-whisper-and-make",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "Auto-Generate Videos & Images in Multiple Languages with Zapier - Creatomate",
+      "type": "Course",
+      "url": "https://creatomate.com/blog/auto-generate-videos-and-images-in-multiple-languages-with-zapier",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "How to Create Videos with AI Voice Overs using Make.com - Creatomate",
+      "type": "Course",
+      "url": "https://creatomate.com/blog/create-videos-with-voice-overs-using-text-to-speech-ai-and-make",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "How to Auto-Create Dynamic Videos from Images using n8n - Creatomate",
+      "type": "Course",
+      "url": "https://creatomate.com/blog/how-to-auto-create-dynamic-videos-from-images-using-n8n",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "How to Auto-Generate Faceless Shorts with ChatGPT and n8n - Creatomate",
+      "type": "Course",
+      "url": "https://creatomate.com/blog/how-to-auto-generate-faceless-shorts-with-chatgpt-and-n8n",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "How to Auto-Generate Social Media Videos from Customer Reviews - Creatomate",
+      "type": "Course",
+      "url": "https://creatomate.com/blog/how-to-auto-generate-social-media-videos-from-customer-reviews",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "How to Automate YouTube Shorts with AI-Generated Videos - Creatomate",
+      "type": "Course",
+      "url": "https://creatomate.com/blog/how-to-automate-youtube-shorts-with-ai-generated-videos",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "How to Automatically Convert Text to Video using AI and Make.com - Creatomate",
+      "type": "Course",
+      "url": "https://creatomate.com/blog/how-to-automatically-convert-text-to-video-using-ai-and-make.com",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "Auto-Generate Subtitles Using Node.js and AWS Transcribe - Creatomate",
+      "type": "Course",
+      "url": "https://creatomate.com/blog/add-captions-to-video-using-node-js-and-aws-transcribe",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "How to Automate Video Creation with Make.com - Creatomate",
+      "type": "Course",
+      "url": "https://creatomate.com/blog/how-to-automate-video-creation-with-make",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "How to Automate Video Creation with Zapier - Creatomate",
+      "type": "Course",
+      "url": "https://creatomate.com/blog/how-to-automate-video-creation-with-zapier",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "How to Automatically Add Subtitles to Videos with n8n - Creatomate",
+      "type": "Course",
+      "url": "https://creatomate.com/blog/how-to-automatically-add-subtitles-to-videos-with-n8n",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "How to Automatically Create & Post YouTube Shorts using Zapier - Creatomate",
+      "type": "Course",
+      "url": "https://creatomate.com/blog/how-to-automatically-create-and-post-youtube-shorts-using-zapier",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "Automatically Create & Post Instagram Reels using Make - Creatomate",
+      "type": "Course",
+      "url": "https://creatomate.com/blog/automatically-create-and-post-instagram-reels-using-make",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "How to Auto-Generate and Post Quote Videos on Instagram - Creatomate",
+      "type": "Course",
+      "url": "https://creatomate.com/blog/how-to-auto-generate-and-post-quote-videos-for-social-media",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "How To Auto-Generate And Send Prospecting Videos Using Zapier - Creatomate",
+      "type": "Course",
+      "url": "https://creatomate.com/blog/how-to-auto-generate-and-send-prospecting-videos-using-zapier",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "How to Auto-Generate Videos using Google Sheets and Zapier - Creatomate",
+      "type": "Course",
+      "url": "https://creatomate.com/blog/how-to-auto-generate-videos-using-google-sheets-and-zapier",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "How to Automate Video Generation using an API - Creatomate",
+      "type": "Course",
+      "url": "https://creatomate.com/blog/how-to-automate-video-generation-using-an-api",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "How to Automate Video Generation with Python - Creatomate",
+      "type": "Course",
+      "url": "https://creatomate.com/blog/how-to-automate-video-generation-with-python",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "How to Automatically Add Subtitles to Videos using Make - Creatomate",
+      "type": "Course",
+      "url": "https://creatomate.com/blog/how-to-automatically-add-subtitles-to-videos-using-make",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "How to Automatically Add Subtitles to Videos using Zapier - Creatomate",
+      "type": "Course",
+      "url": "https://creatomate.com/blog/how-to-automatically-add-subtitles-to-videos-using-zapier",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "How to Automatically Create and Post TikTok Videos using Zapier - Creatomate",
+      "type": "Course",
+      "url": "https://creatomate.com/blog/how-to-automatically-create-and-post-tiktok-videos-using-zapier",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "How to Create Real Estate Listing Videos in Bulk - Creatomate",
+      "type": "Course",
+      "url": "https://creatomate.com/blog/how-to-automatically-create-real-estate-listing-videos",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "How to Automatically Create TikTok Videos using Make.com - Creatomate",
+      "type": "Course",
+      "url": "https://creatomate.com/blog/how-to-automatically-create-tiktok-videos-using-make",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "How to Automatically Create YouTube Shorts using Make - Creatomate",
+      "type": "Course",
+      "url": "https://creatomate.com/blog/how-to-automatically-create-youtube-shorts-using-make",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "Automate Creating Videos using Spreadsheets and Zapier - Creatomate",
+      "type": "Course",
+      "url": "https://creatomate.com/blog/automate-creating-videos-using-spreadsheets-and-zapier",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "How to Add Subtitles to Social Media Videos in Bulk - Creatomate",
+      "type": "Course",
+      "url": "https://creatomate.com/blog/how-to-add-subtitles-to-social-media-videos-in-bulk",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "How to Auto-Caption New Google Drive Videos with n8n - Creatomate",
+      "type": "Course",
+      "url": "https://creatomate.com/blog/how-to-auto-caption-new-google-drive-videos-with-n8n",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "How To Auto-Create Ecommerce Product Videos Using Zapier - Creatomate",
+      "type": "Course",
+      "url": "https://creatomate.com/blog/how-to-auto-create-e-commerce-product-videos-using-zapier",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "How To Auto-Create Personalized Videos Using Zapier - Creatomate",
+      "type": "Course",
+      "url": "https://creatomate.com/blog/how-to-auto-create-personalized-videos-using-zapier",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "How To Auto-Create Real Estate Listing Videos Using Zapier - Creatomate",
+      "type": "Course",
+      "url": "https://creatomate.com/blog/how-to-auto-create-real-estate-listing-videos-using-zapier",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "How to Auto-Post Tweets as Instagram Videos - Creatomate",
+      "type": "Course",
+      "url": "https://creatomate.com/blog/how-to-auto-post-tweets-as-instagram-videos",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "How to Automate Video Creation with Pabbly - Creatomate",
+      "type": "Course",
+      "url": "https://creatomate.com/blog/how-to-automate-video-creation-with-pabbly",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "How to Automatically Add Subtitles to Videos using an API - Creatomate",
+      "type": "Course",
+      "url": "https://creatomate.com/blog/how-to-automatically-add-subtitles-to-videos-using-an-api",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "How to Automatically Add Subtitles to Videos with Python - Creatomate",
+      "type": "Course",
+      "url": "https://creatomate.com/blog/how-to-automatically-add-subtitles-to-videos-with-python",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "How to Automatically Add Watermarks to Videos with Zapier - Creatomate",
+      "type": "Course",
+      "url": "https://creatomate.com/blog/how-to-automatically-add-watermarks-to-videos-with-zapier",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "How to Automatically Create and Post Social Media Videos with Zapier - Creatomate",
+      "type": "Course",
+      "url": "https://creatomate.com/blog/how-to-automatically-create-and-post-social-media-videos-with-zapier",
+      "level": 2,
+      "author": "Creatomate"
+    },
+    {
+      "title": "Create voiced real estate tour videos from CSV listings with Claude and Shotstack | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/22657-create-voiced-real-estate-tour-videos-from-csv-listings-with-claude-and-shotstack/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create consistent character story videos with GenMagic, JSON2Video and Sheets | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/22846-create-consistent-character-story-videos-with-genmagic-json2video-and-sheets/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create bulk Shopify video ad variants with OpenAI and Creatomate | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/24676-create-bulk-shopify-video-ad-variants-with-openai-and-creatomate/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create vertical clips from video links with Apify, Google Drive, Sheets and Slack | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/26151-create-vertical-clips-from-video-links-with-apify-google-drive-sheets-and-slack/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create vertical product video ads from one photo with DeepSeek and Seedance | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/26659-create-vertical-product-video-ads-from-one-photo-with-deepseek-and-seedance/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create narrated KPI summary videos from reports with Claude Opus and Shotstack | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/22550-create-narrated-kpi-summary-videos-from-reports-with-claude-opus-and-shotstack/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Transcribe video and podcast links to Google Sheets with Apify | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/22572-transcribe-video-and-podcast-links-to-google-sheets-with-apify/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Generate photo or text to video clips with sound using forms and Free Image to Video | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/22626-generate-photo-or-text-to-video-clips-with-sound-using-forms-and-free-image-to-video/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Remix winning Meta ads into weekly image and video creatives with Groq and Kie.ai | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/22867-remix-winning-meta-ads-into-weekly-image-and-video-creatives-with-groq-and-kieai/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Save YouTube transcripts to Google Sheets with Apify | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/23388-save-youtube-transcripts-to-google-sheets-with-apify/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Save YouTube video transcripts to Data Tables with yTranscript AI | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/23425-save-youtube-video-transcripts-to-data-tables-with-ytranscript-ai/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create UGC-style product videos from Google Sheets with NanoBanana Pro and Veo | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/23460-create-ugc-style-product-videos-from-google-sheets-with-nanobanana-pro-and-veo/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Transcribe short videos from TikTok and Instagram Reels to Google Sheets with Apify | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/23511-transcribe-short-videos-from-tiktok-and-instagram-reels-to-google-sheets-with-apify/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Generate UGC promo videos with Claude Sonnet and kie.ai, reviewed in Telegram | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/24721-generate-ugc-promo-videos-with-claude-sonnet-and-kieai-reviewed-in-telegram/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Extract social video transcripts to Google Sheets with Apify | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/24734-extract-social-video-transcripts-to-google-sheets-with-apify/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create product promo videos from photos with Gemini, OpenRouter and Kie.ai | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/25142-create-product-promo-videos-from-photos-with-gemini-openrouter-and-kieai/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Generate photo and text videos in Telegram with Glasna Veo and Kling | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/27100-generate-photo-and-text-videos-in-telegram-with-glasna-veo-and-kling/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create narrated Google Slides videos with Gemini TTS, Shotstack, Slack, and Drive | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/21744-create-narrated-google-slides-videos-with-gemini-tts-shotstack-slack-and-drive/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create and review AI short videos from Google Sheets with OpenAI, fal.ai, and Creatomate | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/21767-create-and-review-ai-short-videos-from-google-sheets-with-openai-falai-and-creatomate/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create reviewed product video variants with Seedance, Creatomate and OpenAI | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/21774-create-reviewed-product-video-variants-with-seedance-creatomate-and-openai/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create reviewed AI product video ads with OpenAI, Shotstack and Google Sheets | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/21948-create-reviewed-ai-product-video-ads-with-openai-shotstack-and-google-sheets/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Turn podcast episodes into captioned YouTube shorts with Klap and OpenAI | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/21949-turn-podcast-episodes-into-captioned-youtube-shorts-with-klap-and-openai/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create narrated faceless YouTube Shorts with OpenAI, FLUX, Kling and ElevenLabs | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/21952-create-narrated-faceless-youtube-shorts-with-openai-flux-kling-and-elevenlabs/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create and review multilingual avatar video campaigns with HeyGen and OpenAI | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/21954-create-and-review-multilingual-avatar-video-campaigns-with-heygen-and-openai/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Send deduplicated YouTube voice digests with Apify, DeepSeek, ElevenLabs, Telegram, and Sheets | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/22002-send-deduplicated-youtube-voice-digests-with-apify-deepseek-elevenlabs-telegram-and-sheets/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create and approve WordPress articles and social videos with Airtable, OpenAI, Tavily, Gmail, Facebook and Instagram | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/22046-create-and-approve-wordpress-articles-and-social-videos-with-airtable-openai-tavily-gmail-facebook-and-instagram/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create faceless YouTube Shorts in any language with GenMagic AI | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/22097-create-faceless-youtube-shorts-in-any-language-with-genmagic-ai/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create 60-second blog summary videos with OpenRouter, ElevenLabs, and Zvid | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/22175-create-60-second-blog-summary-videos-with-openrouter-elevenlabs-and-zvid/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create UGC video ad variants from Google Sheets with GenMagic and Gmail | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/22251-create-ugc-video-ad-variants-from-google-sheets-with-genmagic-and-gmail/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create vertical faceless Shorts with GenMagic clips and JSON2Video voiceover and captions | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/22279-create-vertical-faceless-shorts-with-genmagic-clips-and-json2video-voiceover-and-captions/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create short social clips from long videos with Opus Clip, Airtable, Cloudinary, and Buffer | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/22146-create-short-social-clips-from-long-videos-with-opus-clip-airtable-cloudinary-and-buffer/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create form-based video requests with EmpirioLabs AI, Gmail and Google Drive | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/22306-create-form-based-video-requests-with-empiriolabs-ai-gmail-and-google-drive/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Generate AI videos with sound from a form using the Movoa API | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/22382-generate-ai-videos-with-sound-from-a-form-using-the-movoa-api/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Add burned-in video captions with forms and the Video Subtitle API | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/20987-add-burned-in-video-captions-with-forms-and-the-video-subtitle-api/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create 32-second AI video Shorts from RSS blog posts with Claude and Shotstack | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/21120-create-32-second-ai-video-shorts-from-rss-blog-posts-with-claude-and-shotstack/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create beat-synced AI promo shorts from CSV with Claude Opus and Shotstack | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/21122-create-beat-synced-ai-promo-shorts-from-csv-with-claude-opus-and-shotstack/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Save Rumble video transcripts to Google Sheets with FetchGoblin | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/20927-save-rumble-video-transcripts-to-google-sheets-with-fetchgoblin/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create TikTok Shop product videos with Seedance 2.5, OpenAI, and SocialRobot | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/20932-create-tiktok-shop-product-videos-with-seedance-25-openai-and-socialrobot/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Find outlier YouTube videos and Shorts in your niche without an API key | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/20956-find-outlier-youtube-videos-and-shorts-in-your-niche-without-an-api-key/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create Shopify product video ads from new products with OpenAI and Sisif | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/21007-create-shopify-product-video-ads-from-new-products-with-openai-and-sisif/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Save YouTube transcripts to Google Sheets using Apify | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/21059-save-youtube-transcripts-to-google-sheets-using-apify/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Generate Seedance 2.5 AI videos from a form with the emaki API | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/21064-generate-seedance-25-ai-videos-from-a-form-with-the-emaki-api/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create short social videos from Google Drive photos with Gemini and Hailuo | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/21141-create-short-social-videos-from-google-drive-photos-with-gemini-and-hailuo/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Repurpose YouTube videos into social posts and thumbnails with OpenAI | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/19369-repurpose-youtube-videos-into-social-posts-and-thumbnails-with-openai/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create balanced quiz videos and answer packs with Google Sheets and Zvid | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/20486-create-balanced-quiz-videos-and-answer-packs-with-google-sheets-and-zvid/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create narrated KPI exception videos and action registers with Zvid and Google Sheets | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/20487-create-narrated-kpi-exception-videos-and-action-registers-with-zvid-and-google-sheets/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create daily outdoor booking call-sheet videos with Open-Meteo and Zvid | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/20488-create-daily-outdoor-booking-call-sheet-videos-with-open-meteo-and-zvid/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create verified sports recap videos with TheSportsDB and Zvid | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/20489-create-verified-sports-recap-videos-with-thesportsdb-and-zvid/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Edit, clip and dub Telegram videos with Renderster, OpenAI and Google Sheets | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/20829-edit-clip-and-dub-telegram-videos-with-renderster-openai-and-google-sheets/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create narrated faceless Shorts from any topic with the Muse API and Google Drive | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/21207-create-narrated-faceless-shorts-from-any-topic-with-the-muse-api-and-google-drive/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Fix broken YouTube description links and offers with Claude, Google Sheets and Slack | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/21673-fix-broken-youtube-description-links-and-offers-with-claude-google-sheets-and-slack/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create studio product videos from 3 photos with OpenAI, fal.ai and YouTube | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/19349-create-studio-product-videos-from-3-photos-with-openai-falai-and-youtube/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create and publish UGC social videos from Telegram with OpenAI, VEO3, and Blotato | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/19416-create-and-publish-ugc-social-videos-from-telegram-with-openai-veo3-and-blotato/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Batch-generate Veo 3.1 videos and Nano Banana Pro images from Google Sheets with Google Flow | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/19991-batch-generate-veo-31-videos-and-nano-banana-pro-images-from-google-sheets-with-google-flow/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Generate text-to-video clips and save MP4 files with Seadanse | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/20029-generate-text-to-video-clips-and-save-mp4-files-with-seadanse/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create UGC ad videos from Telegram briefs with OpenAI, Perplexity, and Kie AI | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/20472-create-ugc-ad-videos-from-telegram-briefs-with-openai-perplexity-and-kie-ai/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create batch faceless video voice-overs with Google Gemini and Telegram | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/20491-create-batch-faceless-video-voice-overs-with-google-gemini-and-telegram/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create Telegram video briefs with OpenRouter GPT-4.1 and Zvid | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/20676-create-telegram-video-briefs-with-openrouter-gpt-41-and-zvid/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create customer year-in-review videos with Claude Opus and Shotstack | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/21462-create-customer-year-in-review-videos-with-claude-opus-and-shotstack/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create would you rather shorts for faceless channels with Claude Opus and Shotstack | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/21463-create-would-you-rather-shorts-for-faceless-channels-with-claude-opus-and-shotstack/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create narrated faceless story shorts with Claude Opus and Shotstack | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/21464-create-narrated-faceless-story-shorts-with-claude-opus-and-shotstack/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create ASMR food videos from dish photos with Kling, OpenAI, and SocialRobot | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/21488-create-asmr-food-videos-from-dish-photos-with-kling-openai-and-socialrobot/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create Etsy-style unboxing videos from product photos with Kling 3.0, OpenAI and SocialRobot | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/21558-create-etsy-style-unboxing-videos-from-product-photos-with-kling-30-openai-and-socialrobot/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Find and qualify YouTube creators with Glasser, Claude, and Google Sheets | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/21632-find-and-qualify-youtube-creators-with-glasser-claude-and-google-sheets/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Generate short-form video scripts and render 9:16 clips with OpenAI and Creatomate | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/21716-generate-short-form-video-scripts-and-render-916-clips-with-openai-and-creatomate/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create proposal recap videos from Google Sheets or webhooks with Zvid | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/20076-create-proposal-recap-videos-from-google-sheets-or-webhooks-with-zvid/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create personalized no-show rebooking videos with Google Sheets and Zvid | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/20077-create-personalized-no-show-rebooking-videos-with-google-sheets-and-zvid/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create captioned podcast audiogram clips with Zvid, ElevenLabs, and OpenRouter | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/20096-create-captioned-podcast-audiogram-clips-with-zvid-elevenlabs-and-openrouter/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create captioned vertical video highlights with Zvid, ElevenLabs and OpenRouter | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/20180-create-captioned-vertical-video-highlights-with-zvid-elevenlabs-and-openrouter/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create UGC video ads with Google Flow Omni 1.1 Flash via useapi.net | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/20392-create-ugc-video-ads-with-google-flow-omni-11-flash-via-useapinet/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Merge video clips, voiceover, and captions into an MP4 with Apify | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/20412-merge-video-clips-voiceover-and-captions-into-an-mp4-with-apify/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create reviewed process videos with OpenAI TTS and schedule via Metricool | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/20439-create-reviewed-process-videos-with-openai-tts-and-schedule-via-metricool/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create Veo 3.1 social videos from Google Sheets with Gemini and PostWire | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/20251-create-veo-31-social-videos-from-google-sheets-with-gemini-and-postwire/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create real estate listing videos with Google Sheets, Airtable and Zvid | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/20261-create-real-estate-listing-videos-with-google-sheets-airtable-and-zvid/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create weekly restaurant specials videos with Google Sheets and Zvid | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/20264-create-weekly-restaurant-specials-videos-with-google-sheets-and-zvid/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create daily workout-of-the-day videos from Google Sheets with Zvid | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/20265-create-daily-workout-of-the-day-videos-from-google-sheets-with-zvid/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create and post real estate listing videos with Airtable, OpenAI, and Orshot | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/20306-create-and-post-real-estate-listing-videos-with-airtable-openai-and-orshot/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Generate UGC e-commerce video ads with GPT-4o Vision, Gemini 2.5 Pro and Sora 2 | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/20367-generate-ugc-e-commerce-video-ads-with-gpt-4o-vision-gemini-25-pro-and-sora-2/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Burn in captions for video URLs or files with CaptionPipe | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/19538-burn-in-captions-for-video-urls-or-files-with-captionpipe/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create daily quote videos from Google Sheets with Zvid | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/19632-create-daily-quote-videos-from-google-sheets-with-zvid/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create and publish short video clips with Reap, OpenAI, Instagram, YouTube, TikTok | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/19709-create-and-publish-short-video-clips-with-reap-openai-instagram-youtube-tiktok/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create Reddit-style story videos from text or Reddit with OpenRouter, ElevenLabs, and Zvid | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/19751-create-reddit-style-story-videos-from-text-or-reddit-with-openrouter-elevenlabs-and-zvid/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create weekly RSS news roundup videos with Zvid, ElevenLabs, and OpenRouter | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/19762-create-weekly-rss-news-roundup-videos-with-zvid-elevenlabs-and-openrouter/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create vertical product promo videos from Google Sheets or Shopify with Zvid | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/19763-create-vertical-product-promo-videos-from-google-sheets-or-shopify-with-zvid/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create bulk product catalog videos from Google Sheets with Zvid | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/19764-create-bulk-product-catalog-videos-from-google-sheets-with-zvid/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create flash-sale videos and email banners from Google Sheets or Shopify with Zvid | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/19918-create-flash-sale-videos-and-email-banners-from-google-sheets-or-shopify-with-zvid/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create customer testimonial videos from Google Sheets or Judge.me with Zvid | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/19919-create-customer-testimonial-videos-from-google-sheets-or-judgeme-with-zvid/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create personalized cold-outreach videos from Google Sheets leads with Zvid | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/19921-create-personalized-cold-outreach-videos-from-google-sheets-leads-with-zvid/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Generate video ad scenes from URLs with Tavily, Google Gemini, OpenAI and JSON2Video | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/19545-generate-video-ad-scenes-from-urls-with-tavily-google-gemini-openai-and-json2video/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create validated social content for Instagram, TikTok, Shorts and Threads with Telegram and OpenAI | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/19572-create-validated-social-content-for-instagram-tiktok-shorts-and-threads-with-telegram-and-openai/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Mine YouTube competitor content ideas with Google Gemini and Google Sheets | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/19672-mine-youtube-competitor-content-ideas-with-google-gemini-and-google-sheets/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create fruit character marketing videos from product images with insMind CLI | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/19782-create-fruit-character-marketing-videos-from-product-images-with-insmind-cli/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create TikTok videos from articles with OpenAI, Telegram, and Google Drive | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/19950-create-tiktok-videos-from-articles-with-openai-telegram-and-google-drive/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Clip YouTube videos into shorts with OpenShorts and Telegram approval | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/18584-clip-youtube-videos-into-shorts-with-openshorts-and-telegram-approval/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create Ken Burns zoom video clips from text prompts with Pollinations and FFmpeg | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/17261-create-ken-burns-zoom-video-clips-from-text-prompts-with-pollinations-and-ffmpeg/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Generate Seedance 2 AI videos from form input and email links with Gmail | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/17438-generate-seedance-2-ai-videos-from-form-input-and-email-links-with-gmail/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Combine mismatched video clips into a single MP4 with FFmpeg | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/18485-combine-mismatched-video-clips-into-a-single-mp4-with-ffmpeg/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Burn word-highlighted karaoke captions onto videos with FFmpeg and FFprobe | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/18486-burn-word-highlighted-karaoke-captions-onto-videos-with-ffmpeg-and-ffprobe/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create native multi-platform social video posts with PostWire | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/18576-create-native-multi-platform-social-video-posts-with-postwire/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create news anchor avatar videos from Slack with OpenAI and HeyGen | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/18634-create-news-anchor-avatar-videos-from-slack-with-openai-and-heygen/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Render faceless vertical shorts with Gemini or Claude, Edge TTS and FFmpeg | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/17566-render-faceless-vertical-shorts-with-gemini-or-claude-edge-tts-and-ffmpeg/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create and publish Shopify product videos with Zvid | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/17932-create-and-publish-shopify-product-videos-with-zvid/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create Shopify product video ads from your catalog with Zvid bulk rendering | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/18201-create-shopify-product-video-ads-from-your-catalog-with-zvid-bulk-rendering/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create captioned vertical video clips from Google Drive using CNAPS and Google Sheets | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/18341-create-captioned-vertical-video-clips-from-google-drive-using-cnaps-and-google-sheets/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create YouTube Shorts from trending topics with OpenAI, Airtable and Creatomate | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/17634-create-youtube-shorts-from-trending-topics-with-openai-airtable-and-creatomate/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create YouTube thumbnails and quote cards from Drive videos with OpenAI and Canvora | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/17758-create-youtube-thumbnails-and-quote-cards-from-drive-videos-with-openai-and-canvora/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Generate Seedance video ads from Telegram photos with OpenAI and Blotato | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/17838-generate-seedance-video-ads-from-telegram-photos-with-openai-and-blotato/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create AI short videos from Feishu with DeepSeek, MiniMax and Blotato | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/17994-create-ai-short-videos-from-feishu-with-deepseek-minimax-and-blotato/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create and publish short marketing videos with Feishu, DeepSeek, Jimeng and Blotato | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/18117-create-and-publish-short-marketing-videos-with-feishu-deepseek-jimeng-and-blotato/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Coach students and generate notes, quizzes, and roadmaps with Mistral AI and YouTube | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/18301-coach-students-and-generate-notes-quizzes-and-roadmaps-with-mistral-ai-and-youtube/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Generate and approve UGC ad videos with OpenRouter, Fal, Replicate, and Discord | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/18326-generate-and-approve-ugc-ad-videos-with-openrouter-fal-replicate-and-discord/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create and publish AI YouTube videos from Google Sheets with GPT-4o and JSON2Video | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/19213-create-and-publish-ai-youtube-videos-from-google-sheets-with-gpt-4o-and-json2video/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Generate YouTube video clips with Reka Vision, Google Sheets, Gmail, and Telegram alerts | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/19252-generate-youtube-video-clips-with-reka-vision-google-sheets-gmail-and-telegram-alerts/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create AI music videos from a prompt with OpenAI, Kie.ai and BeatAPI | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/16953-create-ai-music-videos-from-a-prompt-with-openai-kieai-and-beatapi/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Generate daily auto-service AI videos and post them with OpenAI, Perplexity, AtlasCloud, and Blotato | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/17060-generate-daily-auto-service-ai-videos-and-post-them-with-openai-perplexity-atlascloud-and-blotato/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create Shopify product videos from tagged photos with Dreem.ai and Slack | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/17101-create-shopify-product-videos-from-tagged-photos-with-dreemai-and-slack/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Generate Veo 3 short-form videos from a form using Groq and Google Sheets | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/16115-generate-veo-3-short-form-videos-from-a-form-using-groq-and-google-sheets/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Generate Seedance videos with the Vancine Doubao API using polling | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/17157-generate-seedance-videos-with-the-vancine-doubao-api-using-polling/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create daily industry news avatar videos with Perplexity, Browserless, HeyGen, Telegram and Google Drive | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/17160-create-daily-industry-news-avatar-videos-with-perplexity-browserless-heygen-telegram-and-google-drive/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create SEO blog posts from YouTube videos with Gemini and Google Docs | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/16652-create-seo-blog-posts-from-youtube-videos-with-gemini-and-google-docs/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Generate and publish AI home cam Shorts with OpenAI, kie.ai and YouTube | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/16439-generate-and-publish-ai-home-cam-shorts-with-openai-kieai-and-youtube/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Repurpose YouTube Shorts from Telegram to Facebook, Instagram and TikTok with Apify and OpenAI | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/16579-repurpose-youtube-shorts-from-telegram-to-facebook-instagram-and-tiktok-with-apify-and-openai/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create vertical AI videos from web articles with OpenAI, Seedance and Blotato | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/16606-create-vertical-ai-videos-from-web-articles-with-openai-seedance-and-blotato/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create AI image and video posts from Telegram with GPT-4o, AtlasCloud and Blotato | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/16905-create-ai-image-and-video-posts-from-telegram-with-gpt-4o-atlascloud-and-blotato/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Turn YouTube videos into weekly short clips with captions using WayinVideo and GPT-4o-mini | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/15440-turn-youtube-videos-into-weekly-short-clips-with-captions-using-wayinvideo-and-gpt-4o-mini/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Generate YouTube, Reels, and TikTok scripts from one topic with GPT-4o-mini, Google Sheets, and Gmail | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/15328-generate-youtube-reels-and-tiktok-scripts-from-one-topic-with-gpt-4o-mini-google-sheets-and-gmail/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Convert podcasts to LinkedIn articles with WayinVideo and GPT-4o-mini | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/15352-convert-podcasts-to-linkedin-articles-with-wayinvideo-and-gpt-4o-mini/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Monitor competitor YouTube videos weekly with WayinVideo and GPT-4o-mini | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/15468-monitor-competitor-youtube-videos-weekly-with-wayinvideo-and-gpt-4o-mini/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Generate YouTube scripts and full SEO package with GPT-4o-mini and Gmail | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/15227-generate-youtube-scripts-and-full-seo-package-with-gpt-4o-mini-and-gmail/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Generate YouTube chapter timestamps and community posts using WayinVideo and GPT-4o-mini | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/15507-generate-youtube-chapter-timestamps-and-community-posts-using-wayinvideo-and-gpt-4o-mini/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Build employee onboarding clip libraries with WayinVideo, Google Drive and Gmail | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/15567-build-employee-onboarding-clip-libraries-with-wayinvideo-google-drive-and-gmail/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Turn YouTube videos into weekly email newsletters with WayinVideo and GPT-4o-mini | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/15655-turn-youtube-videos-into-weekly-email-newsletters-with-wayinvideo-and-gpt-4o-mini/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Generate YouTube SEO descriptions, chapters, and tags with WayinVideo and GPT-4o-mini | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/15710-generate-youtube-seo-descriptions-chapters-and-tags-with-wayinvideo-and-gpt-4o-mini/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Generate podcast show notes and timestamps with WayinVideo and GPT-4o-mini | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/15732-generate-podcast-show-notes-and-timestamps-with-wayinvideo-and-gpt-4o-mini/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create chapter-wise notes and MCQ quizzes from YouTube with WayinVideo, GPT-4o-mini, Google Sheets, and Gmail | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/15999-create-chapter-wise-notes-and-mcq-quizzes-from-youtube-with-wayinvideo-gpt-4o-mini-google-sheets-and-gmail/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Research Kuaishou creator videos from a keyword with JustOneAPI | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/16014-research-kuaishou-creator-videos-from-a-keyword-with-justoneapi/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Repurpose YouTube videos into multichannel content with Gemini and Google Sheets | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/16060-repurpose-youtube-videos-into-multichannel-content-with-gemini-and-google-sheets/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create an interview clip library using WayinVideo, Google Drive and Sheets | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/14713-create-an-interview-clip-library-using-wayinvideo-google-drive-and-sheets/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Turn any video into summary clips and transcript with WayinVideo AI | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/14714-turn-any-video-into-summary-clips-and-transcript-with-wayinvideo-ai/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Extract sales training clips from Fireflies calls using WayinVideo, Sheets and Slack | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/15106-extract-sales-training-clips-from-fireflies-calls-using-wayinvideo-sheets-and-slack/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Generate multilingual AI video clips using WayinVideo and Google Drive | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/14707-generate-multilingual-ai-video-clips-using-wayinvideo-and-google-drive/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Generate product demo highlight reels using WayinVideo Find Moments API | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/14712-generate-product-demo-highlight-reels-using-wayinvideo-find-moments-api/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Generate YouTube shorts using WayinVideo AI and upload clips to Google Drive | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/14407-generate-youtube-shorts-using-wayinvideo-ai-and-upload-clips-to-google-drive/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create onboarding video quizzes using WayinVideo, GPT-4o-mini and Google Sheets | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/14526-create-onboarding-video-quizzes-using-wayinvideo-gpt-4o-mini-and-google-sheets/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Repurpose influencer videos into short clips using WayinVideo AI and Google Drive | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/14540-repurpose-influencer-videos-into-short-clips-using-wayinvideo-ai-and-google-drive/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Extract customer testimonial clips using WayinVideo AI and Google Drive | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/14641-extract-customer-testimonial-clips-using-wayinvideo-ai-and-google-drive/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Extract live stream highlights using WayinVideo AI Clipping API and Google Drive | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/14672-extract-live-stream-highlights-using-wayinvideo-ai-clipping-api-and-google-drive/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Generate AI matte painting video variations with Seedance for VFX review | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/14389-generate-ai-matte-painting-video-variations-with-seedance-for-vfx-review/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Generate AI videos from prompts with Seedance, Jira, Slack, and Gmail | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/14391-generate-ai-videos-from-prompts-with-seedance-jira-slack-and-gmail/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Generate multi-scene AI videos from scripts with Claude, Stability AI and Runway | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/13807-generate-multi-scene-ai-videos-from-scripts-with-claude-stability-ai-and-runway/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Analyze YouTube videos and auto-generate AI reports in Google Docs with DeepSeek | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/13887-analyze-youtube-videos-and-auto-generate-ai-reports-in-google-docs-with-deepseek/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Generate short joke videos from Google Sheets with Google Gemini and Wavespeed AI | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/13040-generate-short-joke-videos-from-google-sheets-with-google-gemini-and-wavespeed-ai/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Generate 360° product videos from photos with Veo 3 and Telegram | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/13928-generate-360-product-videos-from-photos-with-veo-3-and-telegram/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create AI newsletters from YouTube with LangChain, Gemini, Apify & Gmail | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/14012-create-ai-newsletters-from-youtube-with-langchain-gemini-apify-and-gmail/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Generate real-estate marketing images and videos with OpenAI and Google Drive | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/14134-generate-real-estate-marketing-images-and-videos-with-openai-and-google-drive/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "AI YouTube Shorts Creator 🤖🎞️: Prompt-Based Clipping, Dubbing & Social Upload | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/14191-ai-youtube-shorts-creator-prompt-based-clipping-dubbing-and-social-upload/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Convert YouTube videos into SEO blog posts using WayinVideo and GPT-4o-mini | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/14263-convert-youtube-videos-into-seo-blog-posts-using-wayinvideo-and-gpt-4o-mini/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Generate AI video clips from YouTube using Reka Vision API and Gmail | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/12926-generate-ai-video-clips-from-youtube-using-reka-vision-api-and-gmail/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create AI product review videos with Gemini, Veo 3, Blotato and Google Sheets | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/12929-create-ai-product-review-videos-with-gemini-veo-3-blotato-and-google-sheets/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create and publish AI videos with Sora 2 Cameos, Gemini, and Blotato | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/13085-create-and-publish-ai-videos-with-sora-2-cameos-gemini-and-blotato/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create hours-long wave music videos with Suno, ffmpeg-api and YouTube | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/13088-create-hours-long-wave-music-videos-with-suno-ffmpeg-api-and-youtube/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Extract YouTube video clips with Claude and Apify from natural language prompts | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/13169-extract-youtube-video-clips-with-claude-and-apify-from-natural-language-prompts/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Analyze YouTube video SEO and get optimization tips with Gemini AI, Sheets, Slack, and Gmail | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/13564-analyze-youtube-video-seo-and-get-optimization-tips-with-gemini-ai-sheets-slack-and-gmail/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Discover YouTube channels from keywords and save leads to Google Sheets | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/14017-discover-youtube-channels-from-keywords-and-save-leads-to-google-sheets/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Generate TikTok and Instagram reel clips from YouTube videos with Vizard AI | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/14031-generate-tiktok-and-instagram-reel-clips-from-youtube-videos-with-vizard-ai/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Generate UGC product videos from Google Sheets with DALL·E, GPT-4 and Sora | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/14256-generate-ugc-product-videos-from-google-sheets-with-dalle-gpt-4-and-sora/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Multilingual YouTube metadata translator with Gemini AI and Google Sheets | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/5902-multilingual-youtube-metadata-translator-with-gemini-ai-and-google-sheets/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create AI screencast videos with Claude, VEED, OpenAI and automated slides | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/12728-create-ai-screencast-videos-with-claude-veed-openai-and-automated-slides/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create social media videos with Sora 2 AI for marketing & content creation | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/9337-create-social-media-videos-with-sora-2-ai-for-marketing-and-content-creation/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "One telegram chat to edit, thumbnail & auto-post your videos everywhere | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/9363-one-telegram-chat-to-edit-thumbnail-and-auto-post-your-videos-everywhere/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "YouTube report generator | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/2663-youtube-report-generator/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Generate a YouTube bedtime story using OpenAI | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/2930-generate-a-youtube-bedtime-story-using-openai/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Generate 🤖🧠 AI-powered video 🎥 from image and upload it on Google Drive | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/3088-generate-ai-powered-video-from-image-and-upload-it-on-google-drive/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Automate video creation with Luma AI Dream Machine and Airtable (Part 1) | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/3200-automate-video-creation-with-luma-ai-dream-machine-and-airtable-part-1/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "YouTube lead generation: Turn comments into enriched prospects with Apify and Gemini AI | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/5751-youtube-lead-generation-turn-comments-into-enriched-prospects-with-apify-and-gemini-ai/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Extract YouTube channel videos to Google Sheets with metadata tracking | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/5767-extract-youtube-channel-videos-to-google-sheets-with-metadata-tracking/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "From Google Drive to Instagram, TikTok & YouTube with AI descriptions & Airtable tracking | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/5787-from-google-drive-to-instagram-tiktok-and-youtube-with-ai-descriptions-and-airtable-tracking/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create low-cost AI videos with Veo3 fast and upload to YouTube & TikTok | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/5835-create-low-cost-ai-videos-with-veo3-fast-and-upload-to-youtube-and-tiktok/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create AI news video content ideas for social media with Perplexity & OpenAI | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/5995-create-ai-news-video-content-ideas-for-social-media-with-perplexity-and-openai/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Automate YouTube community posts with DeepSeek AI & dynamic image generation using Google Sheets | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/6826-automate-youtube-community-posts-with-deepseek-ai-and-dynamic-image-generation-using-google-sheets/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Repurpose YouTube videos to multiple content types with OpenRouter AI and Airtable | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/6899-repurpose-youtube-videos-to-multiple-content-types-with-openrouter-ai-and-airtable/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create viral social media videos with FalAI Flux/Kling and GPT-4 automation | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/6918-create-viral-social-media-videos-with-falai-fluxkling-and-gpt-4-automation/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Analyze Meta ads creatives with Google Vision & Video Intelligence APIs | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/7303-analyze-meta-ads-creatives-with-google-vision-and-video-intelligence-apis/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Generate cheap viral AI videos to TikTok with Google Veo3 fast and Postiz | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/7420-generate-cheap-viral-ai-videos-to-tiktok-with-google-veo3-fast-and-postiz/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Extract YouTube Video Metadata and Save to Google Docs using RapidAPI | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/7628-extract-youtube-video-metadata-and-save-to-google-docs-using-rapidapi/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Extract YouTube Channel Metadata to Google Docs using RapidAPI | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/7629-extract-youtube-channel-metadata-to-google-docs-using-rapidapi/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Automate YouTube video SEO tagging with GPT and Slack notifications | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/7881-automate-youtube-video-seo-tagging-with-gpt-and-slack-notifications/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Product visualization in Spaces with AI: Generate & publish videos to social media | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/7963-product-visualization-in-spaces-with-ai-generate-and-publish-videos-to-social-media/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Generate video ads with Gemini 2.5 flash images & FAL WAN animation | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/7964-generate-video-ads-with-gemini-25-flash-images-and-fal-wan-animation/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Generate & publish professional video ads with Veo 3, Gemini & Creatomate | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/8263-generate-and-publish-professional-video-ads-with-veo-3-gemini-and-creatomate/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create talking avatar videos with Elevenlabs & Infinitalk and auto-post to TikTok | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/8378-create-talking-avatar-videos-with-elevenlabs-and-infinitalk-and-auto-post-to-tiktok/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create & post viral news AI avatar videos to 9 platforms with Perplexity & HeyGen | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/8544-create-and-post-viral-news-ai-avatar-videos-to-9-platforms-with-perplexity-and-heygen/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Generate AI avatar videos from text with HeyGen and upload to YouTube | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/8622-generate-ai-avatar-videos-from-text-with-heygen-and-upload-to-youtube/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create & share lip-synced avatar videos with Infinitalk AI & upload to TikTok/YouTube | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/8912-create-and-share-lip-synced-avatar-videos-with-infinitalk-ai-and-upload-to-tiktokyoutube/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Generate biblical character vlogs with GPT-4o and Veo3 AI video generator | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/9486-generate-biblical-character-vlogs-with-gpt-4o-and-veo3-ai-video-generator/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Generate videos from text or images with Sora 2 AI - no watermark | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/9810-generate-videos-from-text-or-images-with-sora-2-ai-no-watermark/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Automated news video generation with HeyGen AI, Apify, and GPT-4.1 Mini | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/10158-automated-news-video-generation-with-heygen-ai-apify-and-gpt-41-mini/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Generate AI video avatars from URLs with HeyGen, Gemini & upload to social media | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/10642-generate-ai-video-avatars-from-urls-with-heygen-gemini-and-upload-to-social-media/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "E-commerce bestseller video generator (Algolia + Google VEO 3) | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/11119-e-commerce-bestseller-video-generator-algolia-google-veo-3/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Extract viral-worthy clips from YouTube videos with Gemini AI & FFmpeg editing | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/11584-extract-viral-worthy-clips-from-youtube-videos-with-gemini-ai-and-ffmpeg-editing/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Automated POV video creation with AI scripts, visual generation & YouTube  | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/11589-automated-pov-video-creation-with-ai-scripts-visual-generation-and-youtube/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create & publish inspirational videos with FFmpeg, Google Drive & YouTube | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/11591-create-and-publish-inspirational-videos-with-ffmpeg-google-drive-and-youtube/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create script-to-video avatar videos with GPT-4.1-mini, HeyGen, Google Drive, Gmail and Slack | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/11829-create-script-to-video-avatar-videos-with-gpt-41-mini-heygen-google-drive-gmail-and-slack/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create personalized Loom video scripts from Upwork jobs with Claude AI | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/11965-create-personalized-loom-video-scripts-from-upwork-jobs-with-claude-ai/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Generate video from an image with ByteDance Seedance 1.5 Pro via KIE.AI | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/12250-generate-video-from-an-image-with-bytedance-seedance-15-pro-via-kieai/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Generate YouTube thumbnails via Telegram using BrowserAct and Gemini (Nano Banana Pro) | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/12363-generate-youtube-thumbnails-via-telegram-using-browseract-and-gemini-nano-banana-pro/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create AI Viral Selfie videos 🎬 with celebrities 😎 using Google Veo 3.1 | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/12536-create-ai-viral-selfie-videos-with-celebrities-using-google-veo-31/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create AI shorts with HeyGen, Creatomate, Replicate, Gemini and OpenAI | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/13676-create-ai-shorts-with-heygen-creatomate-replicate-gemini-and-openai/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create daily YouTube playlist, using Google Sheets, and get notified in Telegram | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/3077-create-daily-youtube-playlist-using-google-sheets-and-get-notified-in-telegram/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Automatically update YouTube video descriptions with inserted text | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/3080-automatically-update-youtube-video-descriptions-with-inserted-text/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "🚀 Process YouTube transcripts with Apify, OpenAI & Pinecone database | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/3184-process-youtube-transcripts-with-apify-openai-and-pinecone-database/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Automate video creation with Luma AI Dream Machine and Airtable (Part 2) | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/3201-automate-video-creation-with-luma-ai-dream-machine-and-airtable-part-2/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Automated YouTube subscription notifications with RSS and email | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/3216-automated-youtube-subscription-notifications-with-rss-and-email/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Generate trend-based marketing videos with Seedance AI, Perplexity, and GPT | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/5674-generate-trend-based-marketing-videos-with-seedance-ai-perplexity-and-gpt/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Generate cinematic videos from text prompts with GPT-4o, Fal.AI Seedance & Audio | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/5741-generate-cinematic-videos-from-text-prompts-with-gpt-4o-falai-seedance-and-audio/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create AI news avatar videos with Dumpling AI, GPT-4o and HeyGen | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/5796-create-ai-news-avatar-videos-with-dumpling-ai-gpt-4o-and-heygen/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Automate TikTok video transcription with RapidAPI and Google Sheets | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/5882-automate-tiktok-video-transcription-with-rapidapi-and-google-sheets/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Extract and translate TikTok video transcripts with OpenAI GPT-4 to Google Docs | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/5930-extract-and-translate-tiktok-video-transcripts-with-openai-gpt-4-to-google-docs/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create complete 20-song YouTube playlists with Suno API, Claude & Telegram bot | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/6021-create-complete-20-song-youtube-playlists-with-suno-api-claude-and-telegram-bot/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Generate social media hashtags from Twitter & YouTube trends with Mistral AI | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/6203-generate-social-media-hashtags-from-twitter-and-youtube-trends-with-mistral-ai/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "YouTube to MP3 converter with RapidAPI - upload to drive & email link | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/6318-youtube-to-mp3-converter-with-rapidapi-upload-to-drive-and-email-link/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Transform resumes into AI-generated personal video intros with HeyGen & GPT | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/6608-transform-resumes-into-ai-generated-personal-video-intros-with-heygen-and-gpt/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Generate AI videos from scripts with DeepSeek, TTS, and Together.ai | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/6777-generate-ai-videos-from-scripts-with-deepseek-tts-and-togetherai/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Generate videos from images with Wan 2.2 I2V A14B AI model | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/6966-generate-videos-from-images-with-wan-22-i2v-a14b-ai-model/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Generate text-to-video & image-to-video content with Seedance 1 Lite AI | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/7098-generate-text-to-video-and-image-to-video-content-with-seedance-1-lite-ai/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Generate AI promo videos for products with GPT-4o, Fal.ai & human supervision | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/7196-generate-ai-promo-videos-for-products-with-gpt-4o-falai-and-human-supervision/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "YouTube transcription & translation to Google Docs with Gemini AI | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/7245-youtube-transcription-and-translation-to-google-docs-with-gemini-ai/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Extract high-engagement YouTube keyword trends for content strategy | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/8091-extract-high-engagement-youtube-keyword-trends-for-content-strategy/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create blog posts from YouTube videos with Mistral AI & Gemini image generation | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/8190-create-blog-posts-from-youtube-videos-with-mistral-ai-and-gemini-image-generation/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Generate AI videos from text or images with Veo 3 API and VietVid.com | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/8213-generate-ai-videos-from-text-or-images-with-veo-3-api-and-vietvidcom/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Generate product videos automatically with Gemini, FAL and Google Workspace | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/8764-generate-product-videos-automatically-with-gemini-fal-and-google-workspace/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create AI UGC videos from Telegram voice notes using OpenAI & HeyGen | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/9313-create-ai-ugc-videos-from-telegram-voice-notes-using-openai-and-heygen/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Generate AI videos from text prompts with OpenAI Sora 2 | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/9341-generate-ai-videos-from-text-prompts-with-openai-sora-2/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create & publish YouTube Shorts on historical what-ifs with GPT-4o & Blotato | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/9598-create-and-publish-youtube-shorts-on-historical-what-ifs-with-gpt-4o-and-blotato/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create viral storytelling videos with GPT, Gemini & JsonCut from text prompts | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/9687-create-viral-storytelling-videos-with-gpt-gemini-and-jsoncut-from-text-prompts/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Automated UGC video generator with Gemini images and SORA 2 | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/10053-automated-ugc-video-generator-with-gemini-images-and-sora-2/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Generate YouTube channel profile reports in Google Slides with ChannelCrawler & GPT-4 | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/10197-generate-youtube-channel-profile-reports-in-google-slides-with-channelcrawler-and-gpt-4/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create & auto-publish YouTube content with Gemini AI, face thumbnails & human review | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/10644-create-and-auto-publish-youtube-content-with-gemini-ai-face-thumbnails-and-human-review/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Generate avatar snippet videos from Google Sheets scripts in Google Drive | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/11203-generate-avatar-snippet-videos-from-google-sheets-scripts-in-google-drive/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Generate YouTube video ideas from comments with GPT-4o-mini and Google Sheets | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/11950-generate-youtube-video-ideas-from-comments-with-gpt-4o-mini-and-google-sheets/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Generate YouTube content ideas with Firecrawl, OpenAI and Notion | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/12509-generate-youtube-content-ideas-with-firecrawl-openai-and-notion/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Translate 🎙️and upload dubbed YouTube videos 📺 using ElevenLabs AI Dubbing | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/12723-translate-and-upload-dubbed-youtube-videos-using-elevenlabs-ai-dubbing/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Summarize YouTube video transcripts in Discord with Gemini and Supabase | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/13749-summarize-youtube-video-transcripts-in-discord-with-gemini-and-supabase/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "🎥 Analyze YouTube video for summaries, transcripts & content + Google Gemini AI | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/3289-analyze-youtube-video-for-summaries-transcripts-and-content-google-gemini-ai/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Turn YouTube transcripts into newsletter drafts using Dumpling AI + GPT-4o | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/5798-turn-youtube-transcripts-into-newsletter-drafts-using-dumpling-ai-gpt-4o/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Generate & publish AI cinematic videos to YouTube Shorts using VEO3 & Gemini | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/8004-generate-and-publish-ai-cinematic-videos-to-youtube-shorts-using-veo3-and-gemini/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Automated YouTube video to blog post conversion with Gemini AI transcription | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/8037-automated-youtube-video-to-blog-post-conversion-with-gemini-ai-transcription/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Automate faceless shorts with OpenAI, RunwayML & ElevenLabs: script to social media | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/8290-automate-faceless-shorts-with-openai-runwayml-and-elevenlabs-script-to-social-media/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "YouTube channel monitor with Video Stats, AI transcription & Summarization | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/9268-youtube-channel-monitor-with-video-stats-ai-transcription-and-summarization/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Generate YouTube scripts for shorts & long-form with Gemini AI and Tavily Research | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/9342-generate-youtube-scripts-for-shorts-and-long-form-with-gemini-ai-and-tavily-research/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Auto-Translate YouTube Video Content with Google Gemini AI | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/9543-auto-translate-youtube-video-content-with-google-gemini-ai/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Generate & publish AI faceless videos to YouTube Shorts using Sora 2 | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/10455-generate-and-publish-ai-faceless-videos-to-youtube-shorts-using-sora-2/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Translate and dub YouTube videos using BrowserAct, Telegram, Gemini & ElevenLabs | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/12361-translate-and-dub-youtube-videos-using-browseract-telegram-gemini-and-elevenlabs/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Automatically create cinematic quote videos with AI and upload to YouTube | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/3438-automatically-create-cinematic-quote-videos-with-ai-and-upload-to-youtube/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Extract and clean YouTube video transcripts with RapidAPI | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/3417-extract-and-clean-youtube-video-transcripts-with-rapidapi/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Auto-generate YouTube chapters with Gemini AI & YouTube Data API v3 | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/3450-auto-generate-youtube-chapters-with-gemini-ai-and-youtube-data-api-v3/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Automate YouTube uploads with AI-generated metadata from Google Drive | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/3906-automate-youtube-uploads-with-ai-generated-metadata-from-google-drive/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "3D Product Video Generator from 2D Image for E-Commerce Stores | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/4987-3d-product-video-generator-from-2d-image-for-e-commerce-stores/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Summarize YouTube videos into structured content ideas with AI and Airtable | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/3609-summarize-youtube-videos-into-structured-content-ideas-with-ai-and-airtable/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Build your own Youtube MCP server | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/3637-build-your-own-youtube-mcp-server/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create & upload AI-generated ASMR YouTube Shorts with Seedance, Fal AI, and GPT-4 | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/5110-create-and-upload-ai-generated-asmr-youtube-shorts-with-seedance-fal-ai-and-gpt-4/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Auto-generate Facebook posts from video insights using Dumpling AI + GPT-4o | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/5168-auto-generate-facebook-posts-from-video-insights-using-dumpling-ai-gpt-4o/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Generate content strategy reports analyzing Reddit, YouTube & X with Gemini | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/5375-generate-content-strategy-reports-analyzing-reddit-youtube-and-x-with-gemini/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create animated baby podcast videos with GPT, DALL-E, ElevenLabs and Hedra | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/5308-create-animated-baby-podcast-videos-with-gpt-dall-e-elevenlabs-and-hedra/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Automate ASMR video creation and distribution with FalAI and social media integration | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/5553-automate-asmr-video-creation-and-distribution-with-falai-and-social-media-integration/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Generate brand marketing shorts with GPT-4, FAL AI & ElevenLabs for social media | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/5596-generate-brand-marketing-shorts-with-gpt-4-fal-ai-and-elevenlabs-for-social-media/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Convert YouTube videos to SEO blog posts with Claude Sonnet and Bright Data | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/4825-convert-youtube-videos-to-seo-blog-posts-with-claude-sonnet-and-bright-data/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Generate AI videos with Google Veo3, save to Google Drive and upload to YouTube | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/4846-generate-ai-videos-with-google-veo3-save-to-google-drive-and-upload-to-youtube/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "YouTube Videos to Viral X Threads by Keywords (using Gemini & Claude) | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/4974-youtube-videos-to-viral-x-threads-by-keywords-using-gemini-and-claude/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create AI videos with OpenAI scripts, Leonardo images & HeyGen avatars | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/4107-create-ai-videos-with-openai-scripts-leonardo-images-and-heygen-avatars/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Automate VIRAL Youtube titles & thumbnails creation (FLUX.1 + Apify) | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/4504-automate-viral-youtube-titles-and-thumbnails-creation-flux1-apify/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "VEO3 video generator with AI optimization and Google Drive storage | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/4767-veo3-video-generator-with-ai-optimization-and-google-drive-storage/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create AI short videos from Google Sheets topics with ReelSDK | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/23575-create-ai-short-videos-from-google-sheets-topics-with-reelsdk/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Generate and publish AI short videos using Gemini, Sora-2, Apify, and Google Sheets | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/11676-generate-and-publish-ai-short-videos-using-gemini-sora-2-apify-and-google-sheets/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Gather complete YouTube channel data to Google Sheets | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/5728-gather-complete-youtube-channel-data-to-google-sheets/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Generate daily AI video show episodes with Claude, Shotstack and Gemini | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/21123-generate-daily-ai-video-show-episodes-with-claude-shotstack-and-gemini/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Automate AI video creation & multi-platform publishing with Gemini & Creatomate | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/8404-automate-ai-video-creation-and-multi-platform-publishing-with-gemini-and-creatomate/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create AI-powered YouTube shorts with OpenAI, ElevenLabs, 0CodeKit! | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/3584-create-ai-powered-youtube-shorts-with-openai-elevenlabs-0codekit/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Generate real estate videos using the Notion API — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/generate-real-estate-videos-notion/",
+      "level": 2,
+      "author": "Shotstack"
+    },
+    {
+      "title": "AI content creation and publishing engine with Mistral, Creatomate, and YouTube | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/4087-ai-content-creation-and-publishing-engine-with-mistral-creatomate-and-youtube/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "A guide to automating video content production for multiple clients — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/automating-video-production-multiple-clients/",
+      "level": 2,
+      "author": "Shotstack"
+    },
+    {
+      "title": "Turn YouTube comments into content ideas with GPT-4.1-mini, Tavily & Apify | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/7479-turn-youtube-comments-into-content-ideas-with-gpt-41-mini-tavily-and-apify/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Transform long videos into viral shorts with AI and schedule to social media using Whisper & Gemini | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/9867-transform-long-videos-into-viral-shorts-with-ai-and-schedule-to-social-media-using-whisper-and-gemini/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Turn YouTube videos into summaries, transcripts, and visual insights | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/3188-turn-youtube-videos-into-summaries-transcripts-and-visual-insights",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Transform podcasts into viral social media clips with Gemini AI and multi-platform posting | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/11505-transform-podcasts-into-viral-social-media-clips-with-gemini-ai-and-multi-platform-posting/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Dub YouTube videos and translate subtitles with ElevenLabs, Claude, and Google Drive | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/21456-dub-youtube-videos-and-translate-subtitles-with-elevenlabs-claude-and-google-drive/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create multilingual dubbed video versions with Claude and Shotstack | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/21121-create-multilingual-dubbed-video-versions-with-claude-and-shotstack/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create captioned vertical video shorts from long videos with Apify | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/23640-create-captioned-vertical-video-shorts-from-long-videos-with-apify/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Schedule motivational YouTube Shorts with Google Drive, Gemini, Airtable and Cloudinary | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/17369-schedule-motivational-youtube-shorts-with-google-drive-gemini-airtable-and-cloudinary/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Generate & Translate Video Subtitles with OpenAI Whisper and LibreTranslate | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/9301-generate-and-translate-video-subtitles-with-openai-whisper-and-libretranslate/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Analyze YouTube channels & send performance reports with GPT-4o-mini and Gmail | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/8167-analyze-youtube-channels-and-send-performance-reports-with-gpt-4o-mini-and-gmail/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Generate YouTube content ideas from video analysis with Dumpling AI and GPT-4o | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/8762-generate-youtube-content-ideas-from-video-analysis-with-dumpling-ai-and-gpt-4o/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "AI content pipeline automation with video creation for brands — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/ai-content-pipeline-automation-brands/",
+      "level": 2,
+      "author": "Shotstack"
+    },
+    {
+      "title": "Convert articles to videos with ChatGPT — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/article-to-video-chatgpt/",
+      "level": 2,
+      "author": "Shotstack"
+    },
+    {
+      "title": "Create slideshow videos using Zapier, Google Forms and YouTube — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/create-video-slideshows-with-zapier/",
+      "level": 2,
+      "author": "Shotstack"
     }
   ]
 }

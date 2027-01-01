@@ -464,12 +464,6 @@
       "level": 2
     },
     {
-      "title": "legalbenchrag/README.md at master · zeroentropy-ai/legalbenchrag · GitHub",
-      "type": "Repo",
-      "url": "https://github.com/ZeroEntropy-AI/legalbenchrag/blob/master/README.md",
-      "level": 2
-    },
-    {
       "title": "GitHub - PyLegalIR-anonymous/pylegalir-benchmark · GitHub",
       "type": "Repo",
       "url": "https://github.com/PyLegalIR-anonymous/pylegalir-benchmark",
@@ -5480,12 +5474,6 @@
       "level": 3
     },
     {
-      "title": "Galaxy.ai Legal Letter Generator",
-      "type": "Article",
-      "url": "https://galaxy.ai/ai-legal-letter-generator",
-      "level": 3
-    },
-    {
       "title": "Responsible AI Studio",
       "type": "Article",
       "url": "https://app.responsibleaistudio.com",
@@ -7580,6 +7568,4108 @@
       "url": "https://arxiv.org/html/2311.08103v1",
       "author": "Nishchal Prasad et al.",
       "level": 3
+    },
+    {
+      "title": "How to Create a Simple Docassemble Interview",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=gvaYlCLEJE0",
+      "level": 2,
+      "author": "Legal Tech School"
+    },
+    {
+      "title": "Using Conditional Logic in Docassemble Interviews",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=oIQHlLPAmSs",
+      "level": 2,
+      "author": "Legal Tech School"
+    },
+    {
+      "title": "How to make a Docassemble Package to create a public interview",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=FRiZ9iKMU48",
+      "level": 2,
+      "author": "Legal Tech School"
+    },
+    {
+      "title": "How to Use the Docassemble Code Block",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=SMIOaT_RGQs",
+      "level": 2,
+      "author": "Legal Tech School"
+    },
+    {
+      "title": "Using Conditional Fields and Questions in Docassemble",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Th_L4vDWErY",
+      "level": 2,
+      "author": "Legal Tech School"
+    },
+    {
+      "title": "How to Use Datatypes in Docassemble",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=49TiZfMkCtc",
+      "level": 2,
+      "author": "Legal Tech School"
+    },
+    {
+      "title": "How to Use Fillable PDF's with Docassemble",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=InrTKXIsgWM",
+      "level": 2,
+      "author": "Legal Tech School"
+    },
+    {
+      "title": "Intro to using functions in Docassemble",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=UT9WaN_LJLs",
+      "level": 2,
+      "author": "Legal Tech School"
+    },
+    {
+      "title": "Introduction to Docassemble Objects",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=VBeEsSw1w_U&pp=0gcJCfMIAYcqIYzv",
+      "level": 2,
+      "author": "Legal Tech School"
+    },
+    {
+      "title": "Working with DOCX files in Assembly Line",
+      "type": "Docs",
+      "url": "https://assemblyline.suffolklitlab.org/docs/authoring/docx",
+      "level": 2,
+      "author": "Suffolk LIT Lab"
+    },
+    {
+      "title": "Assignment 3: Branching logic | Legal Tech Class",
+      "type": "Course",
+      "url": "https://projects.suffolklitlab.org/legal-tech-class/docs/classes/smart-machines/2020/assignment-branch-logic",
+      "level": 2,
+      "author": "Suffolk LIT Lab"
+    },
+    {
+      "title": "Assignment 4: Creating a document | Legal Tech Class",
+      "type": "Course",
+      "url": "https://projects.suffolklitlab.org/legal-tech-class/docs/classes/smart-machines/2020/assignment-creating-document/",
+      "level": 2,
+      "author": "Suffolk LIT Lab"
+    },
+    {
+      "title": "Controlling Interview Order",
+      "type": "Docs",
+      "url": "https://projects.suffolklitlab.org/legal-tech-class/docs/practical-guide-docassemble/controlling-interview-order",
+      "level": 2,
+      "author": "Suffolk LIT Lab"
+    },
+    {
+      "title": "Writing a Review Screen",
+      "type": "Docs",
+      "url": "https://assemblyline.suffolklitlab.org/docs/authoring/review_screen",
+      "level": 2,
+      "author": "Suffolk LIT Lab"
+    },
+    {
+      "title": "Logic | Legal Tech Class",
+      "type": "Course",
+      "url": "https://projects.suffolklitlab.org/legal-tech-class/docs/classes/docacon-2020/logic",
+      "level": 2,
+      "author": "Suffolk LIT Lab"
+    },
+    {
+      "title": "Designing question screens and fields",
+      "type": "Docs",
+      "url": "https://assemblyline.suffolklitlab.org/docs/authoring/weaver/screens_and_fields/",
+      "level": 2,
+      "author": "Suffolk LIT Lab"
+    },
+    {
+      "title": "Working with Docx files",
+      "type": "Course",
+      "url": "https://projects.suffolklitlab.org/legal-tech-class/docs/classes/docacon-2020/working-with-docx",
+      "level": 2,
+      "author": "Suffolk LIT Lab"
+    },
+    {
+      "title": "Configuring document bundles and templates",
+      "type": "Docs",
+      "url": "https://assemblyline.suffolklitlab.org/docs/authoring/weaver/document_bundles",
+      "level": 2,
+      "author": "Suffolk LIT Lab"
+    },
+    {
+      "title": "Object Oriented Programming in Docassemble",
+      "type": "Docs",
+      "url": "https://projects.suffolklitlab.org/legal-tech-class/docs/practical-guide-docassemble/object-oriented-programming",
+      "level": 2,
+      "author": "Suffolk LIT Lab"
+    },
+    {
+      "title": "Anatomy of a YAML file",
+      "type": "Docs",
+      "url": "https://assemblyline.suffolklitlab.org/docs/authoring/generated_yaml",
+      "level": 2,
+      "author": "Suffolk LIT Lab"
+    },
+    {
+      "title": "Combining multiple interviews | Document Assembly Line",
+      "type": "Docs",
+      "url": "https://assemblyline.suffolklitlab.org/docs/authoring/combining-interviews",
+      "level": 2,
+      "author": "Suffolk LIT Lab"
+    },
+    {
+      "title": "Using GitHub with docassemble",
+      "type": "Docs",
+      "url": "https://assemblyline.suffolklitlab.org/docs/authoring/github",
+      "level": 2,
+      "author": "Suffolk LIT Lab"
+    },
+    {
+      "title": "Field labels to use in template files",
+      "type": "Docs",
+      "url": "https://assemblyline.suffolklitlab.org/docs/authoring/label_variables",
+      "level": 2,
+      "author": "Suffolk LIT Lab"
+    },
+    {
+      "title": "Question files (YAML)",
+      "type": "Docs",
+      "url": "https://projects.suffolklitlab.org/legal-tech-class/docs/yaml",
+      "level": 2,
+      "author": "Suffolk LIT Lab"
+    },
+    {
+      "title": "Scoring form complexity with RateMyPDF",
+      "type": "Docs",
+      "url": "https://assemblyline.suffolklitlab.org/docs/components/RateMyPDF/overview",
+      "level": 2,
+      "author": "Suffolk LIT Lab"
+    },
+    {
+      "title": "Basic Troubleshooting",
+      "type": "Docs",
+      "url": "https://projects.suffolklitlab.org/legal-tech-class/docs/practical-guide-docassemble/basic-troubleshooting",
+      "level": 2,
+      "author": "Suffolk LIT Lab"
+    },
+    {
+      "title": "Working with PDF files",
+      "type": "Docs",
+      "url": "https://assemblyline.suffolklitlab.org/docs/authoring/pdfs",
+      "level": 2,
+      "author": "Suffolk LIT Lab"
+    },
+    {
+      "title": "Planning your interview",
+      "type": "Docs",
+      "url": "https://assemblyline.suffolklitlab.org/docs/get_started/planning/",
+      "level": 2,
+      "author": "Suffolk LIT Lab"
+    },
+    {
+      "title": "Automated quality checks in Assembly Line",
+      "type": "Docs",
+      "url": "https://assemblyline.suffolklitlab.org/docs/automated_quality_checks/overview",
+      "level": 2,
+      "author": "Suffolk LIT Lab"
+    },
+    {
+      "title": "Question library and managing people",
+      "type": "Docs",
+      "url": "https://assemblyline.suffolklitlab.org/docs/authoring/weaver/question_library",
+      "level": 2,
+      "author": "Suffolk LIT Lab"
+    },
+    {
+      "title": "Review screen synchronization",
+      "type": "Docs",
+      "url": "https://assemblyline.suffolklitlab.org/docs/authoring/weaver/review_screens",
+      "level": 2,
+      "author": "Suffolk LIT Lab"
+    },
+    {
+      "title": "Diagnostics, safe refactoring, and YAML code view",
+      "type": "Docs",
+      "url": "https://assemblyline.suffolklitlab.org/docs/authoring/weaver/diagnostics_and_refactoring",
+      "level": 2,
+      "author": "Suffolk LIT Lab"
+    },
+    {
+      "title": "Authoring checklist: start to finish",
+      "type": "Docs",
+      "url": "https://assemblyline.suffolklitlab.org/docs/authoring/weaver/authoring_checklist",
+      "level": 2,
+      "author": "Suffolk LIT Lab"
+    },
+    {
+      "title": "GitHub - sboghossian/nomos: Nomos — a programming language for legal reasoning. Typed rules with jurisdiction and validity dates, LLM-powered fact extraction, defeasible logic, proof trees that cite statutes and cases. Apache-2.0. Experimental. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/sboghossian/nomos",
+      "level": 3,
+      "author": "sboghossian"
+    },
+    {
+      "title": "GitHub - maneeshkumar52/legal-document-analyser: Legal document analyser for contract intelligence, clause extraction, and comparative legal reasoning. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/maneeshkumar52/legal-document-analyser",
+      "level": 3,
+      "author": "maneeshkumar52"
+    },
+    {
+      "title": "GitHub - medelman17/eyecite-ts: TypeScript legal citation extraction library with zero dependencies. Extract, resolve, and annotate citations from court opinions. Supports case citations, statutes, journals, parallel linking, short-form resolution, and more. 7KB core bundle. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/medelman17/eyecite-ts",
+      "level": 3,
+      "author": "medelman17"
+    },
+    {
+      "title": "GitHub - sannx4/Citation-Aware-Legal-Research-Engine: AI-powered legal research engine for Indian case law with citation extraction, legal knowledge graphs, BM25 + semantic retrieval, authority ranking, explainable search and RAG-based legal memo generation. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/sannx4/Citation-Aware-Legal-Research-Engine",
+      "level": 3,
+      "author": "sannx4"
+    },
+    {
+      "title": "GitHub - codexpublicus/citation-bench: Engine-neutral benchmark for legal citation extraction: conformance vectors, an adapter protocol, and scoring (eyecite, citare, and your engine) · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/codexpublicus/citation-bench",
+      "level": 3,
+      "author": "codexpublicus"
+    },
+    {
+      "title": "GitHub - invincibleRD/nyaya-legal-rag: Legal assistant over the Bharatiya Nagarik Suraksha Sanhita 2023 - hybrid RAG with citations plus a statutory forms extraction pipeline · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/invincibleRD/nyaya-legal-rag",
+      "level": 3,
+      "author": "invincibleRD"
+    },
+    {
+      "title": "GitHub - Dhruv26AI/brainai-assignment: Legal RAG assistant built with hybrid retrieval, Qdrant, BM25, local LLM inference, citation validation, and legal form extraction. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/Dhruv26AI/brainai-assignment",
+      "level": 3,
+      "author": "Dhruv26AI"
+    },
+    {
+      "title": "GitHub - kennethkhoocy/legal-scholarship-skills: Claude Code and Codex skills for legal scholarship: verified citation placement (Bluebook/OSCOLA/McGill), law-review docx pipelines, document delivery tooling · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/kennethkhoocy/legal-scholarship-skills",
+      "level": 3,
+      "author": "kennethkhoocy"
+    },
+    {
+      "title": "GitHub - aniketwdubey/agentic-legal-intelligence-platform: Intent-agnostic multi-agent legal assistant: planner, hybrid retrieval, and a rule-based citation-verification gate that abstains when it cannot ground a claim. Strands Agents, Bedrock, AgentCore Runtime + Memory, Guardrails, OTEL, CDK. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/aniketwdubey/agentic-legal-intelligence-platform",
+      "level": 3,
+      "author": "aniketwdubey"
+    },
+    {
+      "title": "GitHub - kevanwee/sg-legalresearch-skill: Singapore legal research skill for Codex and Claude Code: case and statutory citation verification, version checks, Hansard and evidence records. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/kevanwee/sg-legalresearch-skill",
+      "level": 3,
+      "author": "kevanwee"
+    },
+    {
+      "title": "GitHub - a-a-mamun-rm/legal-document-intelligence: Legal document intelligence: OCR extraction, hybrid dense+BM25 retrieval, grounded drafting with evidence citations · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/a-a-mamun-rm/legal-document-intelligence",
+      "level": 3,
+      "author": "a-a-mamun-rm"
+    },
+    {
+      "title": "GitHub - noelthomasedison/legal-citation-graph-llm: Citation-graph extraction and evaluation for legal retrieval, RAG and long-document summarisation. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/noelthomasedison/legal-citation-graph-llm",
+      "level": 3,
+      "author": "noelthomasedison"
+    },
+    {
+      "title": "GitHub - antwandon-sketch/legal-doc-agent: AI system for legal-document analysis: structured clause extraction with deterministic citation validation. Portfolio piece #4. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/antwandon-sketch/legal-doc-agent",
+      "level": 3,
+      "author": "antwandon-sketch"
+    },
+    {
+      "title": "GitHub - herrerogusano/LegalDesk: Tenant-safe legal document assistant on AWS Bedrock AgentCore: grounded RAG with verifiable citations, secure Gateway/MCP tools, and asynchronous document extraction with evidence-based human review. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/herrerogusano/LegalDesk",
+      "level": 3,
+      "author": "herrerogusano"
+    },
+    {
+      "title": "GitHub - kirinccchang/citereview: Citation verification tool: detect hallucinated authorities and verify citation accuracy for legal writing · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/kirinccchang/citereview",
+      "level": 3,
+      "author": "kirinccchang"
+    },
+    {
+      "title": "GitHub - Themis-Legal-Framework/CiteShield-legal-citation-verifier-CLI: CiteShield — A command-line tool that ingests legal documents and uses the OpenAI Agents SDK to extract every cited authority and verify whether each citation truly supports the proposition stated. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/Themis-Legal-Framework/CiteShield-legal-citation-verifier-CLI",
+      "level": 3,
+      "author": "Themis-Legal-Framework"
+    },
+    {
+      "title": "GitHub - jimmc414/legal_doc_extract: Legal Document Extraction Pipeline (Pydantic + Google Gemini 2.0 Flash) - PoC · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/jimmc414/legal_doc_extract",
+      "level": 3,
+      "author": "jimmc414"
+    },
+    {
+      "title": "GitHub - kyl2102/agreement-desk: Legal agreement search prototype: AI reads, databases count. Local LLM extraction, hybrid search, citations. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/kyl2102/agreement-desk",
+      "level": 3,
+      "author": "kyl2102"
+    },
+    {
+      "title": "GitHub - DefendTheDisabled/courtlistener-mcp: An MCP (Model Context Protocol) server providing AI agents access to CourtListener's comprehensive legal database, featuring semantic search, hybrid search, citation verification, and research tools. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/DefendTheDisabled/courtlistener-mcp",
+      "level": 3,
+      "author": "DefendTheDisabled"
+    },
+    {
+      "title": "GitHub - Kartikm09/legal-citation-verification-lab: Deterministic AI-evaluation lab for citation integrity using a versioned, fully synthetic legal corpus. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/Kartikm09/legal-citation-verification-lab",
+      "level": 3,
+      "author": "Kartikm09"
+    },
+    {
+      "title": "GitHub - jamietso/Tabular_Review: An AI-powered tabular review tool for legal professionals. Ingest unstructured documents, define dynamic extraction columns, and query your data with an integrated analyst chat. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/jamietso/Tabular_Review",
+      "level": 3,
+      "author": "jamietso"
+    },
+    {
+      "title": "GitHub - ryanmcdonough/lexplore: Tool to allow extraction of data from legal documents · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/ryanmcdonough/lexplore",
+      "level": 3,
+      "author": "ryanmcdonough"
+    },
+    {
+      "title": "GitHub - mist-ic/Lai: Legal Document Intelligence System - Contract analysis platform with clause extraction, risk scoring, and plain-English summaries · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/mist-ic/Lai",
+      "level": 3,
+      "author": "mist-ic"
+    },
+    {
+      "title": "GitHub - saagpatel/LegalDocsReview: Local-first legal document review — AI clause extraction, risk scoring, and contract comparison without cloud uploads · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/saagpatel/LegalDocsReview",
+      "level": 3,
+      "author": "saagpatel"
+    },
+    {
+      "title": "GitHub - Snehashish-Das/Legal-GraphRAG: A Graph-Augmented Retrieval Framework for Indian Legal Judgments using Structure-Aware Chunking, Region-Aware Metadata Extraction, Bipartite Citation Graphs, and Hybrid Dense-Graph Ranking. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/Snehashish-Das/Legal-GraphRAG",
+      "level": 3,
+      "author": "Snehashish-Das"
+    },
+    {
+      "title": "GitHub - haiderasad2000-source/Legal-Document-Summarizer-with-Citation-Extraction: This tool ingests a legal judgment or contract (PDF/TXT), generates a concise summary, extracts all cited cases, and builds a citation network graph—directly addressing the job's requirements for \"research and interpret laws, regulations, and case law\" and \"develop technical frameworks and tools to automate legal research processes.\" · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/haiderasad2000-source/Legal-Document-Summarizer-with-Citation-Extraction",
+      "level": 3,
+      "author": "haiderasad2000-source"
+    },
+    {
+      "title": "GitHub - PaoloBonicco7/agentic-legal-rag-suite: Modular Agentic RAG for legal purposes: iterative retrieval loops (retrieve→self-evaluate→refine) over 3k HTML laws. Includes RAG-ready data extraction, hybrid search (lexical+semantic), MCQ benchmark evaluation, and full step-by-step tracing with citations. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/PaoloBonicco7/agentic-legal-rag-suite",
+      "level": 3,
+      "author": "PaoloBonicco7"
+    },
+    {
+      "title": "GitHub - hammuh1911/citation-auditor-cli: A fast, zero-trust legal citation extraction and audit CLI tool for .pdf, .docx, .odt, and .txt files. Designed to detect AI legal hallucinations. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/hammuh1911/citation-auditor-cli",
+      "level": 3,
+      "author": "hammuh1911"
+    },
+    {
+      "title": "GitHub - JG21243/Bluebook: Python tool for legal citation extraction and formatting according to Bluebook standards · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/JG21243/Bluebook",
+      "level": 3,
+      "author": "JG21243"
+    },
+    {
+      "title": "GitHub - Rajakarthik09/legal-citation-verification-thesis · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/Rajakarthik09/legal-citation-verification-thesis",
+      "level": 3,
+      "author": "Rajakarthik09"
+    },
+    {
+      "title": "GitHub - acor8826/claude-australian-legal-research: Multi-agent Claude Code skill for Australian legal research and citation verification (AustLII, CaseLaw NSW, legislation registers). · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/acor8826/claude-australian-legal-research",
+      "level": 3,
+      "author": "acor8826"
+    },
+    {
+      "title": "GitHub - Himanshu-tiwari24/Automatic-Extraction-of-Knowledge-From-Indian-Legal-Documents · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/Himanshu-tiwari24/Automatic-Extraction-of-Knowledge-From-Indian-Legal-Documents",
+      "level": 3,
+      "author": "Himanshu-tiwari24"
+    },
+    {
+      "title": "GitHub - mehbul/counsel-workspace: Free, self-hosted, Apache-2.0 legal workspace for contract review, research, drafting and matter collaboration. Connect Claude Code or ChatGPT (Codex) via MCP. An independent, open alternative to Legora. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/mehbul/counsel-workspace",
+      "level": 3,
+      "author": "mehbul"
+    },
+    {
+      "title": "GitHub - Open-Source-Legal/tabula-razer: Structured extraction for legal AI: run a fieldset across a corpus and get grounded JSONL per field. Part of the Open Source Legal stack. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/Open-Source-Legal/tabula-razer",
+      "level": 3,
+      "author": "Open-Source-Legal"
+    },
+    {
+      "title": "GitHub - joelaharris98/legal-ai-engineering-lab: Learn legal AI engineering by building real legal-tech products. An open-source lab for lawyers to learn coding, AI evaluation, safe tool use, and product architecture with Claude Code or Codex. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/joelaharris98/legal-ai-engineering-lab",
+      "level": 3,
+      "author": "joelaharris98"
+    },
+    {
+      "title": "GitHub - Open-Source-Legal/doc-chipper: Stateless document parsing for legal AI: PDF, DOCX, TXT and Markdown in; text, token layout and structure out. Part of the Open Source Legal stack. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/Open-Source-Legal/doc-chipper",
+      "level": 3,
+      "author": "Open-Source-Legal"
+    },
+    {
+      "title": "GitHub - ahmetegilmez/administrative-act-legal-review: Legal AI prototype for structured administrative act review · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/ahmetegilmez/administrative-act-legal-review",
+      "level": 3,
+      "author": "ahmetegilmez"
+    },
+    {
+      "title": "GitHub - MattiasNyqvist/contract-analyzer: AI-powered contract analysis for risk detection, clause evaluation, and automated legal review · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/MattiasNyqvist/contract-analyzer",
+      "level": 3,
+      "author": "MattiasNyqvist"
+    },
+    {
+      "title": "GitHub - Open-Source-Legal/react-contract-annotate: Control-free React viewer and annotator for PDF and DOCX. The display layer of the Open Source Legal stack. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/Open-Source-Legal/react-contract-annotate",
+      "level": 3,
+      "author": "Open-Source-Legal"
+    },
+    {
+      "title": "GitHub - john-walkoe/courtlistener_citations_mcp: MCP server for validating legal citations against CourtListener's 9M+ opinion database — detects AI-hallucinated citations, name mismatches, and ambiguous reporters with an interactive citation panel. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/john-walkoe/courtlistener_citations_mcp",
+      "level": 3,
+      "author": "john-walkoe"
+    },
+    {
+      "title": "GitHub - Open-Source-Legal/Warp-Ingest: Deterministic, rule-based PDF parser for legal AI: layout, structure and hierarchy with no GPU. Part of the Open Source Legal stack. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/Open-Source-Legal/Warp-Ingest",
+      "level": 3,
+      "author": "Open-Source-Legal"
+    },
+    {
+      "title": "GitHub - Open-Source-Legal/contract-data-model: The shared data model of the Open Source Legal stack: token layers, annotations and relationships as Python types and JSON Schema. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/Open-Source-Legal/contract-data-model",
+      "level": 3,
+      "author": "Open-Source-Legal"
+    },
+    {
+      "title": "GitHub - cool-japan/legalis: Legalis-RS is a Rust framework for parsing, analyzing, and simulating legal statutes. It transforms natural language legal documents into structured, machine-verifiable code while preserving the essential distinction between:  Deterministic Logic (Code) and Judicial Discretion (Narrative) · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/cool-japan/legalis",
+      "level": 3,
+      "author": "cool-japan"
+    },
+    {
+      "title": "GitHub - metaneutrons/german-legal-mcp: MCP server for German, Austrian and EU legal research · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/metaneutrons/german-legal-mcp",
+      "level": 3,
+      "author": "metaneutrons"
+    },
+    {
+      "title": "GitHub - harshildarji/bundesrecht: Python package for parsing, normalising, and resolving German federal law references. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/harshildarji/bundesrecht",
+      "level": 3,
+      "author": "harshildarji"
+    },
+    {
+      "title": "GitHub - open201miles/rechtsabteilung: Source-grounded AI first-look legal assessments for German law (Erstorientierung, kein Anwaltsersatz) — statute registry, embodiment agents, web-verified case law · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/open201miles/rechtsabteilung",
+      "level": 3,
+      "author": "open201miles"
+    },
+    {
+      "title": "GitHub - prachtsaal/german-law-to-html: A script converting German law in XML format to minimal HTML · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/prachtsaal/german-law-to-html",
+      "level": 3,
+      "author": "prachtsaal"
+    },
+    {
+      "title": "GitHub - mikelninh/gitlaw: Source-grounded legal research across 5,936 German federal laws — retrieval, citations and reviewable next steps. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/mikelninh/gitlaw",
+      "level": 3,
+      "author": "mikelninh"
+    },
+    {
+      "title": "GitHub - wbsg-uni-mannheim/MaLAB: Mannheim Legal Agent Benchmark (MaLAB): Evaluating LLM agents on German State Examination in Law cases. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/wbsg-uni-mannheim/MaLAB",
+      "level": 3,
+      "author": "wbsg-uni-mannheim"
+    },
+    {
+      "title": "GitHub - Vaquill-AI/courtlistener-mcp: MCP server for the CourtListener legal database (US federal/state courts, PACER, eCFR). Hosted at courtlistener-mcp.vaquill.ai with bring-your-own-key auth. Works with Claude, Cursor, VS Code, Windsurf. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/Vaquill-AI/courtlistener-mcp",
+      "level": 3,
+      "author": "Vaquill-AI"
+    },
+    {
+      "title": "GitHub - tryversal/cite: Deterministic legal citation & verbatim quotation verifier for UK and US law (Apache-2.0, zero AI guesses). · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/tryversal/cite",
+      "level": 3,
+      "author": "tryversal"
+    },
+    {
+      "title": "GitHub - civic-source/us-code-tracker: Ingestion engine, XML transformer, and static site for tracking changes to the U.S. Code · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/civic-source/us-code-tracker",
+      "level": 3,
+      "author": "civic-source"
+    },
+    {
+      "title": "GitHub - Lenin1937/revold-legal-ai: REVOLD Legal AI / CAUSYNTRA: local-first U.S. legal research and matter desk, law library, case law, evidence and drafting. Not affiliated with LexisNexis. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/Lenin1937/revold-legal-ai",
+      "level": 3,
+      "author": "Lenin1937"
+    },
+    {
+      "title": "GitHub - civic-source/us-code: The United States Code as Git-versioned Markdown — track every change in federal law · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/civic-source/us-code",
+      "level": 3,
+      "author": "civic-source"
+    },
+    {
+      "title": "GitHub - VLDK299/Corpus-of-Early-Medieval-Legal-Texts: Computational framework, metadata, and scripts for the diachronic analysis of early medieval legal texts (5th–11th centuries) · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/VLDK299/Corpus-of-Early-Medieval-Legal-Texts",
+      "level": 3,
+      "author": "VLDK299"
+    },
+    {
+      "title": "GitHub - P6g9YHK6/lex-helvetica: Swiss federal law and the law of the 26 cantons, every version, as git history. Five languages, upcoming law as pull requests. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/P6g9YHK6/lex-helvetica",
+      "level": 3,
+      "author": "P6g9YHK6"
+    },
+    {
+      "title": "GitHub - robinAssam/article-relationship-model: Atom-level knowledge graph over Dutch statutory law. Splits articles into their smallest legal units, labels them, and links them so you can search medical liability law (WGBO + BW Book 6) with plain-language questions. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/robinAssam/article-relationship-model",
+      "level": 3,
+      "author": "robinAssam"
+    },
+    {
+      "title": "GitHub - lmullen/civil-procedure-codes: Analysis repository for \"The Spine of American Law: Digital Text Analysis and U.S. Legal Practice\" · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/lmullen/civil-procedure-codes",
+      "level": 3,
+      "author": "lmullen"
+    },
+    {
+      "title": "GitHub - legalize-dev/legalize-uk: Legislation from the United Kingdom in Markdown, version-controlled with Git (ukpga, asp, asc, anaw, mwa, nia). Source: legislation.gov.uk, OGL v3.0. Maintained by Florin Ungur (@florinungur). · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/legalize-dev/legalize-uk",
+      "level": 3,
+      "author": "legalize-dev"
+    },
+    {
+      "title": "GitHub - renoirvieir4/lean-brazilian-federal-constitution: Brazil’s 1988 Federal Constitution, ADCT and 148 amendments in Lean 4. The Civil and Criminal Code models use its deontic logic and give it priority in direct conflicts. CI tests executable rules and verifies that a match to any of 24 audit findings blocks automatic approval. Lean Law Map A+B+C+D (L3 for selected rules). EN/PT · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/renoirvieir4/lean-brazilian-federal-constitution",
+      "level": 3,
+      "author": "renoirvieir4"
+    },
+    {
+      "title": "GitHub - ryanduguid/PaulGoodman: Build a searchable collection of Commonwealth tax legislation from Australia’s Federal Register of Legislation. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/ryanduguid/PaulGoodman",
+      "level": 3,
+      "author": "ryanduguid"
+    },
+    {
+      "title": "GitHub - rakib-nyc/taxcite: Verify, navigate and compute U.S. federal tax law. Checks citations and quotations against the Code, Treasury Regulations, IRS guidance and case law; navigates the consolidated return regs; computes I.R.C. § 382 limitations, § 382(g) owner shifts and § 381 carryover — every answer traced to authority. MCP server + CLI. Not tax advice. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/rakib-nyc/taxcite",
+      "level": 3,
+      "author": "rakib-nyc"
+    },
+    {
+      "title": "GitHub - benthepythondev00/uk-legislation-scraper-skill: Agent Skill (SKILL.md + CLI) for searching UK statutory instruments on legislation.gov.uk through the UK Legislation Scraper Apify Actor, with 9 flat output fields, 20-row page cap notes, exact cost caps, local filters and a 20-row live sample · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/benthepythondev00/uk-legislation-scraper-skill",
+      "level": 3,
+      "author": "benthepythondev00"
+    },
+    {
+      "title": "GitHub - NitinReddy-A/IncomeTAXGPT: 📚 RAG assistant for Indian income tax: answers questions from the Income-tax Act, Rules and CBDT circulars with page-level citations. Runs Llama 2 7B (GGUF) locally on CPU, with MiniLM embeddings, Pinecone serverless vector search, LangChain and a streaming Streamlit chat UI. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/NitinReddy-A/IncomeTAXGPT",
+      "level": 3,
+      "author": "NitinReddy-A"
+    },
+    {
+      "title": "GitHub - lexifina/tax-calculator-search: Official tax calculators checked against Lean tax models and the statute · Part of global law · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/lexifina/tax-calculator-search",
+      "level": 3,
+      "author": "lexifina"
+    },
+    {
+      "title": "GitHub - cowwwww/StatuteCheck: Check UK, Australian and mainland Chinese statutory citations in AI-generated answers against dated official sources, directly in your browser. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/cowwwww/StatuteCheck",
+      "level": 3,
+      "author": "cowwwww"
+    },
+    {
+      "title": "GitHub - skirby359/muni-bond-ai-showcase: Citation-grounded research assistant for federal tax-exempt municipal bond law (IRC, Treasury Regs, IRS guidance) — the anti-hallucination wa-legal-ai architecture re-targeted to a new regulated domain. Public showcase of architecture + evaluation. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/skirby359/muni-bond-ai-showcase",
+      "level": 3,
+      "author": "skirby359"
+    },
+    {
+      "title": "GitHub - hanglingmu0-web/commercial-legal-jp-extension: Unofficial Japanese-law contract review verification for Claude for Legal: legal checks, Word tracked changes, and an MCP knowledge base. English / 日本語. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/hanglingmu0-web/commercial-legal-jp-extension",
+      "level": 3,
+      "author": "hanglingmu0-web"
+    },
+    {
+      "title": "GitHub - adamksn/aturanorg: Aturan.org is Indonesia’s first public semantic search for laws and regulations, AI-ready with an MCP server, REST API, and web app for legal research. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/adamksn/aturanorg",
+      "level": 3,
+      "author": "adamksn"
+    },
+    {
+      "title": "GitHub - Aturio/pasal-id-mcp: Hosted MCP for Indonesian law: search regulations, resolve citations, read articles, and find Constitutional Court decisions. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/Aturio/pasal-id-mcp",
+      "level": 3,
+      "author": "Aturio"
+    },
+    {
+      "title": "GitHub - mscarey/AuthoritySpoke: Reading legal authority for the last time · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/mscarey/AuthoritySpoke",
+      "level": 3,
+      "author": "mscarey"
+    },
+    {
+      "title": "GitHub - nationalarchives/ds-caselaw-data-enrichment-service: Judgment citation annotations for the National Archives Find Case Law service · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/nationalarchives/ds-caselaw-data-enrichment-service",
+      "level": 3,
+      "author": "nationalarchives"
+    },
+    {
+      "title": "GitHub - Aturio/indo-legalbench: IndoLegalBench v3.1-id: deterministic, zero-LLM-judge benchmark for Indonesian statutory law & Constitutional Court rulings (320 tasks, 3x3 symmetric eval, Harbor & ATIF v2) · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/Aturio/indo-legalbench",
+      "level": 3,
+      "author": "Aturio"
+    },
+    {
+      "title": "GitHub - srilahari-nori/ClauseIQ: AI Contract Intelligence Platform — RAG-powered natural-language Q&A, automated clause-risk flagging, and obligation-deadline tracking over enterprise contracts. FastAPI + React + PostgreSQL + ChromaDB + Ollama (Mistral 7B), fully local and free via Docker Compose. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/srilahari-nori/ClauseIQ",
+      "level": 3,
+      "author": "srilahari-nori"
+    },
+    {
+      "title": "GitHub - paulieb89/uk-legal-mcp: UK legal research MCP server — case law, legislation, Hansard, bills, committees, HMRC, OSCOLA citations. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/paulieb89/uk-legal-mcp",
+      "level": 3,
+      "author": "paulieb89"
+    },
+    {
+      "title": "GitHub - Lucien-1127/zhiyan-legal: Open-source Taiwan-law research framework for citation grounding, safety routing, and multi-model legal AI evaluation. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/Lucien-1127/zhiyan-legal",
+      "level": 3,
+      "author": "Lucien-1127"
+    },
+    {
+      "title": "GitHub - harvard-lil/cap-examples: Examples for getting started using https://case.law · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/harvard-lil/cap-examples",
+      "level": 3,
+      "author": "harvard-lil"
+    },
+    {
+      "title": "GitHub - Wolfgangrush/indian-contracts-drafting-litigation: Open-source Claude-compatible plugin for drafting Indian contracts, conveyancing instruments, and personal-estate documents. Six-agent pipeline + 10 case-type skills (MSA/NDA/Employment/Lease/Sale/GPA/SHA/Will/Loan/Arbitration). Stamp Act + Registration Act + Suraj Lamp + DPDP + Arbitration disciplines encoded. Released under MIT. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/Wolfgangrush/indian-contracts-drafting-litigation",
+      "level": 3,
+      "author": "Wolfgangrush"
+    },
+    {
+      "title": "GitHub - renoirvieir4/lean-brazilian-criminal-code: Brazilian Criminal Code and white-collar laws in Lean 4. Test non-prosecution agreements, sentence substitution and limitation periods. CI checks proofs against constitutional arts. 5 and 228. The legality check allows retroactivity only if the reader confirms it benefits the defendant. Lean Law Map A+B+C (L3 for selected rules). EN/PT · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/renoirvieir4/lean-brazilian-criminal-code",
+      "level": 3,
+      "author": "renoirvieir4"
+    },
+    {
+      "title": "GitHub - helloWorld20484096/hk-criminal-law-mcp: Local-first MCP server and defence skills for Hong Kong criminal law: official e-Legislation corpus, HKLII judgments, citation verification. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/helloWorld20484096/hk-criminal-law-mcp",
+      "level": 3,
+      "author": "helloWorld20484096"
+    },
+    {
+      "title": "GitHub - russellbrenner/jurisd: jurisd is an open, local-first research and drafting workbench for AU/NZ law. It gives you, or the AI assistant you already use, fast answers from legislation and case law where every claim traces back to the primary source. It runs locally by default, so confidential and privileged work never has to leave your machine. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/russellbrenner/jurisd",
+      "level": 3,
+      "author": "russellbrenner"
+    },
+    {
+      "title": "GitHub - AaryanGole26/LawPal: LawPal is India's advanced AI-powered legal assistant, designed to make legal knowledge accessible to everyone, free of cost. Ask about Indian law in plain words and get an answer with the section behind it. Covers 111 central Acts, including BNS, BNSS and BSA. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/AaryanGole26/LawPal",
+      "level": 3,
+      "author": "AaryanGole26"
+    },
+    {
+      "title": "GitHub - anantha037/lexshield-ai: AI-powered Indian legal intelligence platform — multi-agent LangGraph system with hybrid RAG, 6-layer memory architecture, and LLM-based intent classification. Helps citizens understand their legal rights. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/anantha037/lexshield-ai",
+      "level": 3,
+      "author": "anantha037"
+    },
+    {
+      "title": "GitHub - DanielDeshmukh/themis: THEMIS is a domain-specific large language model fine-tuned on Indian statutory law. It is not a retrieval system, a search engine, or a chatbot wrapper around an existing API. It is a parametric knowledge model. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/DanielDeshmukh/themis",
+      "level": 3,
+      "author": "DanielDeshmukh"
+    },
+    {
+      "title": "GitHub - P-mohith230/LexHelix: ⚖️ End-to-End Judicial Problem Solving Platform powered by a fine-tuned Legal Llama 3.2 (GGUF), statutory RAG over Indian Law (IPC, CrPC, IT Act, Constitution), document OCR, judgment summarizer, and a physics-driven GSAP monochrome interface. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/P-mohith230/LexHelix",
+      "level": 3,
+      "author": "P-mohith230"
+    },
+    {
+      "title": "GitHub - spearb0lt/Legal-RAG: RAG over Indian law with verifiable citations: hybrid BM25 and vector retrieval fused by reciprocal rank fusion across roughly 19k chunks of judgments, statutes and case records. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/spearb0lt/Legal-RAG",
+      "level": 3,
+      "author": "spearb0lt"
+    },
+    {
+      "title": "GitHub - moqri/crimes-explained: simplelaw.wiki: U.S. law in plain language. The Constitution and criminal laws (federal Title 18, Massachusetts, California, New York), color-coded into elements, with official sources. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/moqri/crimes-explained",
+      "level": 3,
+      "author": "moqri"
+    },
+    {
+      "title": "GitHub - dreamagent-xyz/vikrant-legal-assistant: Offline AI legal assistant for Indian law (IPC/BNS, CrPC/BNSS, CPC, Constitution). Native Windows WPF + LLamaSharp + GGUF. 100% on-device, no API keys. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/dreamagent-xyz/vikrant-legal-assistant",
+      "level": 3,
+      "author": "dreamagent-xyz"
+    },
+    {
+      "title": "GitHub - Priyanksolanki9853/NYAYA.ai: ⚖️ NYAYA.ai – A Next-Gen Legal Intelligence Platform. Uses RAG & Llama-3 to simplify the Indian Constitution & Bhartiya Nyaya Sanhita (BNS). Features AI Judge, Doc Drafting & Semantic Search. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/Priyanksolanki9853/NYAYA.ai",
+      "level": 3,
+      "author": "Priyanksolanki9853"
+    },
+    {
+      "title": "GitHub - louisbrulenaudet/docutron: Docutron Toolkit: detection and segmentation analysis for legal data extraction over documents. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/louisbrulenaudet/docutron",
+      "level": 3,
+      "author": "louisbrulenaudet"
+    },
+    {
+      "title": "GitHub - automotive-ai/air-gapped-legal-mind: Local legal AI for EU directives & regulations. Fully offline, no API calls. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/automotive-ai/air-gapped-legal-mind",
+      "level": 3,
+      "author": "automotive-ai"
+    },
+    {
+      "title": "GitHub - DanielDeshmukh/Hector: HECTOR (Hierarchical Evaluation of Civil-Criminal Textual Orchestrator & Retrieval) is a zero-hallucination, Hard-RAG legal intelligence system for Indian law, specializing in IPC to BNS mapping with precise citations. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/DanielDeshmukh/Hector",
+      "level": 3,
+      "author": "DanielDeshmukh"
+    },
+    {
+      "title": "GitHub - Lethe044/hermes-legal: Free, multi-provider AI contract analysis. Scores risk, suggests redlines, gives a sign/negotiate/reject verdict. Works with Groq/Gemini free tiers or fully offline, no API key required. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/Lethe044/hermes-legal",
+      "level": 3,
+      "author": "Lethe044"
+    },
+    {
+      "title": "GitHub - san-digital/tokspur: Run Qwen locally on Apple silicon. Connect a coding agent, review contracts in Word or ask a second question during a reply. Qwen4 from 32 GB, Flash-Next from 128 GB. Signed and notarised for macOS. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/san-digital/tokspur",
+      "level": 3,
+      "author": "san-digital"
+    },
+    {
+      "title": "GitHub - mansurxongemini/inclusive-legal-rag: Inclusive Legal AI & Statutory RAG Platform for Disability Rights in Uzbekistan (FastAPI, LanceDB, SQLite FTS5, Hybrid RRF, UN-aligned) · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/mansurxongemini/inclusive-legal-rag",
+      "level": 3,
+      "author": "mansurxongemini"
+    },
+    {
+      "title": "GitHub - mohamed-benoughidene/clause-tracer: Local-first AI contract review app for freelancers and small law firms. Checks each contract against your own playbook, labels every clause and links it to the exact quote as evidence. PII redaction with Presidio, bring-your-own-key LLMs via OpenRouter, encrypted at rest, no telemetry. Source available (FSL-1.1-ALv2). · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/mohamed-benoughidene/clause-tracer",
+      "level": 3,
+      "author": "mohamed-benoughidene"
+    },
+    {
+      "title": "GitHub - Parth-Udawant/JurisRAG---Citation-Enforced-Legal-RAG-System: JurisRAG is a citation-enforced legal RAG system delivering grounded answers from Indian legal documents using hybrid BM25 + vector retrieval, Azure AI Search, and Azure OpenAI. Evaluated for correctness, groundedness, completeness, citation quality, and hallucination. Also Uses LLM-as-a-Judge setup for generation evaluation. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/Parth-Udawant/JurisRAG---Citation-Enforced-Legal-RAG-System",
+      "level": 3,
+      "author": "Parth-Udawant"
+    },
+    {
+      "title": "GitHub - clay-good/vaulytica: Always free deterministic linter for legal documents. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/clay-good/vaulytica",
+      "level": 3,
+      "author": "clay-good"
+    },
+    {
+      "title": "GitHub - StephaneWamba/ContractIQ: Intelligent contract management system leveraging AI to analyze, process, and extract actionable insights from legal documents · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/StephaneWamba/ContractIQ",
+      "level": 3,
+      "author": "StephaneWamba"
+    },
+    {
+      "title": "GitHub - Steviewonders99/signcraft: Open-source AI contract review & e-signature platform. Free alternative to DocuSign, Adobe Sign & PandaDoc. Draft, review, and sign legal contracts with AI-powered clause analysis. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/Steviewonders99/signcraft",
+      "level": 3,
+      "author": "Steviewonders99"
+    },
+    {
+      "title": "GitHub - ZhengjunSun/prosecution-legal-rag: Citation-first legal RAG workflow using fictional demonstration materials · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/ZhengjunSun/prosecution-legal-rag",
+      "level": 3,
+      "author": "ZhengjunSun"
+    },
+    {
+      "title": "GitHub - omsandippatil/Lawgarithm: Lawgarithm: Your witty companion through the labyrinth of Indian law. Ask, learn, and occasionally chuckle as you navigate the complex world of legislation. Because understanding the law shouldn't be punishment in itself. 🏛️💻🇮🇳 · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/omsandippatil/Lawgarithm",
+      "level": 3,
+      "author": "omsandippatil"
+    },
+    {
+      "title": "GitHub - goyashek/bns-legal-rag: Retrieval-augmented QA for Indian criminal law (BNS/BNSS/BSA) with statute-aware retrieval and a deterministic citation check. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/goyashek/bns-legal-rag",
+      "level": 3,
+      "author": "goyashek"
+    },
+    {
+      "title": "GitHub - georgejeffers/uk-case-law-mcp-server: UK case law MCP server: search UK court judgments and tribunal decisions from the National Archives' Find Case Law service in Claude and other AI assistants, and quote them by paragraph. No API key. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/georgejeffers/uk-case-law-mcp-server",
+      "level": 3,
+      "author": "georgejeffers"
+    },
+    {
+      "title": "GitHub - AlAsiri-Ali/govrag-copilot: Evidence-grounded bilingual RAG assistant for Saudi PDPL and SDAIA regulatory guidance with citations, drafting templates, gap detection, and visual compliance outputs. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/AlAsiri-Ali/govrag-copilot",
+      "level": 3,
+      "author": "AlAsiri-Ali"
+    },
+    {
+      "title": "GitHub - eulogik/LexRAG: Legal Intelligence Terminal — Hybrid RAG for UAE & Indian Law, Taxation & Compliance. Built by Evolucent AI, engineered by Eulogik. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/eulogik/LexRAG",
+      "level": 3,
+      "author": "eulogik"
+    },
+    {
+      "title": "GitHub - ykarapazar/fontes: MCP server for legal research: searches court decisions and legislation live on court and government websites in 130 jurisdictions. Free, open source. Beta. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/ykarapazar/fontes",
+      "level": 3,
+      "author": "ykarapazar"
+    },
+    {
+      "title": "GitHub - cyanheads/japan-legislation-mcp-server: Search Japanese national laws in e-Gov, read provisions as of a date, and trace amendments via MCP. STDIO or Streamable HTTP. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/cyanheads/japan-legislation-mcp-server",
+      "level": 3,
+      "author": "cyanheads"
+    },
+    {
+      "title": "GitHub - firecrawl/benchmark-legal-retrieval · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/firecrawl/benchmark-legal-retrieval",
+      "level": 3,
+      "author": "firecrawl"
+    },
+    {
+      "title": "GitHub - WenzhuoXu/lawgent: Lawgent — an open-source legal AI agent. 40 official legal databases in 23 jurisdictions, citation-verified; runs on its own loop or inside Claude Code (Agent SDK) as a legal plugin. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/WenzhuoXu/lawgent",
+      "level": 3,
+      "author": "WenzhuoXu"
+    },
+    {
+      "title": "GitHub - jonashertner/opencaselaw: Open Swiss legal corpus + MCP server: 1M+ court decisions (1875–today), 24k laws, 10M-edge citation graph, 45 MCP tools. CC0 data, MIT code. Live at mcp.opencaselaw.ch · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/jonashertner/opencaselaw",
+      "level": 3,
+      "author": "jonashertner"
+    },
+    {
+      "title": "GitHub - GustavFredrikson/lean-swedish-law: Swedish statutes (SFS) in Lean 4: structure, cross-references and machine-checked faults · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/GustavFredrikson/lean-swedish-law",
+      "level": 3,
+      "author": "GustavFredrikson"
+    },
+    {
+      "title": "GitHub - TeamWFO47/texas-statutes-zim: Build an offline Kiwix ZIM of the Texas Constitution and all Texas codes, with working cross-references. Data: OpenStatutes.org (CC BY 4.0), law text: Texas Legislative Council. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/TeamWFO47/texas-statutes-zim",
+      "level": 3,
+      "author": "TeamWFO47"
+    },
+    {
+      "title": "GitHub - law-coded/switzerland: Open Swiss & European Computational Law Stack (LCF 0.1): executable Swiss law grounded in OpenCaseLaw and swisslaw-git, with RUML 1.0.0 bridge. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/law-coded/switzerland",
+      "level": 3,
+      "author": "law-coded"
+    },
+    {
+      "title": "GitHub - cyanheads/finland-law-mcp-server: Search and read Finnish statutes, court decisions, and government proposals from Finlex, resolve citations, and trace amendments via MCP. STDIO or Streamable HTTP. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/cyanheads/finland-law-mcp-server",
+      "level": 3,
+      "author": "cyanheads"
+    },
+    {
+      "title": "GitHub - junxit/us-congress-comps: Statute Compilations as a git repository: non-codified law as amended, one commit per daily snapshot. govinfo overwrites these in place and keeps no archive. Public domain federal text. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/junxit/us-congress-comps",
+      "level": 3,
+      "author": "junxit"
+    },
+    {
+      "title": "Mediation Lawyering Seminar Policy Memo | CUNY School of Law",
+      "type": "Course",
+      "url": "https://www.law.cuny.edu/academics/academic-resources-support/legal-writing-center/student-resources/mediation-lawyering-seminar-policy-memo/",
+      "level": 2,
+      "author": "CUNY School of Law"
+    },
+    {
+      "title": "GitHub - naturalintell/eagle: US law as code for legal AI agents. Ask Claude, or any MCP client, about a case: get the answer, the clause that decides it and a formal proof. A programming language built on Lean 4, with a CLI, Python and TypeScript. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/naturalintell/eagle",
+      "level": 3,
+      "author": "naturalintell"
+    },
+    {
+      "title": "GitHub - esploro-group/carveout: Fail-closed regulation checks: verbatim, hash-pinned provisions, every carve-out handled or escalated, decisions checked by the Lean 4 kernel. MiCA, UK FSMA/FCA, US SEC rule packs. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/esploro-group/carveout",
+      "level": 3,
+      "author": "esploro-group"
+    },
+    {
+      "title": "GitHub - caiotheodoro/contabench: Bi-temporal benchmark of Brazilian tax reasoning with a law-as-code gold engine · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/caiotheodoro/contabench",
+      "level": 3,
+      "author": "caiotheodoro"
+    },
+    {
+      "title": "GitHub - apiotrowski-afk/legal-cite-pl: Legal Cite PL — MCP server weryfikujący aktualne brzmienie przepisu PL/UE prosto ze źródła (Sejm ELI, EUR-Lex). Anti-halucynacja dla Claude. Apache 2.0. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/apiotrowski-afk/legal-cite-pl",
+      "level": 3,
+      "author": "apiotrowski-afk"
+    },
+    {
+      "title": "GitHub - madfam-org/tezca: Open legal intelligence for Mexico. 30,000+ laws across federal, state, and municipal sources · 3.5M+ searchable articles · trilingual UI (Spanish · English · Classical Nahuatl) · first-party RAG chat · OpenAPI + SDKs · built so citizens, accountants, lawyers, and AI agents can navigate Mexican law as code. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/madfam-org/tezca",
+      "level": 3,
+      "author": "madfam-org"
+    },
+    {
+      "title": "GitHub - Wolfgangrush/dpdp-law-to-code: DPDP Act 2023 (India) Sections 5-16 as runnable Python · MIT · wolfgang_rush · One citizen's reference implementation in response to MeitY's Law-to-Code consultations · 407 tests · CLI + library + AI-assistant ready · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/Wolfgangrush/dpdp-law-to-code",
+      "level": 3,
+      "author": "Wolfgangrush"
+    },
+    {
+      "title": "GitHub - James-AdaptIntel/proved-rules: Written UK, EU and financial regulatory rules compiled into machine-proved (Bend 2 + Lean 4), dependency-free JS modules and an MCP server, with switchable legal readings open to challenge. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/James-AdaptIntel/proved-rules",
+      "level": 3,
+      "author": "James-AdaptIntel"
+    },
+    {
+      "title": "GitHub - alektebel/boe2lean: How much of Spanish legislation survives formalization in Lean 4? BOE → legal atoms → machine-checked Lean. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/alektebel/boe2lean",
+      "level": 3,
+      "author": "alektebel"
+    },
+    {
+      "title": "GitHub - esploro-group/lexcore: Financial regulation as Lean 4: provisions pinned to their verbatim source text and sha256, formalised with a written observation for every interpretive choice, with kernel-checked proofs. A shared core for compliance tools. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/esploro-group/lexcore",
+      "level": 3,
+      "author": "esploro-group"
+    },
+    {
+      "title": "GitHub - paulovillalobos/ccp-engine: Do Portugal's public contracts follow the law? A deterministic engine that checks 1.49M procedures against the Código dos Contratos Públicos, citing the article in force on the date. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/paulovillalobos/ccp-engine",
+      "level": 3,
+      "author": "paulovillalobos"
+    },
+    {
+      "title": "GitHub - matematicsolutions/mcp-isap: MCP server for Polish legislation (Dziennik Ustaw + Monitor Polski) via Sejm ELI API. 96k+ acts since 1918. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/matematicsolutions/mcp-isap",
+      "level": 3,
+      "author": "matematicsolutions"
+    },
+    {
+      "title": "GitHub - renoirvieir4/lean-brazilian-civil-code: Brazilian Civil Code (Lei 10.406/2002) in Lean 4. Check limitation periods and contractual penalties. CI verifies that urban and rural adverse possession tests match the modeled conditions of constitutional arts. 183 and 191. Both exclude public property. 44 Code findings and 224 on PL 4/2025. Lean Law Map A+B+C (L3 for selected rules). EN/PT · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/renoirvieir4/lean-brazilian-civil-code",
+      "level": 3,
+      "author": "renoirvieir4"
+    },
+    {
+      "title": "GitHub - matematicsolutions/kio-orzeczenia-mcp: MCP server for Polish public-procurement case law (National Appeals Chamber, KIO) via orzeczenia.uzp.gov.pl. Early POC, Apache-2.0. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/matematicsolutions/kio-orzeczenia-mcp",
+      "level": 3,
+      "author": "matematicsolutions"
+    },
+    {
+      "title": "GitHub - Law-AI/semantic-segmentation: Semantic Segmentation of Legal texts that labels sentences with one of 7 rhetorical roles. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/Law-AI/semantic-segmentation",
+      "level": 3,
+      "author": "Law-AI"
+    },
+    {
+      "title": "GitHub - applicaai/contract-discovery: Data and additional information regarding the paper: Contract Discovery. Dataset and a Few-Shot Semantic Retrieval Challenge with Competitive Baselines (to appear in Findings of EMNLP). · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/applicaai/contract-discovery",
+      "level": 3,
+      "author": "applicaai"
+    },
+    {
+      "title": "GitHub - matematicsolutions/mcp-eureka: MCP server for Polish tax interpretations (KIS/MF) via EUREKA (eureka.mf.gov.pl). 550k+ documents, 517k+ individual tax interpretations. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/matematicsolutions/mcp-eureka",
+      "level": 3,
+      "author": "matematicsolutions"
+    },
+    {
+      "title": "GitHub - Kuberwastaken/leanvidhan: The Indian Constitution Lean Formalisation Project · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/Kuberwastaken/leanvidhan",
+      "level": 3,
+      "author": "Kuberwastaken"
+    },
+    {
+      "title": "GitHub - CoyStan/lean-mexican-law: Mexican federal and state law in Lean: 824 statutes as verifiable data, with machine-checked proofs of citations, tax, labor, and regulatory rules. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/CoyStan/lean-mexican-law",
+      "level": 3,
+      "author": "CoyStan"
+    },
+    {
+      "title": "GitHub - eliask/lawvm: LawVM compiles human-written amendment acts into auditable point-in-time legal text-state. It treats legislation as executable state transitions, preserving provenance, replay evidence, and divergence findings across jurisdictions. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/eliask/lawvm",
+      "level": 3,
+      "author": "eliask"
+    },
+    {
+      "title": "GitHub - mitmedialab/FutureLaw: Future Law at the MIT Media Lab · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/mitmedialab/FutureLaw",
+      "level": 3,
+      "author": "mitmedialab"
+    },
+    {
+      "title": "GitHub - QWED-AI/qwed-legal: Deterministic rejection layer for computational legal claims: checks dates, amounts and structured constraints, and rejects what it cannot prove. Not a legal reasoning engine. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/QWED-AI/qwed-legal",
+      "level": 3,
+      "author": "QWED-AI"
+    },
+    {
+      "title": "GitHub - thehamzaq/habeas-protocol: 186 DIFC, ADGM and SICC judgments scored on six procedural properties by one logged LLM run (raw responses included, no human scoring yet). 12 draft Catala rule modules, 7 worked traces. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/thehamzaq/habeas-protocol",
+      "level": 3,
+      "author": "thehamzaq"
+    },
+    {
+      "title": "GitHub - spartacosan/LEX: A local-first natural-language Q&A engine for EU directives using on-device LLMs, hybrid search (Qdrant), and citation graphs. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/spartacosan/LEX",
+      "level": 3,
+      "author": "spartacosan"
+    },
+    {
+      "title": "GitHub - matematicsolutions/prawo-pl-mcp: One MCP server for Polish legal data - courts, legislation, KRS, tax rulings, KIO, UODO behind 4 unified tools · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/matematicsolutions/prawo-pl-mcp",
+      "level": 3,
+      "author": "matematicsolutions"
+    },
+    {
+      "title": "GitHub - matematicsolutions/mcp-saos: MCP server for Polish common and Supreme Court case law via the SAOS API - verifiable citations for legal AI. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/matematicsolutions/mcp-saos",
+      "level": 3,
+      "author": "matematicsolutions"
+    },
+    {
+      "title": "GitHub - Open-Source-Legal/OpenContracts: The open-source document backend for legal AI: ingestion, annotation, permissions, citation graph and agents behind GraphQL, REST and MCP. Part of the Open Source Legal stack. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/Open-Source-Legal/OpenContracts",
+      "level": 3,
+      "author": "Open-Source-Legal"
+    },
+    {
+      "title": "GitHub - ICLRandD/Blackstone: :black_circle: A spaCy pipeline and model for NLP on unstructured legal text. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/ICLRandD/Blackstone",
+      "level": 3,
+      "author": "ICLRandD"
+    },
+    {
+      "title": "GitHub - phHartl/eu-judgement-analyse: Quantitative analysis of judgments of the European Court of Justice · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/phHartl/eu-judgement-analyse",
+      "level": 3,
+      "author": "phHartl"
+    },
+    {
+      "title": "GitHub - Law-AI/summarization: Implementation of different summarization algorithms applied to legal case judgements. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/Law-AI/summarization",
+      "level": 3,
+      "author": "Law-AI"
+    },
+    {
+      "title": "GitHub - spearb0lt/LitigatAI: A workbench of ten tools for Indian legal practice: case law research via Indian Kanoon, pleading drafting, judgment summarisation, OCR translation and docket tracking. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/spearb0lt/LitigatAI",
+      "level": 3,
+      "author": "spearb0lt"
+    },
+    {
+      "title": "GitHub - ShannonLeeYuehErn/SG-LegalCite: SG-LegalCite: a principle-augmented benchmark for legal citation retrieval in Singapore law (AACL-IJCNLP 2026) · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/ShannonLeeYuehErn/SG-LegalCite",
+      "level": 3,
+      "author": "ShannonLeeYuehErn"
+    },
+    {
+      "title": "GitHub - alshehriamal1994/team-du-coliee-2026: Team DU (Durham University) systems for COLIEE 2026, the Competition on Legal Information Extraction and Entailment, co-located with ICAIL 2026 in Singapore. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/alshehriamal1994/team-du-coliee-2026",
+      "level": 3,
+      "author": "alshehriamal1994"
+    },
+    {
+      "title": "GitHub - theSleepyPig/AALawyer: (ACL 2026 Main) Mitigating Legal Hallucinations via Symbolic Constraints and Analogical Precedents · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/theSleepyPig/AALawyer",
+      "level": 3,
+      "author": "theSleepyPig"
+    },
+    {
+      "title": "GitHub - lszoszk/generalcomments: UNHRDB — UN Human Rights Database: paragraph-level search of UN human rights law (Treaty Body General Comments, treaty-body decisions, Special Procedures reports), every passage keyed to its UN symbol and paragraph. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/lszoszk/generalcomments",
+      "level": 3,
+      "author": "lszoszk"
+    },
+    {
+      "title": "GitHub - Krrish2004/legal-graphrag: Finds Swiss legal citations for English questions across 2.47M mostly German passages, using BM25, embeddings and a citation graph. Macro F1 0.691 on validation against 0.327 for keyword search. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/Krrish2004/legal-graphrag",
+      "level": 3,
+      "author": "Krrish2004"
+    },
+    {
+      "title": "GitHub - alshehriamal1994/uk-statute-retrieval: Provision-level retrieval and neural reranking for UK legislation, with an open distilled ModernBERT reranker. Official code for the Artificial Intelligence and Law (2026) paper. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/alshehriamal1994/uk-statute-retrieval",
+      "level": 3,
+      "author": "alshehriamal1994"
+    },
+    {
+      "title": "Bluebook Basics: Important Parts of the Bluebook (Fall 2021)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=3b6DhmIXZ4E",
+      "level": 2,
+      "author": "University of Georgia School of Law Library"
+    },
+    {
+      "title": "Bluebook Signals Demystified! Examples from Law Reviews",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=GIKMokXyjrw",
+      "level": 2,
+      "author": "Gallagher Law Library"
+    },
+    {
+      "title": "Legal Research & Its Methods",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=3F4_48RWOps",
+      "level": 2,
+      "author": "Sisodia Educator"
+    },
+    {
+      "title": "Legal Writing",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=h-lp5eOn2z8",
+      "level": 2,
+      "author": "CD Duka Law"
+    },
+    {
+      "title": "Legal Writing 101",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=c3MpaFHzvCQ",
+      "level": 2,
+      "author": "Law School Toolbox"
+    },
+    {
+      "title": "Improve Your Legal Writing | Write Like the Best Legal Writers Part 1 of 2",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=PBVkL6w-fHs",
+      "level": 2,
+      "author": "Justia"
+    },
+    {
+      "title": "Legal Writing Workshop - Part 1: 10 Legal Writing Tips",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=FsJuGSL9vyg",
+      "level": 2,
+      "author": "Writing, Reading, Speech Assistance - COD"
+    },
+    {
+      "title": "Legal Research Tutorial: Finding Case Law Using Google Scholar",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=UGDJTeabQzU",
+      "level": 2,
+      "author": "Library of Congress"
+    },
+    {
+      "title": "How to do Legal Research | Beginner to Advance Level | Law Mate",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=D89uKibgPdE",
+      "level": 2,
+      "author": "Muskan Mandhyan"
+    },
+    {
+      "title": "Legal Research: Citations",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=39SFzVtvuKk",
+      "level": 2,
+      "author": "LeanneTheLawyer"
+    },
+    {
+      "title": "Elevate Your Legal Writing: Expert Tips from a Judicial Law Clerk and Law School Toolbox Tutor",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=J5S5BmumO60",
+      "level": 2,
+      "author": "Law School Toolbox"
+    },
+    {
+      "title": "How to Use the Bluebook: Legal Citation Basics in 10 Minutes | Law Frog RN, Esq.",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=xocjFlnI3n4",
+      "level": 2,
+      "author": "Law Frog RN, Esq."
+    },
+    {
+      "title": "Legal Research 2018 Part 1 by John Milburn",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=aG7KXsy3qE4",
+      "level": 2,
+      "author": "CQU Law"
+    },
+    {
+      "title": "Master Case Law Research: Proven Step-by-Step Guide for Lawyers & Pro Se Litigants",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=iedChYxNmLo",
+      "level": 2,
+      "author": "LitigaTech Lab"
+    },
+    {
+      "title": "Researching Cases, Part 5: Using Citators in Legal Research",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=kQoUkFzYg7Y",
+      "level": 2,
+      "author": "Jerome Hall Law Library"
+    },
+    {
+      "title": "Bluebooking the 1L Brief Series - Part 2: Case Citation & Case Names",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=tcQ3RNUpJKI",
+      "level": 2,
+      "author": "University of Georgia School of Law Library"
+    },
+    {
+      "title": "Using Citators",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=oprj0baoIpc",
+      "level": 2,
+      "author": "UMass Law Library"
+    },
+    {
+      "title": "M0206 Using a Citation to Find a Statute",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ugDfK3RaknU",
+      "level": 2,
+      "author": "RCLawLib"
+    },
+    {
+      "title": "How to Find Cases Using NWLR Citations, Simple Guide to Reading Nigerian Law Reports",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=AXw0JMX5uo4",
+      "level": 2,
+      "author": "TheProfessorr"
+    },
+    {
+      "title": "Cases, Citators, KeyCite & Shepard's — 1L Legal Research in 13 Minutes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=HsrX1xWPrrM",
+      "level": 2,
+      "author": "DAVID FEGAN"
+    },
+    {
+      "title": "Westlaw for Tax Research: KeyCite",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2M9PJ3r3JBo",
+      "level": 2,
+      "author": "Gallagher Law Library"
+    },
+    {
+      "title": "How to Search Federal Court Dockets for Free with CourtListener",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ARBpLFKK8iA",
+      "level": 2,
+      "author": "Tommy from DocketDrafter"
+    },
+    {
+      "title": "Writing a Legal Memorandum for the CP:CLA with Leanne the Lawyer",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=UcfQ2g3w3iY",
+      "level": 2,
+      "author": "LeanneTheLawyer"
+    },
+    {
+      "title": "Bluebook Basics: Select Internet Resources",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9JcSpsKtctg",
+      "level": 2,
+      "author": "UMass Law Library"
+    },
+    {
+      "title": "Elegant Legal Writing: How to Write Briefs Judges Want to Read | Ryan McCarl",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_Ty8gpkNrJs",
+      "level": 2,
+      "author": "Rushing McCarl LLP"
+    },
+    {
+      "title": "How To Do Legal Research",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=vX8YCH467SA",
+      "level": 2,
+      "author": "Break Into Tax"
+    },
+    {
+      "title": "Legal Writing With CREAC",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=s22I4Bwaao0",
+      "level": 2,
+      "author": "William S. Richardson School of Law Library"
+    },
+    {
+      "title": "Legal Research in Law| Use of Law Library for Law Students",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fc_Fi78pPCc",
+      "level": 2,
+      "author": "KING'S ADVOCATE NETWORK"
+    },
+    {
+      "title": "Scaling Legal AI: Benchmarking State-Space Models and Transformers for Statutory Classification and Case Law Retrieval",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2509.00141v2",
+      "level": 3,
+      "author": "Anuraj Maurya"
+    },
+    {
+      "title": "NyayaAnumana and INLegalLlama: The Largest Indian Legal Judgment Prediction Dataset and Specialized Language Model for Enhanced Decision Analysis",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2412.08385v1",
+      "level": 3,
+      "author": "Shubham Kumar Nigam et al."
+    },
+    {
+      "title": "Legal Judgment Prediction with Multi-Stage Case Representation Learning in the Real Court Setting",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2107.05192v1",
+      "level": 3,
+      "author": "Luyao Ma et al."
+    },
+    {
+      "title": "Legal Writing Tutorial: How To Write a Legal Memo in Law School Part 1",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Io5ttZ0ih9w",
+      "level": 2,
+      "author": "JD Logic Law School Tutoring"
+    },
+    {
+      "title": "Module 5: How to Write a Bulletproof #LegalMemo #Analysis Section Step-by-Step #CREAC Guide #NextGen",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=q2i_a9Jl8B4",
+      "level": 2,
+      "author": "Law Frog RN, Esq."
+    },
+    {
+      "title": "Legal Analysis: Using Law and Facts Together",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=RSHvqiaDKpg",
+      "level": 2,
+      "author": "The Law School Playbook - Prof. Halle Hara"
+    },
+    {
+      "title": "ASU Law: Learn how to use the Bluebook for legal citations with Professor Alyssa Dragnich",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=r8bGoW_Dtl0",
+      "level": 2,
+      "author": "Sandra Day O'Connor College of Law"
+    },
+    {
+      "title": "Advice for Looking After Your Records at Home | The Public Record Office of Northern Ireland",
+      "type": "Docs",
+      "url": "https://www.proni.gov.uk/publications/html-document/advice-looking-after-your-records-home",
+      "level": 1,
+      "author": "PRONI"
+    },
+    {
+      "title": "How to get a certified copy of a death certificate | USAGov",
+      "type": "Docs",
+      "url": "https://www.usa.gov/death-certificate",
+      "level": 1,
+      "author": "USAGov"
+    },
+    {
+      "title": "LawProse Lesson #249: The advocate's mindset toward the judge: respectful intellectual equality. | LawProse",
+      "type": "Article",
+      "url": "https://www.lawprose.org/lawprose-lesson-249-the-advocates-mindset-toward-the-judge-respectful-intellectual-equality/",
+      "level": 2,
+      "author": "LawProse"
+    },
+    {
+      "title": "LawProse Lesson #187: More on legal editing. | LawProse",
+      "type": "Article",
+      "url": "https://www.lawprose.org/lawprose-lesson-187-more-on-legal-editing/",
+      "level": 2,
+      "author": "LawProse"
+    },
+    {
+      "title": "Drafting Briefs to a Court | CUNY School of Law",
+      "type": "Course",
+      "url": "https://www.law.cuny.edu/academics/academic-resources-support/legal-writing-center/student-resources/drafting-briefs-to-a-court/",
+      "level": 2,
+      "author": "CUNY School of Law"
+    },
+    {
+      "title": "Drafting Client Letters | CUNY School of Law",
+      "type": "Course",
+      "url": "https://www.law.cuny.edu/academics/academic-resources-support/legal-writing-center/student-resources/drafting-client-letters/",
+      "level": 2,
+      "author": "CUNY School of Law"
+    },
+    {
+      "title": "Drafting a Law Office Memorandum | CUNY School of Law",
+      "type": "Course",
+      "url": "https://www.law.cuny.edu/academics/academic-resources-support/legal-writing-center/student-resources/drafting-a-law-office-memorandum/",
+      "level": 2,
+      "author": "CUNY School of Law"
+    },
+    {
+      "title": "Essentials of Legal Research and Bluebook Citation - 2025",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=GNEcpGHULP4",
+      "level": 2,
+      "author": "Purdue Global Legal Studies"
+    },
+    {
+      "title": "Introduction to Legal Research and Citation",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=guLzPxKWthY",
+      "level": 2,
+      "author": "Albany Law School"
+    },
+    {
+      "title": "Caseformer: Pre-training for Legal Case Retrieval Based on Inter-Case Distinctions",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2311.00333v2",
+      "level": 3,
+      "author": "Weihang Su et al."
+    },
+    {
+      "title": "Improving Vietnamese Legal Document Retrieval using Synthetic Data",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2412.00657v1",
+      "level": 3,
+      "author": "Son Pham Tien et al."
+    },
+    {
+      "title": "Improving Legal Case Retrieval with Brain Signals",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2403.13242v1",
+      "level": 3,
+      "author": "Ruizhe Zhang et al."
+    },
+    {
+      "title": "Inject or Navigate? Token-Efficient Retrieval for LLM Analysis of Transactional Legal Documents",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2607.05764v1",
+      "level": 3,
+      "author": "Mahmoud Hany et al."
+    },
+    {
+      "title": "JUÁ -- A Benchmark for Information Retrieval in Brazilian Legal Text Collections",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2604.06098v3",
+      "level": 3,
+      "author": "Jayr Pereira et al."
+    },
+    {
+      "title": "Investigating the Influence of Legal Case Retrieval Systems on Users' Decision Process",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2310.04735v1",
+      "level": 3,
+      "author": "Beining Wang et al."
+    },
+    {
+      "title": "Context-Aware Classification of Legal Document Pages",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2304.02787v2",
+      "level": 3,
+      "author": "Pavlos Fragkogiannis et al."
+    },
+    {
+      "title": "StrucChunk: Structure-Aware Retrieval for Legal Document RAG",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2610.26313v1",
+      "level": 3,
+      "author": "Surya Deep Singh et al."
+    },
+    {
+      "title": "QBR: A Question-Bank-Based Approach to Fine-Grained Legal Knowledge Retrieval for the General Public",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2505.04883v1",
+      "level": 3,
+      "author": "Mingruo Yuan et al."
+    },
+    {
+      "title": "Can Small Models Reason About Legal Documents? A Comparative Study",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2603.25944v1",
+      "level": 3,
+      "author": "Snehit Vaddi"
+    },
+    {
+      "title": "A Reproducibility Study of Graph-Based Legal Case Retrieval",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2504.08400v1",
+      "level": 3,
+      "author": "Gregor Donabauer et al."
+    },
+    {
+      "title": "Poly-Vector Retrieval: Reference and Content Embeddings for Legal Documents",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2504.10508v1",
+      "level": 3,
+      "author": "João Alberto de Oliveira Lima"
+    },
+    {
+      "title": "Segment First, Retrieve Better: Realistic Legal Search via Rhetorical Role-Based Queries",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2508.00679v1",
+      "level": 3,
+      "author": "Shubham Kumar Nigam et al."
+    },
+    {
+      "title": "DELTA: Pre-train a Discriminative Encoder for Legal Case Retrieval via Structural Word Alignment",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2403.18435v1",
+      "level": 3,
+      "author": "Haitao Li et al."
+    },
+    {
+      "title": "A Study of Prior Case Retrieval Using Lexical, Semantic, and Rhetorical Role Information in Indian Legal Documents",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2610.07437v3",
+      "level": 3,
+      "author": "Sayed Ayaan Ahmed Sha et al."
+    },
+    {
+      "title": "Encoded Summarization: Summarizing Documents into Continuous Vector Space for Legal Case Retrieval",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2309.08187v1",
+      "level": 3,
+      "author": "Vu Tran et al."
+    },
+    {
+      "title": "Finding Needles in Emb(a)dding Haystacks: Legal Document Retrieval via Bagging and SVR Ensembles",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2501.05018v1",
+      "level": 3,
+      "author": "Kevin Bönisch et al."
+    },
+    {
+      "title": "Benchmarking Small Language Models for Legal Retrieval-Augmented Generation: Structural Validity, Citation Compliance, and Inference Efficiency",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2612.01130v2",
+      "level": 3,
+      "author": "Bhavya Yajush Awasthi et al."
+    },
+    {
+      "title": "ViMELD: Vietnamese Multi-view Enhanced Legal Decoupling Framework for Legal Document Retrieval",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2612.32971v1",
+      "level": 3,
+      "author": "Van-Truong Le et al."
+    },
+    {
+      "title": "LawSum: A weakly supervised approach for Indian Legal Document Summarization",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2110.01188v3",
+      "level": 3,
+      "author": "Vedant Parikh et al."
+    },
+    {
+      "title": "Threshold-Based Retrieval and Textual Entailment Detection on Legal Bar Exam Questions",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/1905.13350v1",
+      "level": 3,
+      "author": "Sabine Wehnert et al."
+    },
+    {
+      "title": "PRecG: Legal Precedent Retrieval with Graph Neural Networks and Rhetorical Role Segmentation",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2607.09094v1",
+      "level": 3,
+      "author": "Devanshu Verma et al."
+    },
+    {
+      "title": "Beyond Case Law: Evaluating Structure-Aware Retrieval and Safety in Statute-Centric Legal QA",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2604.06173v2",
+      "level": 3,
+      "author": "Kyubyung Chae et al."
+    },
+    {
+      "title": "LawPal : A Retrieval Augmented Generation Based System for Enhanced Legal Accessibility in India",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2502.16573v1",
+      "level": 3,
+      "author": "Dnyanesh Panchal et al."
+    },
+    {
+      "title": "Enhancing Legal Document Retrieval: A Multi-Phase Approach with Large Language Models",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2403.18093v1",
+      "level": 3,
+      "author": "Hai-Long Nguyen et al."
+    },
+    {
+      "title": "Vietnamese Legal Information Retrieval in Question-Answering System",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2409.13699v1",
+      "level": 3,
+      "author": "Thiem Nguyen Ba et al."
+    },
+    {
+      "title": "TUSI: A Citation-Grounded Graph-Based Benchmark for Retrieval-Augmented Generation in Persian Legal Question Answering",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2611.21823v3",
+      "level": 3,
+      "author": "Marzieh Karimi et al."
+    },
+    {
+      "title": "Retrieval-Based Multi-Label Legal Annotation: Extensible, Data-Efficient and Hallucination-Free",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2605.16767v1",
+      "level": 3,
+      "author": "Li Zhang et al."
+    },
+    {
+      "title": "RELexED: Retrieval-Enhanced Legal Summarization with Exemplar Diversity",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2501.14113v1",
+      "level": 3,
+      "author": "T. Y. S. S. Santosh et al."
+    },
+    {
+      "title": "From Norms to Indicators (N2I-RAG): An Agentic Retrieval-Augmented Generation Framework for Legal Indicator Computation",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2605.26926v1",
+      "level": 3,
+      "author": "Youssef Al Mouatamid et al."
+    },
+    {
+      "title": "Verifiable Retrieval for Legal Reasoning through Structure-driven Knowledge Graph",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2610.13695v2",
+      "level": 3,
+      "author": "Ibrahim Siddig et al."
+    },
+    {
+      "title": "Domain-Partitioned Hybrid RAG for Legal Reasoning: Toward Modular and Explainable Legal AI for India",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2602.23371v1",
+      "level": 3,
+      "author": "Rakshita Goel et al."
+    },
+    {
+      "title": "CDJUR-BR -- A Golden Collection of Legal Document from Brazilian Justice with Fine-Grained Named Entities",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2305.18315v1",
+      "level": 3,
+      "author": "Antonio Mauricio et al."
+    },
+    {
+      "title": "DoSSIER@COLIEE 2021: Leveraging dense retrieval and summarization-based re-ranking for case law retrieval",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2108.03937v1",
+      "level": 3,
+      "author": "Sophia Althammer et al."
+    },
+    {
+      "title": "From Answers to Guidance: A Proactive Dialogue System for Legal Documents",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2510.19723v1",
+      "level": 3,
+      "author": "Ashish Chouhan et al."
+    },
+    {
+      "title": "Finding the Law: Enhancing Statutory Article Retrieval via Graph Neural Networks",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2301.12847v1",
+      "level": 3,
+      "author": "Antoine Louis et al."
+    },
+    {
+      "title": "From general benchmarks to domain-specific retrieval: evaluating Bilge-embedding-1B and competing models on Turkish financial legislation",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2612.25729v1",
+      "level": 3,
+      "author": "Mehmet Murat Huyut"
+    },
+    {
+      "title": "Entity Graph Extraction from Legal Acts -- a Prototype for a Use Case in Policy Design Analysis",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2209.00944v1",
+      "level": 3,
+      "author": "Anna Wróblewska et al."
+    },
+    {
+      "title": "DeepParliament: A Legal domain Benchmark & Dataset for Parliament Bills Prediction",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2211.15424v1",
+      "level": 3,
+      "author": "Ankit Pal"
+    },
+    {
+      "title": "Do LLMs Fabricate Legal Citations? A Bilingual Benchmark on Saudi Data Protection Law and the GDPR",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2607.11127v1",
+      "level": 3,
+      "author": "Noura Suliman Alrajeh"
+    },
+    {
+      "title": "Annotated Surrogate Retrieval for Polish Statutory Law",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2608.30929v1",
+      "level": 3,
+      "author": "Orkun Yiğit Cengiz"
+    },
+    {
+      "title": "Citation-Closure Retrieval and Per-Rule Attribution for Real-World Regulatory Compliance Question Answering",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2605.29742v2",
+      "level": 3,
+      "author": "Yeong-Joon Ju et al."
+    },
+    {
+      "title": "Empirical analysis of binding precedent efficiency in Brazilian Supreme Court via case classification",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2407.07004v3",
+      "level": 3,
+      "author": "Raphaël Tinarrage et al."
+    },
+    {
+      "title": "CON-QA: Privacy-Preserving QA using cloud LLMs in Contract Domain",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2509.19925v1",
+      "level": 3,
+      "author": "Ajeet Kumar Singh et al."
+    },
+    {
+      "title": "BR-TaxQA-R: A Dataset for Question Answering with References for Brazilian Personal Income Tax Law, including case law",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2505.15916v1",
+      "level": 3,
+      "author": "Juvenal Domingos Júnior et al."
+    },
+    {
+      "title": "Large Language Models for Judicial Entity Extraction: A Comparative Study",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2407.05786v1",
+      "level": 3,
+      "author": "Atin Sakkeer Hussain et al."
+    },
+    {
+      "title": "Who Checks the Citations? Benchmarking Legal Hallucination Detection",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2606.21155v3",
+      "level": 3,
+      "author": "Patty Liu et al."
+    },
+    {
+      "title": "Is this Citation on Point?",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2608.12571v2",
+      "level": 3,
+      "author": "Apurv Verma"
+    },
+    {
+      "title": "GANDR: Claim Auditing for Verifiable Legal Answer Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2609.10293v1",
+      "level": 3,
+      "author": "Chen Qian et al."
+    },
+    {
+      "title": "GRACE: Grounded Adversarial Reasoning over Canadian Law",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2609.23726v1",
+      "level": 3,
+      "author": "Jiakang Xu et al."
+    },
+    {
+      "title": "Named Entity Recognition in Indian court judgments",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2211.03442v1",
+      "level": 3,
+      "author": "Prathamesh Kalamkar et al."
+    },
+    {
+      "title": "May I Check Again? -- A simple but efficient way to generate and use contextual dictionaries for Named Entity Recognition. Application to French Legal Texts",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/1909.03453v1",
+      "level": 3,
+      "author": "Valentin Barriere et al."
+    },
+    {
+      "title": "LegalTurk Optimized BERT for Multi-Label Text Classification and NER",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2407.00648v1",
+      "level": 3,
+      "author": "Farnaz Zeidi et al."
+    },
+    {
+      "title": "Classification of Contract-Amendment Relationships",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2106.14619v1",
+      "level": 3,
+      "author": "Fuqi Song"
+    },
+    {
+      "title": "Sequence-aware multimodal page classification of Brazilian legal documents",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2207.00748v2",
+      "level": 3,
+      "author": "Pedro H. Luz de Araujo et al."
+    },
+    {
+      "title": "Enhancing BiGRU with a KAN Block for Legal Document Classification and Summarization",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2606.00116v1",
+      "level": 3,
+      "author": "Ahmed Faizul Haque Dhrubo et al."
+    },
+    {
+      "title": "Towards Intelligent Legal Document Analysis: CNN-Driven Classification of Case Law Texts",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2604.17674v1",
+      "level": 3,
+      "author": "Moinul Hossain et al."
+    },
+    {
+      "title": "PyEuroVoc: A Tool for Multilingual Legal Document Classification with EuroVoc Descriptors",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2108.01139v3",
+      "level": 3,
+      "author": "Andrei-Marius Avram et al."
+    },
+    {
+      "title": "Large Language Model Prompt Chaining for Long Legal Document Classification",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2308.04138v1",
+      "level": 3,
+      "author": "Dietrich Trautmann"
+    },
+    {
+      "title": "Classifying long legal documents using short random chunks",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2512.24997v1",
+      "level": 3,
+      "author": "Luis Adrián Cabrera-Diego"
+    },
+    {
+      "title": "The Right Model for the Job: An Evaluation of Legal Multi-Label Classification Baselines",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2401.11852v1",
+      "level": 3,
+      "author": "Martina Forster et al."
+    },
+    {
+      "title": "CLAUSEREC: A Clause Recommendation Framework for AI-aided Contract Authoring",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2110.15794v1",
+      "level": 3,
+      "author": "Vinay Aggarwal et al."
+    },
+    {
+      "title": "PersonaMatrix: A Recipe for Persona-Aware Evaluation of Legal Summarization",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2509.16449v2",
+      "level": 3,
+      "author": "Tsz Fung Pang et al."
+    },
+    {
+      "title": "AugAbEx: Bridging Abstractive and Extractive Legal Summarization",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2511.12290v2",
+      "level": 3,
+      "author": "Purnima Bindal et al."
+    },
+    {
+      "title": "Advantages of Domain Knowledge Injection for Legal Document Summarization: A Case Study on Summarizing Indian Court Judgments in English and Hindi",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2602.07382v1",
+      "level": 3,
+      "author": "Debtanu Datta et al."
+    },
+    {
+      "title": "Indian Legal Text Summarization: A Text Normalisation-based Approach",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2206.06238v2",
+      "level": 3,
+      "author": "Satyajit Ghosh et al."
+    },
+    {
+      "title": "Questioning Biases in Case Judgment Summaries: Legal Datasets or Large Language Models?",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2312.00554v1",
+      "level": 3,
+      "author": "Aniket Deroy et al."
+    },
+    {
+      "title": "Boosting legal case retrieval by query content selection with large language models",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2312.03494v1",
+      "level": 3,
+      "author": "Youchao Zhou et al."
+    },
+    {
+      "title": "Argumentative Segmentation Enhancement for Legal Summarization",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2307.05081v1",
+      "level": 3,
+      "author": "Huihui Xu et al."
+    },
+    {
+      "title": "A Data Science Approach to Calcutta High Court Judgments: An Efficient LLM and RAG-powered Framework for Summarization and Similar Cases Retrieval",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2507.01058v1",
+      "level": 3,
+      "author": "Puspendu Banerjee et al."
+    },
+    {
+      "title": "A Multi-Task Benchmark for Korean Legal Language Understanding and Judgement Prediction",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2206.05224v2",
+      "level": 3,
+      "author": "Wonseok Hwang et al."
+    },
+    {
+      "title": "ICJ-Graph: A Citation Graph and a Layered Document Corpus of the International Court of Justice",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2611.02630v1",
+      "level": 3,
+      "author": "Jirameth Wannasiwaporn et al."
+    },
+    {
+      "title": "Improving Vietnamese Legal Question--Answering System based on Automatic Data Enrichment",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2306.04841v1",
+      "level": 3,
+      "author": "Thi-Hai-Yen Vuong et al."
+    },
+    {
+      "title": "JurisTCU: A Brazilian Portuguese Information Retrieval Dataset with Query Relevance Judgments",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2503.08379v2",
+      "level": 3,
+      "author": "Leandro Carísio Fernandes et al."
+    },
+    {
+      "title": "LegaLMFiT: Efficient Short Legal Text Classification with LSTM Language Model Pre-Training",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2109.00993v3",
+      "level": 3,
+      "author": "Benjamin Clavié et al."
+    },
+    {
+      "title": "Realistic Zero-Shot Cross-Lingual Transfer in Legal Topic Classification",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2206.03785v1",
+      "level": 3,
+      "author": "Stratos Xenouleas et al."
+    },
+    {
+      "title": "How Scoring Choices Affect Model Comparisons in Cross-Lingual Legal Document Classification",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2612.00615v1",
+      "level": 3,
+      "author": "Yunsong Hong et al."
+    },
+    {
+      "title": "SCM-based Fairness and Faithful Explainability for Legal Document Classification",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2610.00045v1",
+      "level": 3,
+      "author": "Yasmina El Kacemi et al."
+    },
+    {
+      "title": "AR-BENCH: Benchmarking Legal Reasoning with Judgment Error Detection, Classification and Correction",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2601.22742v1",
+      "level": 3,
+      "author": "Yifei Li et al."
+    },
+    {
+      "title": "ImmigrationReason: A Structured Dataset of U.S. Immigration Appeals for Legal Reasoning Research",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2608.20391v1",
+      "level": 3,
+      "author": "Amirhossein Afsharrad et al."
+    },
+    {
+      "title": "Convolutional Neural Networks can achieve binary bail judgement classification",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2401.14135v1",
+      "level": 3,
+      "author": "Amit Barman et al."
+    },
+    {
+      "title": "ReLeVAnT: Relevance Lexical Vectors for Accurate Legal Text Classification",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2604.22292v1",
+      "level": 3,
+      "author": "Ishaan Gakhar et al."
+    },
+    {
+      "title": "Low-Resource Court Judgment Summarization for Common Law Systems",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2403.04454v1",
+      "level": 3,
+      "author": "Shuaiqi Liu et al."
+    },
+    {
+      "title": "NOWJ@COLIEE 2025: A Multi-stage Framework Integrating Embedding Models and Large Language Models for Legal Retrieval and Entailment",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2509.08025v1",
+      "level": 3,
+      "author": "Hoang-Trung Nguyen et al."
+    },
+    {
+      "title": "CaseSumm: A Large-Scale Dataset for Long-Context Summarization from U.S. Supreme Court Opinions",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2501.00097v1",
+      "level": 3,
+      "author": "Mourad Heddaya et al."
+    },
+    {
+      "title": "Generating Legal Commentaries from Case Databases via Retrieval, Clustering, and Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2605.24534v2",
+      "level": 3,
+      "author": "Max Prior et al."
+    },
+    {
+      "title": "A Survey on Legal Question Answering Systems",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2110.07333v1",
+      "level": 3,
+      "author": "Jorge Martinez-Gil"
+    },
+    {
+      "title": "BaLeQA: A Benchmark for Bangla Legal Question Answering",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2612.25477v1",
+      "level": 3,
+      "author": "Shuchismita Anwar et al."
+    },
+    {
+      "title": "Decompose-and-Refine: Structured Legal Question Answering with Parametric Retrieval",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2605.24454v1",
+      "level": 3,
+      "author": "Jihyung lee et al."
+    },
+    {
+      "title": "VLSP 2025 MLQA-TSR Challenge: Vietnamese Multimodal Legal Question Answering on Traffic Sign Regulation",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2510.20381v1",
+      "level": 3,
+      "author": "Son T. Luu et al."
+    },
+    {
+      "title": "Legal Question Answering using Ranking SVM and Deep Convolutional Neural Network",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/1703.05320v1",
+      "level": 3,
+      "author": "Phong-Khac Do et al."
+    },
+    {
+      "title": "Question Answering for Privacy Policies: Combining Computational and Legal Perspectives",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/1911.00841v1",
+      "level": 3,
+      "author": "Abhilasha Ravichander et al."
+    },
+    {
+      "title": "Hybrid Retrieval-Augmented Generation Agent for Trustworthy Legal Question Answering in Judicial Forensics",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2511.01668v2",
+      "level": 3,
+      "author": "Yueqing Xi et al."
+    },
+    {
+      "title": "Experimenting with Legal AI Solutions: The Case of Question-Answering for Access to Justice",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2409.07713v1",
+      "level": 3,
+      "author": "Jonathan Li et al."
+    },
+    {
+      "title": "GlobalHRBench: Does Changing the Question Language Change the Legal Answer?",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2611.29852v1",
+      "level": 3,
+      "author": "Yuding Wang et al."
+    },
+    {
+      "title": "CBR-RAG: Case-Based Reasoning for Retrieval Augmented Generation in LLMs for Legal Question Answering",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2404.04302v1",
+      "level": 3,
+      "author": "Nirmalie Wiratunga et al."
+    },
+    {
+      "title": "Deterministic Legal Agents: A Canonical Primitive API for Auditable Reasoning over Temporal Knowledge Graphs",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2510.06002v3",
+      "level": 3,
+      "author": "Hudson de Martim"
+    },
+    {
+      "title": "Re-Ranking Through an Attribution Lens for Citation Quality in Legal QA",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2606.03728v1",
+      "level": 3,
+      "author": "Mohamed Hesham Elganayni et al."
+    },
+    {
+      "title": "SLED: Evaluating LLMs as Answerers and Judges for Low-Resource Domain-Specific Legal QAs",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2612.00337v1",
+      "level": 3,
+      "author": "Osamah Abduljalil et al."
+    },
+    {
+      "title": "Answering Questions in Stages: Prompt Chaining for Contract QA",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2410.12840v1",
+      "level": 3,
+      "author": "Adam Roegiest et al."
+    },
+    {
+      "title": "Legal-R1: Agentic Retrieval for Evidence-Based Legal Reasoning",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2610.18611v1",
+      "level": 3,
+      "author": "Huaiwen Pang et al."
+    },
+    {
+      "title": "IndicIPR-QA: A Benchmark for Extractive Question Answering on Indian IPR Laws",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2610.40518v1",
+      "level": 3,
+      "author": "M. Mohaiminul Islam et al."
+    },
+    {
+      "title": "Towards Unsupervised Question Answering System with Multi-level Summarization for Legal Text",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2403.13107v2",
+      "level": 3,
+      "author": "M Manvith Prabhu et al."
+    },
+    {
+      "title": "CrossLex: A Source-Grounded Benchmark for Cross-Jurisdictional Legal Reasoning in Large Language Models",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2608.01292v1",
+      "level": 3,
+      "author": "Xiaocui Yang et al."
+    },
+    {
+      "title": "An Explicit Syllogistic Legal Reasoning Framework for Large Language Models",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2504.04042v2",
+      "level": 3,
+      "author": "Kepu Zhang et al."
+    },
+    {
+      "title": "Cross-Lingual Legal QA for Vietnamese Labour Law: Retrieval, Translation, and Verifier-Guided Correction",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2609.27376v1",
+      "level": 3,
+      "author": "Nguyen Minh Chi et al."
+    },
+    {
+      "title": "LawCompass: Navigating from Legal QA to Multi-Agent Deep Research with Grounded Evidence",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2610.01027v1",
+      "level": 3,
+      "author": "Xiaoxia Cheng et al."
+    },
+    {
+      "title": "CoAL-RAG: A Complexity-Aware Legal Retrieval-Augmented Generation Method",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2608.17536v2",
+      "level": 3,
+      "author": "Jin Su et al."
+    },
+    {
+      "title": "LegalScope: Measuring Exam-to-Case Transfer in LLM Legal Reasoning",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2611.35671v1",
+      "level": 3,
+      "author": "Hongyu Wang et al."
+    },
+    {
+      "title": "SG-LegalClarify: A Large-Scale Benchmark for Legal Reasoning and Ambiguity Recognition in Singapore Law",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2611.19643v1",
+      "level": 3,
+      "author": "Ziwei Gu et al."
+    },
+    {
+      "title": "MultiJustice: A Chinese Dataset for Multi-Party, Multi-Charge Legal Prediction",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2507.06909v1",
+      "level": 3,
+      "author": "Xiao Wang et al."
+    },
+    {
+      "title": "eagerlearners at SemEval2024 Task 5: The Legal Argument Reasoning Task in Civil Procedure",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2406.16490v1",
+      "level": 3,
+      "author": "Hoorieh Sabzevari et al."
+    },
+    {
+      "title": "Efficient LLM Distillation for Bangladesh Legal Context: A Smartphone-Compatible Retrieval-Augmented Generation Model",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2609.24177v1",
+      "level": 3,
+      "author": "MD. Nafis Kamal et al."
+    },
+    {
+      "title": "A Dataset for Statutory Reasoning in Tax Law Entailment and Question Answering",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2005.05257v3",
+      "level": 3,
+      "author": "Nils Holzenberger et al."
+    },
+    {
+      "title": "LabourCrew: A Multi-Agent RAG Framework for Trustworthy Adversarial Deliberation and Statutory Reasoning over Labour Law",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2609.27814v1",
+      "level": 3,
+      "author": "Fatema Tuj Johora Faria et al."
+    },
+    {
+      "title": "PoliRAG-Bench: A Multi-Domain Benchmark for Citation-Aware Retrieval-Augmented Generation in Polish",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2612.19069v1",
+      "level": 3,
+      "author": "Konrad Wojtasik et al."
+    },
+    {
+      "title": "Explainable Statute Prediction via Attention-based Model and LLM Prompting",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2512.21902v1",
+      "level": 3,
+      "author": "Sachin Pawar et al."
+    },
+    {
+      "title": "LaCour!: Enabling Research on Argumentation in Hearings of the European Court of Human Rights",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2312.05061v4",
+      "level": 3,
+      "author": "Lena Held et al."
+    },
+    {
+      "title": "UK-PRBENCH: A Paragraph-Level Precedent Retrieval Benchmark for United Kingdom Case Law",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2609.24613v1",
+      "level": 3,
+      "author": "Damith Premasiri et al."
+    },
+    {
+      "title": "All for law and law for all: Adaptive RAG Pipeline for Legal Research",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2508.13107v2",
+      "level": 3,
+      "author": "Figarri Keisha et al."
+    },
+    {
+      "title": "CAPTAIN at COLIEE 2023: Efficient Methods for Legal Information Retrieval and Entailment Tasks",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2401.03551v1",
+      "level": 3,
+      "author": "Chau Nguyen et al."
+    },
+    {
+      "title": "LLM-as-a-Judge: Rapid Evaluation of Legal Document Recommendation for Retrieval-Augmented Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2509.12382v1",
+      "level": 3,
+      "author": "Anu Pradhan et al."
+    },
+    {
+      "title": "High Recall, Small Data: The Challenges of Within-System Evaluation in a Live Legal Search System",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2403.18962v1",
+      "level": 3,
+      "author": "Gineke Wiggers et al."
+    },
+    {
+      "title": "Legal Document Classification: An Application to Law Area Prediction of Petitions to Public Prosecution Service",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2010.12533v1",
+      "level": 3,
+      "author": "Mariana Y. Noguti et al."
+    },
+    {
+      "title": "Aspect Classification for Legal Depositions",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2009.04485v1",
+      "level": 3,
+      "author": "Saurabh Chakravarty et al."
+    },
+    {
+      "title": "From Judgments to Issues: Structured Extraction of Legal Reasoning with Citation-Hallucination Control",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2607.03325v1",
+      "level": 3,
+      "author": "Giovanni Piccioli et al."
+    },
+    {
+      "title": "Supporting Humans in Evaluating AI Summaries of Legal Depositions",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2601.15182v1",
+      "level": 3,
+      "author": "Naghmeh Farzi et al."
+    },
+    {
+      "title": "LEMUR: A Corpus for Robust Fine-Tuning of Multilingual Law Embedding Models for Retrieval",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2602.09570v1",
+      "level": 3,
+      "author": "Narges Baba Ahmadi et al."
+    },
+    {
+      "title": "Better Call CLAUSE: A Discrepancy Benchmark for Auditing LLMs Legal Reasoning Capabilities",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2511.00340v2",
+      "level": 3,
+      "author": "Manan Roy Choudhury et al."
+    },
+    {
+      "title": "PILOT-Bench: A Benchmark for Legal Reasoning in the Patent Domain with IRAC-Aligned Classification Tasks",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2601.04758v1",
+      "level": 3,
+      "author": "Yehoon Jang et al."
+    },
+    {
+      "title": "CLaw: Benchmarking Chinese Legal Knowledge in Large Language Models - A Fine-grained Corpus and Reasoning Analysis",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2509.21208v1",
+      "level": 3,
+      "author": "Xinzhe Xu et al."
+    },
+    {
+      "title": "Where Experts Disagree, Models Fail: Detecting Implicit Legal Citations in French Court Decisions",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2603.22973v3",
+      "level": 3,
+      "author": "Avrile Floro et al."
+    },
+    {
+      "title": "LexChain: Modeling Legal Reasoning Chains for Chinese Tort Case Analysis",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2510.17602v2",
+      "level": 3,
+      "author": "Huiyuan Xie et al."
+    },
+    {
+      "title": "From Benchmarking to Reasoning: A Dual-Aspect, Large-Scale Evaluation of LLMs on Vietnamese Legal Text",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2604.16270v1",
+      "level": 3,
+      "author": "Van-Truong Le"
+    },
+    {
+      "title": "Can an LLM Reason Like a Lawyer? Benchmarking the ability of LLMs to map the facts of a case to the elements of the applicable legal rule",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2611.37706v1",
+      "level": 3,
+      "author": "Shounak Paul et al."
+    },
+    {
+      "title": "CALRK-Bench: Evaluating Context-Aware Legal Reasoning in Korean Law",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2603.26332v1",
+      "level": 3,
+      "author": "JiHyeok Jung et al."
+    },
+    {
+      "title": "Towards Trustworthy Legal AI through LLM Agents and Formal Reasoning",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2511.21033v2",
+      "level": 3,
+      "author": "Linze Chen et al."
+    },
+    {
+      "title": "SG-LegalCite: A Principle-Augmented Benchmark for Legal Citation Retrieval in Singapore Law",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2605.21057v1",
+      "level": 3,
+      "author": "Shannon Lee Yueh Ern et al."
+    },
+    {
+      "title": "When Do LLMs Apply the Wrong Law? Diagnosing LLM Failures in Temporal Legal Reasoning",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2608.14610v2",
+      "level": 3,
+      "author": "Yiqian Huang et al."
+    },
+    {
+      "title": "Knowing the Form, Not the Function: Automatically Auditing Answer--Authority Decoupling in Legal Benchmarks",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2608.02621v1",
+      "level": 3,
+      "author": "Hsien-Jyh Liao"
+    },
+    {
+      "title": "Charge as a Construct-Validity Factor in Chinese Legal Case Retrieval: A Cross-Benchmark Audit",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2606.12993v2",
+      "level": 3,
+      "author": "Yao Liu et al."
+    },
+    {
+      "title": "GPBam: A Retrieval-Aware German Public Law Exam Benchmark",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2611.18981v1",
+      "level": 3,
+      "author": "Abdullah Al Zubaer et al."
+    },
+    {
+      "title": "Legal Retrieval for Public Defenders",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2601.14348v4",
+      "level": 3,
+      "author": "Dominik Stammbach et al."
+    },
+    {
+      "title": "LegalEvolver: Agentic Legal Judgment Prediction via Rubric-Guided Self-Evolution",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2611.06381v1",
+      "level": 3,
+      "author": "Xinyu Yang et al."
+    },
+    {
+      "title": "LLM-Assisted Causal Structure Disambiguation and Factor Extraction for Legal Judgment Prediction",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2603.11446v1",
+      "level": 3,
+      "author": "Yuzhi Liang et al."
+    },
+    {
+      "title": "Vichara: Appellate Judgment Prediction and Explanation for the Indian Judicial System",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2602.18346v1",
+      "level": 3,
+      "author": "Pavithra PM Nair et al."
+    },
+    {
+      "title": "Statutory Article Retrieval from Arabic Judicial Narratives: Family Law and Law of Evidence in Saudi Arabia",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2610.38336v1",
+      "level": 3,
+      "author": "Zarah Shibli et al."
+    },
+    {
+      "title": "Enhancing Pre-Trained Language Models with Sentence Position Embeddings for Rhetorical Roles Recognition in Legal Opinions",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2310.05276v1",
+      "level": 3,
+      "author": "Anas Belfathi et al."
+    },
+    {
+      "title": "LAMUS: A Large-Scale Corpus for Legal Argument Mining from U.S. Caselaw using LLMs",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2603.08286v2",
+      "level": 3,
+      "author": "Serene Wang et al."
+    },
+    {
+      "title": "Legal Syllogism Prompting: Teaching Large Language Models for Legal Judgment Prediction",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2307.08321v1",
+      "level": 3,
+      "author": "Cong Jiang et al."
+    },
+    {
+      "title": "Aligning Language Models for Icelandic Legal Text Summarization",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2504.18180v1",
+      "level": 3,
+      "author": "Þórir Hrafn Harðarson et al."
+    },
+    {
+      "title": "Unlocking Criminal Court Decisions: Flexible Information Extraction for Empirical Legal Research",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2611.03051v1",
+      "level": 3,
+      "author": "Tomáš Knap et al."
+    },
+    {
+      "title": "Lex Rosetta: Transfer of Predictive Models Across Languages, Jurisdictions, and Legal Domains",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2112.07882v1",
+      "level": 3,
+      "author": "Jaromir Savelka et al."
+    },
+    {
+      "title": "Leveraging Large Language Models for Relevance Judgments in Legal Case Retrieval",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2403.18405v3",
+      "level": 3,
+      "author": "Shengjie Ma et al."
+    },
+    {
+      "title": "Legal Element-oriented Modeling with Multi-view Contrastive Learning for Legal Case Retrieval",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2210.05188v1",
+      "level": 3,
+      "author": "Zhaowei Wang"
+    },
+    {
+      "title": "UQLegalAI@COLIEE2025: Advancing Legal Case Retrieval with Large Language Models and Graph Neural Networks",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2505.20743v1",
+      "level": 3,
+      "author": "Yanran Tang et al."
+    },
+    {
+      "title": "Athena: Retrieval-augmented Legal Judgment Prediction with Large Language Models",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2410.11195v1",
+      "level": 3,
+      "author": "Xiao Peng et al."
+    },
+    {
+      "title": "SEMDR: A Semantic-Aware Dual Encoder Model for Legal Judgment Prediction with Legal Clue Tracing",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2408.09717v1",
+      "level": 3,
+      "author": "Pengjie Liu et al."
+    },
+    {
+      "title": "One Law, Many Languages: Benchmarking Multilingual Legal Reasoning for Judicial Support",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2306.09237v3",
+      "level": 3,
+      "author": "Ronja Stern et al."
+    },
+    {
+      "title": "Large-Language Memorization During the Classification of United States Supreme Court Cases",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2512.13654v1",
+      "level": 3,
+      "author": "John E. Ortega et al."
+    },
+    {
+      "title": "Precedent-Enhanced Legal Judgment Prediction with LLM and Domain-Model Collaboration",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2310.09241v1",
+      "level": 3,
+      "author": "Yiquan Wu et al."
+    },
+    {
+      "title": "Universal Legal Article Prediction via Tight Collaboration between Supervised Classification Model and LLM",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2509.22119v1",
+      "level": 3,
+      "author": "Xiao Chi et al."
+    },
+    {
+      "title": "Towards Explainability in Legal Outcome Prediction Models",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2403.16852v2",
+      "level": 3,
+      "author": "Josef Valvoda et al."
+    },
+    {
+      "title": "LegalDuet: Learning Fine-grained Representations for Legal Judgment Prediction via a Dual-View Contrastive Learning",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2401.15371v4",
+      "level": 3,
+      "author": "Buqiang Xu et al."
+    },
+    {
+      "title": "Capturing Legal Reasoning Paths from Facts to Law in Court Judgments using Knowledge Graphs",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2508.17340v1",
+      "level": 3,
+      "author": "Ryoma Kondo et al."
+    },
+    {
+      "title": "Improving Legal Judgement Prediction in Romanian with Long Text Encoders",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2402.19170v2",
+      "level": 3,
+      "author": "Mihai Masala et al."
+    },
+    {
+      "title": "ArgLegalSumm: Improving Abstractive Summarization of Legal Documents with Argument Mining",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2209.01650v2",
+      "level": 3,
+      "author": "Mohamed Elaraby et al."
+    },
+    {
+      "title": "An Empirical Study on Cross-X Transfer for Legal Judgment Prediction",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2209.12325v1",
+      "level": 3,
+      "author": "Joel Niklaus et al."
+    },
+    {
+      "title": "Knowledge is Power: Understanding Causality Makes Legal judgment Prediction Models More Generalizable and Robust",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2211.03046v2",
+      "level": 3,
+      "author": "Haotian Chen et al."
+    },
+    {
+      "title": "No Argument Left Behind: Overlapping Chunks for Faster Processing of Arbitrarily Long Legal Texts",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2410.19184v2",
+      "level": 3,
+      "author": "Israel Fama et al."
+    },
+    {
+      "title": "Do Charge Prediction Models Learn Legal Theory?",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2210.17108v1",
+      "level": 3,
+      "author": "Zhenwei An et al."
+    },
+    {
+      "title": "BayesJudge: Bayesian Kernel Language Modelling with Confidence Uncertainty in Legal Judgment Prediction",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2404.10481v1",
+      "level": 3,
+      "author": "Ubaid Azam et al."
+    },
+    {
+      "title": "AutoLAW: Augmented Legal Reasoning through Legal Precedent Prediction",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2106.16034v1",
+      "level": 3,
+      "author": "Robert Zev Mahari"
+    },
+    {
+      "title": "RLJP: Legal Judgment Prediction via First-Order Logic Rule-enhanced with Large Language Models",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2505.21281v2",
+      "level": 3,
+      "author": "Yue Zhang et al."
+    },
+    {
+      "title": "Beyond Accuracy and Surface Fluency: Risk-Sensitive Evaluation of LLMs for Legal Clause Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2609.22127v1",
+      "level": 3,
+      "author": "Devansh Singh et al."
+    },
+    {
+      "title": "When Citations Mislead? A Claim-Level Benchmark for Legal Hallucination Detection",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2610.10971v1",
+      "level": 3,
+      "author": "M. Mikail Demir et al."
+    },
+    {
+      "title": "ContraVis: Evidence-Grounded Visual Analytics for Contradiction Review in Legal Contracts",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2609.27014v1",
+      "level": 3,
+      "author": "Luis Sante et al."
+    },
+    {
+      "title": "Automated Argument Generation from Legal Facts",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2310.05680v3",
+      "level": 3,
+      "author": "Oscar Tuvey et al."
+    },
+    {
+      "title": "Can Large Language Models Predict the Outcome of Judicial Decisions?",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2501.09768v3",
+      "level": 3,
+      "author": "Mohamed Bayan Kmainasi et al."
+    },
+    {
+      "title": "Legal Search in Case Law and Statute Law",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2108.10127v1",
+      "level": 3,
+      "author": "Julien Rossi et al."
+    },
+    {
+      "title": "Automatic explanation of the classification of Spanish legal judgments in jurisdiction-dependent law categories with tree estimators",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2404.00437v1",
+      "level": 3,
+      "author": "Jaime González-González et al."
+    },
+    {
+      "title": "Citation Recommendation on Scholarly Legal Articles",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2311.05902v1",
+      "level": 3,
+      "author": "Doğukan Arslan et al."
+    },
+    {
+      "title": "ALJP: An Arabic Legal Judgment Prediction in Personal Status Cases Using Machine Learning Models",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2309.00238v1",
+      "level": 3,
+      "author": "Salwa Abbara et al."
+    },
+    {
+      "title": "Sequential Multi-task Learning with Task Dependency for Appeal Judgment Prediction",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2204.07046v1",
+      "level": 3,
+      "author": "Lianxin Song et al."
+    },
+    {
+      "title": "Legal Fact Prediction: The Missing Piece in Legal Judgment Prediction",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2409.07055v3",
+      "level": 3,
+      "author": "Junkai Liu et al."
+    },
+    {
+      "title": "Overview of CAIL2018: Legal Judgment Prediction Competition",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/1810.05851v1",
+      "level": 3,
+      "author": "Haoxi Zhong et al."
+    },
+    {
+      "title": "Distinguish Confusing Law Articles for Legal Judgment Prediction",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2004.02557v3",
+      "level": 3,
+      "author": "Nuo Xu et al."
+    },
+    {
+      "title": "Legal Judgment Prediction via Multi-Perspective Bi-Feedback Network",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/1905.03969v2",
+      "level": 3,
+      "author": "Wenmian Yang et al."
+    },
+    {
+      "title": "Automatic Judgment Prediction via Legal Reading Comprehension",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/1809.06537v1",
+      "level": 3,
+      "author": "Shangbang Long et al."
+    },
+    {
+      "title": "A Korean Legal Judgment Prediction Dataset for Insurance Disputes",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2401.14654v1",
+      "level": 3,
+      "author": "Alice Saebom Kwak et al."
+    },
+    {
+      "title": "Debate-Feedback: A Multi-Agent Framework for Efficient Legal Judgment Prediction",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2504.05358v1",
+      "level": 3,
+      "author": "Xi Chen et al."
+    },
+    {
+      "title": "Exploiting Contrastive Learning and Numerical Evidence for Confusing Legal Judgment Prediction",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2211.08238v3",
+      "level": 3,
+      "author": "Leilei Gan et al."
+    },
+    {
+      "title": "Exploring Graph Neural Networks for Indian Legal Judgment Prediction",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2310.12800v1",
+      "level": 3,
+      "author": "Mann Khatri et al."
+    },
+    {
+      "title": "NyayaMind- A Framework for Transparent Legal Reasoning and Judgment Prediction in the Indian Legal System",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2604.09069v1",
+      "level": 3,
+      "author": "Parjanya Aditya Shukla et al."
+    },
+    {
+      "title": "PROSE: Preservation-Constrained Selective Editing for Guilty Bias in Legal Judgment Prediction",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2611.04921v1",
+      "level": 3,
+      "author": "Yimeng Wang et al."
+    },
+    {
+      "title": "Early Career Citations Capture Judicial Idiosyncrasies and Predict Judgments",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2410.00725v1",
+      "level": 3,
+      "author": "Robert Mahari et al."
+    },
+    {
+      "title": "AIDA: Legal Judgment Predictions for Non-Professional Fact Descriptions via Partial-and-Imbalanced Domain Adaptation",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2302.07728v1",
+      "level": 3,
+      "author": "Guangyi Xiao et al."
+    },
+    {
+      "title": "Using attention methods to predict judicial outcomes",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2207.08823v2",
+      "level": 3,
+      "author": "Vithor Gomes Ferreira Bertalan et al."
+    },
+    {
+      "title": "Judicial Sentencing Prediction Based on Hybrid Models and Two-Stage Learning Algorithms",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2511.15374v1",
+      "level": 3,
+      "author": "Ruifen Dai et al."
+    },
+    {
+      "title": "Crowdsourcing accurately and robustly predicts Supreme Court decisions",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/1712.03846v1",
+      "level": 3,
+      "author": "Daniel Martin Katz et al."
+    },
+    {
+      "title": "The Missing Link: Joint Legal Citation Prediction using Heterogeneous Graph Enrichment",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2506.22165v1",
+      "level": 3,
+      "author": "Lorenz Wendlinger et al."
+    },
+    {
+      "title": "Neuro-Symbolic AI for Korean Criminal Law: Sentencing Prediction and Document Drafting",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2607.19740v1",
+      "level": 3,
+      "author": "Yeonseok Lee"
+    },
+    {
+      "title": "Cross-Architecture LLM Ensembles, Feature-Based Reranking and Retrieval-Augmented Prompting for Legal Information Processing",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2607.11400v1",
+      "level": 3,
+      "author": "Amal Saad Alshehri et al."
+    },
+    {
+      "title": "Generative Chinese Statute Retrieval",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2607.11109v1",
+      "level": 3,
+      "author": "Yiteng Tu et al."
+    },
+    {
+      "title": "Statute-enhanced lexical retrieval of court cases for COLIEE 2022",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2304.08188v1",
+      "level": 3,
+      "author": "Tobias Fink et al."
+    },
+    {
+      "title": "A Cross-Lingual Statutory Article Retrieval Dataset for Taiwan Legal Studies",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2410.11450v1",
+      "level": 3,
+      "author": "Yen-Hsiang Wang et al."
+    },
+    {
+      "title": "NOWJ@COLIEE 2026: Adaptive Pipelines for Legal Retrieval and Reasoning",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2607.16603v1",
+      "level": 3,
+      "author": "Thuong-Hieu Ngo et al."
+    },
+    {
+      "title": "LAURA: Knowledge Distillation for Interpretable Ambiguous Clause Identification in Legal Contracts",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2609.36707v1",
+      "level": 3,
+      "author": "Amrita Singh et al."
+    },
+    {
+      "title": "Streamlining Industrial Contract Management with Retrieval-Augmented LLMs",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2511.14671v1",
+      "level": 3,
+      "author": "Kristi Topollai et al."
+    },
+    {
+      "title": "Enhancing Legal Argument Mining with Domain Pre-training and Neural Networks",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2202.13457v2",
+      "level": 3,
+      "author": "Gechuan Zhang et al."
+    },
+    {
+      "title": "Citation Grounding Measures the Oracle: Graph Coverage Determines Reported LLM Hallucination Rates in Law",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2606.00898v2",
+      "level": 3,
+      "author": "Volodymyr Ovcharov"
+    },
+    {
+      "title": "Maat: The Agentic Legal Research Assistant for Competition Protection",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2605.27331v1",
+      "level": 3,
+      "author": "Basant Mounir et al."
+    },
+    {
+      "title": "Evaluating Rational Contracting in Natural Language",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2608.10475v2",
+      "level": 3,
+      "author": "Bhavyesh Sajja et al."
+    },
+    {
+      "title": "Semantic Annotation of Legal Contracts with ContrattoA",
+      "type": "Paper",
+      "url": "https://www.mdpi.com/2227-9709/9/4/72",
+      "level": 3,
+      "author": "Michele Soavi et al."
+    },
+    {
+      "title": "LegalCiteTrust: Benchmarking Citation Trustworthiness in Chinese Long-Form Legal Research Reports",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2607.20872v1",
+      "level": 3,
+      "author": "Yunhan Li et al."
+    },
+    {
+      "title": "Can LLMs Reason in a Legally Meaningful Manner? A Small-scale Study on European Court of Human Rights Cases",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2608.17168v3",
+      "level": 3,
+      "author": "Amogh Raina et al."
+    },
+    {
+      "title": "Legal lay summarization: exploring methods and data generation with large language models",
+      "type": "Paper",
+      "url": "https://link.springer.com/article/10.1007/s10462-025-11392-7",
+      "level": 3,
+      "author": "Gianluca Moro et al."
+    },
+    {
+      "title": "An Ontology-Guided Multi-anchor Graph Retrieval Framework for Traffic Legal Liability Determination",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2606.11910v1",
+      "level": 3,
+      "author": "Xu Li et al."
+    },
+    {
+      "title": "Yes, BM25 is a Strong Baseline for Legal Case Retrieval",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2105.05686v2",
+      "level": 3,
+      "author": "Guilherme Moraes Rosa et al."
+    },
+    {
+      "title": "NyayaAI: An AI-Powered Legal Assistant Using Multi-Agent Architecture and Retrieval-Augmented Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2605.10155v1",
+      "level": 3,
+      "author": " Deepanshu et al."
+    },
+    {
+      "title": "Document classification using a Bi-LSTM to unclog Brazil's supreme court",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/1811.11569v1",
+      "level": 3,
+      "author": "Fabricio Ataides Braz et al."
+    },
+    {
+      "title": "Classification on Sentence Embeddings for Legal Assistance",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2202.02639v1",
+      "level": 3,
+      "author": "Arka Mitra"
+    },
+    {
+      "title": "CAIL2018: A Large-Scale Legal Dataset for Judgment Prediction",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/1807.02478v1",
+      "level": 3,
+      "author": "Chaojun Xiao et al."
+    },
+    {
+      "title": "A visual search engine for Bangladeshi laws",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/1711.05233v1",
+      "level": 3,
+      "author": "Manash Kumar Mandal et al."
+    },
+    {
+      "title": "BERT Goes to Law School: Quantifying the Competitive Advantage of Access to Large Legal Corpora in Contract Understanding",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/1911.00473v1",
+      "level": 3,
+      "author": "Emad Elwany et al."
+    },
+    {
+      "title": "Rhetorical-Role-Aware Retrieval-Augmented Generation for Legal Question Answering over Indian Supreme Court Judgments",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2608.06828v1",
+      "level": 3,
+      "author": "Sayed Ayaan Ahmed Sha et al."
+    },
+    {
+      "title": "Building Legal Case Retrieval Systems with Lexical Matching and Summarization using A Pre-Trained Phrase Scoring Model",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2009.14083v1",
+      "level": 3,
+      "author": "Vu Tran et al."
+    },
+    {
+      "title": "STARD: A Chinese Statute Retrieval Dataset with Real Queries Issued by Non-professionals",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2406.15313v1",
+      "level": 3,
+      "author": "Weihang Su et al."
+    },
+    {
+      "title": "Fact-based Court Judgment Prediction",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2311.13350v1",
+      "level": 3,
+      "author": "Shubham Kumar Nigam et al."
+    },
+    {
+      "title": "Exploring Large Language Models and Hierarchical Frameworks for Classification of Large Unstructured Legal Documents",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2403.06872v1",
+      "level": 3,
+      "author": "Nishchal Prasad et al."
+    },
+    {
+      "title": "THUIR@COLIEE 2023: Incorporating Structural Knowledge into Pre-trained Language Models for Legal Case Retrieval",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2305.06812v1",
+      "level": 3,
+      "author": "Haitao Li et al."
+    },
+    {
+      "title": "ECtHR-PCR: A Dataset for Precedent Understanding and Prior Case Retrieval in the European Court of Human Rights",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2404.00596v1",
+      "level": 3,
+      "author": "T. Y. S. S Santosh et al."
+    },
+    {
+      "title": "Extreme Multi-Label Legal Text Classification: A case study in EU Legislation",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/1905.10892v1",
+      "level": 3,
+      "author": "Ilias Chalkidis et al."
+    },
+    {
+      "title": "Question-Answering Approach to Evaluating Legal Summaries",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2309.15016v2",
+      "level": 3,
+      "author": "Huihui Xu et al."
+    },
+    {
+      "title": "Bringing legal knowledge to the public by constructing a legal question bank using large-scale pre-trained language model",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2505.04132v1",
+      "level": 3,
+      "author": "Mingruo Yuan et al."
+    },
+    {
+      "title": "A Search for Prompts: Generating Structured Answers from Contracts",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2310.10141v1",
+      "level": 3,
+      "author": "Adam Roegiest et al."
+    },
+    {
+      "title": "BR-Tax-Law: A Test Collection for Statutory Article Retrieval in Brazilian Portuguese",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2612.37623v1",
+      "level": 3,
+      "author": "Jayr Pereira et al."
+    },
+    {
+      "title": "LeiBi@COLIEE 2022: Aggregating Tuned Lexical Models with a Cluster-driven BERT-based Model for Case Law Retrieval",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2205.13351v1",
+      "level": 3,
+      "author": "Arian Askari et al."
+    },
+    {
+      "title": "CLAREX: Collaborative persian Legal Agent Retrieval via term Expansion and query reformulation over graph-based eXperiential memory",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2612.25402v3",
+      "level": 3,
+      "author": "Marzieh Karimi et al."
+    },
+    {
+      "title": "Measuring Faithfulness and Abstention: An Automated Pipeline for Evaluating LLM-Generated 3-ply Case-Based Legal Arguments",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2506.00694v2",
+      "level": 3,
+      "author": "Li Zhang et al."
+    },
+    {
+      "title": "Harnessing GPT-3.5-turbo for Rhetorical Role Prediction in Legal Cases",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2310.17413v1",
+      "level": 3,
+      "author": "Anas Belfathi et al."
+    },
+    {
+      "title": "Employing Label Models on ChatGPT Answers Improves Legal Text Entailment Performance",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2401.17897v1",
+      "level": 3,
+      "author": "Chau Nguyen et al."
+    },
+    {
+      "title": "Prompt-based Effective Input Reformulation for Legal Case Retrieval",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2309.02962v1",
+      "level": 3,
+      "author": "Yanran Tang et al."
+    },
+    {
+      "title": "JurisCTC: Enhancing Legal Judgment Prediction via Cross-Domain Transfer and Contrastive Learning",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2504.17264v1",
+      "level": 3,
+      "author": "Zhaolu Kang et al."
+    },
+    {
+      "title": "Distinguish Confusion in Legal Judgment Prediction via Revised Relation Knowledge",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2408.09422v1",
+      "level": 3,
+      "author": "Nuo Xu et al."
+    },
+    {
+      "title": "LAUKIN: A Multi-jurisdictional Common Law Contract Dataset",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2606.13184v1",
+      "level": 3,
+      "author": "Amrita Singh et al."
+    },
+    {
+      "title": "Diverse legal case search",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2301.12504v1",
+      "level": 3,
+      "author": "Ruizhe Zhang et al."
+    },
+    {
+      "title": "THUIR@COLIEE-2020: Leveraging Semantic Understanding and Exact Matching for Legal Case Retrieval and Entailment",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2012.13102v1",
+      "level": 3,
+      "author": "Yunqiu Shao et al."
+    },
+    {
+      "title": "LeCoPCR: Legal Concept-guided Prior Case Retrieval for European Court of Human Rights cases",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2501.14114",
+      "level": 3,
+      "author": "T.Y.S.S. Santosh et al."
+    },
+    {
+      "title": "SaulLM-7B: A pioneering Large Language Model for Law",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2403.03883",
+      "level": 3,
+      "author": "Pierre Colombo et al."
+    },
+    {
+      "title": "Introducing the A2AJ's Canadian Legal Data: An open-source alternative to CanLII for the era of computational law",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2509.13032",
+      "level": 3,
+      "author": "Simon Wallace et al."
+    },
+    {
+      "title": "When Does Pretraining Help? Assessing Self-Supervised Learning for Law and the CaseHOLD Dataset",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2104.08671",
+      "level": 3,
+      "author": "Lucia Zheng et al."
+    },
+    {
+      "title": "BLAD: A Historically Contextualized, Multilingual Dataset of Bangladeshi Legal Acts (1799 to 2025)",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2607.17111",
+      "level": 3,
+      "author": "Adib Sakhawat"
+    },
+    {
+      "title": "A Constraint-Driven System for Contract Assembly",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/cs/0106006v1",
+      "level": 3,
+      "author": "Aspassia Daskalopulu et al."
+    },
+    {
+      "title": "Use of Artificial Intelligence to Analyse Risk in Legal Documents for a Better Decision Support",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/1912.01111v1",
+      "level": 3,
+      "author": "Dipankar Chakrabarti et al."
+    },
+    {
+      "title": "The Hidden Structure -- Improving Legal Document Understanding Through Explicit Text Formatting",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2505.12837v1",
+      "level": 3,
+      "author": "Christian Braun et al."
+    },
+    {
+      "title": "Analyzing Images of Legal Documents: Toward Multi-Modal LLMs for Access to Justice",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2412.15260v1",
+      "level": 3,
+      "author": "Hannes Westermann et al."
+    },
+    {
+      "title": "Hier-SPCNet: A Legal Statute Hierarchy-based Heterogeneous Network for Computing Legal Case Document Similarity",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2007.03225v1",
+      "level": 3,
+      "author": "Paheli Bhattacharya et al."
+    },
+    {
+      "title": "A Framework for Explainable Text Classification in Legal Document Review",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/1912.09501v1",
+      "level": 3,
+      "author": "Christian J. Mahoney et al."
+    },
+    {
+      "title": "Empirical Evaluations of Active Learning Strategies in Legal Document Review",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/1904.01719v1",
+      "level": 3,
+      "author": "Rishi Chhatwal et al."
+    },
+    {
+      "title": "Legal document retrieval across languages: topic hierarchies based on synsets",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/1911.12637v1",
+      "level": 3,
+      "author": "Carlos Badenes-Olmedo et al."
+    },
+    {
+      "title": "Empirical Study of Deep Learning for Text Classification in Legal Document Review",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/1904.01723v1",
+      "level": 3,
+      "author": "Fusheng Wei et al."
+    },
+    {
+      "title": "LLMs for LLMs: A Structured Prompting Methodology for Long Legal Documents",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2509.02241v1",
+      "level": 3,
+      "author": "Strahinja Klem et al."
+    },
+    {
+      "title": "Multi-Task Deep Learning for Legal Document Translation, Summarization and Multi-Label Classification",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/1810.07513v1",
+      "level": 3,
+      "author": "Ahmed Elnaggar et al."
+    },
+    {
+      "title": "On Minimizing Cost in Legal Document Review Workflows",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2106.09866v1",
+      "level": 3,
+      "author": "Eugene Yang et al."
+    },
+    {
+      "title": "An Empirical Study of the Application of Machine Learning and Keyword Terms Methodologies to Privilege-Document Review Projects in Legal Matters",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/1904.01722v1",
+      "level": 3,
+      "author": "Peter Gronvall et al."
+    },
+    {
+      "title": "Explainable Text Classification Techniques in Legal Document Review: Locating Rationales without Using Human Annotated Training Text Snippets",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2311.09133v1",
+      "level": 3,
+      "author": "Christian Mahoney et al."
+    },
+    {
+      "title": "Extracting Fairness Policies from Legal Documents",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/1809.04262v1",
+      "level": 3,
+      "author": "Rashmi Nagpal et al."
+    },
+    {
+      "title": "Exploiting the Randomness of Large Language Models (LLM) in Text Classification Tasks: Locating Privileged Documents in Legal Matters",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2512.08083v1",
+      "level": 3,
+      "author": "Keith Huffman et al."
+    },
+    {
+      "title": "Empirical Comparisons of CNN with Other Learning Algorithms for Text Classification in Legal Document Review",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/1912.09499v1",
+      "level": 3,
+      "author": "Robert Keeling et al."
+    },
+    {
+      "title": "Lexical-Morphological Modeling for Legal Text Analysis",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/1609.00799v1",
+      "level": 3,
+      "author": "Danilo S. Carvalho et al."
+    },
+    {
+      "title": "Labeling Case Similarity based on Co-Citation of Legal Articles in Judgment Documents with Empirical Dispute-Based Evaluation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2504.20323v1",
+      "level": 3,
+      "author": "Chao-Lin Liu et al."
+    },
+    {
+      "title": "Guided Semi-Supervised Non-negative Matrix Factorization on Legal Documents",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2201.13324v1",
+      "level": 3,
+      "author": "Pengyu Li et al."
+    },
+    {
+      "title": "Benchmarking Legal RAG: The Promise and Limits of AI Statutory Surveys",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2603.03300v1",
+      "level": 3,
+      "author": "Mohamed Afane et al."
+    },
+    {
+      "title": "JUSTICE: Judicial Unified Synthesis Through Intermediate Conclusion Emulation for Automated Judgment Document Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2602.08305v1",
+      "level": 3,
+      "author": "Binglin Wu et al."
+    },
+    {
+      "title": "FOMO: Topics versus documents in legal eDiscovery",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2109.08059v1",
+      "level": 3,
+      "author": "Herbert Roitblat"
+    },
+    {
+      "title": "Towards Automatic Comparison of Data Privacy Documents: A Preliminary Experiment on GDPR-like Laws",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2105.10117v1",
+      "level": 3,
+      "author": "Kornraphop Kawintiranon et al."
+    },
+    {
+      "title": "The Czech Court Decisions Corpus (CzCDC): Availability as the First Step",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/1910.09513v1",
+      "level": 3,
+      "author": "Tereza Novotná et al."
+    },
+    {
+      "title": "Towards De-identification of Legal Texts",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/1910.03739v1",
+      "level": 3,
+      "author": "Diego Garat et al."
+    },
+    {
+      "title": "Legal entity recognition in an agglutinating language and document connection network for EU Legislation and EU/Hungarian Case Law",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/1907.12280v1",
+      "level": 3,
+      "author": "György Görög et al."
+    },
+    {
+      "title": "Improving the Accuracy and Efficiency of Legal Document Tagging with Large Language Models and Instruction Prompts",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2504.09309v1",
+      "level": 3,
+      "author": "Emily Johnson et al."
+    },
+    {
+      "title": "Image Analytics for Legal Document Review: A Transfer Learning Approach",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/1912.12169v1",
+      "level": 3,
+      "author": "Nathaniel Huber-Fliflet et al."
+    },
+    {
+      "title": "Sequence-to-Sequence Models for Extracting Information from Registration and Legal Documents",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2201.05658v1",
+      "level": 3,
+      "author": "Ramon Pires et al."
+    },
+    {
+      "title": "From Legal Text to AI-specific Risk Sources: A Systematic Analysis of the EU AI Act's High-Risk Requirements",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2609.13535v1",
+      "level": 3,
+      "author": "Ronald Schnitzer et al."
+    },
+    {
+      "title": "Gender Bias Detection in Court Decisions: A Brazilian Case Study",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2406.00393v1",
+      "level": 3,
+      "author": "Raysa Benatti et al."
+    },
+    {
+      "title": "Gov2Vec: Learning Distributed Representations of Institutions and Their Legal Text",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/1609.06616v2",
+      "level": 3,
+      "author": "John J. Nay"
+    },
+    {
+      "title": "ParaLaw Nets -- Cross-lingual Sentence-level Pretraining for Legal Text Processing",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2106.13403v1",
+      "level": 3,
+      "author": "Ha-Thanh Nguyen et al."
+    },
+    {
+      "title": "Measuring Law Over Time: A Network Analytical Framework with an Application to Statutes and Regulations in the United States and Germany",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2101.11284v2",
+      "level": 3,
+      "author": "Corinna Coupette et al."
+    },
+    {
+      "title": "AI for Statutory Simplification: A Comprehensive State Legal Corpus and Labor Benchmark",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2508.19365v1",
+      "level": 3,
+      "author": "Emaan Hariri et al."
+    },
+    {
+      "title": "MILPaC: A Novel Benchmark for Evaluating Translation of Legal Text to Indian Languages",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2310.09765v2",
+      "level": 3,
+      "author": "Sayan Mahapatra et al."
+    },
+    {
+      "title": "ViLegalNLI: Natural Language Inference for Vietnamese Legal Texts",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2605.00116v1",
+      "level": 3,
+      "author": "Nhung Thi-Hong Duong et al."
+    },
+    {
+      "title": "From Legal Text to Tech Specs: Generative AI's Interpretation of Consent in Privacy Law",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2507.04185v1",
+      "level": 3,
+      "author": "Aniket Kesari et al."
+    },
+    {
+      "title": "Automating IRAC Analysis in Malaysian Contract Law using a Semi-Structured Knowledge Base",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2406.13217v2",
+      "level": 3,
+      "author": "Xiaoxi Kang et al."
+    },
+    {
+      "title": "CADD: A Chinese Traffic Accident Dataset for Statute-Based Liability Attribution",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2511.11715v1",
+      "level": 3,
+      "author": "Yunfei Shen et al."
+    },
+    {
+      "title": "Semantic Segmentation of Legal Documents via Rhetorical Roles",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2112.01836v2",
+      "level": 3,
+      "author": "Vijit Malik et al."
+    },
+    {
+      "title": "Analysing similarities between legal court documents using natural language processing approaches based on Transformers",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2204.07182v3",
+      "level": 3,
+      "author": "Raphael Souza de Oliveira et al."
+    },
+    {
+      "title": "Understand Legal Documents with Contextualized Large Language Models",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2303.12135v4",
+      "level": 3,
+      "author": "Xin Jin et al."
+    },
+    {
+      "title": "Unsupervised Simplification of Legal Texts",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2209.00557v1",
+      "level": 3,
+      "author": "Mert Cemri et al."
+    },
+    {
+      "title": "Deconstructing Legal Text_Object Oriented Design in Legal Adjudication",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2009.06054v1",
+      "level": 3,
+      "author": "Megan Ma et al."
+    },
+    {
+      "title": "Unlocking Practical Applications in Legal Domain: Evaluation of GPT for Zero-Shot Semantic Annotation of Legal Texts",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2305.04417v1",
+      "level": 3,
+      "author": "Jaromir Savelka"
+    },
+    {
+      "title": "Toward Improving Attentive Neural Networks in Legal Text Processing",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2203.08244v1",
+      "level": 3,
+      "author": "Ha-Thanh Nguyen"
+    },
+    {
+      "title": "LLMs for Legal Subsumption in German Employment Contracts",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2507.01734v1",
+      "level": 3,
+      "author": "Oliver Wardas et al."
+    },
+    {
+      "title": "From Legal Text to Executable Decision Models: Evaluating Structured Representations for Legal Decision Model Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2604.17153v1",
+      "level": 3,
+      "author": "David Graus"
+    },
+    {
+      "title": "Scale-free Characteristics of Multilingual Legal Texts and the Limitations of LLMs",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2509.17367v1",
+      "level": 3,
+      "author": "Haoyang Chen et al."
+    },
+    {
+      "title": "Breaking Bureaucracy: Evaluating open-source LLMs for legal document review",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2610.06345v1",
+      "level": 3,
+      "author": "Farrukh Baratov et al."
+    },
+    {
+      "title": "An Senegalese Legal Texts Structuration Using LLM-augmented Knowledge Graph",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2510.02353v1",
+      "level": 3,
+      "author": "Oumar Kane et al."
+    },
+    {
+      "title": "A Small Claims Court for the NLP: Judging Legal Text Classification Strategies With Small Datasets",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2409.05972v1",
+      "level": 3,
+      "author": "Mariana Yukari Noguti et al."
+    },
+    {
+      "title": "Statutory AI: Aligning Large Language Models With Legal Norms",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2608.28593v1",
+      "level": 3,
+      "author": "Cindy Delage et al."
+    },
+    {
+      "title": "The Judge Variable: Challenging Judge-Agnostic Legal Judgment Prediction",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2507.13732v1",
+      "level": 3,
+      "author": "Guillaume Zambrano"
+    },
+    {
+      "title": "Human Centered AI for Indian Legal Text Analytics",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2403.10944v1",
+      "level": 3,
+      "author": "Sudipto Ghosh et al."
+    },
+    {
+      "title": "Toward Robust Legal Text Formalization into Defeasible Deontic Logic using LLMs",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2506.08899v3",
+      "level": 3,
+      "author": "Elias Horner et al."
+    },
+    {
+      "title": "Legal Judgment Prediction (LJP) Amid the Advent of Autonomous AI Legal Reasoning",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2009.14620v1",
+      "level": 3,
+      "author": "Lance Eliot"
+    },
+    {
+      "title": "SLJP: Semantic Extraction based Legal Judgment Prediction",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2312.07979v1",
+      "level": 3,
+      "author": "Prameela Madambakam et al."
+    },
+    {
+      "title": "Shortcut Learning in Legal Judgment Prediction: Empirical Evidence from the UK Employment Tribunal",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2607.04261v2",
+      "level": 3,
+      "author": "Joe Watson et al."
+    },
+    {
+      "title": "JUSTICE: A Benchmark Dataset for Supreme Court's Judgment Prediction",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2112.03414v1",
+      "level": 3,
+      "author": "Mohammad Alali et al."
+    },
+    {
+      "title": "Dependency Learning for Legal Judgment Prediction with a Unified Text-to-Text Transformer",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2112.06370v1",
+      "level": 3,
+      "author": "Yunyun Huang et al."
+    },
+    {
+      "title": "Hybrid Deep Learning for Legal Text Analysis: Predicting Punishment Durations in Indonesian Court Rulings",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2410.20104v1",
+      "level": 3,
+      "author": "Muhammad Amien Ibrahim et al."
+    },
+    {
+      "title": "From Statute to Control Flow: Span-Grounded Deontic Trees for Defeasible Scope Parsing",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2606.08932v1",
+      "level": 3,
+      "author": "Jian Chen et al."
+    },
+    {
+      "title": "Unveiling Themes in Judicial Proceedings: A Cross-Country Study Using Topic Modeling on Legal Documents from India and the UK",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2406.00040v2",
+      "level": 3,
+      "author": "Krish Didwania et al."
+    },
+    {
+      "title": "A Tree-of-Thoughts Inspired Hybrid Approach for Legal Case Judgement Summarization using LLMs",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2606.28044v1",
+      "level": 3,
+      "author": "Aniket Deroy et al."
+    },
+    {
+      "title": "LLMs in Interpreting Legal Documents",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2512.09830v2",
+      "level": 3,
+      "author": "Simone Corbo"
+    },
+    {
+      "title": "Ontology-based Solution for Building an Intelligent Searching System on Traffic Law Documents",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2301.11252v1",
+      "level": 3,
+      "author": "Vuong T. Pham et al."
+    },
+    {
+      "title": "Rhetorical Role Labeling of Legal Documents using Transformers and Graph Neural Networks",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2305.04100v1",
+      "level": 3,
+      "author": "Anshika Gupta et al."
+    },
+    {
+      "title": "Large-Scale Multi-Label Text Classification on EU Legislation",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/1906.02192v1",
+      "level": 3,
+      "author": "Ilias Chalkidis et al."
+    },
+    {
+      "title": "LexRAG: Benchmarking Retrieval-Augmented Generation in Multi-Turn Legal Consultation Conversation",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2502.20640v1",
+      "level": 3,
+      "author": "Haitao Li et al."
+    },
+    {
+      "title": "CaseGNN: Graph Neural Networks for Legal Case Retrieval with Text-Attributed Graphs",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2312.11229v2",
+      "level": 3,
+      "author": "Yanran Tang et al."
+    },
+    {
+      "title": "Multimodal Multi-Agent Empowered Legal Judgment Prediction",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2601.12815v5",
+      "level": 3,
+      "author": "Zhaolu Kang et al."
+    },
+    {
+      "title": "Zero-shot Transfer of Article-aware Legal Outcome Classification for European Court of Human Rights Cases",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2302.00609v3",
+      "level": 3,
+      "author": "T. Y. S. S Santosh et al."
+    },
+    {
+      "title": "Multi-granularity Argument Mining in Legal Texts",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2210.09472v2",
+      "level": 3,
+      "author": "Huihui Xu et al."
+    },
+    {
+      "title": "Legal Knowledge Graph Foundations, Part I: URI-Addressable Abstract Works (LRMoo F1 to schema.org)",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2508.00827",
+      "level": 3,
+      "author": "Hudson de Martim"
+    },
+    {
+      "title": "AI4Contracts: LLM & RAG-Powered Encoding of Financial Derivative Contracts",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2506.01063",
+      "level": 3,
+      "author": "Maruf Ahmed Mridul et al."
+    },
+    {
+      "title": "Methods for Computing Legal Document Similarity: A Comparative Study",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2004.12307v1",
+      "level": 3,
+      "author": "Paheli Bhattacharya et al."
+    },
+    {
+      "title": "CNN Application in Detection of Privileged Documents in Legal Document Review",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2102.04845v1",
+      "level": 3,
+      "author": "Rishi Chhatwal et al."
+    },
+    {
+      "title": "Joint Span Segmentation and Rhetorical Role Labeling with Data Augmentation for Legal Documents",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2302.06448v1",
+      "level": 3,
+      "author": "T. Y. S. S. Santosh et al."
+    },
+    {
+      "title": "LegalMALR:Multi-Agent Query Understanding and LLM-Based Reranking for Chinese Statute Retrieval",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2601.17692v1",
+      "level": 3,
+      "author": "Yunhan Li et al."
+    },
+    {
+      "title": "Transformer-based Approaches for Legal Text Processing",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2202.06397v1",
+      "level": 3,
+      "author": "Ha-Thanh Nguyen et al."
+    },
+    {
+      "title": "Tokenizer Fertility and Zero-Shot Performance of Foundation Models on Ukrainian Legal Text: A Comparative Study",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2605.14890v2",
+      "level": 3,
+      "author": "Volodymyr Ovcharov"
+    },
+    {
+      "title": "Toward an Intelligent Tutoring System for Argument Mining in Legal Texts",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2210.13635v1",
+      "level": 3,
+      "author": "Hannes Westermann et al."
+    },
+    {
+      "title": "Legal Question-Answering in the Indian Context: Efficacy, Challenges, and Potential of Modern AI Models",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2309.14735v2",
+      "level": 3,
+      "author": "Shubham Kumar Nigam et al."
+    },
+    {
+      "title": "Cassette: Case-to-Case Structural Distillation for Efficient Legal Case Retrieval",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2609.08185v1",
+      "level": 3,
+      "author": "Yanran Tang et al."
+    },
+    {
+      "title": "JuDGE: Benchmarking Judgment Document Generation for Chinese Legal System",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2503.14258v3",
+      "level": 3,
+      "author": "Weihang Su et al."
+    },
+    {
+      "title": "Legal Case Document Similarity: You Need Both Network and Text",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2209.12474v1",
+      "level": 3,
+      "author": "Paheli Bhattacharya et al."
+    },
+    {
+      "title": "Explainable Text Classification in Legal Document Review A Case Study of Explainable Predictive Coding",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/1904.01721v1",
+      "level": 3,
+      "author": "Rishi Chhatwal et al."
+    },
+    {
+      "title": "HiCuLR: Hierarchical Curriculum Learning for Rhetorical Role Labeling of Legal Documents",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2409.18647v1",
+      "level": 3,
+      "author": "T. Y. S. S. Santosh et al."
+    },
+    {
+      "title": "Temporal Decay of Co-Citation Predictability: A 20-Year Statute Retrieval Benchmark from 396M Ukrainian Court Citations",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2605.17639v1",
+      "level": 3,
+      "author": "Volodymyr Ovcharov"
+    },
+    {
+      "title": "ILSIC: Corpora for Identifying Indian Legal Statutes from Queries by Laypeople",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2602.00881v1",
+      "level": 3,
+      "author": "Shounak Paul et al."
+    },
+    {
+      "title": "Automatic Catchphrase Extraction from Legal Case Documents via Scoring using Deep Neural Networks",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/1809.05219v1",
+      "level": 3,
+      "author": "Vu Tran et al."
+    },
+    {
+      "title": "ReGal: A First Look at PPO-based Legal AI for Judgment Prediction and Summarization in India",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2512.18014v1",
+      "level": 3,
+      "author": "Shubham Kumar Nigam et al."
+    },
+    {
+      "title": "CaseLink: Inductive Graph Learning for Legal Case Retrieval",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2403.17780v3",
+      "level": 3,
+      "author": "Yanran Tang et al."
+    },
+    {
+      "title": "Paragraph-level Rationale Extraction through Regularization: A case study on European Court of Human Rights Cases",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2103.13084",
+      "level": 3,
+      "author": "Ilias Chalkidis et al."
+    },
+    {
+      "title": "Enhancing Judgment Document Generation via Agentic Legal Information Collection and Rubric-Guided Optimization",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2605.02011v1",
+      "level": 3,
+      "author": "Weihang Su et al."
+    },
+    {
+      "title": "Mind Your Neighbours: Leveraging Analogous Instances for Rhetorical Role Labeling for Legal Documents",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2404.01344v1",
+      "level": 3,
+      "author": "T. Y. S. S Santosh et al."
+    },
+    {
+      "title": "CaseGen: A Benchmark for Multi-Stage Legal Case Documents Generation",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2502.17943v1",
+      "level": 3,
+      "author": "Haitao Li et al."
+    },
+    {
+      "title": "TathyaNyaya and FactLegalLlama: Advancing Factual Judgment Prediction and Explanation in the Indian Legal Context",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2504.04737v3",
+      "level": 3,
+      "author": "Shubham Kumar Nigam et al."
+    },
+    {
+      "title": "NyayaRAG: Realistic Legal Judgment Prediction with RAG under the Indian Common Law System",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2508.00709v3",
+      "level": 3,
+      "author": "Shubham Kumar Nigam et al."
+    },
+    {
+      "title": "Seeing Justice Clearly: Handwritten Legal Document Translation with OCR and Vision-Language Models",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/2512.18004v1",
+      "level": 3,
+      "author": "Shubham Kumar Nigam et al."
     }
   ]
 }

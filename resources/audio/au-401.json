@@ -974,6 +974,1259 @@
       "url": "https://github.com/sheronjay/CrossLingual-FaceDub",
       "author": "sheronjay",
       "level": 2
+    },
+    {
+      "title": "Free AI Content Translation for Video | 80+ Languages | Fliki",
+      "type": "Course",
+      "url": "https://fliki.ai/use-cases/translations-and-localization/content-translation",
+      "level": 2,
+      "author": "Fliki"
+    },
+    {
+      "title": "Upload a File & Create an AI Voiceover | Maestra Studio",
+      "type": "Course",
+      "url": "https://help.maestra.ai/studio/upload-to-voiceover",
+      "level": 2,
+      "author": "Maestra"
+    },
+    {
+      "title": "Dubbing – Colossyan",
+      "type": "Course",
+      "url": "https://help.colossyan.com/hc/en-us/articles/52731411905937-Dubbing",
+      "level": 2,
+      "author": "Colossyan"
+    },
+    {
+      "title": "Automatic video translation 🌏 – Colossyan",
+      "type": "Course",
+      "url": "https://help.colossyan.com/hc/en-us/articles/31601598308369-Automatic-video-translation",
+      "level": 2,
+      "author": "Colossyan"
+    },
+    {
+      "title": "Voiceover Editor: AI Voices & Dubbing Guide",
+      "type": "Course",
+      "url": "https://help.maestra.ai/studio/voiceover-editor",
+      "level": 2,
+      "author": "Maestra"
+    },
+    {
+      "title": "Unity-Rhubarb-Lip-Syncer/README.md at main · crdrury/Unity-Rhubarb-Lip-Syncer · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/crdrury/Unity-Rhubarb-Lip-Syncer/blob/main/README.md?plain=1",
+      "level": 3,
+      "author": "crdrury"
+    },
+    {
+      "title": "Effortless Video Dubbing with Synthesia’s Multilingual Features",
+      "type": "Course",
+      "url": "https://docs.synthesia.io/docs/video-dubbing",
+      "level": 2,
+      "author": "Synthesia"
+    },
+    {
+      "title": "Claude Video Editing: How to Translate and Dub Videos (Full Setup)",
+      "type": "Course",
+      "url": "https://www.kapwing.com/resources/claude-video-editing-how-to-translate-and-dub-videos-full-setup/",
+      "level": 2,
+      "author": "Kapwing"
+    },
+    {
+      "title": "How to Translate an E-Learning Course: Text, Audio, Video",
+      "type": "Course",
+      "url": "https://www.vosko.ai/blog/how-to-translate-an-e-learning-course/",
+      "level": 2,
+      "author": "Vosko"
+    },
+    {
+      "title": "blender_rhubarb_lipsync_ng/README.md at master · maneerat3d/blender_rhubarb_lipsync_ng · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/maneerat3d/blender_rhubarb_lipsync_ng/blob/master/README.md",
+      "level": 3,
+      "author": "maneerat3d"
+    },
+    {
+      "title": "How to Dub Video Online in 2025 | Quick AI Dubbing Tips",
+      "type": "Course",
+      "url": "https://www.descript.com/tools/video-dubbing-tool",
+      "level": 2,
+      "author": "Descript"
+    },
+    {
+      "title": "GitHub - DenchiSoft/Live2DFrequencyLipSync: Example code for frequency-based approach to lip-syncing for use with Live2D Cubism models. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/DenchiSoft/Live2DFrequencyLipSync",
+      "level": 3,
+      "author": "DenchiSoft"
+    },
+    {
+      "title": "How to Dub a Project",
+      "type": "Course",
+      "url": "https://www.kapwing.com/help/how-to-dub-on-kapwing/",
+      "level": 2,
+      "author": "Kapwing"
+    },
+    {
+      "title": "GitHub - stone-shi-org/avatar-service: Real-time photoreal lip-synced talking head (Ditto + TensorRT) streamed over WebRTC; text or audio in, one MediaStream out · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/stone-shi-org/avatar-service",
+      "level": 3,
+      "author": "stone-shi-org"
+    },
+    {
+      "title": "GitHub - Cl0ud-9/Lip-Sync-Video-Generator: An AI-powered pipeline that transforms text into realistic lip-synced talking face videos using ElevenLabs and Wav2Lip. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/Cl0ud-9/Lip-Sync-Video-Generator",
+      "level": 3,
+      "author": "Cl0ud-9"
+    },
+    {
+      "title": "GitHub - devenkhatri/lipsync-video-creator-local · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/devenkhatri/lipsync-video-creator-local",
+      "level": 3,
+      "author": "devenkhatri"
+    },
+    {
+      "title": "GitHub - payner35/avatarz: Browser-only talking head: real-time lip sync to any Web Audio node, photoreal Gaussian-splat heads, and a motion lab that grades the animation against a real face. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/payner35/avatarz",
+      "level": 3,
+      "author": "payner35"
+    },
+    {
+      "title": "GitHub - sun-kic/video-dubbing-system: AI video dubbing pipeline: Whisper ASR + GPT-4o translation + pyannote diarization + F5-TTS voice cloning. Supports Mac Apple Silicon and Windows NVIDIA GPU. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/sun-kic/video-dubbing-system",
+      "level": 3,
+      "author": "sun-kic"
+    },
+    {
+      "title": "GitHub - mike10010100/auto-sub-dub · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/mike10010100/auto-sub-dub",
+      "level": 3,
+      "author": "mike10010100"
+    },
+    {
+      "title": "GitHub - saaif44/lipsync-studio: Local voice-clone + lip-regeneration pipeline (Wav2Lip/F5-TTS) with quality tiers; CUDA/MPS/CPU, DaVinci Resolve bridge. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/saaif44/lipsync-studio",
+      "level": 3,
+      "author": "saaif44"
+    },
+    {
+      "title": "GitHub - afrina1114/TalkingAvatarSystem: AI-powered Talking Avatar System using Wav2Lip with modular architecture, validation, logging, metrics, and testing. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/afrina1114/TalkingAvatarSystem",
+      "level": 3,
+      "author": "afrina1114"
+    },
+    {
+      "title": "GitHub - kumarikanak/Lipsync_video_generation: A pipeline where Pocket-TTS and Kokoro-TTS is being used for generating speech and the speech is being consumed for lip synced video generation · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/kumarikanak/Lipsync_video_generation",
+      "level": 3,
+      "author": "kumarikanak"
+    },
+    {
+      "title": "GitHub - genesisinteractive/LiveTalk-Unity: LiveTalk is a unified, high-performance talking head generation system that combines the power of LivePortrait and MuseTalk open-source repositories. The PyTorch models from these projects have been ported to ONNX format and optimized for CoreML to enable efficient on-device inference in Unity. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/genesisinteractive/LiveTalk-Unity",
+      "level": 3,
+      "author": "genesisinteractive"
+    },
+    {
+      "title": "GitHub - sting11k/erasedub: Open-source AI video translation and dubbing that also removes hardcoded (burned-in) subtitles: hardsub removal, speech-to-text (Whisper), subtitle translation (Google Translate or LLM), TTS dubbing and new subtitles, locally in one tool. 去除硬字幕 · 视频翻译 · AI 配音 | Xoá phụ đề cứng, dịch và lồng tiếng video. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/sting11k/erasedub",
+      "level": 3,
+      "author": "sting11k"
+    },
+    {
+      "title": "GitHub - zhangrongxiang/LeapTalk: We propose LeapTalk, a novel framework that achieves stable and real-time talking-head generation with a single forward step, scaling to arbitrarily long videos. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/zhangrongxiang/LeapTalk",
+      "level": 3,
+      "author": "LeapTalk authors"
+    },
+    {
+      "title": "GitHub - TAKEZO02/AI-Dubbing-System · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/TAKEZO02/AI-Dubbing-System",
+      "level": 3,
+      "author": "TAKEZO02"
+    },
+    {
+      "title": "GitHub - IWS-Michael-Cheng/infinitetalk: ​​Unlimited-length talking video generation​​ that supports image-to-video and video-to-video generation · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/IWS-Michael-Cheng/infinitetalk",
+      "level": 3,
+      "author": "InfiniteTalk authors"
+    },
+    {
+      "title": "GitHub - BQ-Wang0511/TalkLikeYou: Official implementation of Talk Like You · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/BQ-Wang0511/TalkLikeYou",
+      "level": 3,
+      "author": "TalkLikeYou authors"
+    },
+    {
+      "title": "GitHub - mikegazzaruso/autodub: A powerful tool that translates video speech from one language to another while maintaining lip sync and cloning your voice for natural-sounding results. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/mikegazzaruso/autodub",
+      "level": 3,
+      "author": "Mike Gazzaruso"
+    },
+    {
+      "title": "GitHub - Jeoyal/MegaAvatar · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/Jeoyal/MegaAvatar",
+      "level": 3,
+      "author": "MegaAvatar authors"
+    },
+    {
+      "title": "GitHub - pradhankukiran/talk2avatar: Real-time conversational AI with a 3D avatar that speaks back — lip-synced and streamed end-to-end. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/pradhankukiran/talk2avatar",
+      "level": 3,
+      "author": "pradhankukiran"
+    },
+    {
+      "title": "GitHub - mayflower/voipavatar: GPU-backed LiveKit + MuseTalk avatar service for real-time lip-sync video · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/mayflower/voipavatar",
+      "level": 3,
+      "author": "mayflower"
+    },
+    {
+      "title": "GitHub - dnouri/talkinghead: A browser speech avatar with local Kokoro inference, lip sync, and subtitles. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/dnouri/talkinghead",
+      "level": 3,
+      "author": "dnouri"
+    },
+    {
+      "title": "Quick Start - Pose Assets | Lip Sync",
+      "type": "Course",
+      "url": "https://docs.cgpoly.io/lip-sync-documentation/quick-start-guides/quick-start-pose-assets",
+      "level": 2,
+      "author": "CGPoly"
+    },
+    {
+      "title": "Translate audio files in Adobe Firefly",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/firefly/web/work-with-enterprise-features/creative-production/translate-audio-files.html",
+      "level": 3,
+      "author": "Adobe"
+    },
+    {
+      "title": "How to Auto Lip Sync Mouths in Adobe Animate I 2023",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=uiqTn12DG90",
+      "level": 3,
+      "author": "Ryan Maloney"
+    },
+    {
+      "title": "Adobe Animate 2020 - Setting up a character for lip sync",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=kHKC6vV_Tbk",
+      "level": 3,
+      "author": "Stephen Animates"
+    },
+    {
+      "title": "Video auto-dubbing using Amazon Translate, Amazon Bedrock, and Amazon Polly | Artificial Intelligence",
+      "type": "Course",
+      "url": "https://aws.amazon.com/blogs/machine-learning/video-auto-dubbing-using-amazon-translate-amazon-bedrock-and-amazon-polly/",
+      "level": 2,
+      "author": "AWS"
+    },
+    {
+      "title": "How to Proofread Your Video | HeyGen Academy",
+      "type": "Course",
+      "url": "https://www.heygen.com/academy/localization/how-to-proofread-your-video",
+      "level": 2,
+      "author": "HeyGen"
+    },
+    {
+      "title": "How to add and manage closed captions in Adobe Captivate",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/in/captivate/help/closed-captions-in-adobe-captivate.html",
+      "level": 3,
+      "author": "Adobe"
+    },
+    {
+      "title": "How Should L&D Teams Translate Training Videos with AI?",
+      "type": "Article",
+      "url": "https://www.techsmith.com/blog/translate-training-videos-with-ai/",
+      "level": 3,
+      "author": "TechSmith"
+    },
+    {
+      "title": "GitHub - DanielSWolf/rhubarb-lip-sync: Rhubarb Lip Sync is a command-line tool that automatically creates 2D mouth animation from voice recordings. You can use it for characters in computer games, in animated cartoons, or in any other project that requires animating mouths based on existing recordings. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/DanielSWolf/rhubarb-lip-sync",
+      "level": 3,
+      "author": "Daniel S. Wolf"
+    },
+    {
+      "title": "GitHub - ThioJoe/Auto-Synced-Translated-Dubs: Automatically translates the text of a video based on a subtitle file, and then uses AI voice services to create a new dubbed & translated audio track where the speech is synced using the subtitle's timings. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/ThioJoe/Auto-Synced-Translated-Dubs",
+      "level": 3,
+      "author": "ThioJoe"
+    },
+    {
+      "title": "lip_sync_in_blender/README.en.md at main · highmore9501/lip_sync_in_blender · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/highmore9501/lip_sync_in_blender/blob/main/README.en.md",
+      "level": 3,
+      "author": "highmore9501"
+    },
+    {
+      "title": "GitHub - scaredyfish/blender-rhubarb-lipsync: Blender Rhubarb Lipsync is an addon for Blender integrating Rhubarb Lip Sync to automatically generate mouth-shape keyframes from a pose library. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/scaredyfish/blender-rhubarb-lipsync",
+      "level": 3,
+      "author": "scaredyfish"
+    },
+    {
+      "title": "How to Dub a Video with AI: Step-by-Step Guide for Perfect Audio Sync",
+      "type": "Course",
+      "url": "https://www.veed.io/learn/how-to-dub-a-video",
+      "level": 2,
+      "author": "VEED"
+    },
+    {
+      "title": "GitHub - aws-samples/media-localization-with-visual-dubbing-lip-sync · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/aws-samples/media-localization-with-visual-dubbing-lip-sync",
+      "level": 3,
+      "author": "AWS Samples"
+    },
+    {
+      "title": "GitHub - rajshekharrr/Easy-Wav2Lip-colab: Make Anime Movie Cartoon Speak Lip-Sync Characters in Any Language · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/rajshekharrr/Easy-Wav2Lip-colab",
+      "level": 3,
+      "author": "Easy Wav2Lip"
+    },
+    {
+      "title": "GitHub - langswap-app/langswap: Self-hosted AI video dubbing with ASR, translation, voice cloning, subtitles, and local GPU inference. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/langswap-app/langswap",
+      "level": 3,
+      "author": "LangSwap"
+    },
+    {
+      "title": "GitHub - Charley3d/lip-sync: Lip Sync 2D for free in Blender · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/Charley3d/lip-sync",
+      "level": 3,
+      "author": "Charley3d"
+    },
+    {
+      "title": "GitHub - kmAyush/Video-Dubbing-with-Lip-Synchronization: Video Dubbing with ML-driven Emotional Expression and Lip Synchronization · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/kmAyush/Video-Dubbing-with-Lip-Synchronization",
+      "level": 3,
+      "author": "Video Dubbing with Lip Synchronization"
+    },
+    {
+      "title": "How to Dub Training Videos Into Multiple Languages Without Rerecording | MagicBoat",
+      "type": "Course",
+      "url": "https://www.magicboat.net/mobile/en/blog/dub-training-videos-multiple-languages",
+      "level": 2,
+      "author": "MagicBoat"
+    },
+    {
+      "title": "Translate and dub speech overview - Descript Help Center",
+      "type": "Course",
+      "url": "https://help.descript.com/repurpose/translate-overview",
+      "level": 2,
+      "author": "Descript"
+    },
+    {
+      "title": "Translate Audio with Filmora: A Simple Guide",
+      "type": "Article",
+      "url": "https://filmora.wondershare.com/ai-generation/translate-audio-files.html",
+      "level": 3,
+      "author": "Wondershare"
+    },
+    {
+      "title": "Setting up Mouth Shapes Using Auto Lip-Sync",
+      "type": "Article",
+      "url": "https://blog.adobe.com/en/publish/2019/04/02/setting-up-mouth-shapes-using-auto-lip-sync",
+      "level": 3,
+      "author": "Adobe"
+    },
+    {
+      "title": "Editing Visemes In Adobe Character Animator",
+      "type": "Article",
+      "url": "https://electropuppet.com/editing-visemes-in-adobe-character-animator/",
+      "level": 3,
+      "author": "ElectroPuppet"
+    },
+    {
+      "title": "Generate transcripts for closed captions in Adobe Captivate",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/captivate/help/generate-transcripts-for-closed-captions.html",
+      "level": 3,
+      "author": "Adobe"
+    },
+    {
+      "title": "How to Use the AI Dubbing Tool",
+      "type": "Docs",
+      "url": "https://support.veed.io/en/articles/10406623-how-to-use-the-ai-dubbing-tool",
+      "level": 3,
+      "author": "VEED"
+    },
+    {
+      "title": "Translate video",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/firefly/web/work-with-audio-and-video/work-with-video/translate-video.html",
+      "level": 3,
+      "author": "Adobe"
+    },
+    {
+      "title": "How to translate your subtitles",
+      "type": "Docs",
+      "url": "https://support.veed.io/en/articles/11508601-how-to-translate-your-subtitles",
+      "level": 3,
+      "author": "VEED"
+    },
+    {
+      "title": "How to Dub a Video with AI in CapCut",
+      "type": "Article",
+      "url": "https://www.capcut.com/resource/how-to-dub-a-video-with-ai-in-capcut",
+      "level": 3,
+      "author": "CapCut"
+    },
+    {
+      "title": "How to Dub a Video Ad and Sync Captions in CapCut",
+      "type": "Article",
+      "url": "https://www.capcut.com/resource/how-to-dub-a-video-ad-and-sync-translated-captions-in-capcut",
+      "level": 3,
+      "author": "CapCut"
+    },
+    {
+      "title": "GitHub - ThalesMMS/AI-Video-Dubber-go: Local video dubbing pipeline with GUI and CLI: extracts audio with ffmpeg, transcribes with Whisper, translates through an OpenAI-compatible LLM endpoint, generates synced Piper TTS, and remuxes dubbed audio into the video. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/ThalesMMS/AI-Video-Dubber-go",
+      "level": 2,
+      "author": "ThalesMMS"
+    },
+    {
+      "title": "GitHub - mazzasaverio/youtube-auto-dub: Local-first, open-source YouTube dubbing: clones the original voice into another language, time-synced. Chatterbox voice cloning + faster-whisper + NLLB, with multi-voice, burned subtitles and optional Wav2Lip lip-sync. Runs free on your own machine via a simple CLI. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/mazzasaverio/youtube-auto-dub",
+      "level": 2,
+      "author": "mazzasaverio"
+    },
+    {
+      "title": "GitHub - gegacy/CT_AutoDubber_v2.1: CT AutoDubber v2.1 - AI video auto-dubbing & subtitle studio (full source) · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/gegacy/CT_AutoDubber_v2.1",
+      "level": 2,
+      "author": "gegacy"
+    },
+    {
+      "title": "GitHub - osama-fawad/multi-language-dubbing-lipsync: AI-powered multi-language dubbing with lip sync · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/osama-fawad/multi-language-dubbing-lipsync",
+      "level": 2,
+      "author": "osama-fawad"
+    },
+    {
+      "title": "GitHub - ML-and-AI-repo/Wav2Lip---Accurately-Lip-syncing-Videos: This repository contains the codes of \"A Lip Sync Expert Is All You Need for Speech to Lip Generation In the Wild\", published at ACM Multimedia 2020. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/ML-and-AI-repo/Wav2Lip---Accurately-Lip-syncing-Videos",
+      "level": 2,
+      "author": "ML-and-AI-repo"
+    },
+    {
+      "title": "GitHub - Shrest4647/youtube-video-dubbing: This project is a command-line tool for automatically dubbing YouTube videos from a source language to a target language. It leverages Google's Gemini AI for translation and text-to-speech, and `yt-dlp` for downloading YouTube videos. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/Shrest4647/youtube-video-dubbing",
+      "level": 2,
+      "author": "Shrest4647"
+    },
+    {
+      "title": "GitHub - pranavpanchal1326/voxdub: 🎬 AI-powered video dubbing with automatic translation and lip synchronization using Whisper, NLLB, TTS, and Wav2Lip · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/pranavpanchal1326/voxdub",
+      "level": 2,
+      "author": "pranavpanchal1326"
+    },
+    {
+      "title": "GitHub - saeidfarzizadeh/AI-Multilingual-Voice-Dubbing: AI-powered multilingual video dubbing pipeline using Whisper, neural TTS, Seed-VC voice conversion, and FFmpeg. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/saeidfarzizadeh/AI-Multilingual-Voice-Dubbing",
+      "level": 2,
+      "author": "saeidfarzizadeh"
+    },
+    {
+      "title": "MetaHuman facial animation from a dialogue recording",
+      "type": "Course",
+      "url": "https://biegao.ai/en/metahuman-audio-to-facial-animation/",
+      "level": 2,
+      "author": "Biegao"
+    },
+    {
+      "title": "GitHub - Mozer/wav2lip: This repository contains the codes of \"A Lip Sync Expert Is All You Need for Speech to Lip Generation In the Wild\", published at ACM Multimedia 2020. Now with streaming support · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/Mozer/wav2lip",
+      "level": 2,
+      "author": "Mozer"
+    },
+    {
+      "title": "GitHub - bytedance/LatentSync: Taming Stable Diffusion for Lip Sync! · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/bytedance/LatentSync",
+      "level": 2,
+      "author": "bytedance"
+    },
+    {
+      "title": "GitHub - thehorse2000/dubbify: AI Generated dubbing from audio/video files, Using OpenAI & Elevenlabs APIs. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/thehorse2000/dubbify",
+      "level": 2,
+      "author": "thehorse2000"
+    },
+    {
+      "title": "GitHub - milandare26feb-ops/video-dubbing-ai: Automated AI Video Dubbing to Bengali with lip-sync, transcription, translation, and subtitles · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/milandare26feb-ops/video-dubbing-ai",
+      "level": 2,
+      "author": "milandare26feb-ops"
+    },
+    {
+      "title": "GitHub - YYuX-1145/Srt-AI-Voice-Assistant: Subtitle dubbing with multiple TTS Engines · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/YYuX-1145/Srt-AI-Voice-Assistant",
+      "level": 2,
+      "author": "YYuX-1145"
+    },
+    {
+      "title": "How to Dub Your Videos with ElevenLabs Productions",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mlbdLyGQgAg",
+      "level": 2,
+      "author": "ElevenLabs"
+    },
+    {
+      "title": "Make Art Talk - Wav2Lip Lip Sync Deepfake Google Collab Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Ic0TBhfuOrA",
+      "level": 2,
+      "author": "What Make Art"
+    },
+    {
+      "title": "Dialog for Beginners - Reallusion Magazine",
+      "type": "Course",
+      "url": "https://magazine.reallusion.com/2024/12/24/dialog-for-beginners/",
+      "level": 2,
+      "author": "WarLord"
+    },
+    {
+      "title": "Quick Start - Sprite Sheet | Lip Sync",
+      "type": "Course",
+      "url": "https://docs.cgpoly.io/lip-sync-documentation/quick-start-guides/quick-start-sprite-sheet",
+      "level": 2,
+      "author": "CGPoly"
+    },
+    {
+      "title": "Creating Voice Script with AccuLips",
+      "type": "Course",
+      "url": "https://manual.reallusion.com/iclone-8/content/enu/8.0/50-Animation/Facial-Animation/Creating-Voice-Script-with-Accurate-Lipsync.htm",
+      "level": 2,
+      "author": "Reallusion"
+    },
+    {
+      "title": "Quick Start - Shape Keys | Lip Sync",
+      "type": "Course",
+      "url": "https://docs.cgpoly.io/lip-sync-documentation/quick-start-guides/quick-start-shape-keys",
+      "level": 2,
+      "author": "CGPoly"
+    },
+    {
+      "title": "Filmora 15 AI Movie Dubbing Tutorial 🎬 Translate, Subtitles & AI Voice | Chapter 8",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=du79ujMq_JM",
+      "level": 2,
+      "author": "Salih Tutorials"
+    },
+    {
+      "title": "How to ADR a Film (Automated Dialogue Replacement Tutorial & Dubbing Recording for Movies)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Gu-EXWALcIY",
+      "level": 2,
+      "author": "Film Jams"
+    },
+    {
+      "title": "Complete ADR workflow in Nuendo | Film Dubbing | Nuendo",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=JDLBwGY-ymE",
+      "level": 2,
+      "author": "DarkWhite Productions"
+    },
+    {
+      "title": "GitHub - himanishpuri/PolyDub: Automated video dubbing pipeline with voice cloning and multi-language support · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/himanishpuri/PolyDub",
+      "level": 2,
+      "author": "himanishpuri"
+    },
+    {
+      "title": "YouTube's FREE Automatic Dubbing (multilingual & multi-track audio)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=bEH8I7uuhfo",
+      "level": 2,
+      "author": "Jeremy Chapman"
+    },
+    {
+      "title": "Dubbing a spoken tutorial using Audacity and ffmpeg - English",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=KfmNWA-0D2w",
+      "level": 2,
+      "author": "Spoken-Tutorial IIT Bombay"
+    },
+    {
+      "title": "Video Dubbing in Reaper (Setup)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=wsWt2-gCnI0",
+      "level": 2,
+      "author": "Scripture Recording"
+    },
+    {
+      "title": "GitHub - ShmuelRonen/ComfyUI-LatentSyncWrapper: This node provides lip-sync capabilities in ComfyUI using ByteDance's LatentSync model. It allows you to synchronize video lips with audio input. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/ShmuelRonen/ComfyUI-LatentSyncWrapper",
+      "level": 2,
+      "author": "ShmuelRonen"
+    },
+    {
+      "title": "GitHub - odahan/VideoDubbing: Video dubbing from French to English, 100% locally produced using AI (fully automated pipeline in C#) · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/odahan/VideoDubbing",
+      "level": 2,
+      "author": "odahan"
+    },
+    {
+      "title": "Translate a video: Reach a global audience with AI",
+      "type": "Course",
+      "url": "https://www.descript.com/blog/article/how-to-translate-video",
+      "level": 2,
+      "author": "Descript"
+    },
+    {
+      "title": "GitHub - pra-dan/dubpls: Non-realtime dubbing · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/pra-dan/dubpls",
+      "level": 2,
+      "author": "pra-dan"
+    },
+    {
+      "title": "Lip-sync: how it works, plans, pricing and troubleshooting",
+      "type": "Course",
+      "url": "https://help.rask.ai/hc/the-lip-sync-feature-rask-help-center",
+      "level": 2,
+      "author": "Rask AI"
+    },
+    {
+      "title": "How to dub a video with Rask: step by step",
+      "type": "Course",
+      "url": "https://help.rask.ai/hc/how-to-dub-the-video-with-rask-rask-help-center",
+      "level": 2,
+      "author": "Rask AI"
+    },
+    {
+      "title": "How to Create an Interactive AI Avatar with HeyGen | Step-by-Step Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=jcEJpkEyhM0",
+      "level": 2,
+      "author": "HeyGen"
+    },
+    {
+      "title": "Camera Tricks for Making Your Personal AI Avatar",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=CtK5FcZ7NaA",
+      "level": 2,
+      "author": "Synthesia"
+    },
+    {
+      "title": "AI Avatar: How to make Custom AI Avatar? | Synthesia @philpallen",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=vc14-kOl7Qs",
+      "level": 2,
+      "author": "Phil Pallen"
+    },
+    {
+      "title": "Adobe Character Animator Tutorial  Pre recorded audio lip sync",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_ObBEXwiS_s",
+      "level": 2,
+      "author": "DigitalPuppets"
+    },
+    {
+      "title": "Translate Your Video to 90+ Languages with ElevenLabs Dubbing V2",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=k9tTUKJGFDo",
+      "level": 2,
+      "author": "Gaurav Uttamchandani"
+    },
+    {
+      "title": "How To Create Automatic Lip Sync With Rhubarb In Blender 2.9",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6N3FaDv4SBw",
+      "level": 2,
+      "author": "Levonotion Studios"
+    },
+    {
+      "title": "How To Compute Lip Sync in Character Animator",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=jto8-AggWrg",
+      "level": 2,
+      "author": "Mike Murphy | AI Handyman"
+    },
+    {
+      "title": "SadTalker Installation - Stylized Audio Driven Single Image Talking Face Animation",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=MogbsL9KHl4",
+      "level": 2,
+      "author": "Fahd Mirza"
+    },
+    {
+      "title": "How to Translate Videos With AI and Keep Your Original Voice",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=NWIjlSvPpVg",
+      "level": 2,
+      "author": "AI BORDER"
+    },
+    {
+      "title": "Create Your AI Clone + Voice Clone | HeyGen AI Avatar Tutorial (Step by Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=eR1NksGcnSA",
+      "level": 2,
+      "author": "Darsh Jain"
+    },
+    {
+      "title": "How to Use Brand Glossary | HeyGen Help Center",
+      "type": "Course",
+      "url": "https://help.heygen.com/en/articles/8830251-how-to-use-brand-glossary",
+      "level": 2,
+      "author": "HeyGen"
+    },
+    {
+      "title": "How to use Translation dictionary?",
+      "type": "Course",
+      "url": "https://help.rask.ai/hc/how-to-use-translation-dictionary",
+      "level": 2,
+      "author": "Rask AI"
+    },
+    {
+      "title": "How to Use Speech to Speech (Voice Mirroring) in HeyGen | HeyGen Help Center",
+      "type": "Course",
+      "url": "https://help.heygen.com/en/articles/17756130-how-to-use-speech-to-speech-voice-mirroring-in-heygen",
+      "level": 2,
+      "author": "HeyGen"
+    },
+    {
+      "title": "How to manage segments?",
+      "type": "Course",
+      "url": "https://help.rask.ai/hc/how-to-manage-segments-rask-help-center",
+      "level": 2,
+      "author": "Rask AI"
+    },
+    {
+      "title": "How to get the right accent with a voice clone or AI voice",
+      "type": "Course",
+      "url": "https://help.rask.ai/hc/voice-clone-accents-dialects",
+      "level": 2,
+      "author": "Rask AI"
+    },
+    {
+      "title": "Real-Time Audio to Auto Lip Sync Your Character in iClone",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=JsmBBqFC6aU",
+      "level": 2,
+      "author": "WINBUSH"
+    },
+    {
+      "title": "Audio Driven Animation for MetaHumans | Unreal Engine Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=tgsALqYWK-g",
+      "level": 2,
+      "author": "Cinematography Database"
+    },
+    {
+      "title": "HeyGen Release: Video Translate for Enterprise!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=IYGfjDiDeoQ",
+      "level": 2,
+      "author": "HeyGen"
+    },
+    {
+      "title": "Phrase Studio Demo: Transcribe, translate and dub",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=00yBbxsdAm0",
+      "level": 2,
+      "author": "Phrase"
+    },
+    {
+      "title": "Fun Demo Fridays, episode 3: Azure AI Speech services video translation",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=xCjXejzWWiw",
+      "level": 2,
+      "author": "Bethany Jepchumba"
+    },
+    {
+      "title": "Lip syncing with shape keys in Blender",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=tmAUQVpvgKU",
+      "level": 2,
+      "author": "Mark McKay"
+    },
+    {
+      "title": "Create a Talking Avatar with D-ID and Canva",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=unu-YifX1Kw",
+      "level": 2,
+      "author": "Design with Canva"
+    },
+    {
+      "title": "Stable Diffusion Animation - How To Create Talking Avatar Video For Free (Beginner Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7aatFxd9dTI",
+      "level": 2,
+      "author": "Future Thinker @Benji"
+    },
+    {
+      "title": "How to Record ADR Voiceover in DaVinci Resolve | Full Fairlight Setup Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zTgW8UQ9pbQ",
+      "level": 2,
+      "author": "Transient Mobile"
+    },
+    {
+      "title": "How to Customize Your AI Avatar in HeyGen (Full Guide for Beginners)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=H-DFwsXCX4c",
+      "level": 2,
+      "author": "HeyGen"
+    },
+    {
+      "title": "How to Create AI Avatar Videos (that actually look good)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=cr_ozDuBGP4",
+      "level": 2,
+      "author": "Synthesia"
+    },
+    {
+      "title": "Dubbing Video Audio in Adobe Premiere Pro | Lickd Tutorials",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=keY8TUSIm5o",
+      "level": 2,
+      "author": "Get Lickd"
+    },
+    {
+      "title": "How to Turn Your AI Video Into Any Language (Full Workflow)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=wM0zOwH4d2s",
+      "level": 2,
+      "author": "Jack Vs. AI"
+    },
+    {
+      "title": "How do I dub a video? | Synthesia Knowledge Base",
+      "type": "Course",
+      "url": "https://help.synthesia.io/en/articles/10054222-how-do-i-dub-a-video",
+      "level": 2,
+      "author": "Synthesia"
+    },
+    {
+      "title": "How do I generate a video in D-ID's studio? – D-ID Help Center",
+      "type": "Course",
+      "url": "https://help.d-id.com/hc/en-us/articles/30782586495633-How-do-I-generate-a-video-in-D-ID-s-studio",
+      "level": 2,
+      "author": "D-ID"
+    },
+    {
+      "title": "Proofread translated videos in HeyGen | HeyGen",
+      "type": "Course",
+      "url": "https://www.heygen.com/academy/proofread",
+      "level": 2,
+      "author": "HeyGen"
+    },
+    {
+      "title": "Personalized video messaging | sync. labs",
+      "type": "Docs",
+      "url": "https://sync.so/docs/tutorials/personalized-video-messaging",
+      "level": 2,
+      "author": "Sync Labs"
+    },
+    {
+      "title": "Personal Avatars in Synthesia: Create, Customize, and Secure AI Avatars",
+      "type": "Course",
+      "url": "https://docs.synthesia.io/docs/personal-avatars",
+      "level": 2,
+      "author": "Synthesia"
+    },
+    {
+      "title": "GitHub - OpenTalker/SadTalker: [CVPR 2023] SadTalker：Learning Realistic 3D Motion Coefficients for Stylized Audio-Driven Single Image Talking Face Animation · GitHub",
+      "type": "Course",
+      "url": "https://github.com/OpenTalker/SadTalker",
+      "level": 2,
+      "author": "OpenTalker"
+    },
+    {
+      "title": "Managing Avatars in Synthesia | Synthesia Docs",
+      "type": "Course",
+      "url": "https://docs.synthesia.io/docs/avatar",
+      "level": 2,
+      "author": "Synthesia"
+    },
+    {
+      "title": "Re-creation and dubbing - Globalization | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-gb/globalization/media/re-creation",
+      "level": 2,
+      "author": "Microsoft"
+    },
+    {
+      "title": "Text-to-speech lip sync guide | sync. labs",
+      "type": "Docs",
+      "url": "https://sync.so/docs/tutorials/text-to-speech-lipsync",
+      "level": 2,
+      "author": "Sync Labs"
+    },
+    {
+      "title": "Video translation API guide | sync. labs",
+      "type": "Docs",
+      "url": "https://sync.so/docs/tutorials/video-translation-api-guide",
+      "level": 2,
+      "author": "Sync Labs"
+    },
+    {
+      "title": "Video dubbing API guide | sync. labs",
+      "type": "Docs",
+      "url": "https://sync.so/docs/tutorials/video-dubbing-api-guide",
+      "level": 2,
+      "author": "Sync Labs"
+    },
+    {
+      "title": "Text-to-speech and voices - Studio | sync. labs",
+      "type": "Docs",
+      "url": "https://sync.so/docs/web-app-guides/text-to-speech",
+      "level": 2,
+      "author": "Sync Labs"
+    },
+    {
+      "title": "Dubbing | sync. labs",
+      "type": "Docs",
+      "url": "https://sync.so/docs/tutorials/dubbing",
+      "level": 2,
+      "author": "Sync Labs"
+    },
+    {
+      "title": "Dubbing - Studio | sync. labs",
+      "type": "Docs",
+      "url": "https://sync.so/docs/web-app-guides/dubbing-ui",
+      "level": 2,
+      "author": "Sync Labs"
+    },
+    {
+      "title": "Translation/dubbing | sync. labs",
+      "type": "Docs",
+      "url": "https://sync.so/docs/tutorials/translation-dubbing",
+      "level": 2,
+      "author": "Sync Labs"
+    },
+    {
+      "title": "translate-and-dub skill | sync. labs",
+      "type": "Docs",
+      "url": "https://sync.so/docs/plugins-and-extensions/agent-skills/translate-and-dub",
+      "level": 2,
+      "author": "Sync Labs"
+    },
+    {
+      "title": "batch-lipsync skill | sync. labs",
+      "type": "Docs",
+      "url": "https://sync.so/docs/plugins-and-extensions/agent-skills/batch-lipsync",
+      "level": 2,
+      "author": "Sync Labs"
+    },
+    {
+      "title": "localize-campaign skill | sync. labs",
+      "type": "Docs",
+      "url": "https://sync.so/docs/plugins-and-extensions/agent-skills/localize-campaign",
+      "level": 2,
+      "author": "Sync Labs"
+    },
+    {
+      "title": "Studio workflows - Studio | sync. labs",
+      "type": "Docs",
+      "url": "https://sync.so/docs/web-app-guides/studio-workflows",
+      "level": 2,
+      "author": "Sync Labs"
+    },
+    {
+      "title": "Segments guide | sync. labs",
+      "type": "Docs",
+      "url": "https://sync.so/docs/developer-guides/segments",
+      "level": 2,
+      "author": "Sync Labs"
+    },
+    {
+      "title": "Transcription and dialogue editing | sync. labs",
+      "type": "Docs",
+      "url": "https://sync.so/docs/developer-guides/dialogue-editing",
+      "level": 2,
+      "author": "Sync Labs"
+    },
+    {
+      "title": "Speaker selection - API | sync. labs",
+      "type": "Docs",
+      "url": "https://sync.so/docs/developer-guides/speaker-selection",
+      "level": 2,
+      "author": "Sync Labs"
+    },
+    {
+      "title": "ComfyUI | sync. labs",
+      "type": "Docs",
+      "url": "https://sync.so/docs/plugins-and-extensions/comfy-ui",
+      "level": 2,
+      "author": "Sync Labs"
+    },
+    {
+      "title": "Improving lip sync quality | sync. labs",
+      "type": "Docs",
+      "url": "https://sync.so/docs/compatibility-and-tips/improving-lip-sync-quality",
+      "level": 2,
+      "author": "Sync Labs"
+    },
+    {
+      "title": "Edit dialogue - Studio | sync. labs",
+      "type": "Docs",
+      "url": "https://sync.so/docs/web-app-guides/edit-dialogue",
+      "level": 2,
+      "author": "Sync Labs"
+    },
+    {
+      "title": "Speaker selection - Studio | sync. labs",
+      "type": "Docs",
+      "url": "https://sync.so/docs/web-app-guides/speaker-selection",
+      "level": 2,
+      "author": "Sync Labs"
+    },
+    {
+      "title": "Sync mode | sync. labs",
+      "type": "Docs",
+      "url": "https://sync.so/docs/developer-guides/sync-mode",
+      "level": 2,
+      "author": "Sync Labs"
+    },
+    {
+      "title": "How AI lip sync works | sync. labs",
+      "type": "Docs",
+      "url": "https://sync.so/docs/product/how-ai-lip-sync-works",
+      "level": 2,
+      "author": "Sync Labs"
+    },
+    {
+      "title": "Azure AI Foundry Speech Playground - Azure Video Translation",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=L92j74phNaE",
+      "level": 2,
+      "author": "Deb Adeogba on AI"
+    },
+    {
+      "title": "How do I use XLIFF files to translate my video scripts? | Synthesia Knowledge Base",
+      "type": "Article",
+      "url": "https://help.synthesia.io/en/articles/10581130-how-do-i-use-xliff-files-to-translate-my-video-scripts",
+      "level": 2,
+      "author": "help.synthesia.io"
+    },
+    {
+      "title": "Video translation and multilingual AI dubbing: complete workflow guide | Smartcat",
+      "type": "Article",
+      "url": "https://help.smartcat.com/video-translation-and-multilingual-ai-dubbing/",
+      "level": 2,
+      "author": "help.smartcat.com"
+    },
+    {
+      "title": "How do I make my videos ready for translation? | Synthesia Knowledge Base",
+      "type": "Article",
+      "url": "https://help.synthesia.io/en/articles/15464252-how-do-i-make-my-videos-ready-for-translation",
+      "level": 2,
+      "author": "help.synthesia.io"
+    },
+    {
+      "title": "AI Dubbing: Content Best Practices | Synthesia Knowledge Base",
+      "type": "Article",
+      "url": "https://help.synthesia.io/en/articles/11831910-ai-dubbing-content-best-practices",
+      "level": 2,
+      "author": "help.synthesia.io"
+    },
+    {
+      "title": "Translate and Voice Your Videos in Another Language with Descript (Tutorial for Beginners)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=61T-vy-ibfI",
+      "level": 2,
+      "author": "Cristi Cotovan"
+    },
+    {
+      "title": "GitHub - SkyworkAI/SkyReels-V3: SkyReels V3: Multimodal Video Generation Model · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/SkyworkAI/SkyReels-V3",
+      "level": 2,
+      "author": "SkyworkAI"
+    },
+    {
+      "title": "GitHub - UltraInstinct0x/vlc-auto-dub: AI-powered video dubbing and transcription extension for VLC. Convert speech in any video to text and generate natural-sounding dubs using AI. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/UltraInstinct0x/vlc-auto-dub",
+      "level": 2,
+      "author": "UltraInstinct0x"
+    },
+    {
+      "title": "GitHub - brentlaster/ai-avatar-studio: Tool to generate audio (and optional) video avatars · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/brentlaster/ai-avatar-studio",
+      "level": 2,
+      "author": "brentlaster"
+    },
+    {
+      "title": "ElevenLabs AI Video Dubbing (Full Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=R9x9QBnXEkY",
+      "level": 2,
+      "author": "PromoAmbitions"
+    },
+    {
+      "title": "GitHub - TaoLiveAIGC/TBDub · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/TaoLiveAIGC/TBDub",
+      "level": 2,
+      "author": "TaoLiveAIGC"
+    },
+    {
+      "title": "AI Video Dubbing and Lip Sync — Kapwing (Update)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=jFgQzPtbs98",
+      "level": 2,
+      "author": "Kapwing"
+    },
+    {
+      "title": "How to Dub Videos into 130 Languages Automatically (with Lip-sync)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=aIpeSnD7T2w",
+      "level": 2,
+      "author": "Synthesia"
+    },
+    {
+      "title": "ElevenLabs - How to Dub a Video in a Foreign Language Using AI and ElevenLabs",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mY0xsbTW4sM",
+      "level": 2,
+      "author": "Eye of the Universe"
+    },
+    {
+      "title": "BEST AI Dubbing | ElevenLabs",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=KpuirgS9mRQ",
+      "level": 2,
+      "author": "Kevin Stratvert"
+    },
+    {
+      "title": "AI-Powered Dubbing & Lip Syncing Tools For Video Localization",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-GZ664JGTG4",
+      "level": 2,
+      "author": "Rafal Reyzer"
+    },
+    {
+      "title": "How to Translate Video into ANY Language with AI | Own Voice & Lip Sync | Hari Zone | VMEG Ai",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=f59qbL3tJv4",
+      "level": 2,
+      "author": "Hari zone"
+    },
+    {
+      "title": "GitHub - EngineeringAI-LAB/xtalker · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/EngineeringAI-LAB/xtalker",
+      "level": 2,
+      "author": "EngineeringAI-LAB"
+    },
+    {
+      "title": "GitHub - lukaszliniewicz/Subdub: A command line Python app offering a video-to-dubbed-video workflow with transcription, translation and synchronisation. Developed for Pandrator. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/lukaszliniewicz/Subdub",
+      "level": 2,
+      "author": "lukaszliniewicz"
+    },
+    {
+      "title": "GitHub - xg-chu/ARTalk: ARTalk generates realistic 3D head motions (lip sync, blinking, expressions, head poses) from audio in ⚡ real-time ⚡. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/xg-chu/ARTalk",
+      "level": 2,
+      "author": "xg-chu"
+    },
+    {
+      "title": "GitHub - heyncth/youtube-auto-dub: AI-powered YouTube video dubbing pipeline. Automatically transcribes (Whisper), translates (Google), and generates neural dubbing (Edge-TTS) with smart audio-video synchronization and background music preservation. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/heyncth/youtube-auto-dub",
+      "level": 2,
+      "author": "heyncth"
+    },
+    {
+      "title": "GitHub - shyhirt/AutoDub: Automatic video translator and dubber using Whisper, XTTS v2 for voice cloning, and Ollama for local LLM translation. Supports 100+ languages. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/shyhirt/AutoDub",
+      "level": 2,
+      "author": "shyhirt"
+    },
+    {
+      "title": "GitHub - Dorniwang/PD-FGC-inference: This is official inference code of PD-FGC · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/Dorniwang/PD-FGC-inference",
+      "level": 2,
+      "author": "Dorniwang"
+    },
+    {
+      "title": "GitHub - shibing624/AIAvatar: AI Avatar: Build Your Personal Digital Avatar. AI数字人，实时交互数字人，可音视频同步对话。 · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/shibing624/AIAvatar",
+      "level": 2,
+      "author": "shibing624"
+    },
+    {
+      "title": "GitHub - Team-Dreamers/Auto_Dubbing_System · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/Team-Dreamers/Auto_Dubbing_System",
+      "level": 2,
+      "author": "Team-Dreamers"
+    },
+    {
+      "title": "How To Dub Any Video Into Over 40 Languages Using Your Own Voice (Kapwing AI Dubbing)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=dZTDXqkyG64",
+      "level": 2,
+      "author": "Kapwing"
+    },
+    {
+      "title": "Video localization API: render one template in multiple languages — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/video-localization-api/",
+      "level": 2,
+      "author": "Shotstack"
+    },
+    {
+      "title": "How to add international language text to video — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/international-language-character-sets-video/",
+      "level": 2,
+      "author": "Shotstack"
     }
   ]
 }

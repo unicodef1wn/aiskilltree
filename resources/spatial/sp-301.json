@@ -964,6 +964,1378 @@
       "url": "https://www.youtube.com/watch?v=3TAs_xi6PAo",
       "author": "Dr. Florent Poux",
       "level": 2
+    },
+    {
+      "title": "Neural Fields & NeRF - HW4",
+      "type": "Course",
+      "url": "https://thomasajai.github.io/neural-radiance-fields-lego-truck/",
+      "level": 3,
+      "author": "Thomas Ajai"
+    },
+    {
+      "title": "Metashape Tutorial — Geo-SfM Course",
+      "type": "Course",
+      "url": "https://unisvalbard.github.io/Geo-SfM/content/lessons/tutorial/tutorial.html",
+      "level": 3,
+      "author": "UNIS Geo-SfM course"
+    },
+    {
+      "title": "CSCI 476/576 Project 4: Neural Radiance Fields",
+      "type": "Course",
+      "url": "https://facultyweb.cs.wwu.edu/~wehrwes/courses/csci476_24w/p4/",
+      "level": 3,
+      "author": "facultyweb.cs.wwu.edu"
+    },
+    {
+      "title": "Homework 6 – 3D Deep Learning | EECS 442: Computer Vision (Winter 2024)",
+      "type": "Course",
+      "url": "https://eecs442.github.io/hw6",
+      "level": 3,
+      "author": "eecs442.github.io"
+    },
+    {
+      "title": "Autodesk Maya Plug-in - nerfstudio",
+      "type": "Course",
+      "url": "https://docs.nerf.studio/extensions/maya_plugin.html",
+      "level": 3,
+      "author": "Nerfstudio contributors"
+    },
+    {
+      "title": "Python-based standardised processing — Geo-SfM Course",
+      "type": "Course",
+      "url": "https://unisvalbard.github.io/Geo-SfM/content/lessons/automation/python.html",
+      "level": 3,
+      "author": "UNIS Geo-SfM course"
+    },
+    {
+      "title": "Data conventions - nerfstudio",
+      "type": "Course",
+      "url": "https://docs.nerf.studio/quickstart/data_conventions.html",
+      "level": 3,
+      "author": "Nerfstudio contributors"
+    },
+    {
+      "title": "Small object SfM photogrammetry — Geo-SfM Course",
+      "type": "Course",
+      "url": "https://unisvalbard.github.io/Geo-SfM/content/lessons/small-objects/hss_overview.html",
+      "level": 3,
+      "author": "UNIS Geo-SfM course"
+    },
+    {
+      "title": "Ray Samplers - nerfstudio",
+      "type": "Course",
+      "url": "https://docs.nerf.studio/nerfology/model_components/visualize_samplers.html",
+      "level": 3,
+      "author": "Nerfstudio contributors"
+    },
+    {
+      "title": "GCP tutorial — Geo-SfM Course",
+      "type": "Course",
+      "url": "https://unisvalbard.github.io/Geo-SfM/content/lessons/georeferencing/markers.html",
+      "level": 3,
+      "author": "UNIS Geo-SfM course"
+    },
+    {
+      "title": "OpenCV: Stereo Vision Disparity (Depth Map)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=5LrAhSHNIJU",
+      "level": 3,
+      "author": "Engineering Educator Academy"
+    },
+    {
+      "title": "Creating Point Clouds using ODM with Jorge Gustavo Rocha",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=FYoEP7Sodnw",
+      "level": 3,
+      "author": "Kartoza"
+    },
+    {
+      "title": "Project - CP4282 Gaussian Splatting (Preview)",
+      "type": "Course",
+      "url": "https://weitsang.github.io/gaussian-splatting-notes/project/",
+      "level": 3,
+      "author": "weitsang.github.io"
+    },
+    {
+      "title": "Assignment 2B – UAS Mapping and Analytics",
+      "type": "Course",
+      "url": "https://ncsu-geoforall-lab.github.io/gis-584-uas-course/course/topics/topic_2_sfm/assignments/assignment_2b.html",
+      "level": 3,
+      "author": "ncsu-geoforall-lab.github.io"
+    },
+    {
+      "title": "Meshroom to Blender Low-Poly - Clean up Photogrammetry Models Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-dc4KN2bdrw",
+      "level": 3,
+      "author": "Blender Bones"
+    },
+    {
+      "title": "FREE COLMAP A beginner tutorial, introduction to photogrammetry [fix GPU timeout]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mUDzWCuopBo",
+      "level": 3,
+      "author": "Fast Photogrammetry"
+    },
+    {
+      "title": "Nvidia Instant-ngp: Create your own NeRF scene from a video or images (Hands-on Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Yejdb9l1w2Q",
+      "level": 3,
+      "author": "650 AI Lab"
+    },
+    {
+      "title": "Hands on With Nvidia Instant NeRFs",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=z3-fjYzd0BA",
+      "level": 3,
+      "author": "EveryPoint"
+    },
+    {
+      "title": "NeRF Coding | Neural Radiance Fields (NeRF) code implementation | Neural Radiance Fields",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Kw8lnO0Kr1I",
+      "level": 3,
+      "author": "AILinkDeepTech"
+    },
+    {
+      "title": "Pinhole camera model and Ray Generation for Neural Radiance Fields | NeRF #11",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ujkec9KBnI8",
+      "level": 3,
+      "author": "Papers in 100 Lines of Code"
+    },
+    {
+      "title": "AI RENDERING from Blender to NeRF | BlenderNeRF Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=C8YuDoU11cg",
+      "level": 3,
+      "author": "MAX"
+    },
+    {
+      "title": "Tutorial: Radiance Field Models for Photorealistic Rendering",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=VhgGFRwgc6w",
+      "level": 3,
+      "author": "SU Lab UC San Diego"
+    },
+    {
+      "title": "3D Scanning An Artifact - Reverse Engineering using Photogrammetry",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=pL-fLsA8R0w",
+      "level": 3,
+      "author": "Niels Provos"
+    },
+    {
+      "title": "COLMAP Explained: Structure-from-Motion Revisited (3D Reconstruction Walkthrough)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Nq6mzo2uZR4",
+      "level": 3,
+      "author": "World_Vision3D"
+    },
+    {
+      "title": "Structure-from-Motion Explained: How COLMAP Finds Your Cameras (Real Demo)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=XaS_apQ03eU",
+      "level": 3,
+      "author": "D-DAX_TECH"
+    },
+    {
+      "title": "How to use COLMAP for Reconstruction and Generation of Poses",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=LtJX86rnHNg",
+      "level": 3,
+      "author": "Amit Sharma"
+    },
+    {
+      "title": "Open Source Drone Photogrammetry using Meshroom",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=R0guixHK3lA",
+      "level": 3,
+      "author": "Hanqaqa"
+    },
+    {
+      "title": "How NeRF Works: Exploring a Tiny NeRF Code",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=kszswpg7sjs",
+      "level": 3,
+      "author": "Mashaan Alshammari"
+    },
+    {
+      "title": "3. Digital Surface Models and Orthoimagery in Agisoft Metashape — Remote Sensing of Cultural Landscapes",
+      "type": "Course",
+      "url": "https://whitschroder.github.io/remote-sensing/agisoft.html",
+      "level": 3,
+      "author": "whitschroder.github.io"
+    },
+    {
+      "title": "assignment2",
+      "type": "Course",
+      "url": "https://l0g1c-80m8.github.io/3d-vision-assignments/html/assignment2.html",
+      "level": 3,
+      "author": "l0g1c-80m8.github.io"
+    },
+    {
+      "title": "GitHub - geometric3d/assignment3 · GitHub",
+      "type": "Course",
+      "url": "https://github.com/geometric3d/assignment3",
+      "level": 3,
+      "author": "github.com"
+    },
+    {
+      "title": "Assignment 2A – UAS Mapping and Analytics",
+      "type": "Course",
+      "url": "https://ncsu-geoforall-lab.github.io/gis-584-uas-course/course/topics/topic_2_sfm/assignments/assignment_2a.html",
+      "level": 3,
+      "author": "ncsu-geoforall-lab.github.io"
+    },
+    {
+      "title": "Assignment 2C – UAS Mapping and Analytics",
+      "type": "Course",
+      "url": "https://ncsu-geoforall-lab.github.io/gis-584-uas-course/course/topics/topic_2_sfm/assignments/assignment_2c.html",
+      "level": 3,
+      "author": "ncsu-geoforall-lab.github.io"
+    },
+    {
+      "title": "UAS Mapping and Analytics – Photogrammetry and Structure from Motion Concepts",
+      "type": "Course",
+      "url": "https://ncsu-geoforall-lab.github.io/gis-584-uas-course/course/topics/topic_2_sfm/lectures/lecture_2a.html",
+      "level": 3,
+      "author": "ncsu-geoforall-lab.github.io"
+    },
+    {
+      "title": "Photogrammetry and Structure from Motion concepts – UAS Mapping and Analytics",
+      "type": "Course",
+      "url": "https://ncsu-geoforall-lab.github.io/gis-584-uas-course/course/topics/topic_2_sfm/part_a_images_to_3d.html",
+      "level": 3,
+      "author": "ncsu-geoforall-lab.github.io"
+    },
+    {
+      "title": "REM 475 Lab: Manually Aligning Photos in Agisoft Metashape",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=KV7-4iYQ8PY",
+      "level": 3,
+      "author": "Dr. Jason Karl - UI Drone Lab"
+    },
+    {
+      "title": "Photogrammetry Tutorial - From Scan Data to Game Asset - Scan preparation",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=b7NIjfrkHsY",
+      "level": 3,
+      "author": "Binary Impact"
+    },
+    {
+      "title": "Free Tutorial: Gaussian Splat Segmentation",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=WdHFQF3pZA0",
+      "level": 3,
+      "author": "Entagma"
+    },
+    {
+      "title": "How LOD Works in Gaussian Splatting – Streamed SOG Explained",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=N4VfC9qsWuc",
+      "level": 3,
+      "author": "Olli Huttunen"
+    },
+    {
+      "title": "NeRF Explained: Build a Neural Radiance Field from Scratch",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0uM54ynvmhc",
+      "level": 3,
+      "author": "AI Study Hub"
+    },
+    {
+      "title": "Gaussian Splatting: turn videos/photos to 3d scenes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ryfDiHWbWH4",
+      "level": 3,
+      "author": "UnboundCG"
+    },
+    {
+      "title": "Calibrate size of 3D Scanned Photogrammetry Mesh in Blender",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=MUb7I4lBSZs",
+      "level": 3,
+      "author": "What Make Art"
+    },
+    {
+      "title": "Filtering Reprojection Error in Agisoft Metashape using the Gradual Selection Tool",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=YycmtJTFz2I",
+      "level": 3,
+      "author": "Lightning GIS"
+    },
+    {
+      "title": "How to tile photogrammetry based PBR materials",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=q0TaRbtE4xU",
+      "level": 3,
+      "author": "Grzegorz Baran"
+    },
+    {
+      "title": "Beginner 3D Gaussian Splatting Workflow Breakdown | RAUBAY Studio EP02",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=sj2jfTHtxso",
+      "level": 3,
+      "author": "RaubayOfficial"
+    },
+    {
+      "title": "Photogrammetry Workflow - Brick Wall with the 3DF Zephyr",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=U3AVpCA-wMo",
+      "level": 3,
+      "author": "Grzegorz Baran"
+    },
+    {
+      "title": "Let's Clean the 3D Gaussian Splatting models and remove floating artifacts!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=YtjvfRAEJE0",
+      "level": 3,
+      "author": "Olli Huttunen"
+    },
+    {
+      "title": "chrisdalvit",
+      "type": "Course",
+      "url": "https://chrisdalvit.github.io/stereo-reconstruction",
+      "level": 3,
+      "author": "chrisdalvit.github.io"
+    },
+    {
+      "title": "3D Gaussian Splatting full tutorial, crop, transform, mesh, import into UE5 & Collision",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fCtOUtUCSmM",
+      "level": 3,
+      "author": "Kams1"
+    },
+    {
+      "title": "SfM-MVS_photogrammetry_tips/User_Guide_v100.md at main · GeoRiskA/SfM-MVS_photogrammetry_tips · GitHub",
+      "type": "Course",
+      "url": "https://github.com/GeoRiskA/SfM-MVS_photogrammetry_tips/blob/main/User_Guide_v100.md",
+      "level": 3,
+      "author": "github.com"
+    },
+    {
+      "title": "2A) How to Use OpenDroneMap to Process Multispectral Images in ImageBreed",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=MjzxQA0kPRM",
+      "level": 3,
+      "author": "ImageBreed"
+    },
+    {
+      "title": "3D Gaussian Splatting: Optimization Explained & Viewer Demo",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hGToeFGX-2M",
+      "level": 3,
+      "author": "Mashaan Alshammari"
+    },
+    {
+      "title": "Implementing NeRFs (Neural Radiance Fields) from scratch | vkethana.com",
+      "type": "Course",
+      "url": "https://www.vkethana.com/nerfs/",
+      "level": 3,
+      "author": "www.vkethana.com"
+    },
+    {
+      "title": "GitHub - learning3d/assignment3: Volume Rendering, Neural Radiance Fields, Neural Surfaces · GitHub",
+      "type": "Course",
+      "url": "https://github.com/learning3d/assignment3",
+      "level": 3,
+      "author": "CMU Learning for 3D Vision"
+    },
+    {
+      "title": "Visual Guide to create neural radiance fields (NeRF) model with Nvidia Instant-NGP",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=5rLfWVnM-Xc",
+      "level": 3,
+      "author": "650 AI Lab"
+    },
+    {
+      "title": "Free Drone Mapping Tutorial with WebODM  Orthomosaic, Point Cloud & DXF Contours",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Jb6P_rcuTSI",
+      "level": 3,
+      "author": "Erick Verduzco"
+    },
+    {
+      "title": "The Sand - Photogrammetry Workflow for Surface Scanning - Tutorial by Grzegorz Baran",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=3bGwGpLpSa4",
+      "level": 3,
+      "author": "Grzegorz Baran"
+    },
+    {
+      "title": "Making 3D models of museum objects: Metashape tutorial using photogrammetry",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-M6-Tp40XFg",
+      "level": 3,
+      "author": "Museum Development"
+    },
+    {
+      "title": "3D Photo Scanning Tutorial | Blender 2.8 | Meshroom | Instant Meshes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=kGBhM3-W7ic",
+      "level": 3,
+      "author": "Tyler Serino"
+    },
+    {
+      "title": "Photogrammetry to Low Poly in Blender | Complete Beginner Tutorial (Game-Ready Assets)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Ct2hFv5rzWk",
+      "level": 3,
+      "author": "Blender Bones"
+    },
+    {
+      "title": "CS543/ECE549 Assignment 5",
+      "type": "Course",
+      "url": "https://slazebni.cs.illinois.edu/fall24/assignment5.html",
+      "level": 3,
+      "author": "slazebni.cs.illinois.edu"
+    },
+    {
+      "title": "CS5670 Project 4 -- Stereo",
+      "type": "Course",
+      "url": "https://www.cs.cornell.edu/courses/cs5670/2024sp/projects/pa4/index.html",
+      "level": 3,
+      "author": "www.cs.cornell.edu"
+    },
+    {
+      "title": "Updated: Making a NeRF movie with NVIDIA's Instant NGP",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=3TWxO1PftMc",
+      "level": 3,
+      "author": "Eric Haines"
+    },
+    {
+      "title": "Small Object Photogrammetry with Agisoft Metashape Professional",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=e9l0F3KfBJI",
+      "level": 3,
+      "author": "ArchaeoSquatch"
+    },
+    {
+      "title": "GitHub - learning3d/assignment4: 3D Gaussian Splatting and Diffusion Guided Optimization · GitHub",
+      "type": "Course",
+      "url": "https://github.com/learning3d/assignment4",
+      "level": 3,
+      "author": "CMU Learning for 3D Vision"
+    },
+    {
+      "title": "Kai Wu | Structure from Motion Tutorial",
+      "type": "Course",
+      "url": "https://imkaywu.github.io/tutorials/sfm/",
+      "level": 3,
+      "author": "imkaywu.github.io"
+    },
+    {
+      "title": "3D Gaussian Splatting: A Step-by-Step Guide for Older GPUs | SIBR Viewers Working!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=UPypfPUzT_A",
+      "level": 3,
+      "author": "Reality Check VR"
+    },
+    {
+      "title": "NVIDIA Instant NERF 3D Scene Reconstruction with your Phone",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=I3K3gIvsUpY",
+      "level": 3,
+      "author": "Nicolai Nielsen"
+    },
+    {
+      "title": "How to Use Nerfstudio Data to Make 3D Gaussian Splats",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=wuKhEGCt6ks",
+      "level": 3,
+      "author": "Pixel Reconstruct"
+    },
+    {
+      "title": "Photogrammetry Turntable Workflow - Agisoft Metashape and ZBrush",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=occG-5goNCQ",
+      "level": 3,
+      "author": "Matthew Brennan"
+    },
+    {
+      "title": "RealityCapture tutorial - Control Points",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=N1wZUNkUQnA",
+      "level": 3,
+      "author": "motionmediallc"
+    },
+    {
+      "title": "MASt3R & MASt3R-SfM for Image Matching and 3D Reconstruction",
+      "type": "Course",
+      "url": "https://learnopencv.com/mast3r-sfm-grounding-image-matching-3d/",
+      "level": 3,
+      "author": "learnopencv.com"
+    },
+    {
+      "title": "Secrets of the Sparse Point Cloud in Gaussian Splatting process",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fr5xp9CAY5w",
+      "level": 3,
+      "author": "Olli Huttunen"
+    },
+    {
+      "title": "Your Phone Is a 3D Camera — Gaussian Splatting with a Phone",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zS1AOiyljmQ",
+      "level": 3,
+      "author": "Radiance Fields (Gaussian Splatting, NeRF, & More)"
+    },
+    {
+      "title": "How i scanned an entire mountain range | MY AERIAL PHOTOGRAMMETRY WORKFLOW",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=gdd31rgS1q8",
+      "level": 3,
+      "author": "pwnisher"
+    },
+    {
+      "title": "Unit 3: 3DGS Renderer - CP4282 Gaussian Splatting (Preview)",
+      "type": "Course",
+      "url": "https://weitsang.github.io/gaussian-splatting-notes/unit-3/",
+      "level": 3,
+      "author": "CP4282 Gaussian Splatting course notes"
+    },
+    {
+      "title": "Building Models in Metashape - Dense Cloud, Mesh, and Texture",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Obj45jVQr1U",
+      "level": 3,
+      "author": "Graham Andrews"
+    },
+    {
+      "title": "Photogrammetry in Blender and Meshroom - Blender Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=L_SdlR57NtU",
+      "level": 3,
+      "author": "Micro Singularity"
+    },
+    {
+      "title": "Agisoft Metashape Tutorial - Full Processing from photos to dense cloud - with Ground Control Points",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=EZfahR49lxA",
+      "level": 3,
+      "author": "SkySurv Inc"
+    },
+    {
+      "title": "UAV Drone Aerial Image Processing with GCP in Agisoft Metashape | Agisoft Metashape Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=BwjgGAcmv6U",
+      "level": 3,
+      "author": "SynapZ"
+    },
+    {
+      "title": "Photogrammetry - Using a turntable for 3D scanning",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=nWh51Ipp5Sc",
+      "level": 3,
+      "author": "Daniel Crosslink"
+    },
+    {
+      "title": "Photogrammetry / Basic workflow in Metashape",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=419-DLD42Oc",
+      "level": 3,
+      "author": "Sven Dännart"
+    },
+    {
+      "title": "Unit 4: Hands-on 3DGS Rendering with Warp - CP4282 Gaussian Splatting (Preview)",
+      "type": "Course",
+      "url": "https://weitsang.github.io/gaussian-splatting-notes/unit-4/",
+      "level": 3,
+      "author": "CP4282 Gaussian Splatting course notes"
+    },
+    {
+      "title": "Unit 8: Hands-on Synthetic 3DGS Training with Warp - CP4282 Gaussian Splatting (Preview)",
+      "type": "Course",
+      "url": "https://weitsang.github.io/gaussian-splatting-notes/unit-8/",
+      "level": 3,
+      "author": "CP4282 Gaussian Splatting course notes"
+    },
+    {
+      "title": "Unit 9: Hands-on Full 3DGS Training with Warp - CP4282 Gaussian Splatting (Preview)",
+      "type": "Course",
+      "url": "https://weitsang.github.io/gaussian-splatting-notes/unit-9/",
+      "level": 3,
+      "author": "CP4282 Gaussian Splatting course notes"
+    },
+    {
+      "title": "Assignment 2: 3DGS Training - CP4282 Gaussian Splatting (Preview)",
+      "type": "Course",
+      "url": "https://weitsang.github.io/gaussian-splatting-notes/assignment-2/",
+      "level": 3,
+      "author": "CP4282 Gaussian Splatting course notes"
+    },
+    {
+      "title": "Unit 18: 4D Gaussian Splatting - CP4282 Gaussian Splatting (Preview)",
+      "type": "Course",
+      "url": "https://weitsang.github.io/gaussian-splatting-notes/unit-18/",
+      "level": 3,
+      "author": "CP4282 Gaussian Splatting course notes"
+    },
+    {
+      "title": "Unit 5: Differentiable Rendering - CP4282 Gaussian Splatting (Preview)",
+      "type": "Course",
+      "url": "https://weitsang.github.io/gaussian-splatting-notes/unit-5/",
+      "level": 3,
+      "author": "CP4282 Gaussian Splatting course notes"
+    },
+    {
+      "title": "Unit 6: Evaluation Protocol and Metrics - CP4282 Gaussian Splatting (Preview)",
+      "type": "Course",
+      "url": "https://weitsang.github.io/gaussian-splatting-notes/unit-6/",
+      "level": 3,
+      "author": "CP4282 Gaussian Splatting course notes"
+    },
+    {
+      "title": "Unit 7: 3DGS Training Process - CP4282 Gaussian Splatting (Preview)",
+      "type": "Course",
+      "url": "https://weitsang.github.io/gaussian-splatting-notes/unit-7/",
+      "level": 3,
+      "author": "CP4282 Gaussian Splatting course notes"
+    },
+    {
+      "title": "Unit 10: Improving the Training Loss - CP4282 Gaussian Splatting (Preview)",
+      "type": "Course",
+      "url": "https://weitsang.github.io/gaussian-splatting-notes/unit-10/",
+      "level": 3,
+      "author": "CP4282 Gaussian Splatting course notes"
+    },
+    {
+      "title": "Unit 11: View-Dependent 3DGS - CP4282 Gaussian Splatting (Preview)",
+      "type": "Course",
+      "url": "https://weitsang.github.io/gaussian-splatting-notes/unit-11/",
+      "level": 3,
+      "author": "CP4282 Gaussian Splatting course notes"
+    },
+    {
+      "title": "Unit 12: Initializing the Splats - CP4282 Gaussian Splatting (Preview)",
+      "type": "Course",
+      "url": "https://weitsang.github.io/gaussian-splatting-notes/unit-12/",
+      "level": 3,
+      "author": "CP4282 Gaussian Splatting course notes"
+    },
+    {
+      "title": "Unit 13: Modeling City-Scale Scenes - CP4282 Gaussian Splatting (Preview)",
+      "type": "Course",
+      "url": "https://weitsang.github.io/gaussian-splatting-notes/unit-13/",
+      "level": 3,
+      "author": "CP4282 Gaussian Splatting course notes"
+    },
+    {
+      "title": "Unit 14: Compaction of 3DGS - CP4282 Gaussian Splatting (Preview)",
+      "type": "Course",
+      "url": "https://weitsang.github.io/gaussian-splatting-notes/unit-14/",
+      "level": 3,
+      "author": "CP4282 Gaussian Splatting course notes"
+    },
+    {
+      "title": "Unit 15: Compression of 3DGS - CP4282 Gaussian Splatting (Preview)",
+      "type": "Course",
+      "url": "https://weitsang.github.io/gaussian-splatting-notes/unit-15/",
+      "level": 3,
+      "author": "CP4282 Gaussian Splatting course notes"
+    },
+    {
+      "title": "Unit 17: Dynamic Scenes with Moving 3D Gaussians - CP4282 Gaussian Splatting (Preview)",
+      "type": "Course",
+      "url": "https://weitsang.github.io/gaussian-splatting-notes/unit-17/",
+      "level": 3,
+      "author": "CP4282 Gaussian Splatting course notes"
+    },
+    {
+      "title": "Unit 19: Streaming Large 3D Scenes - CP4282 Gaussian Splatting (Preview)",
+      "type": "Course",
+      "url": "https://weitsang.github.io/gaussian-splatting-notes/unit-19/",
+      "level": 3,
+      "author": "CP4282 Gaussian Splatting course notes"
+    },
+    {
+      "title": "Assignment 1: 3DGS Rendering - CP4282 Gaussian Splatting (Preview)",
+      "type": "Course",
+      "url": "https://weitsang.github.io/gaussian-splatting-notes/assignment-1/",
+      "level": 3,
+      "author": "CP4282 Gaussian Splatting course notes"
+    },
+    {
+      "title": "Structure from Motion (SfM): From COLMAP to VGGSfM",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=diBxFGgqAT0",
+      "level": 3,
+      "author": "Mashaan Alshammari"
+    },
+    {
+      "title": "COLMAP demonstration (2021-01-24)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Fw4BIGGeCC4",
+      "level": 3,
+      "author": "Daniel Muirhead"
+    },
+    {
+      "title": "The Only 3D Tracking Workflow You’ll Ever Need… and It’s 100% Free! (COLMAP / Blender)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=D5R1H6Nmero",
+      "level": 3,
+      "author": "Trînc Gabriel"
+    },
+    {
+      "title": "Meshroom: 3D models from photos using free photogrammetry software",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=yKbyVDK2Ep8",
+      "level": 3,
+      "author": "ExplainingComputers"
+    },
+    {
+      "title": "3D Scanning in Meshroom using Photogrammetry",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=diLdThAOYNo",
+      "level": 3,
+      "author": "Shalik AI"
+    },
+    {
+      "title": "Stereo reconstruction - Belvedere summer school",
+      "type": "Course",
+      "url": "https://tars4815.github.io/belvedere-summer-school/module5/single_epoch_stereo_reconstruction/",
+      "level": 3,
+      "author": "tars4815.github.io"
+    },
+    {
+      "title": "Tutorials — OpenDroneMap 3.6.0 documentation",
+      "type": "Course",
+      "url": "https://docs.opendronemap.org/tutorials/",
+      "level": 3,
+      "author": "docs.opendronemap.org"
+    },
+    {
+      "title": "Photogrammetry Benchmark | NExT Lab",
+      "type": "Course",
+      "url": "https://ms-kb.msd.unimelb.edu.au/next-lab/3d-scanning/guides/photogrammetry/photogrammetry-benchmark",
+      "level": 3,
+      "author": "ms-kb.msd.unimelb.edu.au"
+    },
+    {
+      "title": "Photogrammetry 3D Digitisation: Photogrammetry Setup",
+      "type": "Course",
+      "url": "https://culturedigitalskills.github.io/2024-digitisation-3d-photogrammetry/photogrammetry-setup.html",
+      "level": 3,
+      "author": "culturedigitalskills.github.io"
+    },
+    {
+      "title": "DL Feature Matching - Belvedere summer school",
+      "type": "Course",
+      "url": "https://tars4815.github.io/belvedere-summer-school/module5/matching/",
+      "level": 3,
+      "author": "tars4815.github.io"
+    },
+    {
+      "title": "How do I create a 3D model using photogrammetry? – Digital Education Support at Brookes",
+      "type": "Course",
+      "url": "https://telsupport.brookes.ac.uk/articles/how-do-i-create-a-3d-model-using-photogrammetry/",
+      "level": 3,
+      "author": "telsupport.brookes.ac.uk"
+    },
+    {
+      "title": "High Precision Workflows — OpenDroneMap 3.6.0 documentation",
+      "type": "Course",
+      "url": "https://docs.opendronemap.org/map-accuracy/",
+      "level": 3,
+      "author": "docs.opendronemap.org"
+    },
+    {
+      "title": "RealityScan | NExT Lab",
+      "type": "Course",
+      "url": "https://ms-kb.msd.unimelb.edu.au/next-lab/3d-scanning/guides/photogrammetry/realityscan",
+      "level": 3,
+      "author": "ms-kb.msd.unimelb.edu.au"
+    },
+    {
+      "title": "Multi Epoch Processing - Belvedere summer school",
+      "type": "Course",
+      "url": "https://tars4815.github.io/belvedere-summer-school/module5/multi_epoch_processing/",
+      "level": 3,
+      "author": "tars4815.github.io"
+    },
+    {
+      "title": "Photogrammetry 3D Digitisation: Software Workflow",
+      "type": "Course",
+      "url": "https://culturedigitalskills.github.io/2024-digitisation-3d-photogrammetry/using-the-software.html",
+      "level": 3,
+      "author": "culturedigitalskills.github.io"
+    },
+    {
+      "title": "Photogrammetry | NExT Lab",
+      "type": "Course",
+      "url": "https://ms-kb.msd.unimelb.edu.au/next-lab/3d-scanning/guides/photogrammetry",
+      "level": 3,
+      "author": "ms-kb.msd.unimelb.edu.au"
+    },
+    {
+      "title": "Ground Control Points — OpenDroneMap 3.5.4 documentation",
+      "type": "Course",
+      "url": "https://docs.opendronemap.org/gcp/",
+      "level": 3,
+      "author": "docs.opendronemap.org"
+    },
+    {
+      "title": "Metashape Workflow - Belvedere summer school",
+      "type": "Course",
+      "url": "https://tars4815.github.io/belvedere-summer-school/module2/workflow-metashape/",
+      "level": 3,
+      "author": "tars4815.github.io"
+    },
+    {
+      "title": "Multispectral and Thermal — OpenDroneMap 3.6.0 documentation",
+      "type": "Course",
+      "url": "https://docs.opendronemap.org/multispectral/",
+      "level": 3,
+      "author": "docs.opendronemap.org"
+    },
+    {
+      "title": "Data preparation - Belvedere summer school",
+      "type": "Course",
+      "url": "https://tars4815.github.io/belvedere-summer-school/module5/data_preparation/",
+      "level": 3,
+      "author": "tars4815.github.io"
+    },
+    {
+      "title": "GitHub - KAIST-Visual-AI-Group/CS479-Assignment-NeRF: Programming Assignment for KAIST CS479: Machine Learning for 3D Data · GitHub",
+      "type": "Course",
+      "url": "https://github.com/KAIST-Visual-AI-Group/CS479-Assignment-NeRF",
+      "level": 3,
+      "author": "github.com"
+    },
+    {
+      "title": "Project 4: Neural Radiance Fields | Introduction to Computer Vision",
+      "type": "Course",
+      "url": "https://www.cs.cornell.edu/courses/cs5670/2025sp/projects/4_project/",
+      "level": 3,
+      "author": "cs.cornell.edu"
+    },
+    {
+      "title": "GitHub - KAIST-Visual-AI-Group/CS479-Assignment-NeRF-Applications: Programming Assignment for KAIST CS479: Machine Learning for 3D Data · GitHub",
+      "type": "Course",
+      "url": "https://github.com/KAIST-Visual-AI-Group/CS479-Assignment-NeRF-Applications",
+      "level": 3,
+      "author": "github.com"
+    },
+    {
+      "title": "Lab 2.2 - 3D Projective Geometry and Stereo Reconstruction | CMPUT 428/615 Labs",
+      "type": "Course",
+      "url": "https://sites.ualberta.ca/~vis/courses/CompVis/assign/3dgeometry",
+      "level": 3,
+      "author": "sites.ualberta.ca"
+    },
+    {
+      "title": "GitHub - KAIST-Visual-AI-Group/CS479-Assignment-3DGS · GitHub",
+      "type": "Course",
+      "url": "https://github.com/KAIST-Visual-AI-Group/CS479-Assignment-3DGS",
+      "level": 3,
+      "author": "github.com"
+    },
+    {
+      "title": "CS 1053 Project 4: Neural Radiance Fields",
+      "type": "Course",
+      "url": "https://www.cs.middlebury.edu/~swehrwein/cs1053_26w/p4/",
+      "level": 3,
+      "author": "cs.middlebury.edu"
+    },
+    {
+      "title": "CS5670 Project 5 -- NeRF",
+      "type": "Course",
+      "url": "https://www.cs.cornell.edu/courses/cs5670/2024sp/projects/pa5/",
+      "level": 3,
+      "author": "cs.cornell.edu"
+    },
+    {
+      "title": "Thermal Image Photogrammetry in Metashape – University of Idaho Drone Lab",
+      "type": "Course",
+      "url": "https://uidronelab.org/2024/10/30/thermal-image-photogrammetry-in-metashape/",
+      "level": 3,
+      "author": "uidronelab.org"
+    },
+    {
+      "title": "Lab 3 - Structure from Motion | CMPUT 428/615 Labs",
+      "type": "Course",
+      "url": "https://sites.ualberta.ca/~vis/courses/CompVis/assign/structurefrommotion",
+      "level": 3,
+      "author": "sites.ualberta.ca"
+    },
+    {
+      "title": "Introduction to Agisoft Metashape – University of Idaho Drone Lab",
+      "type": "Course",
+      "url": "https://uidronelab.org/2024/07/01/introduction-to-agisoft-metashape/",
+      "level": 3,
+      "author": "uidronelab.org"
+    },
+    {
+      "title": "Combining Lidar with Photogrammetry in Metashape – University of Idaho Drone Lab",
+      "type": "Course",
+      "url": "https://uidronelab.org/2024/10/24/combining-lidar-with-photogrammetry-in-metashape/",
+      "level": 3,
+      "author": "uidronelab.org"
+    },
+    {
+      "title": "Point cloud - Open3D primary (d40a92d) documentation",
+      "type": "Course",
+      "url": "https://www.open3d.org/docs/latest/tutorial/geometry/pointcloud.html",
+      "level": 3,
+      "author": "Open3D"
+    },
+    {
+      "title": "Camera Calibration — OpenCV Tutorials",
+      "type": "Course",
+      "url": "https://docs.opencv.org/5.0/py_tutorials/py_calib3d/py_calibration/py_calibration.html",
+      "level": 3,
+      "author": "OpenCV"
+    },
+    {
+      "title": "RGBD images - Open3D primary (d40a92d) documentation",
+      "type": "Course",
+      "url": "https://www.open3d.org/docs/latest/tutorial/geometry/rgbd_image.html",
+      "level": 3,
+      "author": "Open3D"
+    },
+    {
+      "title": "Epipolar Geometry — OpenCV Tutorials",
+      "type": "Course",
+      "url": "https://docs.opencv.org/5.0/py_tutorials/py_calib3d/py_epipolar_geometry/py_epipolar_geometry.html",
+      "level": 3,
+      "author": "OpenCV"
+    },
+    {
+      "title": "Surface reconstruction - Open3D primary (d40a92d) documentation",
+      "type": "Course",
+      "url": "https://www.open3d.org/docs/latest/tutorial/geometry/surface_reconstruction.html",
+      "level": 3,
+      "author": "Open3D"
+    },
+    {
+      "title": "Pose Estimation — OpenCV Tutorials",
+      "type": "Course",
+      "url": "https://docs.opencv.org/5.0/py_tutorials/py_calib3d/py_pose/py_pose.html",
+      "level": 3,
+      "author": "OpenCV"
+    },
+    {
+      "title": "Global registration - Open3D primary (d40a92d) documentation",
+      "type": "Course",
+      "url": "https://www.open3d.org/docs/latest/tutorial/pipelines/global_registration.html",
+      "level": 3,
+      "author": "Open3D"
+    },
+    {
+      "title": "Depth Map from Stereo Images — OpenCV Tutorials",
+      "type": "Course",
+      "url": "https://docs.opencv.org/5.0/py_tutorials/py_calib3d/py_depthmap/py_depthmap.html",
+      "level": 3,
+      "author": "OpenCV"
+    },
+    {
+      "title": "ICP registration - Open3D primary (d40a92d) documentation",
+      "type": "Course",
+      "url": "https://www.open3d.org/docs/latest/tutorial/pipelines/icp_registration.html",
+      "level": 3,
+      "author": "Open3D"
+    },
+    {
+      "title": "Colored point cloud registration - Open3D primary (d40a92d) documentation",
+      "type": "Course",
+      "url": "https://www.open3d.org/docs/latest/tutorial/pipelines/colored_pointcloud_registration.html",
+      "level": 3,
+      "author": "Open3D"
+    },
+    {
+      "title": "Point cloud outlier removal - Open3D primary (d40a92d) documentation",
+      "type": "Course",
+      "url": "https://www.open3d.org/docs/latest/tutorial/geometry/pointcloud_outlier_removal.html",
+      "level": 3,
+      "author": "Open3D"
+    },
+    {
+      "title": "Multiway registration - Open3D primary (d40a92d) documentation",
+      "type": "Course",
+      "url": "https://www.open3d.org/docs/latest/tutorial/pipelines/multiway_registration.html",
+      "level": 3,
+      "author": "Open3D"
+    },
+    {
+      "title": "Color Map Optimization - Open3D primary (d40a92d) documentation",
+      "type": "Course",
+      "url": "https://www.open3d.org/docs/latest/tutorial/pipelines/color_map_optimization.html",
+      "level": 3,
+      "author": "Open3D"
+    },
+    {
+      "title": "Make fragments - Open3D primary (d40a92d) documentation",
+      "type": "Course",
+      "url": "https://www.open3d.org/docs/latest/tutorial/reconstruction_system/make_fragments.html",
+      "level": 3,
+      "author": "Open3D"
+    },
+    {
+      "title": "Register fragments - Open3D primary (d40a92d) documentation",
+      "type": "Course",
+      "url": "https://www.open3d.org/docs/latest/tutorial/reconstruction_system/register_fragments.html",
+      "level": 3,
+      "author": "Open3D"
+    },
+    {
+      "title": "Refine registration - Open3D primary (d40a92d) documentation",
+      "type": "Course",
+      "url": "https://www.open3d.org/docs/latest/tutorial/reconstruction_system/refine_registration.html",
+      "level": 3,
+      "author": "Open3D"
+    },
+    {
+      "title": "RGBD integration - Open3D primary (d40a92d) documentation",
+      "type": "Course",
+      "url": "https://www.open3d.org/docs/latest/tutorial/pipelines/rgbd_integration.html",
+      "level": 3,
+      "author": "Open3D"
+    },
+    {
+      "title": "RGBD Odometry - Open3D primary (d40a92d) documentation",
+      "type": "Course",
+      "url": "https://www.open3d.org/docs/latest/tutorial/pipelines/rgbd_odometry.html",
+      "level": 3,
+      "author": "Open3D"
+    },
+    {
+      "title": "RealityCapture Tutorial: Alignment",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=TG4tufXLHe8",
+      "level": 2,
+      "author": "CyArk"
+    },
+    {
+      "title": "RealityCapture tutorial: Image Mosaicing",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fMWuHA7gh-Q",
+      "level": 2,
+      "author": "RealityScan"
+    },
+    {
+      "title": "RealityCapture tutorial: Color Cursors",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ZKNFhh7bwtw",
+      "level": 2,
+      "author": "RealityScan"
+    },
+    {
+      "title": "Texturing workflow inside of RealityCapture by CyArk",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=W-J9vM83lqk",
+      "level": 2,
+      "author": "RealityScan"
+    },
+    {
+      "title": "RealityCapture: Making a 3D model from photos and laser scans",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=M6Uf8kjfbSA",
+      "level": 2,
+      "author": "RealityScan"
+    },
+    {
+      "title": "Control points workflow in RealityCapture by CyArk",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=daDlC3rr8H8",
+      "level": 2,
+      "author": "RealityScan"
+    },
+    {
+      "title": "Reconstruction workflow in RealityCapture by CyArk",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=JeuRd9OquVE",
+      "level": 2,
+      "author": "RealityScan"
+    },
+    {
+      "title": "3D Scanning, Reducing Poly Count & Baking Textures for Free | Meshroom, Instant Meshes, Blender",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=DgUkGKIJ4wQ",
+      "level": 2,
+      "author": "Twan_Olig"
+    },
+    {
+      "title": "How to Build Mesh in Agisoft Metashape",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=DvtkOmK2wX4",
+      "level": 2,
+      "author": "Satellite Remote Sensing and GIS"
+    },
+    {
+      "title": "Agisoft Metashape - Build 3D mesh model (option 2: from depth maps)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6eNcerxMUFQ",
+      "level": 2,
+      "author": "Settide"
+    },
+    {
+      "title": "Agisoft Metashape - Tutorial (markers point cloud, mesh , texture)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0Eqr3lqKSZw",
+      "level": 2,
+      "author": "Daniel Kuzev"
+    },
+    {
+      "title": "Agisoft Metashape - Tiled Model",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=PrAwnk4oQ3Q",
+      "level": 2,
+      "author": "Paolo Corradeghini"
+    },
+    {
+      "title": "Agisoft Metashape batch processing of multiple chunks",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Fqtx1rc1nZQ",
+      "level": 2,
+      "author": "Przemysław Slesiński"
+    },
+    {
+      "title": "DroneCamp 2020: Drone Imagery Processing with Agisoft Metashape",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_8lqQROysyQ",
+      "level": 2,
+      "author": "UCANR-IGIS"
+    },
+    {
+      "title": "39  Camera Modeling and Calibration – Foundations of Computer Vision",
+      "type": "Course",
+      "url": "https://visionbook.mit.edu/imaging_geometry.html",
+      "level": 3,
+      "author": "Torralba, Isola and Freeman"
+    },
+    {
+      "title": "Adjusting the Model and Boundary Region - Getting Started with Agisoft Metashape course",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1XXiq0cmOmU",
+      "level": 2,
+      "author": "Settide"
+    },
+    {
+      "title": "How to Add GCPs (Ground Control Points) into Agisoft Metashape: Step by Step",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=80OrxEUOI7Y",
+      "level": 2,
+      "author": "Satellite Remote Sensing and GIS"
+    },
+    {
+      "title": "How to Align Photos in Agisoft Metashape",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=L95Q1JKfCK8",
+      "level": 2,
+      "author": "Satellite Remote Sensing and GIS"
+    },
+    {
+      "title": "40  Stereo Vision – Foundations of Computer Vision",
+      "type": "Course",
+      "url": "https://visionbook.mit.edu/3d_scene_understanding_stereo.html",
+      "level": 3,
+      "author": "Torralba, Isola and Freeman"
+    },
+    {
+      "title": "41  Homographies – Foundations of Computer Vision",
+      "type": "Course",
+      "url": "https://visionbook.mit.edu/homography.html",
+      "level": 3,
+      "author": "Torralba, Isola and Freeman"
+    },
+    {
+      "title": "42  Single View Metrology – Foundations of Computer Vision",
+      "type": "Course",
+      "url": "https://visionbook.mit.edu/3d_scene_understanding_single_view.html",
+      "level": 3,
+      "author": "Torralba, Isola and Freeman"
+    },
+    {
+      "title": "43  Learning to Estimate Depth from a Single Image – Foundations of Computer Vision",
+      "type": "Course",
+      "url": "https://visionbook.mit.edu/3d_learning.html",
+      "level": 3,
+      "author": "Torralba, Isola and Freeman"
+    },
+    {
+      "title": "44  Multiview Geometry and Structure from Motion – Foundations of Computer Vision",
+      "type": "Course",
+      "url": "https://visionbook.mit.edu/multiview.html",
+      "level": 3,
+      "author": "Torralba, Isola and Freeman"
+    },
+    {
+      "title": "45  Radiance Fields – Foundations of Computer Vision",
+      "type": "Course",
+      "url": "https://visionbook.mit.edu/nerf.html",
+      "level": 3,
+      "author": "Torralba, Isola and Freeman"
+    },
+    {
+      "title": "Open Source Digital Heritage - Meshroom (Photogrammetry)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ISAKM6sVtwA",
+      "level": 2,
+      "author": "ArchaeoSquatch"
+    },
+    {
+      "title": "Colmap step for nerf | Camera pose matrix estimation for Nerf | Transforms.json creator for Nerf",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=s-RP4yiMqP4",
+      "level": 2,
+      "author": "Mohit Gupta"
+    },
+    {
+      "title": "Gaussian Splatting Tutorial (Colmap + Lichtfeld Studio)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=kzsAnQX8f5w",
+      "level": 2,
+      "author": "Versatile Vertices"
+    },
+    {
+      "title": "Photogrammetry I - 16a - DLT & Camera Calibration (2015)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ywternCEqSU",
+      "level": 2,
+      "author": "Cyrill Stachniss"
+    },
+    {
+      "title": "Blender VFX add-on - nerfstudio",
+      "type": "Course",
+      "url": "https://docs.nerf.studio/extensions/blender_addon.html",
+      "level": 2,
+      "author": "Nerfstudio"
+    },
+    {
+      "title": "Training your first model - nerfstudio",
+      "type": "Course",
+      "url": "https://docs.nerf.studio/quickstart/first_nerf.html",
+      "level": 2,
+      "author": "Nerfstudio"
+    },
+    {
+      "title": "Using the viewer - nerfstudio",
+      "type": "Course",
+      "url": "https://docs.nerf.studio/quickstart/viewer_quickstart.html",
+      "level": 2,
+      "author": "Nerfstudio"
+    },
+    {
+      "title": "DataParsers - nerfstudio",
+      "type": "Course",
+      "url": "https://docs.nerf.studio/developer_guides/pipelines/dataparsers.html",
+      "level": 2,
+      "author": "Nerfstudio"
+    },
+    {
+      "title": "Using existing data - nerfstudio",
+      "type": "Course",
+      "url": "https://docs.nerf.studio/quickstart/existing_dataset.html",
+      "level": 2,
+      "author": "Nerfstudio"
+    },
+    {
+      "title": "Adding a New Method - nerfstudio",
+      "type": "Course",
+      "url": "https://docs.nerf.studio/developer_guides/new_methods.html",
+      "level": 2,
+      "author": "Nerfstudio"
+    },
+    {
+      "title": "Python Viewer Control - nerfstudio",
+      "type": "Course",
+      "url": "https://docs.nerf.studio/developer_guides/viewer/viewer_control.html",
+      "level": 2,
+      "author": "Nerfstudio"
+    },
+    {
+      "title": "Benchmarking workflow - nerfstudio",
+      "type": "Course",
+      "url": "https://docs.nerf.studio/developer_guides/debugging_tools/benchmarking.html",
+      "level": 2,
+      "author": "Nerfstudio"
+    },
+    {
+      "title": "Photogrammetry Beginner's Tutorial with Reality Capture",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=r5dJRac02j0",
+      "level": 2,
+      "author": "David Fletcher"
+    },
+    {
+      "title": "MicMac Mur Saint Martin Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=l6h_0nvWN1M",
+      "level": 2,
+      "author": "Clinton Reese"
+    },
+    {
+      "title": "Neural Radiance fields: the easy way!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8cv9G7izdPY",
+      "level": 2,
+      "author": "Diego Pinochet MIT"
+    },
+    {
+      "title": "Learn Photogrammetry: Part 7 - Aligning The Photos",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=wQ7Vhz9ORu8",
+      "level": 2,
+      "author": "Joe Dickenson"
+    },
+    {
+      "title": "3Dflow Academy - Videotutorial 1 - Basic 3DF Zephyr workflow - photogrammetry basics",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=17UTelgZqBg",
+      "level": 2,
+      "author": "3DflowChannel"
+    },
+    {
+      "title": "How to calibrate your camera for Photogrammetry ? | 3D Forensics | Photography",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=kJPxpVQdeK4",
+      "level": 2,
+      "author": "3D Forensics"
+    },
+    {
+      "title": "Meshroom / Blender / Unreal Engine - Tutorial / Free Photogrammetry Workflow",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Iy9KUAO3Oe0",
+      "level": 2,
+      "author": "Kams1"
+    },
+    {
+      "title": "How to 3D Scan Mechanical Parts with Polycam | Manufacturing & Engineering Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=F2VBqWU9CFA",
+      "level": 2,
+      "author": "Polycam"
+    },
+    {
+      "title": "Tutorial - Gaussian Splatting",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=08NYHDwOqow",
+      "level": 2,
+      "author": "Simon Bethke"
+    },
+    {
+      "title": "Agisoft Metashape Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1CLDeuvdD0s",
+      "level": 2,
+      "author": "Joe Meiser"
+    },
+    {
+      "title": "RealityCapture Free Webinar: Advanced workflow for a combination of images and laser scans",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ZZut6f17Vtc",
+      "level": 2,
+      "author": "RealityScan"
+    },
+    {
+      "title": "Understanding 3D Reconstruction with COLMAP",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=EdIuDLicU0c",
+      "level": 2,
+      "author": "EveryPoint"
     }
   ]
 }

@@ -345,13 +345,6 @@
       "author": "huggingface"
     },
     {
-      "title": "Community pipelines and components",
-      "type": "Docs",
-      "url": "https://github.com/huggingface/diffusers/blob/HEAD/docs/source/en/using-diffusers/custom_pipeline_overview.md",
-      "level": 3,
-      "author": "huggingface"
-    },
-    {
       "title": "Understanding pipelines, models and schedulers",
       "type": "Docs",
       "url": "https://github.com/huggingface/diffusers/blob/HEAD/docs/source/en/using-diffusers/write_own_pipeline.md",
@@ -2614,20 +2607,6 @@
       "author": "Hugging Face"
     },
     {
-      "title": "Custom Diffusion",
-      "type": "Docs",
-      "url": "https://github.com/huggingface/diffusers/blob/HEAD/docs/source/en/training/custom_diffusion.md",
-      "level": 4,
-      "author": "huggingface"
-    },
-    {
-      "title": "Precision and compilation",
-      "type": "Docs",
-      "url": "https://github.com/huggingface/diffusers/blob/HEAD/docs/source/en/optimization/fp16.md",
-      "level": 4,
-      "author": "huggingface"
-    },
-    {
       "title": "Intel Gaudi",
       "type": "Docs",
       "url": "https://github.com/huggingface/diffusers/blob/HEAD/docs/source/en/optimization/habana.md",
@@ -2645,13 +2624,6 @@
       "title": "AWS Trainium",
       "type": "Docs",
       "url": "https://github.com/huggingface/diffusers/blob/HEAD/docs/source/en/optimization/neuron.md",
-      "level": 4,
-      "author": "huggingface"
-    },
-    {
-      "title": "Reduce memory usage",
-      "type": "Docs",
-      "url": "https://github.com/huggingface/diffusers/blob/HEAD/docs/source/en/optimization/memory.md",
       "level": 4,
       "author": "huggingface"
     },
@@ -2705,13 +2677,6 @@
       "author": "huggingface"
     },
     {
-      "title": "Quantize, compile, and offload",
-      "type": "Docs",
-      "url": "https://github.com/huggingface/diffusers/blob/HEAD/docs/source/en/optimization/speed-memory-optims.md",
-      "level": 4,
-      "author": "huggingface"
-    },
-    {
       "title": "Create a dataset for training",
       "type": "Docs",
       "url": "https://github.com/huggingface/diffusers/blob/HEAD/docs/source/en/training/create_dataset.md",
@@ -2726,30 +2691,9 @@
       "author": "huggingface"
     },
     {
-      "title": "DreamBooth",
-      "type": "Docs",
-      "url": "https://github.com/huggingface/diffusers/blob/HEAD/docs/source/en/training/dreambooth.md",
-      "level": 4,
-      "author": "huggingface"
-    },
-    {
-      "title": "InstructPix2Pix",
-      "type": "Docs",
-      "url": "https://github.com/huggingface/diffusers/blob/HEAD/docs/source/en/training/instructpix2pix.md",
-      "level": 4,
-      "author": "huggingface"
-    },
-    {
       "title": "Context parallelism",
       "type": "Docs",
       "url": "https://github.com/huggingface/diffusers/blob/HEAD/docs/source/en/optimization/context_parallelism.md",
-      "level": 4,
-      "author": "huggingface"
-    },
-    {
-      "title": "Latent Consistency Distillation",
-      "type": "Docs",
-      "url": "https://github.com/huggingface/diffusers/blob/HEAD/docs/source/en/training/lcm_distill.md",
       "level": 4,
       "author": "huggingface"
     },
@@ -2778,20 +2722,6 @@
       "title": "Unconditional image generation",
       "type": "Docs",
       "url": "https://github.com/huggingface/diffusers/blob/HEAD/docs/source/en/training/unconditional_training.md",
-      "level": 4,
-      "author": "huggingface"
-    },
-    {
-      "title": "Train a diffusion model",
-      "type": "Docs",
-      "url": "https://github.com/huggingface/diffusers/blob/HEAD/docs/source/en/tutorials/basic_training.md",
-      "level": 4,
-      "author": "huggingface"
-    },
-    {
-      "title": "Attention backends",
-      "type": "Docs",
-      "url": "https://github.com/huggingface/diffusers/blob/HEAD/docs/source/en/optimization/attention_backends.md",
       "level": 4,
       "author": "huggingface"
     },
@@ -2852,23 +2782,9 @@
       "author": "huggingface"
     },
     {
-      "title": "Textual Inversion",
-      "type": "Docs",
-      "url": "https://github.com/huggingface/diffusers/blob/HEAD/docs/source/en/training/text_inversion.md",
-      "level": 4,
-      "author": "huggingface"
-    },
-    {
       "title": "Pipeline callbacks",
       "type": "Docs",
       "url": "https://github.com/huggingface/diffusers/blob/HEAD/docs/source/en/using-diffusers/callback.md",
-      "level": 4,
-      "author": "huggingface"
-    },
-    {
-      "title": "Reproducibility",
-      "type": "Docs",
-      "url": "https://github.com/huggingface/diffusers/blob/HEAD/docs/source/en/using-diffusers/reusing_seeds.md",
       "level": 4,
       "author": "huggingface"
     },
@@ -2890,20 +2806,6 @@
       "title": "Inpainting",
       "type": "Docs",
       "url": "https://github.com/huggingface/diffusers/blob/HEAD/docs/source/en/using-diffusers/inpaint.md",
-      "level": 4,
-      "author": "huggingface"
-    },
-    {
-      "title": "IP-Adapter",
-      "type": "Docs",
-      "url": "https://github.com/huggingface/diffusers/blob/HEAD/docs/source/en/using-diffusers/ip_adapter.md",
-      "level": 4,
-      "author": "huggingface"
-    },
-    {
-      "title": "DiffusionPipeline",
-      "type": "Docs",
-      "url": "https://github.com/huggingface/diffusers/blob/HEAD/docs/source/en/using-diffusers/loading.md",
       "level": 4,
       "author": "huggingface"
     },
@@ -2932,27 +2834,6 @@
       "title": "Controlled generation",
       "type": "Docs",
       "url": "https://github.com/huggingface/diffusers/blob/HEAD/docs/source/en/using-diffusers/controlling_generation.md",
-      "level": 4,
-      "author": "huggingface"
-    },
-    {
-      "title": "Schedulers",
-      "type": "Docs",
-      "url": "https://github.com/huggingface/diffusers/blob/HEAD/docs/source/en/using-diffusers/schedulers.md",
-      "level": 4,
-      "author": "huggingface"
-    },
-    {
-      "title": "Legacy adapters",
-      "type": "Docs",
-      "url": "https://github.com/huggingface/diffusers/blob/HEAD/docs/source/en/using-diffusers/legacy_adapters.md",
-      "level": 4,
-      "author": "huggingface"
-    },
-    {
-      "title": "Image-to-image",
-      "type": "Docs",
-      "url": "https://github.com/huggingface/diffusers/blob/HEAD/docs/source/en/using-diffusers/img2img.md",
       "level": 4,
       "author": "huggingface"
     },
@@ -9915,6 +9796,685 @@
       "url": "https://github.com/kohya-ss/sd-scripts/blob/main/docs/lora_post_hoc_ema.md",
       "author": "Kohya",
       "level": 3
+    },
+    {
+      "title": "Train LoRA Models with Kohya in PAI ArtLab - Platform For AI - Alibaba Cloud Documentation Center",
+      "type": "Course",
+      "url": "https://www.alibabacloud.com/help/en/pai/lora-training-in-pai-artlab",
+      "level": 3,
+      "author": "Alibaba Cloud"
+    },
+    {
+      "title": "OneTrainer Guide: Train FLUX and SDXL LoRAs Locally – FreakyJolly",
+      "type": "Course",
+      "url": "https://freakyjolly.com/onetrainer-guide/",
+      "level": 3,
+      "author": "FreakyJolly"
+    },
+    {
+      "title": "Flux LoRA Training on Replicate.com",
+      "type": "Course",
+      "url": "https://chaki.com/articles/db/flux-lora",
+      "level": 3,
+      "author": "Chaki"
+    },
+    {
+      "title": "Create a LoRA training project in FunArt - Function Compute(FC) - Alibaba Cloud Documentation Center",
+      "type": "Course",
+      "url": "https://help.aliyun.com/en/functioncompute/lora-training-project-guide",
+      "level": 3,
+      "author": "Alibaba Cloud"
+    },
+    {
+      "title": "Deploy Kohya_ss on EAS and train LoRA models - Platform For AI - Alibaba Cloud Documentation Center",
+      "type": "Course",
+      "url": "https://www.alibabacloud.com/help/en/pai/use-cases/deploy-a-kohya-sd-model-service-and-train-a-lora-model",
+      "level": 3,
+      "author": "Alibaba Cloud"
+    },
+    {
+      "title": "Z-Image LoRA Training: Base Tutorial with AI Toolkit",
+      "type": "Course",
+      "url": "https://www.runcomfy.com/trainer/ai-toolkit/z-image-base-lora-training",
+      "level": 3,
+      "author": "RunComfy"
+    },
+    {
+      "title": "Flux.1 - SimpleTuner",
+      "type": "Course",
+      "url": "https://docs.simpletuner.io/quickstart/FLUX/",
+      "level": 3,
+      "author": "SimpleTuner"
+    },
+    {
+      "title": "MimicPC - Step-by-Step SD Lora Training Guide with Kohya-SS",
+      "type": "Course",
+      "url": "https://www.mimicpc.com/learn/sd-lora-training-guide-kohya-ss",
+      "level": 3,
+      "author": "MimicPC"
+    },
+    {
+      "title": "Flux Kontext LoRA Training on Windows/Linux Machine",
+      "type": "Course",
+      "url": "https://www.stablediffusiontutorials.com/2025/08/train-flux-kontext-lora.html",
+      "level": 3,
+      "author": "Stable Diffusion Tutorials"
+    },
+    {
+      "title": "Qwen Image LoRA Training: Stage 1 Results and Pre-Made Configs",
+      "type": "Course",
+      "url": "https://furkangozukara.com/apps/qwen-image-lora-training-stage-1-results-and-pre-made-configs/",
+      "level": 3,
+      "author": "Furkan Gözükara"
+    },
+    {
+      "title": "Qwen Image (v1.0 / v2.0) - SimpleTuner",
+      "type": "Course",
+      "url": "https://docs.simpletuner.io/quickstart/QWEN_IMAGE/",
+      "level": 3,
+      "author": "SimpleTuner"
+    },
+    {
+      "title": "Kohya FLUX LoRA Training Best Settings and Configs by VRAM",
+      "type": "Course",
+      "url": "https://furkangozukara.com/guides/kohya-flux-lora-training-settings-vram/",
+      "level": 3,
+      "author": "Furkan Gözükara"
+    },
+    {
+      "title": "Z-Image - SimpleTuner",
+      "type": "Course",
+      "url": "https://docs.simpletuner.io/quickstart/ZIMAGE/",
+      "level": 3,
+      "author": "SimpleTuner"
+    },
+    {
+      "title": "FLUX.3 Image Klein - SimpleTuner",
+      "type": "Course",
+      "url": "https://docs.simpletuner.io/quickstart/FLUX3_IMAGE/",
+      "level": 3,
+      "author": "SimpleTuner"
+    },
+    {
+      "title": "Stable Diffusion 3 - SimpleTuner",
+      "type": "Course",
+      "url": "https://docs.simpletuner.io/quickstart/SD3/",
+      "level": 3,
+      "author": "SimpleTuner"
+    },
+    {
+      "title": "Flux.2 - SimpleTuner",
+      "type": "Course",
+      "url": "https://docs.simpletuner.io/quickstart/FLUX2/",
+      "level": 3,
+      "author": "SimpleTuner"
+    },
+    {
+      "title": "Stable Diffusion XL - SimpleTuner",
+      "type": "Course",
+      "url": "https://docs.simpletuner.io/quickstart/SDXL/",
+      "level": 3,
+      "author": "SimpleTuner"
+    },
+    {
+      "title": "Qwen Edit - SimpleTuner",
+      "type": "Course",
+      "url": "https://docs.simpletuner.io/quickstart/QWEN_EDIT/",
+      "level": 3,
+      "author": "SimpleTuner"
+    },
+    {
+      "title": "Model Training — diffsynth 2.2.5 documentation",
+      "type": "Course",
+      "url": "https://diffsynth-studio-doc.readthedocs.io/en/latest/Pipeline_Usage/Model_Training.html",
+      "level": 3,
+      "author": "DiffSynth-Studio"
+    },
+    {
+      "title": "Train your own FLUX LoRA model (Windows/Linux)",
+      "type": "Course",
+      "url": "https://www.stablediffusiontutorials.com/2024/08/flux-lora.html",
+      "level": 3,
+      "author": "Stable Diffusion Tutorials"
+    },
+    {
+      "title": "OneTrainer FLUX LoRA Training Tutorial for Windows and Massed Compute",
+      "type": "Course",
+      "url": "https://furkangozukara.com/apps/onetrainer-flux-lora-training-tutorial-for-windows-and-massed-compute/",
+      "level": 3,
+      "author": "Furkan Gözükara"
+    },
+    {
+      "title": "Training a Text-to-Image Model from Scratch — diffsynth 2.2.5 documentation",
+      "type": "Course",
+      "url": "https://diffsynth-studio-doc.readthedocs.io/en/latest/Research_Tutorial/train_from_scratch.html",
+      "level": 3,
+      "author": "DiffSynth-Studio"
+    },
+    {
+      "title": "Kohya vs OneTrainer for FLUX Dev Fine-Tuning / DreamBooth: Comparison",
+      "type": "Course",
+      "url": "https://furkangozukara.com/apps/kohya-vs-onetrainer-for-flux-dev-fine-tuning-dreambooth-comparison/",
+      "level": 3,
+      "author": "Furkan Gözükara"
+    },
+    {
+      "title": "Offload Training — diffsynth 2.2.5 documentation",
+      "type": "Course",
+      "url": "https://diffsynth-studio-doc.readthedocs.io/en/latest/Training/Offload_Training.html",
+      "level": 3,
+      "author": "DiffSynth-Studio"
+    },
+    {
+      "title": "Compared Effect Of Image Captioning For SDXL Fine-tuning / DreamBooth Training for a Single Person, 10.3 GB VRAM via OneTrainer - DEV Community",
+      "type": "Course",
+      "url": "https://dev.to/furkangozukara/compared-effect-of-image-captioning-for-sdxl-fine-tuning-dreambooth-training-for-a-single-person-103-gb-vram-via-onetrainer-1fdf",
+      "level": 3,
+      "author": "Furkan Gözükara"
+    },
+    {
+      "title": "Differential LoRA Training — diffsynth 2.2.5 documentation",
+      "type": "Course",
+      "url": "https://diffsynth-studio-doc.readthedocs.io/en/latest/Training/Differential_LoRA.html",
+      "level": 3,
+      "author": "DiffSynth-Studio"
+    },
+    {
+      "title": "Enabling DeepSpeed — diffsynth 2.2.5 documentation",
+      "type": "Course",
+      "url": "https://diffsynth-studio-doc.readthedocs.io/en/latest/Training/DeepSpeed.html",
+      "level": 3,
+      "author": "DiffSynth-Studio"
+    },
+    {
+      "title": "How to Train a Flux LoRA (Flux.1 and Flux 2), Step by Step",
+      "type": "Course",
+      "url": "https://graydient.ai/how-to-train-flux-lora/",
+      "level": 3,
+      "author": "Graydient"
+    },
+    {
+      "title": "Customize Qwen-Image with DiffSynth-Studio — Tutorials for AI developers 18.0",
+      "type": "Course",
+      "url": "https://rocm.docs.amd.com/projects/ai-developer-hub/en/latest/notebooks/fine_tune/qwen_image.html",
+      "level": 3,
+      "author": "AMD, ModelScope"
+    },
+    {
+      "title": "Training a Qwen-Image-Edit-2511 LoRA from scratch: the AI Toolkit route, start to finish - DEV Community",
+      "type": "Course",
+      "url": "https://dev.to/ai-ksk/training-a-qwen-image-edit-2511-lora-from-scratch-the-ai-toolkit-route-start-to-finish-44fd",
+      "level": 3,
+      "author": "AI-KSK"
+    },
+    {
+      "title": "Train a FLUX.1 dev LoRA in the cloud - Omnichar Docs",
+      "type": "Course",
+      "url": "https://docs.omnichar.org/cloud/lora-training/flux-1",
+      "level": 3,
+      "author": "Omnichar"
+    },
+    {
+      "title": "Basics of Model Training | Scenario Knowledge Base",
+      "type": "Course",
+      "url": "https://help.scenario.com/articles/5151772792-basics-of-model-training",
+      "level": 3,
+      "author": "Scenario"
+    },
+    {
+      "title": "Train a Style Model | Scenario Knowledge Base",
+      "type": "Course",
+      "url": "https://help.scenario.com/articles/8374017641-Train-a-Style-Model",
+      "level": 3,
+      "author": "Scenario"
+    },
+    {
+      "title": "Advanced Training Parameters | Scenario Knowledge Base",
+      "type": "Course",
+      "url": "https://help.scenario.com/articles/9149786885-advanced-training-parameters",
+      "level": 3,
+      "author": "Scenario"
+    },
+    {
+      "title": "Building Edit LoRA Training Sets | Scenario Knowledge Base",
+      "type": "Course",
+      "url": "https://help.scenario.com/articles/3604099375-Building-Edit-LoRA-Training-Sets",
+      "level": 3,
+      "author": "Scenario"
+    },
+    {
+      "title": "Improve and Refine Your Models | Scenario Knowledge Base",
+      "type": "Course",
+      "url": "https://help.scenario.com/articles/3148747678-Improve-and-Refine-Your-Models",
+      "level": 3,
+      "author": "Scenario"
+    },
+    {
+      "title": "Fine-tuning Stable Diffusion XL with DreamBooth and LoRA | DataCamp",
+      "type": "Course",
+      "url": "https://www.datacamp.com/tutorial/fine-tuning-stable-diffusion-xl-with-dreambooth-and-lora",
+      "level": 3,
+      "author": "DataCamp"
+    },
+    {
+      "title": "LoRA Training (Advance) | SeaArt Guide",
+      "type": "Course",
+      "url": "https://docs.seaart.ai/guide-1/3-advanced-guide/3-2-lora-training-advance",
+      "level": 3,
+      "author": "SeaArt"
+    },
+    {
+      "title": "Fluxtuning – Fine-Tuning FLUX.1 with LoRA | Arthur Renard",
+      "type": "Course",
+      "url": "https://www.arthurenard.me/blog/fluxtuning",
+      "level": 3,
+      "author": "Arthur Renard"
+    },
+    {
+      "title": "Fine-tune FLUX.1 with an API – Replicate blog",
+      "type": "Course",
+      "url": "https://replicate.com/blog/fine-tune-flux-with-an-api/",
+      "level": 3,
+      "author": "Replicate"
+    },
+    {
+      "title": "Qwen Image Training Tutorial: LoRA & Fine Tuning, Base & Edit Models",
+      "type": "Course",
+      "url": "https://www.furkangozukara.com/apps/qwen-image-training-tutorial-lora-fine-tuning-base-edit-models/",
+      "level": 3,
+      "author": "Furkan Gözükara"
+    },
+    {
+      "title": "Image LoRA Training - PraisonAI",
+      "type": "Course",
+      "url": "https://praison.ai/docs/train/tasks/image/",
+      "level": 3,
+      "author": "PraisonAI"
+    },
+    {
+      "title": "Training FLUX.2 LoRAs",
+      "type": "Course",
+      "url": "https://blog.fal.ai/training-flux-2-loras/",
+      "level": 3,
+      "author": "fal"
+    },
+    {
+      "title": "FLUX.2 Klein LoRA fine-tuning and image generation - Deadline Cloud",
+      "type": "Course",
+      "url": "https://docs.aws.amazon.com/deadline-cloud/latest/developerguide/flux2-klein-lora.html",
+      "level": 3,
+      "author": "Amazon Web Services"
+    },
+    {
+      "title": "Fine-Tuning Stable Diffusion XL (SDXL) with interruptible GPUs and LoRA for low cost",
+      "type": "Course",
+      "url": "https://blog.salad.com/fine-tuning-stable-diffusion-sdxl",
+      "level": 3,
+      "author": "SaladCloud"
+    },
+    {
+      "title": "Train an Edit LoRA: Overview | Scenario Knowledge Base",
+      "type": "Course",
+      "url": "https://help.scenario.com/articles/6252966037-Train-an-Edit-LoRA%3A-Overview",
+      "level": 3,
+      "author": "Scenario"
+    },
+    {
+      "title": "Train a FLUX.1 dev LoRA: model files, config and GPU setup — AtmosCompute",
+      "type": "Course",
+      "url": "https://atmoscompute.com/solutions/image-lora/flux",
+      "level": 3,
+      "author": "AtmosCompute"
+    },
+    {
+      "title": "Train a Qwen-Image 2.1 LoRA in the cloud - Omnichar Docs",
+      "type": "Course",
+      "url": "https://docs.omnichar.org/cloud/lora-training/qwen-image-2-1",
+      "level": 3,
+      "author": "Omnichar"
+    },
+    {
+      "title": "Training FLUX Style LoRA on fal",
+      "type": "Course",
+      "url": "https://blog.fal.ai/training-flux-style-lora-on-fal-ai/",
+      "level": 3,
+      "author": "fal"
+    },
+    {
+      "title": "Train a FLUX.2 Klein LoRA in the cloud - Omnichar Docs",
+      "type": "Course",
+      "url": "https://docs.omnichar.org/cloud/lora-training/flux-2",
+      "level": 3,
+      "author": "Omnichar"
+    },
+    {
+      "title": "How to Fine-Tune a FLUX.1-dev LoRA with Code, Step by Step | Oxen.ai",
+      "type": "Course",
+      "url": "https://www.oxen.ai/blog/how-to-fine-tune-a-flux-1-dev-lora-with-code-step-by-step",
+      "level": 3,
+      "author": "Oxen.ai"
+    },
+    {
+      "title": "How To Train Your Own Stable Diffusion LoRA Models - SDXL & SD 1.5 Kohya GUI Tutorial - Tech Tactician",
+      "type": "Course",
+      "url": "https://techtactician.com/how-to-train-stable-diffusion-lora-models/",
+      "level": 3,
+      "author": "Tech Tactician"
+    },
+    {
+      "title": "How to fine tune / train Stable Diffusion using Textual Inversion",
+      "type": "Course",
+      "url": "https://mythicalai.substack.com/p/how-to-fine-tune-train-stable-diffusion?open=false",
+      "level": 3,
+      "author": "Josh Dance"
+    },
+    {
+      "title": "SD 1.5 & SDXL DreamBooth and LoRA Training: Full Newbie Workflow",
+      "type": "Course",
+      "url": "https://furkangozukara.com/apps/sd-1-5-sdxl-dreambooth-and-lora-training-full-newbie-workflow/",
+      "level": 3,
+      "author": "Furkan Gözükara"
+    },
+    {
+      "title": "CDcruz| Embeddings Training",
+      "type": "Course",
+      "url": "https://stablediffusion.cdcruz.com/embeddings_training.html",
+      "level": 3,
+      "author": "CDcruz"
+    },
+    {
+      "title": "How to Train Lora Locally: Kohya Tutorial - SDXL - CreatixAI",
+      "type": "Course",
+      "url": "https://creatixai.com/how-to-train-lora-locally-kohya-tutorial-sdxl/3/",
+      "level": 3,
+      "author": "CreatixAI"
+    },
+    {
+      "title": "Training a Flux Kontext LoRA: A Step-by-Step Guide",
+      "type": "Course",
+      "url": "https://medium.com/%40amanhanspal05/training-a-flux-kontext-lora-a-step-by-step-guide-6c6ab8ab27b9",
+      "level": 3,
+      "author": "Aman Hanspal"
+    },
+    {
+      "title": "A super simple guide to SDXL LoRA training on Kohya",
+      "type": "Course",
+      "url": "https://learn.thinkdiffusion.com/a-super-simple-guide-to-lora-training-on-kohya/",
+      "level": 3,
+      "author": "ThinkDiffusion"
+    },
+    {
+      "title": "Creating a Flux Dev LORA - Full Guide | Reticulated",
+      "type": "Course",
+      "url": "https://reticulated.net/dailyai/creating-a-flux-dev-lora-full-guide/",
+      "level": 3,
+      "author": "Reticulated"
+    },
+    {
+      "title": "Textual Inversion - SDXL - invoke-training",
+      "type": "Course",
+      "url": "https://invoke-ai.github.io/invoke-training/guides/stable_diffusion/textual_inversion_sdxl/",
+      "level": 3,
+      "author": "InvokeAI"
+    },
+    {
+      "title": "FLUX LoRA Training With 256 Images: Full Workflow & Conclusions",
+      "type": "Course",
+      "url": "https://furkangozukara.com/apps/flux-lora-training-with-256-images-full-workflow-conclusions/",
+      "level": 3,
+      "author": "Furkan Gözükara"
+    },
+    {
+      "title": "Noobs guide to Flux Kontext LoRA training",
+      "type": "Course",
+      "url": "https://blog.thefluxtrain.com/noobs-guide-to-flux-kontext-lora-training-7ea8a106d9c2",
+      "level": 3,
+      "author": "Saquib Alam"
+    },
+    {
+      "title": "LoRa Training with Kohya on RunDiffusion | RunDiffusion",
+      "type": "Course",
+      "url": "https://www.rundiffusion.com/kohya-training",
+      "level": 3,
+      "author": "RunDiffusion"
+    },
+    {
+      "title": "Detailed Stable Diffusion LoRA training guide",
+      "type": "Course",
+      "url": "https://www.viewcomfy.com/blog/detailed-LoRA-training-guide-for-Stable-Diffusion",
+      "level": 3,
+      "author": "ViewComfy"
+    },
+    {
+      "title": "Dreambooth Tutorial – deepschool.ai",
+      "type": "Course",
+      "url": "https://deepschool.ai/blog/2023-10-01-dreambooth.html",
+      "level": 3,
+      "author": "deepschool.ai"
+    },
+    {
+      "title": "Introducing LoRA: A faster way to fine-tune Stable Diffusion – Replicate blog",
+      "type": "Course",
+      "url": "https://replicate.com/blog/lora-faster-fine-tuning-of-stable-diffusion",
+      "level": 3,
+      "author": "Replicate"
+    },
+    {
+      "title": "MimicPC - How to Train a Flux LoRA Model with AI-Toolkit on MimicPC",
+      "type": "Course",
+      "url": "https://www.mimicpc.com/learn/how-to-train-a-fluxloramodel",
+      "level": 3,
+      "author": "MimicPC"
+    },
+    {
+      "title": "Flux Lora Training | RunDiffusion",
+      "type": "Course",
+      "url": "https://www.rundiffusion.com/flux-lora-training",
+      "level": 3,
+      "author": "RunDiffusion"
+    },
+    {
+      "title": "DreamBooth Hackathon 🏆 · Hugging Face",
+      "type": "Course",
+      "url": "https://huggingface.co/learn/diffusion-course/hackathon/dreambooth",
+      "level": 4,
+      "author": "Hugging Face"
+    },
+    {
+      "title": "Train Flux LoRa Like a PRO and Get Jaw-Dropping Photos",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=csR_iT1viIQ&pp=ygUwRkxVWCBMb1JBIHRyYWluaW5nIGRhdGFzZXQgc3RlcCBieSBzdGVwIHR1dG9yaWFs",
+      "level": 3,
+      "author": "Nico | AI Ranking"
+    },
+    {
+      "title": "Lora Character Dataset from ONE Image  - Train Any Model, Expandable Datasets, Workflows Included",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=itZCIZcaNTI&pp=ygUwRkxVWCBMb1JBIHRyYWluaW5nIGRhdGFzZXQgc3RlcCBieSBzdGVwIHR1dG9yaWFs",
+      "level": 3,
+      "author": "Silent Snow"
+    },
+    {
+      "title": "diffusers/examples/text_to_image/README.md at main · huggingface/diffusers · GitHub",
+      "type": "Course",
+      "url": "https://github.com/huggingface/diffusers/blob/main/examples/text_to_image/README.md",
+      "level": 4,
+      "author": "Hugging Face"
+    },
+    {
+      "title": "How to Automate DreamBooth Image Generation with Runpod's API",
+      "type": "Course",
+      "url": "https://www.runpod.io/blog/automate-dreambooth-image-generation-api",
+      "level": 3,
+      "author": "Runpod"
+    },
+    {
+      "title": "Training Flux.1 Dev on MI300X with Massive Batch Sizes",
+      "type": "Course",
+      "url": "https://www.runpod.io/blog/training-flux-mi300x",
+      "level": 4,
+      "author": "Runpod"
+    },
+    {
+      "title": "Set Up DreamBooth with the Runpod Fast Stable Diffusion Template",
+      "type": "Course",
+      "url": "https://www.runpod.io/blog/train-dreambooth-fast-stable-diffusion",
+      "level": 3,
+      "author": "Runpod"
+    },
+    {
+      "title": "Scaling Stable Diffusion Training on Runpod Multi-GPU Infrastructure",
+      "type": "Course",
+      "url": "https://www.runpod.io/articles/guides/scaling-stable-diffusion-training-on-runpod-multi-gpu-infrastructure",
+      "level": 4,
+      "author": "Runpod"
+    },
+    {
+      "title": "Dreambooth using Diffusers",
+      "type": "Course",
+      "url": "https://learnopencv.com/dreambooth-using-diffusers/",
+      "level": 3,
+      "author": "LearnOpenCV"
+    },
+    {
+      "title": "Fine-Tune FLUX: When, Which Model, What It Costs | fal",
+      "type": "Course",
+      "url": "https://fal.ai/learn/devs/how-to-fine-tune-flux-with-the-api",
+      "level": 3,
+      "author": "fal"
+    },
+    {
+      "title": "fine-tuning Stable Diffusion 3.5: UI images",
+      "type": "Course",
+      "url": "https://learnopencv.com/fine-tuning-stable-diffusion-3-5m/",
+      "level": 4,
+      "author": "LearnOpenCV"
+    },
+    {
+      "title": "Flux LoRA Training with Kohya in 2025",
+      "type": "Course",
+      "url": "https://learn.thinkdiffusion.com/flux-lora-training-with-kohya/",
+      "level": 3,
+      "author": "ThinkDiffusion"
+    },
+    {
+      "title": "replicate/fast-flux-trainer | Readme and Docs",
+      "type": "Docs",
+      "url": "https://replicate.com/replicate/fast-flux-trainer/readme",
+      "level": 3,
+      "author": "Replicate"
+    },
+    {
+      "title": "Easiest Method for Flux Lora Training ! - with CivitAI.com",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7jTu3Nwo_jg",
+      "level": 2,
+      "author": "ScuffedEpoch"
+    },
+    {
+      "title": "GitHub - backblaze-b2-samples/lora-training-studio: Browser-based LoRA fine-tuning studio for Stable Diffusion: upload images, caption, train, and download the .safetensors — every artifact (dataset, captions, checkpoints, samples, LoRA) versioned on Backblaze B2. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/backblaze-b2-samples/lora-training-studio",
+      "level": 4,
+      "author": "Backblaze"
+    },
+    {
+      "title": "OneTrainer/docs/QuickStartGuide.md at master · tehybel/OneTrainer · GitHub",
+      "type": "Course",
+      "url": "https://github.com/tehybel/OneTrainer/blob/master/docs/QuickStartGuide.md",
+      "level": 3,
+      "author": "OneTrainer"
+    },
+    {
+      "title": "How to train SDXL LoRA models - Stable Diffusion Art",
+      "type": "Course",
+      "url": "https://stable-diffusion-art.com/train-lora-sdxl/",
+      "level": 3,
+      "author": "Stable Diffusion Art"
+    },
+    {
+      "title": "diffusers/examples/advanced_diffusion_training/README.md at main · huggingface/diffusers · GitHub",
+      "type": "Course",
+      "url": "https://github.com/huggingface/diffusers/blob/main/examples/advanced_diffusion_training/README.md",
+      "level": 4,
+      "author": "Hugging Face"
+    },
+    {
+      "title": "Train Flux LoRA with 1 Click FOR FREE using your own Images!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=tGY410tZc0o",
+      "level": 2,
+      "author": "SkillCurb"
+    },
+    {
+      "title": "Flux LoRA Training: Datasets, Captioning, Civitai & RunPod AI Toolkit",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=QhvKvtdtYFY",
+      "level": 3,
+      "author": "Creative Exploration /w Purz"
+    },
+    {
+      "title": "AI Power House - SDXL LoRA Training using Kohya",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hdpbEp7vjH4",
+      "level": 3,
+      "author": "Kaidoku"
+    },
+    {
+      "title": "Teach Stable Diffusion Your Own Face With Just 12 Photos: DreamBooth Guide (Automatic1111, 2023)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Bdl-jWR3Ukc",
+      "level": 3,
+      "author": "SECourses"
+    },
+    {
+      "title": "Kasucast #26 - FLUX.1 [dev]: Training LoRA with SimpleTuner and AI-Toolkit",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=se3qpLkJnrk",
+      "level": 4,
+      "author": "kasukanra"
+    },
+    {
+      "title": "Flux — NVIDIA NeMo Framework User Guide",
+      "type": "Docs",
+      "url": "https://docs.nvidia.com/nemo-framework/user-guide/25.04/vision/diffusionmodels/flux.html",
+      "level": 4,
+      "author": "NVIDIA"
+    },
+    {
+      "title": "How to train Lora models - Stable Diffusion Art",
+      "type": "Course",
+      "url": "https://stable-diffusion-art.com/train-lora/",
+      "level": 3,
+      "author": "Stable Diffusion Art"
+    },
+    {
+      "title": "How to train Flux LoRA models - Stable Diffusion Art",
+      "type": "Course",
+      "url": "https://stable-diffusion-art.com/train-flux-lora/",
+      "level": 3,
+      "author": "Stable Diffusion Art"
+    },
+    {
+      "title": "What are LoRA models and how to use them in AUTOMATIC1111 - Stable Diffusion Art",
+      "type": "Course",
+      "url": "https://stable-diffusion-art.com/lora/",
+      "level": 2,
+      "author": "Stable Diffusion Art"
+    },
+    {
+      "title": "How put anything in Stable Diffusion (Dreambooth Colab notebook) - Stable Diffusion Art",
+      "type": "Course",
+      "url": "https://stable-diffusion-art.com/dreambooth/",
+      "level": 3,
+      "author": "Stable Diffusion Art"
+    },
+    {
+      "title": "How to use Flux LoRA on ComfyUI - Stable Diffusion Art",
+      "type": "Course",
+      "url": "https://stable-diffusion-art.com/flux-lora-comfyui/",
+      "level": 2,
+      "author": "Stable Diffusion Art"
     }
   ]
 }

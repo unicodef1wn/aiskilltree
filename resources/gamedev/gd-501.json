@@ -673,6 +673,405 @@
       "url": "https://itch.io/docs/itch/integrating/quickstart.html",
       "author": "itch.io",
       "level": 2
+    },
+    {
+      "title": "Linux builds · The itch.io app book - itch.io",
+      "type": "Docs",
+      "url": "https://itch.io/docs/itch/integrating/platforms/linux.html",
+      "level": 2,
+      "author": "itch.io"
+    },
+    {
+      "title": "Offline usage (diffing/patching) · The butler manual - itch.io",
+      "type": "Docs",
+      "url": "https://itch.io/docs/butler/offline.html",
+      "level": 2,
+      "author": "itch.io"
+    },
+    {
+      "title": "macOS builds · The itch.io app book - itch.io",
+      "type": "Docs",
+      "url": "https://itch.io/docs/itch/integrating/platforms/macos.html",
+      "level": 2,
+      "author": "itch.io"
+    },
+    {
+      "title": "Syncing builds from Steam · The butler manual - itch.io",
+      "type": "Docs",
+      "url": "https://itch.io/docs/butler/steam-sync.html",
+      "level": 2,
+      "author": "itch.io"
+    },
+    {
+      "title": "Validating builds and manifests · The itch.io app book - itch.io",
+      "type": "Docs",
+      "url": "https://itch.io/docs/itch/integrating/manifest/validating-your-manifest.html",
+      "level": 2,
+      "author": "itch.io"
+    },
+    {
+      "title": "Troubleshooting · The itch.io app book - itch.io",
+      "type": "Docs",
+      "url": "https://itch.io/docs/itch/integrating/troubleshooting-guide.html",
+      "level": 2,
+      "author": "itch.io"
+    },
+    {
+      "title": "Creating Bundles Across Multiple Developers/Publishers (Steamworks Documentation)",
+      "type": "Docs",
+      "url": "https://partner.steamgames.com/doc/store/application/bundles/collaborative",
+      "level": 2,
+      "author": "Valve"
+    },
+    {
+      "title": "Game Soundtracks on Steam (Steamworks Documentation)",
+      "type": "Docs",
+      "url": "https://partner.steamgames.com/doc/store/application/soundtrackapp",
+      "level": 2,
+      "author": "Valve"
+    },
+    {
+      "title": "Setting Up A Stream (Steamworks Documentation)",
+      "type": "Docs",
+      "url": "https://partner.steamgames.com/doc/store/broadcast/setting_up",
+      "level": 2,
+      "author": "Valve"
+    },
+    {
+      "title": "Developer, Publisher, and Franchise Sale Pages (Steamworks Documentation)",
+      "type": "Docs",
+      "url": "https://partner.steamgames.com/doc/store/promo/creatorpages",
+      "level": 2,
+      "author": "Valve"
+    },
+    {
+      "title": "Hosting Third-Party Sales Events (Steamworks Documentation)",
+      "type": "Docs",
+      "url": "https://partner.steamgames.com/doc/store/promo/organizers",
+      "level": 2,
+      "author": "Valve"
+    },
+    {
+      "title": "Creating and using InstallScripts (Steamworks Documentation)",
+      "type": "Docs",
+      "url": "https://partner.steamgames.com/doc/sdk/installscripts",
+      "level": 2,
+      "author": "Valve"
+    },
+    {
+      "title": "DLC Visibility (Steamworks Documentation)",
+      "type": "Docs",
+      "url": "https://partner.steamgames.com/doc/store/application/dlc/browse",
+      "level": 2,
+      "author": "Valve"
+    },
+    {
+      "title": "Library Assets (Steamworks Documentation)",
+      "type": "Docs",
+      "url": "https://partner.steamgames.com/doc/store/assets/libraryassets",
+      "level": 2,
+      "author": "Valve"
+    },
+    {
+      "title": "Steam Next Fest - Tips (Steamworks Documentation)",
+      "type": "Docs",
+      "url": "https://partner.steamgames.com/doc/marketing/upcoming_events/nextfest/tips",
+      "level": 2,
+      "author": "Valve"
+    },
+    {
+      "title": "Bringing Mobile Games to Steam (Steamworks Documentation)",
+      "type": "Docs",
+      "url": "https://partner.steamgames.com/doc/gettingstarted/mobile",
+      "level": 2,
+      "author": "Valve"
+    },
+    {
+      "title": "Creating and Configuring Deluxe Packs (Steamworks Documentation)",
+      "type": "Docs",
+      "url": "https://partner.steamgames.com/doc/store/application/packages/deluxe",
+      "level": 2,
+      "author": "Valve"
+    },
+    {
+      "title": "Event Graphical Assets (Steamworks Documentation)",
+      "type": "Docs",
+      "url": "https://partner.steamgames.com/doc/store/assets/eventassets",
+      "level": 2,
+      "author": "Valve"
+    },
+    {
+      "title": "Store Asset Override (Steamworks Documentation)",
+      "type": "Docs",
+      "url": "https://partner.steamgames.com/doc/store/assets/overrides",
+      "level": 2,
+      "author": "Valve"
+    },
+    {
+      "title": "Adding A New Currency (Steamworks Documentation)",
+      "type": "Docs",
+      "url": "https://partner.steamgames.com/doc/store/pricing/new_currency",
+      "level": 2,
+      "author": "Valve"
+    },
+    {
+      "title": "Update Visibility Rounds (Steamworks Documentation)",
+      "type": "Docs",
+      "url": "https://partner.steamgames.com/doc/marketing/visibility/update_rounds",
+      "level": 2,
+      "author": "Valve"
+    },
+    {
+      "title": "SteamPipe Local Content Server (Steamworks Documentation)",
+      "type": "Docs",
+      "url": "https://partner.steamgames.com/doc/sdk/uploading/local_content_server",
+      "level": 2,
+      "author": "Valve"
+    },
+    {
+      "title": "Participating in Third-Party Sales Events (Steamworks Documentation)",
+      "type": "Docs",
+      "url": "https://partner.steamgames.com/doc/store/promo/thirdpartyevents",
+      "level": 2,
+      "author": "Valve"
+    },
+    {
+      "title": "Graphical Asset Rules (Steamworks Documentation)",
+      "type": "Docs",
+      "url": "https://partner.steamgames.com/doc/store/assets/rules",
+      "level": 2,
+      "author": "Valve"
+    },
+    {
+      "title": "Getting your game ready for Steam Deck and Steam Machine (Steamworks Documentation)",
+      "type": "Docs",
+      "url": "https://partner.steamgames.com/doc/steamhardware/recommendations",
+      "level": 2,
+      "author": "Valve"
+    },
+    {
+      "title": "How to load and run games on Steam Deck and Steam Machine (Steamworks Documentation)",
+      "type": "Docs",
+      "url": "https://partner.steamgames.com/doc/steamhardware/loadgames",
+      "level": 2,
+      "author": "Valve"
+    },
+    {
+      "title": "Broadcast Moderation and Adding Moderators (Steamworks Documentation)",
+      "type": "Docs",
+      "url": "https://partner.steamgames.com/doc/store/broadcast/moderation",
+      "level": 2,
+      "author": "Valve"
+    },
+    {
+      "title": "Package Pricing CSV Import/Export (Steamworks Documentation)",
+      "type": "Docs",
+      "url": "https://partner.steamgames.com/doc/store/pricing/csv",
+      "level": 2,
+      "author": "Valve"
+    },
+    {
+      "title": "Accepting Payments and Getting Paid - itch.io",
+      "type": "Docs",
+      "url": "https://itch.io/docs/creators/payments",
+      "level": 2,
+      "author": "itch.io"
+    },
+    {
+      "title": "Limited Playtests & Releases - itch.io",
+      "type": "Docs",
+      "url": "https://itch.io/docs/creators/limited-releases",
+      "level": 2,
+      "author": "itch.io"
+    },
+    {
+      "title": "CSS Customization Guide - itch.io",
+      "type": "Docs",
+      "url": "https://itch.io/docs/creators/css-guide",
+      "level": 2,
+      "author": "itch.io"
+    },
+    {
+      "title": "Hosting a game jam - itch.io",
+      "type": "Docs",
+      "url": "https://itch.io/docs/creators/game-jams",
+      "level": 2,
+      "author": "itch.io"
+    },
+    {
+      "title": "Exclusive content & Rewards - itch.io",
+      "type": "Docs",
+      "url": "https://itch.io/docs/creators/exclusive-content",
+      "level": 2,
+      "author": "itch.io"
+    },
+    {
+      "title": "How buying works - itch.io",
+      "type": "Docs",
+      "url": "https://itch.io/docs/creators/how-buying-works",
+      "level": 2,
+      "author": "itch.io"
+    },
+    {
+      "title": "Step by Step: Achievements (Steamworks Documentation)",
+      "type": "Docs",
+      "url": "https://partner.steamgames.com/doc/features/achievements/ach_guide",
+      "level": 2,
+      "author": "Valve"
+    },
+    {
+      "title": "Discounting (Steamworks Documentation)",
+      "type": "Docs",
+      "url": "https://partner.steamgames.com/doc/marketing/discounts",
+      "level": 2,
+      "author": "Valve"
+    },
+    {
+      "title": "Trailers (Steamworks Documentation)",
+      "type": "Docs",
+      "url": "https://partner.steamgames.com/doc/store/trailer",
+      "level": 2,
+      "author": "Valve"
+    },
+    {
+      "title": "Adding Community Moderators (Steamworks Documentation)",
+      "type": "Docs",
+      "url": "https://partner.steamgames.com/doc/marketing/community_moderation/adding_moderators",
+      "level": 2,
+      "author": "Valve"
+    },
+    {
+      "title": "Store Page Extra Asset Management (Steamworks Documentation)",
+      "type": "Docs",
+      "url": "https://partner.steamgames.com/doc/store/page/assets",
+      "level": 2,
+      "author": "Valve"
+    },
+    {
+      "title": "Steam Deck and Steam Machine Compatibility Review (Steamworks Documentation)",
+      "type": "Docs",
+      "url": "https://partner.steamgames.com/doc/steamhardware/compat",
+      "level": 2,
+      "author": "Valve"
+    },
+    {
+      "title": "Wishlist Reporting (Steamworks Documentation)",
+      "type": "Docs",
+      "url": "https://partner.steamgames.com/doc/marketing/wishlist/reporting",
+      "level": 2,
+      "author": "Valve"
+    },
+    {
+      "title": "Hosting a co-op bundle - itch.io",
+      "type": "Docs",
+      "url": "https://itch.io/docs/creators/bundles",
+      "level": 2,
+      "author": "itch.io"
+    },
+    {
+      "title": "Submitting a Game Build for Review (Steamworks Documentation)",
+      "type": "Docs",
+      "url": "https://partner.steamgames.com/doc/store/review_process/build",
+      "level": 2,
+      "author": "Valve"
+    },
+    {
+      "title": "Curators and Curator Connect (Steamworks Documentation)",
+      "type": "Docs",
+      "url": "https://partner.steamgames.com/doc/marketing/curators",
+      "level": 2,
+      "author": "Valve"
+    },
+    {
+      "title": "Download keys - itch.io",
+      "type": "Docs",
+      "url": "https://itch.io/docs/creators/download-keys",
+      "level": 2,
+      "author": "itch.io"
+    },
+    {
+      "title": "Localization and Languages (Steamworks Documentation)",
+      "type": "Docs",
+      "url": "https://partner.steamgames.com/doc/store/localization",
+      "level": 2,
+      "author": "Valve"
+    },
+    {
+      "title": "Hosting a sale or bundle - itch.io",
+      "type": "Docs",
+      "url": "https://itch.io/docs/creators/sales",
+      "level": 2,
+      "author": "itch.io"
+    },
+    {
+      "title": "Store Page Written Description (Steamworks Documentation)",
+      "type": "Docs",
+      "url": "https://partner.steamgames.com/doc/store/page/description",
+      "level": 2,
+      "author": "Valve"
+    },
+    {
+      "title": "Controlling who can access your project - itch.io",
+      "type": "Docs",
+      "url": "https://itch.io/docs/creators/access-control",
+      "level": 2,
+      "author": "itch.io"
+    },
+    {
+      "title": "Interacting with your fans - itch.io",
+      "type": "Docs",
+      "url": "https://itch.io/docs/creators/interact",
+      "level": 2,
+      "author": "itch.io"
+    },
+    {
+      "title": "Submitting a Store Page for Review (Steamworks Documentation)",
+      "type": "Docs",
+      "url": "https://partner.steamgames.com/doc/store/review_process/page",
+      "level": 2,
+      "author": "Valve"
+    },
+    {
+      "title": "Depots (Steamworks Documentation)",
+      "type": "Docs",
+      "url": "https://partner.steamgames.com/doc/store/application/depots",
+      "level": 2,
+      "author": "Valve"
+    },
+    {
+      "title": "Getting indexed on Search & Browse - itch.io",
+      "type": "Docs",
+      "url": "https://itch.io/docs/creators/getting-indexed",
+      "level": 2,
+      "author": "itch.io"
+    },
+    {
+      "title": "Events and Announcements Visibility Stats Reporting (Steamworks Documentation)",
+      "type": "Docs",
+      "url": "https://partner.steamgames.com/doc/marketing/event_tools/stats",
+      "level": 2,
+      "author": "Valve"
+    },
+    {
+      "title": "Designing your page - itch.io",
+      "type": "Docs",
+      "url": "https://itch.io/docs/creators/design",
+      "level": 2,
+      "author": "itch.io"
+    },
+    {
+      "title": "Updating Game Build (Steamworks Documentation)",
+      "type": "Docs",
+      "url": "https://partner.steamgames.com/doc/sdk/updating",
+      "level": 2,
+      "author": "Valve"
+    },
+    {
+      "title": "Partial Depot Update Instructions (Steamworks Documentation)",
+      "type": "Docs",
+      "url": "https://partner.steamgames.com/doc/sdk/updating/partial_depot",
+      "level": 2,
+      "author": "Valve"
     }
   ]
 }

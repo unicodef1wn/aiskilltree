@@ -17661,6 +17661,1091 @@
       "url": "https://docs.translatehouse.org/projects/localization-guide/en/latest/guide/tools/spreadsheet.html",
       "author": "Translate House",
       "level": 3
+    },
+    {
+      "title": "Automated Project Creation - APC (TMS) – Phrase",
+      "type": "Article",
+      "url": "https://support.phrase.com/hc/en-us/articles/5709647363356-Automated-Project-Creation-APC-TMS",
+      "level": 2,
+      "author": "Phrase"
+    },
+    {
+      "title": "GitHub Actions for Lokalise translation sync: A deep dive",
+      "type": "Article",
+      "url": "https://lokalise.com/blog/github-actions-for-lokalise-translation/",
+      "level": 2,
+      "author": "Lokalise"
+    },
+    {
+      "title": "Edit template - Automated actions",
+      "type": "Article",
+      "url": "https://docs.memoq.com/current/en/Workspace/edit-template-automated-actions.html",
+      "level": 2,
+      "author": "memoQ"
+    },
+    {
+      "title": "Accessing a project - OmegaT guides [cApStAn]",
+      "type": "Article",
+      "url": "https://capstanlqc.github.io/omegat-guides/en/translation/accessing-the-project/",
+      "level": 2,
+      "author": "cApStAn"
+    },
+    {
+      "title": "Automating file exports",
+      "type": "Article",
+      "url": "https://blog.memoq.com/automating-file-exports",
+      "level": 2,
+      "author": "memoQ"
+    },
+    {
+      "title": "Create a Workflow – Phrase",
+      "type": "Article",
+      "url": "https://support.phrase.com/hc/en-us/articles/7681638101532-Create-a-Workflow",
+      "level": 2,
+      "author": "Phrase"
+    },
+    {
+      "title": "Localize applications and manuals - OmegaT documentation",
+      "type": "Article",
+      "url": "https://omegat.readthedocs.io/en/latest/45.LocalizeApplicationAndManuals.html",
+      "level": 2,
+      "author": "OmegaT"
+    },
+    {
+      "title": "QA checks - OmegaT guides [cApStAn]",
+      "type": "Article",
+      "url": "https://capstanlqc.github.io/omegat-guides/en/translation/qa-checks/",
+      "level": 2,
+      "author": "cApStAn"
+    },
+    {
+      "title": "Complete Java i18n and Localization Tutorial | Crowdin Blog",
+      "type": "Article",
+      "url": "https://crowdin.com/blog/java-i18n-and-l10n",
+      "level": 2,
+      "author": "Crowdin"
+    },
+    {
+      "title": "Localize/Internationalize frontend project with Weblate",
+      "type": "Article",
+      "url": "https://lalit-kushwah.medium.com/localize-internationalize-frontend-project-with-weblate-b367768e730e",
+      "level": 2,
+      "author": "Lalit Kushwah"
+    },
+    {
+      "title": "Sync translations in CI - POEditor localization platform",
+      "type": "Article",
+      "url": "https://poeditor.com/kb/how-to-sync-translations-in-ci-with-the-poeditor-cli",
+      "level": 2,
+      "author": "POEditor"
+    },
+    {
+      "title": "How to Translate Your Next.js App in 5 Minutes With Crowdin - DEV Community",
+      "type": "Article",
+      "url": "https://dev.to/zerodays/how-to-translate-your-nextjs-app-in-5-minutes-with-crowdin-1pe0",
+      "level": 2,
+      "author": "DEV Community"
+    },
+    {
+      "title": "Automating your localization process with POEditor API - Quick Guide",
+      "type": "Article",
+      "url": "https://poeditor.com/blog/automating-localization-workflow-poeditor-api-quick-guide/",
+      "level": 2,
+      "author": "POEditor"
+    },
+    {
+      "title": "Translating Your App (i18n) | Crowdin Serverless Apps",
+      "type": "Article",
+      "url": "https://crowdin.github.io/serverless-apps/building-app/i18n/",
+      "level": 2,
+      "author": "Crowdin"
+    },
+    {
+      "title": "eidias - Technical blog for programmers and by programmers - Automate your application translation in VSTS",
+      "type": "Article",
+      "url": "https://www.eidias.com/blog/2018/4/20/automate-your-application-translation-in-vsts",
+      "level": 2,
+      "author": "Eidias"
+    },
+    {
+      "title": "How to use the POEditor plugin for WordPress - POEditor Blog",
+      "type": "Article",
+      "url": "https://poeditor.com/blog/how-to-translate-wordpress-themes-and-plugins-using-the-poeditor-localization-plugin/",
+      "level": 2,
+      "author": "POEditor"
+    },
+    {
+      "title": "Escaping — Localization Guide 0.9.0 documentation",
+      "type": "Docs",
+      "url": "https://docs.translatehouse.org/projects/localization-guide/en/latest/guide/translation/escaping.html",
+      "level": 2,
+      "author": "Translate House"
+    },
+    {
+      "title": "Translation Workflow",
+      "type": "Article",
+      "url": "https://translationjournal.net/journal/66workflow.htm",
+      "level": 2,
+      "author": "Translation Journal"
+    },
+    {
+      "title": "Translation of tourist e-texts",
+      "type": "Article",
+      "url": "https://translationjournal.net/journal/66tourism.htm",
+      "level": 2,
+      "author": "Translation Journal"
+    },
+    {
+      "title": "Software Localization",
+      "type": "Article",
+      "url": "https://translationjournal.net/journal/softloc.htm",
+      "level": 2,
+      "author": "Translation Journal"
+    },
+    {
+      "title": "The Translation of Neologisms",
+      "type": "Article",
+      "url": "https://translationjournal.net/journal/57neologisms.htm",
+      "level": 2,
+      "author": "Translation Journal"
+    },
+    {
+      "title": "Using a Specialized Corpus to Improve Translation Quality",
+      "type": "Article",
+      "url": "https://translationjournal.net/journal/33corpus.htm",
+      "level": 2,
+      "author": "Translation Journal"
+    },
+    {
+      "title": "Effective Terminology Management",
+      "type": "Article",
+      "url": "https://translationjournal.net/journal/47terminology.htm",
+      "level": 2,
+      "author": "Translation Journal"
+    },
+    {
+      "title": "Translating Culture-Bound Elements in Subtitling",
+      "type": "Article",
+      "url": "https://translationjournal.net/journal/44culturebound.htm",
+      "level": 2,
+      "author": "Translation Journal"
+    },
+    {
+      "title": "Computer-assisted Translation Tools",
+      "type": "Article",
+      "url": "https://translationjournal.net/journal/55computers.htm",
+      "level": 2,
+      "author": "Translation Journal"
+    },
+    {
+      "title": "Register Analysis",
+      "type": "Article",
+      "url": "https://translationjournal.net/journal/25register.htm",
+      "level": 2,
+      "author": "Translation Journal"
+    },
+    {
+      "title": "The Concepts of Globalization and Localization",
+      "type": "Article",
+      "url": "https://translationjournal.net/journal/53globalization.htm",
+      "level": 2,
+      "author": "Translation Journal"
+    },
+    {
+      "title": "English-into-Persian Translation of Colloquial Expressions in Subtitled Films",
+      "type": "Article",
+      "url": "https://translationjournal.net/journal/54subtitling.htm",
+      "level": 2,
+      "author": "Translation Journal"
+    },
+    {
+      "title": "Translating Kinship Terms to Malay",
+      "type": "Article",
+      "url": "https://translationjournal.net/journal/41malay.htm",
+      "level": 2,
+      "author": "Translation Journal"
+    },
+    {
+      "title": "Translation of Proper Names in Non-fiction Texts",
+      "type": "Article",
+      "url": "https://translationjournal.net/journal/39proper.htm",
+      "level": 2,
+      "author": "Translation Journal"
+    },
+    {
+      "title": "Skopos in Practice: Building an Appealing Brand Image",
+      "type": "Article",
+      "url": "https://translationjournal.net/journal/46skopos.htm",
+      "level": 2,
+      "author": "Translation Journal"
+    },
+    {
+      "title": "TD>Translating Publicity Texts in the Light of the Skopos Theory",
+      "type": "Article",
+      "url": "https://translationjournal.net/journal/47skopos.htm",
+      "level": 2,
+      "author": "Translation Journal"
+    },
+    {
+      "title": "Subtitling Standards -- A Proposal",
+      "type": "Article",
+      "url": "https://translationjournal.net/journal/04stndrd.htm",
+      "level": 2,
+      "author": "Translation Journal"
+    },
+    {
+      "title": "Viewer-Oriented Subtitling",
+      "type": "Article",
+      "url": "https://translationjournal.net/journal/30subtitling.htm",
+      "level": 2,
+      "author": "Translation Journal"
+    },
+    {
+      "title": "Cultural Items in Dubbing",
+      "type": "Article",
+      "url": "https://translationjournal.net/journal/62dubbing.htm",
+      "level": 2,
+      "author": "Translation Journal"
+    },
+    {
+      "title": "Translating a Travel Guide",
+      "type": "Article",
+      "url": "https://translationjournal.net/journal/61travel.htm",
+      "level": 2,
+      "author": "Translation Journal"
+    },
+    {
+      "title": "Twelve Ways to Enhance Translation Quality",
+      "type": "Article",
+      "url": "https://translationjournal.net/journal/47quality.htm",
+      "level": 2,
+      "author": "Translation Journal"
+    },
+    {
+      "title": "What's Cooking: Translating Food",
+      "type": "Article",
+      "url": "https://translationjournal.net/journal/49cooking.htm",
+      "level": 2,
+      "author": "Translation Journal"
+    },
+    {
+      "title": "Translating on Good Terms",
+      "type": "Article",
+      "url": "https://translationjournal.net/journal/40terms.htm",
+      "level": 2,
+      "author": "Translation Journal"
+    },
+    {
+      "title": "Translating the Web",
+      "type": "Article",
+      "url": "https://translationjournal.net/journal/11ecom.htm",
+      "level": 2,
+      "author": "Translation Journal"
+    },
+    {
+      "title": "Omission as a strategy in subtitling | October 2014 | Translation Journal",
+      "type": "Article",
+      "url": "https://translationjournal.net/October-2014/omission-as-a-strategy-in-subtitling.html",
+      "level": 2,
+      "author": "Translation Journal"
+    },
+    {
+      "title": "Translation Revision",
+      "type": "Article",
+      "url": "https://translationjournal.net/journal/15revision.htm",
+      "level": 2,
+      "author": "Translation Journal"
+    },
+    {
+      "title": "Managing Multi-Regional and Multilingual Sites | Google Search Central  |  Documentation  |  Google for Developers",
+      "type": "Docs",
+      "url": "https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Localized Versions of your Pages | Google Search Central  |  Documentation  |  Google for Developers",
+      "type": "Docs",
+      "url": "https://developers.google.com/search/docs/specialty/international/localized-versions",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Test your app with pseudolocales  |  App architecture  |  Android Developers",
+      "type": "Docs",
+      "url": "https://developer.android.com/guide/topics/resources/pseudolocales",
+      "level": 2,
+      "author": "Android"
+    },
+    {
+      "title": "My Ideal Loc Program: Part 1 – the Team – Life, Language, and Localization",
+      "type": "Article",
+      "url": "https://localization.blog/2023/03/16/my-ideal-loc-program-part-1-the-team/",
+      "level": 2,
+      "author": "Life, Language, and Localization"
+    },
+    {
+      "title": "How to unleash the full power of Fluent as a localizer – Mozilla L10N",
+      "type": "Article",
+      "url": "https://blog.mozilla.org/l10n/2020/05/26/how-to-unleash-the-full-power-of-fluent-as-a-localizer/",
+      "level": 2,
+      "author": "Mozilla"
+    },
+    {
+      "title": "Translate | MemoQ",
+      "type": "Docs",
+      "url": "https://memoq.helpmax.net/en/how-to/translate/",
+      "level": 2,
+      "author": "memoQ"
+    },
+    {
+      "title": "Matecat in 5 steps",
+      "type": "Course",
+      "url": "https://guides.matecat.com/matecat-in-5-steps",
+      "level": 2,
+      "author": "Matecat"
+    },
+    {
+      "title": "Translate WordPress Themes and Plugins | Poedit Docs",
+      "type": "Course",
+      "url": "https://poedit.com/docs/get-started/wordpress/",
+      "level": 2,
+      "author": "Poedit"
+    },
+    {
+      "title": "Getting Started — Virtaal 1.1.0-dev0 documentation",
+      "type": "Course",
+      "url": "https://docs.translatehouse.org/projects/virtaal/en/latest/getting_started.html",
+      "level": 2,
+      "author": "Virtaal"
+    },
+    {
+      "title": "CASE STUDY: Localizing text quest game Nocton Hill - INLINGO – Gamedev Outsourcing Studios",
+      "type": "Article",
+      "url": "https://inlingogames.com/blog/case-study-localizing-text-quest-game-nocton-hill/",
+      "level": 2,
+      "author": "INLINGO"
+    },
+    {
+      "title": "Internationalization and localization: bringing Cloudflare Radar to a global audience | Cloudflare Blog",
+      "type": "Article",
+      "url": "https://blog.cloudflare.com/cloudflare-radar-localization-journey/",
+      "level": 2,
+      "author": "Canva"
+    },
+    {
+      "title": "How to design in every language at once - Canva Engineering Blog",
+      "type": "Article",
+      "url": "https://www.canva.dev/blog/engineering/how-to-design-in-every-language-at-once/",
+      "level": 2,
+      "author": "Cloudflare"
+    },
+    {
+      "title": "i18n Part 1: How We Built Zip's i18n Infrastructure | Zip",
+      "type": "Article",
+      "url": "https://zip.com/engineering-blog/how-we-built-zips-i18n-infrastructure",
+      "level": 2,
+      "author": "Zip"
+    },
+    {
+      "title": "Localizing Slack |  Engineering at Slack",
+      "type": "Article",
+      "url": "https://slack.engineering/localizing-slack/",
+      "level": 2,
+      "author": "Shopify"
+    },
+    {
+      "title": "Scaling Translations at Spotify | Spotify Engineering",
+      "type": "Article",
+      "url": "https://engineering.atspotify.com/2022/09/scaling-translations-at-spotify",
+      "level": 2,
+      "author": "Spotify"
+    },
+    {
+      "title": "Lost in Translations: Bringing the World to Shopify - Shopify",
+      "type": "Article",
+      "url": "https://shopify.engineering/lost-in-translations",
+      "level": 2,
+      "author": "Slack"
+    },
+    {
+      "title": "Role of the I18N Engineer – Life, Language, and Localization",
+      "type": "Article",
+      "url": "https://localization.blog/2023/04/27/role-of-the-i18n-engineer/",
+      "level": 2,
+      "author": "Life, Language, and Localization"
+    },
+    {
+      "title": "Duolingo Blog",
+      "type": "Article",
+      "url": "https://blog.duolingo.com/how-duolingo-keeps-its-spanish-localization-inclusive-2/",
+      "level": 2,
+      "author": "Duolingo"
+    },
+    {
+      "title": "Implementing Fluent in a localization tool – Mozilla L10N",
+      "type": "Article",
+      "url": "https://blog.mozilla.org/l10n/2019/04/11/implementing-fluent-in-a-localization-tool/",
+      "level": 2,
+      "author": "Mozilla"
+    },
+    {
+      "title": "GitHub - sanity-io/demo-course-platform: An example Studio and Front End demonstrating different strategies for localization with Sanity.io · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/sanity-io/demo-course-platform",
+      "level": 2,
+      "author": "Sanity"
+    },
+    {
+      "title": "Support different languages and cultures  |  Compatibility  |  Android Developers",
+      "type": "Docs",
+      "url": "https://developer.android.com/training/basics/supporting-devices/languages",
+      "level": 2,
+      "author": "Android"
+    },
+    {
+      "title": "LLM Translation Testing",
+      "type": "Repo",
+      "url": "https://github.com/lucafossen/llm-translation-testing",
+      "level": 3,
+      "author": "Luca Fossen"
+    },
+    {
+      "title": "Low-resource Machine Translation",
+      "type": "Repo",
+      "url": "https://github.com/andrea-cavallo-98/Low-resource-Machine-Translation",
+      "level": 4,
+      "author": "Andrea Cavallo"
+    },
+    {
+      "title": "TranslationBench",
+      "type": "Repo",
+      "url": "https://github.com/pohagan72/TranslationBench",
+      "level": 3,
+      "author": "Red Maple Research"
+    },
+    {
+      "title": "English-Indonesian Machine Translation Evaluation",
+      "type": "Repo",
+      "url": "https://github.com/kingdanard/machine-translation-evaluation",
+      "level": 3,
+      "author": "Kingdanard"
+    },
+    {
+      "title": "PyTorch Seq2Seq",
+      "type": "Repo",
+      "url": "https://github.com/bentrevett/pytorch-seq2seq",
+      "level": 3,
+      "author": "Ben Trevett"
+    },
+    {
+      "title": "Internationalization - JavaScript | MDN",
+      "type": "Docs",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Internationalization",
+      "level": 2,
+      "author": "MDN"
+    },
+    {
+      "title": "Localization Overview for Unreal Engine | Unreal Engine 5.9 Documentation | Epic Developer Community",
+      "type": "Docs",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/localization-overview-for-unreal-engine",
+      "level": 2,
+      "author": "Epic Games"
+    },
+    {
+      "title": "Guide for Translators | MessageFormat 2",
+      "type": "Docs",
+      "url": "https://messageformat.unicode.org/docs/translators/",
+      "level": 2,
+      "author": "Unicode Consortium"
+    },
+    {
+      "title": "In-Context Localization Guide for Software UI Strings | Stepes",
+      "type": "Article",
+      "url": "https://www.stepes.com/resources/localization-guides/in-context-localization-guide/",
+      "level": 2,
+      "author": "Stepes"
+    },
+    {
+      "title": "Continuous Software Localization for Agile Releases | Stepes",
+      "type": "Article",
+      "url": "https://www.stepes.com/resources/localization-guides/continuous-software-localization/",
+      "level": 2,
+      "author": "Stepes"
+    },
+    {
+      "title": "Website Translation Workflows: CMS, API, Proxy & Files | Stepes",
+      "type": "Article",
+      "url": "https://www.stepes.com/resources/localization-guides/website-translation-workflows/",
+      "level": 2,
+      "author": "Stepes"
+    },
+    {
+      "title": "Mobile App Localization Checklist | Stepes",
+      "type": "Article",
+      "url": "https://www.stepes.com/resources/localization-guides/mobile-app-localization-checklist/",
+      "level": 2,
+      "author": "Stepes"
+    },
+    {
+      "title": "Product & UX Localization Guide: Interface, Flow, Testing | Stepes",
+      "type": "Article",
+      "url": "https://www.stepes.com/resources/localization-guides/product-ux-localization/",
+      "level": 2,
+      "author": "Stepes"
+    },
+    {
+      "title": "Multimedia & eLearning Localization Guide | Stepes",
+      "type": "Article",
+      "url": "https://www.stepes.com/resources/localization-guides/multimedia-elearning-localization/",
+      "level": 2,
+      "author": "Stepes"
+    },
+    {
+      "title": "Localization Testing Guide: Linguistic & Functional QA | Stepes",
+      "type": "Article",
+      "url": "https://www.stepes.com/resources/localization-guides/localization-testing-guide/",
+      "level": 2,
+      "author": "Stepes"
+    },
+    {
+      "title": "Localization QA Checklist for Software & Websites | Stepes",
+      "type": "Article",
+      "url": "https://www.stepes.com/resources/localization-guides/localization-qa-checklist/",
+      "level": 2,
+      "author": "Stepes"
+    },
+    {
+      "title": "Migrating your translations - Translate Toolkit 3.21.4 documentation",
+      "type": "Course",
+      "url": "https://docs.translatehouse.org/projects/translate-toolkit/en/latest/guides/migrating_translations.html",
+      "level": 2,
+      "author": "Translate Toolkit"
+    },
+    {
+      "title": "Lecture 13: back-translation",
+      "type": "Course",
+      "url": "https://byu-matrix-lab.github.io/torchlingo/course/lecture-13-back-translation/",
+      "level": 4,
+      "author": "BYU MATRIX Lab"
+    },
+    {
+      "title": "Lecture 4: Break the alignment, then fix it",
+      "type": "Course",
+      "url": "https://byu-matrix-lab.github.io/torchlingo/course/lecture-04-tmx-cleaning/",
+      "level": 2,
+      "author": "BYU MATRIX Lab"
+    },
+    {
+      "title": "Lecture 6: what do BLEU and chrF actually count?",
+      "type": "Course",
+      "url": "https://byu-matrix-lab.github.io/torchlingo/course/lecture-06-mt-evaluation/",
+      "level": 2,
+      "author": "BYU MATRIX Lab"
+    },
+    {
+      "title": "Lecture 10: how much did the post-editor change?",
+      "type": "Course",
+      "url": "https://byu-matrix-lab.github.io/torchlingo/course/lecture-10-edit-rates/",
+      "level": 3,
+      "author": "BYU MATRIX Lab"
+    },
+    {
+      "title": "Lecture 11: COMET on your A6 sentences",
+      "type": "Course",
+      "url": "https://byu-matrix-lab.github.io/torchlingo/course/lecture-11-comet-on-a6/",
+      "level": 3,
+      "author": "BYU MATRIX Lab"
+    },
+    {
+      "title": "Lecture 12: does context help an LLM translate",
+      "type": "Course",
+      "url": "https://byu-matrix-lab.github.io/torchlingo/course/lecture-12-llm-context/",
+      "level": 4,
+      "author": "BYU MATRIX Lab"
+    },
+    {
+      "title": "Lecture 14: one model, both directions",
+      "type": "Course",
+      "url": "https://byu-matrix-lab.github.io/torchlingo/course/lecture-14-multilingual/",
+      "level": 4,
+      "author": "BYU MATRIX Lab"
+    },
+    {
+      "title": "Tutorial 3: What a Checkpoint Holds, and What It Doesn't",
+      "type": "Course",
+      "url": "https://byu-matrix-lab.github.io/torchlingo/tutorials/03-train-tiny-model/",
+      "level": 2,
+      "author": "BYU MATRIX Lab"
+    },
+    {
+      "title": "React i18n with Lingui | Lingui",
+      "type": "Course",
+      "url": "https://lingui.dev/tutorials/react/",
+      "level": 2,
+      "author": "Lingui"
+    },
+    {
+      "title": "Natural Language Generation, Summarization, & Translation",
+      "type": "Course",
+      "url": "https://wisconsin.pressbooks.pub/naturallanguage/chapter/natural-language-generation/",
+      "level": 2,
+      "author": "University of Wisconsin"
+    },
+    {
+      "title": "Making Jekyll multilingual – Sylvain Durand",
+      "type": "Course",
+      "url": "https://sylvaindurand.org/making-jekyll-multilingual/",
+      "level": 2,
+      "author": "Sylvain Durand"
+    },
+    {
+      "title": "How to implement internationalization in Next.js",
+      "type": "Docs",
+      "url": "https://nextjs.org/docs/pages/guides/internationalization",
+      "level": 2,
+      "author": "Next.js"
+    },
+    {
+      "title": "Multi-language | Kirby CMS",
+      "type": "Docs",
+      "url": "https://getkirby.com/docs/guide/languages",
+      "level": 2,
+      "author": "Kirby"
+    },
+    {
+      "title": "Translations - MkDocs",
+      "type": "Docs",
+      "url": "https://www.mkdocs.org/dev-guide/translations/",
+      "level": 2,
+      "author": "MkDocs"
+    },
+    {
+      "title": "Tutorial 4: Attention and Alignment",
+      "type": "Course",
+      "url": "https://byu-matrix-lab.github.io/torchlingo/tutorials/04-attention-and-alignment/",
+      "level": 3,
+      "author": "BYU MATRIX Lab"
+    },
+    {
+      "title": "Translating Subtitles",
+      "type": "Docs",
+      "url": "https://make.wordpress.org/training/handbook/training-team-how-to-guides/content-localization/translating-subtitles/",
+      "level": 2,
+      "author": "WordPress"
+    },
+    {
+      "title": "Working with languages — Tutorial for Editors main\n        documentation",
+      "type": "Docs",
+      "url": "https://docs.typo3.org/m/typo3/tutorial-editors/main/en-us/Languages/",
+      "level": 2,
+      "author": "TYPO3"
+    },
+    {
+      "title": "Translations — Wagtail Documentation 6.0.3 documentation",
+      "type": "Docs",
+      "url": "https://docs.wagtail.org/en/v6.0.3/contributing/translations.html",
+      "level": 2,
+      "author": "Wagtail"
+    },
+    {
+      "title": "i18n - Introduction | Docusaurus",
+      "type": "Docs",
+      "url": "https://docusaurus.io/docs/i18n/introduction",
+      "level": 2,
+      "author": "Docusaurus"
+    },
+    {
+      "title": "Lec 6: Building a Machine Translation System",
+      "type": "Course",
+      "url": "https://www.cs.columbia.edu/~johnhew/coms4705/lecs-html/lec_6_mt.html",
+      "level": 3,
+      "author": "Columbia University"
+    },
+    {
+      "title": "Turn it on: Build a multilingual site | Eleventy Baseline",
+      "type": "Course",
+      "url": "https://www.eleventy-baseline.dev/docs/tutorial/multilingual-baseline-site/2/",
+      "level": 2,
+      "author": "Eleventy Baseline"
+    },
+    {
+      "title": "VitePress Internationalization (i18n) - 垦荒学园",
+      "type": "Docs",
+      "url": "https://kenhuang.com/en/vitepress/internationalization.html",
+      "level": 2,
+      "author": "VitePress"
+    },
+    {
+      "title": "Tutorial 6: Diagnosing a Model That Isn't Working",
+      "type": "Course",
+      "url": "https://byu-matrix-lab.github.io/torchlingo/tutorials/06-diagnosing-failures/",
+      "level": 3,
+      "author": "BYU MATRIX Lab"
+    },
+    {
+      "title": "Translating the Interface | Translate WordPress",
+      "type": "Docs",
+      "url": "https://make.wordpress.org/polyglots/handbook/for-locale-managers/translating-the-interface/",
+      "level": 2,
+      "author": "WordPress"
+    },
+    {
+      "title": "Tutorial 7: Translating Sentences It Has Never Seen",
+      "type": "Course",
+      "url": "https://byu-matrix-lab.github.io/torchlingo/tutorials/07-real-translations/",
+      "level": 3,
+      "author": "BYU MATRIX Lab"
+    },
+    {
+      "title": "Tutorial 8: Choosing the Next Word, Greedily or with a Beam",
+      "type": "Course",
+      "url": "https://byu-matrix-lab.github.io/torchlingo/tutorials/08-inference-and-beamsearch/",
+      "level": 3,
+      "author": "BYU MATRIX Lab"
+    },
+    {
+      "title": "Prepare component for translation • Angular",
+      "type": "Docs",
+      "url": "https://angular.dev/guide/i18n/prepare",
+      "level": 2,
+      "author": "Angular"
+    },
+    {
+      "title": "Tutorial 9: How Much Fine-Tuning Is Enough, and What Does It Cost?",
+      "type": "Course",
+      "url": "https://byu-matrix-lab.github.io/torchlingo/tutorials/09-fine-tuning-nllb/",
+      "level": 4,
+      "author": "BYU MATRIX Lab"
+    },
+    {
+      "title": "Localizing Sanity Studio | Sanity Docs",
+      "type": "Docs",
+      "url": "https://www.sanity.io/docs/studio/localizing-studio-ui",
+      "level": 2,
+      "author": "Sanity"
+    },
+    {
+      "title": "Translating site interfaces | Multilingual guide | Drupal Wiki guide on Drupal.org",
+      "type": "Docs",
+      "url": "https://classic.drupal.org/docs/administering-a-drupal-site/multilingual-guide/translating-site-interfaces",
+      "level": 2,
+      "author": "Drupal"
+    },
+    {
+      "title": "Translations · Tutorials & FAQs | Shopware Documentation",
+      "type": "Docs",
+      "url": "https://docs.shopware.com/en/shopware-6/tutorials-and-faq/howto/translations/",
+      "level": 2,
+      "author": "Shopware"
+    },
+    {
+      "title": "Lecture 18: IBM Model 1",
+      "type": "Course",
+      "url": "https://byu-matrix-lab.github.io/torchlingo/course/lecture-18-ibm-model-1/",
+      "level": 3,
+      "author": "BYU MATRIX Lab"
+    },
+    {
+      "title": "Tutorial 2: Evaluating Translations",
+      "type": "Course",
+      "url": "https://byu-matrix-lab.github.io/torchlingo/tutorials/02-evaluating-translations/",
+      "level": 3,
+      "author": "BYU MATRIX Lab"
+    },
+    {
+      "title": "Multilingual mode",
+      "type": "Docs",
+      "url": "https://gohugo.io/content-management/multilingual/",
+      "level": 2,
+      "author": "Hugo"
+    },
+    {
+      "title": "Internationalization (i18n) routing | Docs",
+      "type": "Docs",
+      "url": "https://docs.astro.build/en/guides/internationalization/",
+      "level": 2,
+      "author": "Astro"
+    },
+    {
+      "title": "Translation & Internationalization - SvelteKit | IMG.LY Docs",
+      "type": "Course",
+      "url": "https://img.ly/docs/cesdk/sveltekit/starterkits/translation-internationalization-lngde1/",
+      "level": 2,
+      "author": "IMG.LY"
+    },
+    {
+      "title": "Internationalization (i18n) | Strapi Documentation",
+      "type": "Docs",
+      "url": "https://docs-v4.strapi.io/dev-docs/plugins/i18n",
+      "level": 2,
+      "author": "Strapi"
+    },
+    {
+      "title": "Localization Support | Asciidoctor Docs",
+      "type": "Docs",
+      "url": "https://docs.asciidoctor.org/asciidoctor/latest/localization-support/",
+      "level": 2,
+      "author": "Asciidoctor"
+    },
+    {
+      "title": "Tutorial 1: Data and Vocabulary",
+      "type": "Course",
+      "url": "https://byu-matrix-lab.github.io/torchlingo/tutorials/01-data-and-vocab/",
+      "level": 2,
+      "author": "BYU MATRIX Lab"
+    },
+    {
+      "title": "The MQM Scoring Models",
+      "type": "Docs",
+      "url": "https://www.themqm.org/mqm-pillars/the-mqm-scoring-models/",
+      "level": 3,
+      "author": "MQM Council"
+    },
+    {
+      "title": "How to Localize Content (Documents & Fields) - Sanity | Sanity Docs",
+      "type": "Docs",
+      "url": "https://www.sanity.io/docs/studio/localization",
+      "level": 2,
+      "author": "Sanity"
+    },
+    {
+      "title": "Translating Content",
+      "type": "Docs",
+      "url": "https://make.wordpress.org/training/handbook/training-team-how-to-guides/content-localization/translating-content/",
+      "level": 2,
+      "author": "WordPress"
+    },
+    {
+      "title": "Translating configuration | Multilingual guide | Drupal Wiki guide on Drupal.org",
+      "type": "Docs",
+      "url": "https://classic.drupal.org/docs/administering-a-drupal-site/multilingual-guide/translating-configuration",
+      "level": 2,
+      "author": "Drupal"
+    },
+    {
+      "title": "Localization and Internationalization — Read the Docs user documentation",
+      "type": "Docs",
+      "url": "https://docs.readthedocs.com/platform/latest/localization.html",
+      "level": 2,
+      "author": "Read the Docs"
+    },
+    {
+      "title": "Concrete Example without Formulas",
+      "type": "Docs",
+      "url": "https://www.themqm.org/what-is-mqm/introduction-to-tqe/concrete-example-without-formulas/",
+      "level": 3,
+      "author": "MQM Council"
+    },
+    {
+      "title": "DQF-MQM error typology",
+      "type": "Docs",
+      "url": "https://communitylibrary.translatorswb.org/books/08-quality-at-twb/page/dqf-mqm-error-typology",
+      "level": 2,
+      "author": "CLEAR Global"
+    },
+    {
+      "title": "Measuring Content Quality with Error Typology: Step by Step Guide",
+      "type": "Article",
+      "url": "https://www.taus.net/resources/blog/measuring-content-quality-with-error-typology-step-by-step-guide",
+      "level": 2,
+      "author": "TAUS"
+    },
+    {
+      "title": "Globalize your date/time/number formats - Windows apps | Microsoft Learn",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/windows/apps/design/globalizing/use-global-ready-formats",
+      "level": 2,
+      "author": "Microsoft"
+    },
+    {
+      "title": "Software localization workflow",
+      "type": "Docs",
+      "url": "https://developers.lokalise.com/docs/software-localization-workflow",
+      "level": 3,
+      "author": "Lokalise"
+    },
+    {
+      "title": "OmegaT for CAT Beginners",
+      "type": "Course",
+      "url": "https://omegat-for-cat-beginners.readthedocs.io/en/latest/OmegaT_for_Beginners_en/",
+      "level": 3,
+      "author": "OmegaT for CAT Beginners"
+    },
+    {
+      "title": "Testing with React Intl",
+      "type": "Docs",
+      "url": "https://formatjs.github.io/docs/guides/testing-with-react-intl",
+      "level": 3,
+      "author": "FormatJS"
+    },
+    {
+      "title": "Design your app for bidirectional text - Windows apps | Microsoft Learn",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/windows/apps/design/globalizing/design-for-bidi-text",
+      "level": 2,
+      "author": "Microsoft"
+    },
+    {
+      "title": "Next.js App Router",
+      "type": "Docs",
+      "url": "https://formatjs.github.io/docs/guides/nextjs-app-router",
+      "level": 3,
+      "author": "FormatJS"
+    },
+    {
+      "title": "Adjust layout and fonts, and support RTL - Windows apps | Microsoft Learn",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/windows/apps/design/globalizing/adjust-layout-and-fonts--and-support-rtl",
+      "level": 2,
+      "author": "Microsoft"
+    },
+    {
+      "title": "An Overview of MQM",
+      "type": "Docs",
+      "url": "https://www.themqm.org/what-is-mqm/introduction-to-tqe/an-overview/",
+      "level": 3,
+      "author": "MQM Council"
+    },
+    {
+      "title": "Make your app localizable - Windows apps | Microsoft Learn",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/windows/apps/design/globalizing/prepare-your-app-for-localization",
+      "level": 2,
+      "author": "Microsoft"
+    },
+    {
+      "title": "Wrapper Components",
+      "type": "Docs",
+      "url": "https://formatjs.github.io/docs/guides/wrapper-components",
+      "level": 3,
+      "author": "FormatJS"
+    },
+    {
+      "title": "How to perform internationalization testing - Globalization | Microsoft Learn",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/globalization/testing/how-to-perform-internationalization-testing",
+      "level": 2,
+      "author": "Microsoft"
+    },
+    {
+      "title": "Fluent migrations - Localization at Mozilla - Internal Documentation",
+      "type": "Docs",
+      "url": "https://mozilla-l10n.github.io/documentation/products/firefox_desktop/fluent_migrations.html",
+      "level": 3,
+      "author": "Mozilla"
+    },
+    {
+      "title": "Understand user profile languages and app manifest languages - Windows apps | Microsoft Learn",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/windows/apps/design/globalizing/manage-language-and-region",
+      "level": 2,
+      "author": "Microsoft"
+    },
+    {
+      "title": "How to perform localization testing - Globalization | Microsoft Learn",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/globalization/testing/how-to-perform-localization-testing",
+      "level": 2,
+      "author": "Microsoft"
+    },
+    {
+      "title": "Collation, sorting, and string comparison - Globalization | Microsoft Learn",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/globalization/locale/sorting-and-string-comparison",
+      "level": 2,
+      "author": "Microsoft"
+    },
+    {
+      "title": "Creating Glossaries",
+      "type": "Docs",
+      "url": "https://docs.translatehouse.org/projects/localization-guide/en/latest/guide/creating_glossaries.html",
+      "level": 2,
+      "author": "Translate House"
+    },
+    {
+      "title": "Pseudolocalization - Globalization | Microsoft Learn",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/globalization/methodology/pseudolocalization",
+      "level": 2,
+      "author": "Microsoft"
+    },
+    {
+      "title": "Format dates and times - Globalization | Microsoft Learn",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/globalization/locale/date-time-formats",
+      "level": 2,
+      "author": "Microsoft"
+    },
+    {
+      "title": "Parsing input - Globalization | Microsoft Learn",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/globalization/text/parsing-input",
+      "level": 2,
+      "author": "Microsoft"
+    },
+    {
+      "title": "Personal names and postal address formats - Globalization | Microsoft Learn",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/globalization/locale/addresses",
+      "level": 2,
+      "author": "Microsoft"
+    },
+    {
+      "title": "Format numbers - Globalization | Microsoft Learn",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/globalization/locale/number-formatting",
+      "level": 2,
+      "author": "Microsoft"
+    },
+    {
+      "title": "Calendars - Globalization | Microsoft Learn",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/globalization/locale/calendars",
+      "level": 2,
+      "author": "Microsoft"
+    },
+    {
+      "title": "Guidelines for Translating Your Project using i18next",
+      "type": "Article",
+      "url": "https://dev.to/theaccordance/a-guide-for-translating-your-project-using-i18next-5dp7",
+      "level": 2,
+      "author": "The Accordance"
+    },
+    {
+      "title": "A complete guide to ICU message format",
+      "type": "Article",
+      "url": "https://lokalise.com/blog/complete-guide-to-icu-message-format/",
+      "level": 3,
+      "author": "Lokalise"
+    },
+    {
+      "title": "Re-using Strings in Scripted Content",
+      "type": "Article",
+      "url": "https://www.w3.org/International/articles/text-reuse/",
+      "level": 2,
+      "author": "W3C"
+    },
+    {
+      "title": "When to use language negotiation",
+      "type": "Article",
+      "url": "https://www.w3.org/International/questions/qa-when-lang-neg",
+      "level": 2,
+      "author": "W3C"
+    },
+    {
+      "title": "Normalization in HTML and CSS",
+      "type": "Article",
+      "url": "https://www.w3.org/International/questions/qa-html-css-normalization",
+      "level": 2,
+      "author": "W3C"
+    },
+    {
+      "title": "CSS vs. markup for bidi support",
+      "type": "Article",
+      "url": "https://www.w3.org/International/questions/qa-bidi-css-markup",
+      "level": 2,
+      "author": "W3C"
     }
   ]
 }

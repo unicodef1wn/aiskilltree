@@ -1287,6 +1287,2029 @@
       "url": "https://helpx.adobe.com/premiere/desktop/edit-projects/edit-video-using-text-based-editing/detect-and-delete-pauses-in-transcripts.html",
       "author": "Adobe",
       "level": 2
+    },
+    {
+      "title": "How to use Depth Map in DaVinci Resolve Studio | Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=qHtjxyu_Jsk",
+      "level": 2,
+      "author": "Sergio Mota | Academy"
+    },
+    {
+      "title": "Auto Reframe in Premiere Pro",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=MhvOUXpOH9A",
+      "level": 2,
+      "author": "KYLER HOLLAND"
+    },
+    {
+      "title": "How to Use Premiere Pro Generative Extend",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=sGpufNIlkiA",
+      "level": 2,
+      "author": "Kevin Stratvert"
+    },
+    {
+      "title": "How to Use Magic Mask 2 in Davinci Resolve 20 Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=inwewH5LTsk",
+      "level": 2,
+      "author": "DanVinci"
+    },
+    {
+      "title": "How to use Magic Mask in Davinci Resolve Studio | Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=HAlfApCFQwI",
+      "level": 2,
+      "author": "Sergio Mota | Academy"
+    },
+    {
+      "title": "Auto Caption - Windows",
+      "type": "Docs",
+      "url": "https://filmora.wondershare.com/guide/auto-caption.html",
+      "level": 2,
+      "author": "filmora.wondershare.com"
+    },
+    {
+      "title": "AI Mate Editing for Windows",
+      "type": "Docs",
+      "url": "https://filmora.wondershare.com/guide/ai-copilot-editing.html",
+      "level": 2,
+      "author": "filmora.wondershare.com"
+    },
+    {
+      "title": "AI Smart Cutout for Windows",
+      "type": "Docs",
+      "url": "https://filmora.wondershare.com/guide/ai-smart-cutout-for-windows.html?product=breeze",
+      "level": 2,
+      "author": "filmora.wondershare.com"
+    },
+    {
+      "title": "AI Vocal Remover for Win",
+      "type": "Docs",
+      "url": "https://filmora.wondershare.com/guide/ai-vocal-remover.html",
+      "level": 2,
+      "author": "filmora.wondershare.com"
+    },
+    {
+      "title": "AI Portrait in Filmora",
+      "type": "Docs",
+      "url": "https://filmora.wondershare.com/guide/ai-portrait-add-on.html",
+      "level": 2,
+      "author": "filmora.wondershare.com"
+    },
+    {
+      "title": "AI Audio Denoise for Windows",
+      "type": "Docs",
+      "url": "https://filmora.wondershare.com/guide/ai-audio-denoise-for-windows.html",
+      "level": 2,
+      "author": "filmora.wondershare.com"
+    },
+    {
+      "title": "Smart Scene Cut Guide for Windows",
+      "type": "Docs",
+      "url": "https://filmora.wondershare.com/guide/smart-scene-cut.html",
+      "level": 2,
+      "author": "filmora.wondershare.com"
+    },
+    {
+      "title": "How to Add Captions to Videos in 3 Ways",
+      "type": "Article",
+      "url": "https://www.capcut.com/resource/how-to-add-captions-to-videos",
+      "level": 2,
+      "author": "www.capcut.com"
+    },
+    {
+      "title": "Detect edit points using Scene Edit Detection",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/uk/premiere/desktop/edit-projects/change-clip-sequence/detect-edit-points-using-scene-edit-detection.html",
+      "level": 2,
+      "author": "helpx.adobe.com"
+    },
+    {
+      "title": "AI Video Editor: Timeline Plus AI Assists in CapCut",
+      "type": "Article",
+      "url": "https://www.capcut.com/resource/ai-video-editor-guide",
+      "level": 2,
+      "author": "www.capcut.com"
+    },
+    {
+      "title": "How to Edit a Video With an AI Video Editor on PC or Online",
+      "type": "Article",
+      "url": "https://www.capcut.com/resource/how-to-edit-video-with-ai-video-editor-pc-online",
+      "level": 2,
+      "author": "www.capcut.com"
+    },
+    {
+      "title": "Track a Moving Subject with Text or Graphics in CapCut Desktop",
+      "type": "Article",
+      "url": "https://www.capcut.com/resource/track-a-moving-subject-with-text-or-graphics-in-capcut-desktop",
+      "level": 2,
+      "author": "www.capcut.com"
+    },
+    {
+      "title": "How Do I Remove the Background from a Video?",
+      "type": "Article",
+      "url": "https://www.capcut.com/resource/remove-video-background-automatically-with-capcut-ai",
+      "level": 2,
+      "author": "www.capcut.com"
+    },
+    {
+      "title": "AI Video Enhancer: The 2025 Guide to Sharper, Clearer Footage",
+      "type": "Article",
+      "url": "https://www.capcut.com/resource/ai-enhance-video-guidance",
+      "level": 2,
+      "author": "www.capcut.com"
+    },
+    {
+      "title": "Learn how to create clip masks | Premiere",
+      "type": "Course",
+      "url": "https://helpx.adobe.com/ph_fil/premiere-pro/how-to/create-clip-masks.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Edit DSLR video | Premiere",
+      "type": "Course",
+      "url": "https://helpx.adobe.com/ph_fil/premiere-pro/how-to/dslr-video.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Refine layer mask edges in Photoshop | Photoshop",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/photoshop/desktop/create-masks/layer-masks/use-enhance-edge-to-refine-masks.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "How to Use Frame Interpolation in Topaz Video | Topaz Labs",
+      "type": "Article",
+      "url": "https://www.topazlabs.com/learn/how-to-use-frame-interpolation-in-topaz-video",
+      "level": 2,
+      "author": "Topaz Labs"
+    },
+    {
+      "title": "Apply lens blur in Lightroom on mobile | Lightroom",
+      "type": "Article",
+      "url": "https://helpx.adobe.com/lightroom/mobile/adjust-light-and-color/apply-lens-blur.html",
+      "level": 2,
+      "author": "Lightroom"
+    },
+    {
+      "title": "How to Fix Grainy Photos Without Losing Detail",
+      "type": "Article",
+      "url": "https://www.on1.com/blog/how-to-fix-grainy-photos/",
+      "level": 2,
+      "author": "ON1"
+    },
+    {
+      "title": "Retouch Face Skin tool – Home",
+      "type": "Article",
+      "url": "https://support.captureone.com/hc/en-us/articles/27336176639133-Retouch-Face-Skin-tool",
+      "level": 2,
+      "author": "Capture One"
+    },
+    {
+      "title": "Remove unwanted distractions in Photoshop on mobile | Photoshop",
+      "type": "Article",
+      "url": "https://helpx.adobe.com/photoshop/mobile/edit-images/retouch-images/remove-unwanted-distractions.html",
+      "level": 2,
+      "author": "Photoshop"
+    },
+    {
+      "title": "Lightroom Classic Masking tool | Lightroom Classic",
+      "type": "Article",
+      "url": "https://helpx.adobe.com/lightroom-classic/desktop/process-and-develop-photos/masking.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Enhance photos using generative AI | Lightroom",
+      "type": "Article",
+      "url": "https://helpx.adobe.com/lightroom/desktop/edit-photos/enhance-images-with-generative-ai.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Extend photos with Generative Expand",
+      "type": "Article",
+      "url": "https://helpx.adobe.com/lightroom/desktop/edit-photos/extend-photos-with-generative-expand.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Use selections for generative edits in Photoshop | Photoshop",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/photoshop/desktop/make-selections/refine-modify-selections/use-selections-for-generative-editing.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Apply or delete layer masks in Photoshop | Photoshop",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/photoshop/desktop/create-masks/layer-masks/create-layer-masks-for-all-detected-objects-in-a-layer.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Enhance Detail for sharper Generative Fill variations | Photoshop",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/photoshop/desktop/create-open-import-images/create-images/explore-beyond-the-canvas-with-generative-expand.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Fine-tune images with Generative restyle in Photoshop | Photoshop",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/photoshop/desktop/create-open-import-images/create-images/fine-tune-image-attributes-with-generative-restyle.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Recompose images in Photoshop on desktop | Photoshop",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/photoshop/desktop/crop-resize-transform/transform-manipulate-reshape/recompose-images-with-generative-recompose.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Blend objects with Harmonize in Photoshop | Photoshop",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/photoshop/desktop/repair-retouch/remove-objects-fill-space/blend-subjects-with-harmonize.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Fill selections using multiple images in Photoshop on desktop | Photoshop",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/photoshop/desktop/repair-retouch/remove-objects-fill-space/fill-selections-with-multi-image-content-aware-fill.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Search media using AI in Premiere | Premiere",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/premiere/desktop/organize-media/file-organization/search-for-media-using-ai-powered-media-intelligence.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Remove unwanted objects from videos in Premiere | Premiere",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/premiere/desktop/edit-projects/edit-with-generative-ai/generative-remove.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Refine and combine masks in Premiere | Premiere",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/premiere/desktop/add-video-effects/work-with-masks/refining-and-combining-masks.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Generate similar content in Photoshop | Photoshop",
+      "type": "Article",
+      "url": "https://helpx.adobe.com/photoshop/desktop/generative-ai/get-new-variations-of-generated-content-with-generate-similar.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Adjust color saturation in Photoshop on desktop | Photoshop",
+      "type": "Article",
+      "url": "https://helpx.adobe.com/photoshop/desktop/repair-retouch/adjust-light-tone/adjust-color-saturation-in-selected-image-areas.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Use color wheels for color correction in Premiere | Premiere",
+      "type": "Article",
+      "url": "https://helpx.adobe.com/premiere/desktop/correct-color/adjust-and-grade-color/correct-color-using-color-wheel.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Select people in images with Photoshop | Photoshop",
+      "type": "Article",
+      "url": "https://helpx.adobe.com/photoshop/desktop/make-selections/automatic-color-based-selections/make-precise-selections-using-select-people.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Detect and select subjects in Photoshop | Photoshop",
+      "type": "Article",
+      "url": "https://helpx.adobe.com/photoshop/desktop/make-selections/automatic-color-based-selections/detect-subject-using-select-subject.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Remove image backgrounds in Photoshop | Photoshop",
+      "type": "Article",
+      "url": "https://helpx.adobe.com/photoshop/desktop/repair-retouch/remove-objects-fill-space/remove-background-in-your-images.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Refine sampling in Content-Aware Fill in Photoshop | Photoshop",
+      "type": "Article",
+      "url": "https://helpx.adobe.com/photoshop/desktop/repair-retouch/remove-objects-fill-space/tools-to-fine-tune-sampling-and-fill-areas.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Remove objects using Contextual Task Bar in Photoshop | Photoshop",
+      "type": "Article",
+      "url": "https://helpx.adobe.com/photoshop/desktop/repair-retouch/remove-objects-fill-space/remove-objects-from-contextual-task-bar.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Review and refine distractions in Photoshop on desktop | Photoshop",
+      "type": "Article",
+      "url": "https://helpx.adobe.com/photoshop/desktop/repair-retouch/remove-objects-fill-space/review-and-refine-general-distractions.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Remove unwanted image elements in Photoshop on desktop | Photoshop",
+      "type": "Article",
+      "url": "https://helpx.adobe.com/photoshop/desktop/repair-retouch/remove-objects-fill-space/use-the-content-aware-patch-tool.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Scale and rotate sample sources in Photoshop | Photoshop",
+      "type": "Article",
+      "url": "https://helpx.adobe.com/photoshop/desktop/repair-retouch/heal-clone/scale-or-rotate-the-sample-source.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Relight images in Photoshop | Photoshop",
+      "type": "Article",
+      "url": "https://helpx.adobe.com/photoshop/desktop/repair-retouch/clean-restore-images/relight-images-with-interactive-lighting-controls.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Remove speaker dialogue from transcript in Premiere | Premiere",
+      "type": "Article",
+      "url": "https://helpx.adobe.com/premiere/desktop/edit-projects/edit-video-using-text-based-editing/remove-all-instances-of-one-speaker-in-transcript.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Copy and paste masks and effects in Premiere | Premiere",
+      "type": "Article",
+      "url": "https://helpx.adobe.com/premiere/desktop/add-video-effects/work-with-masks/copy-and-paste-masks.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Create reveal animations with masks in Premiere | Premiere",
+      "type": "Article",
+      "url": "https://helpx.adobe.com/premiere/desktop/add-video-effects/create-masks-and-composites/create-reveal-animations-using-masking-techniques.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Mask with text or shape in Premiere | Premiere",
+      "type": "Article",
+      "url": "https://helpx.adobe.com/premiere/desktop/add-text-images/insert-images-and-graphics/mask-with-text-or-shape-using-properties-panel.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Refine selections in Photoshop | Photoshop",
+      "type": "Article",
+      "url": "https://helpx.adobe.com/photoshop/desktop/make-selections/refine-modify-selections/refine-your-selection-and-mask.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Dodge and burn images in Photoshop | Photoshop",
+      "type": "Article",
+      "url": "https://helpx.adobe.com/photoshop/desktop/repair-retouch/adjust-light-tone/dodge-or-burn-image-areas.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Edit multiple perspectives in images with Perspective Warp | Photoshop",
+      "type": "Article",
+      "url": "https://helpx.adobe.com/photoshop/desktop/repair-retouch/clean-restore-images/edit-different-perspectives-in-the-same-image.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "NEW Magic Mask 2 in DaVinci Resolve Studio 20 is INCREDIBLE! Full Tutorial & Examples",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=UB7mOG9eNxg",
+      "level": 3,
+      "author": "MrAlexTech"
+    },
+    {
+      "title": "DaVinci Resolve 19⎜Face Refinement Tool⎜Change color or refine the look Fast",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9ql9lOhP1KM",
+      "level": 3,
+      "author": "Duke Denver Film"
+    },
+    {
+      "title": "How to use Magic Mask 2 in Da Vinci Resolve - Change color of object",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=RHkWuGqBjW4",
+      "level": 3,
+      "author": "Carl Tomich Tech & YouTube"
+    },
+    {
+      "title": "Get smooth skin in Davinci Resolve | Pro Skin Retouching | Inside Motion Pictures | 2025",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=wKRDuVof_yA",
+      "level": 3,
+      "author": "INSIDE MOTION PICTURES"
+    },
+    {
+      "title": "Stop Re-Tracking Magic Masks in Davinci Resolve!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=NLfIICM_jBo",
+      "level": 3,
+      "author": "Nick Borodenko"
+    },
+    {
+      "title": "How to Use AI Object Masking in Adobe Premiere | Isolate & Track Subjects Automatically",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=OQTZBmxsF4k",
+      "level": 3,
+      "author": "Adobe Care"
+    },
+    {
+      "title": "3 Ways to Use Object Mask in Premiere | @ColbyEubanks x Adobe Video",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=z1K15xK2-wA",
+      "level": 3,
+      "author": "Adobe Video"
+    },
+    {
+      "title": "REFINE Rendered MAGIC MASK 2 in Resolve 20",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=PWquFhwi6ks",
+      "level": 3,
+      "author": "Creative Video Tips"
+    },
+    {
+      "title": "Davinci Resolve's Magic Mask 2.0 MASTER CLASS - ALL 4 WAYS to use it!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=FSHez5f2JCc",
+      "level": 3,
+      "author": "CreatorReality"
+    },
+    {
+      "title": "How to Blur Faces in Premiere Pro FAST! (New AI Object Mask)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6azFsZgRLeA",
+      "level": 3,
+      "author": "The Basic Filmmaker"
+    },
+    {
+      "title": "Reference Frame in Content Aware Fill - After Effects Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0m5XnTSA_YE",
+      "level": 3,
+      "author": "G-ART Brand"
+    },
+    {
+      "title": "How To Remove a Logo or Object in After Effects - Content Aware Fill",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=IOuB5pK2H7k",
+      "level": 3,
+      "author": "Javier Mercedes"
+    },
+    {
+      "title": "How to remove objects in videos with Content-Aware Fill in Adobe After Effects",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=nYoGBwdlVxw",
+      "level": 3,
+      "author": "Robert Hranitzky"
+    },
+    {
+      "title": "How to Use Adobe Premiere Pro Masks",
+      "type": "Article",
+      "url": "https://blog.motionarray.com/learn/premiere-pro/how-to-use-adobe-premiere-masks-tutorial/",
+      "level": 3,
+      "author": "Motion Array"
+    },
+    {
+      "title": "Video Tutorial: Using Masks in After Effects",
+      "type": "Article",
+      "url": "https://www.premiumbeat.com/blog/masks-in-after-effects/",
+      "level": 3,
+      "author": "PremiumBeat"
+    },
+    {
+      "title": "How to Create Masks in Adobe Premiere Pro",
+      "type": "Article",
+      "url": "https://www.premiumbeat.com/blog/creating-masks-in-premiere-pro/",
+      "level": 3,
+      "author": "PremiumBeat"
+    },
+    {
+      "title": "Using the Roto Brush for Masking in After Effects",
+      "type": "Article",
+      "url": "https://www.premiumbeat.com/blog/using-the-roto-brush-in-after-effects/",
+      "level": 3,
+      "author": "PremiumBeat"
+    },
+    {
+      "title": "Tutorial: Getting Started with Content-Aware Fill in After Effects",
+      "type": "Article",
+      "url": "https://www.premiumbeat.com/blog/tutorial-content-aware-fill-after-effects/",
+      "level": 3,
+      "author": "PremiumBeat"
+    },
+    {
+      "title": "Insider Tips: Apply a Track Matte to Multiple Layers in After Effects",
+      "type": "Article",
+      "url": "https://blog.frame.io/2023/06/21/insider-tips-apply-a-track-matte-to-multiple-layers-in-after-effects/",
+      "level": 3,
+      "author": "Frame.io Insider"
+    },
+    {
+      "title": "Learn to remove moving or static objects in Premiere Pro",
+      "type": "Article",
+      "url": "https://motionarray.com/learn/premiere-pro/remove-objects-in-premiere-pro/",
+      "level": 3,
+      "author": "Motion Array"
+    },
+    {
+      "title": "Learn 2 Cool Ways to Use Motion Tracking in After Effects",
+      "type": "Article",
+      "url": "https://blog.motionarray.com/learn/after-effects/motion-tracking-in-after-effects/",
+      "level": 3,
+      "author": "Motion Array"
+    },
+    {
+      "title": "5 Ways to Punch Up a Boring Shot with the Rotobrush",
+      "type": "Article",
+      "url": "https://www.premiumbeat.com/blog/rotobrush-after-effects-tutorial/",
+      "level": 3,
+      "author": "PremiumBeat"
+    },
+    {
+      "title": "Keying Fundamentals in Adobe After Effects",
+      "type": "Article",
+      "url": "https://www.premiumbeat.com/blog/keying-in-after-effects/",
+      "level": 3,
+      "author": "PremiumBeat"
+    },
+    {
+      "title": "How to Quickly Retouch Skin in Adobe After Effects",
+      "type": "Article",
+      "url": "https://www.premiumbeat.com/blog/quickly-retouch-skin-after-effects/",
+      "level": 3,
+      "author": "PremiumBeat"
+    },
+    {
+      "title": "Hide a Face in Premiere Pro: New Feature",
+      "type": "Article",
+      "url": "https://www.premiumbeat.com/blog/track-masks-for-effects-in-premiere-pro-cc/",
+      "level": 3,
+      "author": "PremiumBeat"
+    },
+    {
+      "title": "Photoshop Remove Tool, Remove Related Elements like Shadows and Reflections - PhotoshopCAFE",
+      "type": "Docs",
+      "url": "https://photoshopcafe.com/photoshop-remove-tool-remove-related-elements-like-shadows-and-reflections/",
+      "level": 2,
+      "author": "Colin Smith, PhotoshopCAFE"
+    },
+    {
+      "title": "How to Improve Photo Backgrounds with Luminar Neo: Essential Tips",
+      "type": "Docs",
+      "url": "https://blog.skylum.com/improve-photo-backgrounds/",
+      "level": 2,
+      "author": "Skylum"
+    },
+    {
+      "title": "Photoshop removes anything instantly with General Distractions - PhotoshopCAFE",
+      "type": "Docs",
+      "url": "https://photoshopcafe.com/photoshop-removes-anything-instantly-with-general-distractions/",
+      "level": 2,
+      "author": "Colin Smith, PhotoshopCAFE"
+    },
+    {
+      "title": "Roto Brush and Refine Matte",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/after-effects/desktop/roto-brush-and-refine-matte/roto-brush/roto-brush-refine-matte.html",
+      "level": 3,
+      "author": "Adobe"
+    },
+    {
+      "title": "AI Assistant | Luminar Knowledge Hub",
+      "type": "Docs",
+      "url": "https://support.skylum.com/editing-tools/ai-assistant",
+      "level": 2,
+      "author": "Skylum"
+    },
+    {
+      "title": "Photoshop, Firefly Fill and expand model. Everything that's new - PhotoshopCAFE",
+      "type": "Docs",
+      "url": "https://photoshopcafe.com/photoshop-firefly-fill-and-expand-model-new-features-and-comparision/",
+      "level": 2,
+      "author": "Colin Smith, PhotoshopCAFE"
+    },
+    {
+      "title": "AI-powered Object Matte",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/after-effects/desktop/roto-brush-and-refine-matte/roto-brush/object-matte.html",
+      "level": 3,
+      "author": "Adobe"
+    },
+    {
+      "title": "Crop AI Tool | Luminar Knowledge Hub",
+      "type": "Docs",
+      "url": "https://support.skylum.com/editing-tools/crop-ai-tool",
+      "level": 2,
+      "author": "Skylum"
+    },
+    {
+      "title": "Generative remove ai in Photoshop, remove anything from a photograph - PhotoshopCAFE",
+      "type": "Docs",
+      "url": "https://photoshopcafe.com/generative-remove-ai-in-photoshop-remove-anything-from-a-photograph/",
+      "level": 2,
+      "author": "Colin Smith, PhotoshopCAFE"
+    },
+    {
+      "title": "Use After Effects Brush, Clone Stamp, and Eraser Paint tools | After Effects",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/after-effects/desktop/drawing-painting-and-paths/paint-tools-and-paint-strokes/paint-tools-brush-clone-stamp.html",
+      "level": 3,
+      "author": "Adobe"
+    },
+    {
+      "title": "Create masks",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/after-effects/desktop/drawing-painting-and-paths/work-with-masks/create-masks.html",
+      "level": 3,
+      "author": "Adobe"
+    },
+    {
+      "title": "Use alpha channels, masks, and mattes in After Effects | After Effects",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/after-effects/desktop/work-with-transparency-and-compositing/work-with-alpha-channels-and-masks/alpha-channels-masks-mattes.html",
+      "level": 3,
+      "author": "Adobe"
+    },
+    {
+      "title": "Track Mattes and Traveling Mattes",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/after-effects/desktop/work-with-transparency-and-compositing/work-with-track-mattes-and-traveling-mattes/track-mattes-and-traveling-mattes.html",
+      "level": 3,
+      "author": "Adobe"
+    },
+    {
+      "title": "Ultimate Guide on How to Mask in Premiere Pro in 2025",
+      "type": "Article",
+      "url": "https://borisfx.com/blog/ultimate-guide-on-how-to-mask-in-premiere-pro-2023/",
+      "level": 3,
+      "author": "Boris FX"
+    },
+    {
+      "title": "How to Create/Remove White Background in Premiere Pro: Complete Guide",
+      "type": "Article",
+      "url": "https://borisfx.com/blog/create-remove-white-background-in-premiere-pro/",
+      "level": 3,
+      "author": "Boris FX"
+    },
+    {
+      "title": "4 Creative Ways to Use Premiere Pro Masks (Mask Tracking Tutorial)",
+      "type": "Article",
+      "url": "https://motionarray.com/learn/premiere-pro/premiere-pro-mask-tracking/",
+      "level": 3,
+      "author": "Motion Array"
+    },
+    {
+      "title": "Insider Tips: Using Roto Brush for Rotoscoping in After Effects",
+      "type": "Article",
+      "url": "https://blog.frame.io/2024/06/12/insider-tips-after-effects-roto-brush/",
+      "level": 3,
+      "author": "Frame.io Insider"
+    },
+    {
+      "title": "How to Use Planar Tracker in DaVinci Resolve in 5 Easy Steps",
+      "type": "Article",
+      "url": "https://borisfx.com/blog/how-to-use-planar-tracker-in-davinci-resolve/",
+      "level": 3,
+      "author": "Boris FX"
+    },
+    {
+      "title": "The Basics of DaVinci Resolve Fusion Masks",
+      "type": "Article",
+      "url": "https://blog.motionarray.com/learn/davinci-resolve/davinci-resolve-fusion-masks/",
+      "level": 3,
+      "author": "Motion Array"
+    },
+    {
+      "title": "How to do Motion Tracking in Premiere Pro",
+      "type": "Article",
+      "url": "https://borisfx.com/blog/how-to-do-motion-tracking-in-premiere-pro-boris-fx/",
+      "level": 3,
+      "author": "Boris FX"
+    },
+    {
+      "title": "Using Track Matte in After Effects for Creative Effects",
+      "type": "Article",
+      "url": "https://borisfx.com/blog/using-track-matte-in-after-effects/",
+      "level": 3,
+      "author": "Boris FX"
+    },
+    {
+      "title": "DaVinci Resolve’s New Object Removal Tool — Is It Any Good?",
+      "type": "Article",
+      "url": "https://www.premiumbeat.com/blog/davinci-resolve-object-removal-tool/",
+      "level": 3,
+      "author": "PremiumBeat"
+    },
+    {
+      "title": "Easily remove objects in DaVinci Resolve (disappearing effect)",
+      "type": "Article",
+      "url": "https://motionarray.com/learn/davinci-resolve/remove-objects-in-davinci-resolve/",
+      "level": 3,
+      "author": "Motion Array"
+    },
+    {
+      "title": "Learn to Create 2 Popular Clone Effects in DaVinci Resolve 17",
+      "type": "Article",
+      "url": "https://blog.motionarray.com/learn/davinci-resolve/clone-effects-in-davinci-resolve/",
+      "level": 3,
+      "author": "Motion Array"
+    },
+    {
+      "title": "The Ultimate Guide to Rotoscoping in DaVinci Resolve 17",
+      "type": "Article",
+      "url": "https://motionarray.com/learn/davinci-resolve/davinci-resolve-rotoscoping/",
+      "level": 3,
+      "author": "Motion Array"
+    },
+    {
+      "title": "How to Remove People from Video: 2 Methods for Removing Objects from your Footage",
+      "type": "Article",
+      "url": "https://borisfx.com/blog/how-to-remove-people-from-video-2-methods-boris-fx/",
+      "level": 3,
+      "author": "Boris FX"
+    },
+    {
+      "title": "Green Screen Keying in After Effects in 2025",
+      "type": "Article",
+      "url": "https://borisfx.com/blog/green-screen-keying-in-after-effects/",
+      "level": 3,
+      "author": "Boris FX"
+    },
+    {
+      "title": "Screen Replacement (Screen Tracking) in After Effects",
+      "type": "Article",
+      "url": "https://borisfx.com/blog/screen-replacement-screen-tracking-in-after-effects-borisfx",
+      "level": 3,
+      "author": "Boris FX"
+    },
+    {
+      "title": "How to Blur Faces in Premiere Pro + an AI Alternative",
+      "type": "Article",
+      "url": "https://borisfx.com/blog/how-to-blur-faces-in-premiere-pro-ai-alternative/",
+      "level": 3,
+      "author": "Boris FX"
+    },
+    {
+      "title": "How to Remove Video Background in Premiere Pro: 2 Methods",
+      "type": "Article",
+      "url": "https://borisfx.com/blog/how-to-remove-background-in-premiere-pro-video/",
+      "level": 3,
+      "author": "Boris FX"
+    },
+    {
+      "title": "How to Rotoscope in DaVinci Resolve: 2 Methods for Rotoscoping",
+      "type": "Article",
+      "url": "https://borisfx.com/blog/how-to-rotoscope-in-davinci-resolve/",
+      "level": 3,
+      "author": "Boris FX"
+    },
+    {
+      "title": "What is Rotoscoping in After Effects?",
+      "type": "Article",
+      "url": "https://borisfx.com/blog/what-is-rotoscoping-in-after-effects-in-2023/",
+      "level": 3,
+      "author": "Boris FX"
+    },
+    {
+      "title": "Rotoscoping in Premiere Pro: How to Rotoscope in Premiere with After Effects",
+      "type": "Article",
+      "url": "https://borisfx.com/blog/rotoscoping-in-premiere-pro-using-after-effects/",
+      "level": 3,
+      "author": "Boris FX"
+    },
+    {
+      "title": "Remove White Background in After Effects in 4 Easy Steps",
+      "type": "Article",
+      "url": "https://borisfx.com/blog/remove-white-background-in-after-effects-in-4-steps/",
+      "level": 3,
+      "author": "Boris FX"
+    },
+    {
+      "title": "Remove Tracking Markers from Green Screen: 4 Methods for Removing Tracking Markers",
+      "type": "Article",
+      "url": "https://borisfx.com/blog/remove-tracking-markers-from-green-screen-4-methods/",
+      "level": 3,
+      "author": "Boris FX"
+    },
+    {
+      "title": "How to make a video composite | Premiere",
+      "type": "Course",
+      "url": "https://helpx.adobe.com/ph_fil/premiere-pro/how-to/video-composite.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Learn how to create composites | Premiere",
+      "type": "Course",
+      "url": "https://helpx.adobe.com/ph_fil/premiere-pro/how-to/intro-to-compositing.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Create masks in Lightroom | Lightroom",
+      "type": "Article",
+      "url": "https://helpx.adobe.com/lightroom/mobile/masks-and-selective-adjustments/create-masks.html",
+      "level": 2,
+      "author": "Lightroom"
+    },
+    {
+      "title": "Edit subject, sky, and background in Lightroom | Lightroom",
+      "type": "Article",
+      "url": "https://helpx.adobe.com/lightroom/mobile/apply-quick-actions/edit-subject-sky-and-background-with-quick-actions.html",
+      "level": 2,
+      "author": "Lightroom"
+    },
+    {
+      "title": "Editing Images (mobile) – Home",
+      "type": "Article",
+      "url": "https://support.captureone.com/hc/en-us/articles/11141770256797-Editing-Images-mobile",
+      "level": 2,
+      "author": "Capture One"
+    },
+    {
+      "title": "Clean up, extend, and reframe photos on iPhone - Apple Support",
+      "type": "Article",
+      "url": "https://support.apple.com/guide/iphone/clean-up-extend-and-reframe-photos-xy0grrlxue5w/27/ios/27",
+      "level": 2,
+      "author": "Apple"
+    },
+    {
+      "title": "Video Upscaling Basics using Topaz Video | Topaz Labs",
+      "type": "Article",
+      "url": "https://www.topazlabs.com/learn/topaz-video-upscaling-basics",
+      "level": 2,
+      "author": "Topaz Labs"
+    },
+    {
+      "title": "Select objects with Object select tool | Photoshop",
+      "type": "Article",
+      "url": "https://helpx.adobe.com/photoshop/mobile/edit-images/make-selections/select-objects-with-object-select.html",
+      "level": 2,
+      "author": "Photoshop"
+    },
+    {
+      "title": "AI Masking – Home",
+      "type": "Article",
+      "url": "https://support.captureone.com/hc/en-us/articles/14055231933853-AI-Masking",
+      "level": 2,
+      "author": "Capture One"
+    },
+    {
+      "title": "Expand images with generative AI in Photoshop on mobile. | Photoshop",
+      "type": "Article",
+      "url": "https://helpx.adobe.com/photoshop/mobile/edit-images/retouch-images/expand-images-with-generative-ai.html",
+      "level": 2,
+      "author": "Photoshop"
+    },
+    {
+      "title": "Remove objects with Generative AI in Lightroom | Lightroom",
+      "type": "Article",
+      "url": "https://helpx.adobe.com/lightroom/mobile/heal-clone-and-remove/remove-objects-with-generative-remove.html",
+      "level": 2,
+      "author": "Lightroom"
+    },
+    {
+      "title": "Skin Tone Retouching – Home",
+      "type": "Article",
+      "url": "https://support.captureone.com/hc/en-us/articles/39849323415453-Skin-Tone-Retouching",
+      "level": 2,
+      "author": "Capture One"
+    },
+    {
+      "title": "Use reference images for generative fill in Photoshop | Photoshop",
+      "type": "Article",
+      "url": "https://helpx.adobe.com/photoshop/desktop/create-open-import-images/create-images/use-reference-images-for-consistent-results.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Retouch Faces in Capture One mobile – Home",
+      "type": "Article",
+      "url": "https://support.captureone.com/hc/en-us/articles/30277789058461-Retouch-Faces-in-Capture-One-mobile",
+      "level": 2,
+      "author": "Capture One"
+    },
+    {
+      "title": "Auto-enhance photos in Lightroom on mobile | Lightroom",
+      "type": "Article",
+      "url": "https://helpx.adobe.com/lightroom/mobile/apply-quick-actions/auto-enhance-photos-with-quick-actions.html",
+      "level": 2,
+      "author": "Lightroom"
+    },
+    {
+      "title": "How to add a mask to a photo using AI controls in a few steps   | Lightroom",
+      "type": "Article",
+      "url": "https://helpx.adobe.com/lightroom/web/edit-photos/apply-masks/mask-with-ai.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Learn hot to manage AI Edits | Lightroom",
+      "type": "Article",
+      "url": "https://helpx.adobe.com/lightroom/web/edit-photos/manage-ai-edits.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Expand photo borders in Lightroom on mobile | Lightroom",
+      "type": "Article",
+      "url": "https://helpx.adobe.com/lightroom/mobile/crop-and-transform/expand-photo-borders-with-generative-expand.html",
+      "level": 2,
+      "author": "Lightroom"
+    },
+    {
+      "title": "Use Video Boost on your Pixel phone - Pixel Camera Help",
+      "type": "Article",
+      "url": "https://support.google.com/pixelcamera/answer/14257322?hl=en",
+      "level": 2,
+      "author": "Google Pixel"
+    },
+    {
+      "title": "Remove and restore video backgrounds in Premiere on iPhone | Premiere",
+      "type": "Article",
+      "url": "https://helpx.adobe.com/premiere/mobile/clip-effects-and-fill/remove-and-restore-background.html",
+      "level": 2,
+      "author": "Premiere"
+    },
+    {
+      "title": "Update AI edits in Lightroom | Lightroom",
+      "type": "Article",
+      "url": "https://helpx.adobe.com/lightroom/mobile/manage-ai-edits/update-ai-edits.html",
+      "level": 2,
+      "author": "Lightroom"
+    },
+    {
+      "title": "Combine Masks – Home",
+      "type": "Article",
+      "url": "https://support.captureone.com/hc/en-us/articles/31021514753053-Combine-Masks",
+      "level": 2,
+      "author": "Capture One"
+    },
+    {
+      "title": "Topaz Video Enhancements Part 1: Output Resolution & Video Types | Topaz Labs",
+      "type": "Article",
+      "url": "https://www.topazlabs.com/learn/topaz-video-enhancements-1-output-resolution-video-types",
+      "level": 2,
+      "author": "Авторский учебный материал"
+    },
+    {
+      "title": "Select subjects in images in Photoshop | Photoshop",
+      "type": "Article",
+      "url": "https://helpx.adobe.com/photoshop/desktop/quick-actions/select-subject-in-images.html",
+      "level": 2,
+      "author": "Авторский учебный материал"
+    },
+    {
+      "title": "Enhance fine details in raw images | Lightroom Classic",
+      "type": "Article",
+      "url": "https://helpx.adobe.com/lightroom-classic/desktop/process-and-develop-photos/enhance-details.html",
+      "level": 2,
+      "author": "Авторский учебный материал"
+    },
+    {
+      "title": "How to Denoise Images | Topaz Labs",
+      "type": "Article",
+      "url": "https://www.topazlabs.com/learn/how-to-denoise-images",
+      "level": 2,
+      "author": "Авторский учебный материал"
+    },
+    {
+      "title": "How a Hollywood Poster Artist Retouches with Generative Fill",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7O7KXtKX1Ig",
+      "level": 3,
+      "author": "Photoshop Training Channel"
+    },
+    {
+      "title": "How Pros Retouch and Composite with Generative Fill | Adobe Photoshop",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Ot_h4s1mXas",
+      "level": 3,
+      "author": "Adobe Photoshop"
+    },
+    {
+      "title": "Using Generative Fill to Expand and Refine Your Images",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=97p6j9eAjZE",
+      "level": 3,
+      "author": "Adobe Live"
+    },
+    {
+      "title": "How to Add Text Behind Objects In Premiere Pro 2026 (Object Mask Tool)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=c0ilEBOl6vk",
+      "level": 3,
+      "author": "mattashbee"
+    },
+    {
+      "title": "Hide Text Behind Anything in Premiere With AI | Adobe Video",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=nWmlFsY7Hfw",
+      "level": 3,
+      "author": "Adobe Video"
+    },
+    {
+      "title": "How to Use Generative EXPAND in Photoshop (beta) | Tutorial for Beginners | Adobe Photoshop",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fw7NqOK5ivg",
+      "level": 3,
+      "author": "Adobe Photoshop"
+    },
+    {
+      "title": "How to Use AI Object Mask in Premiere Pro 26 (New Update Tutorial 2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zUb5h9wkv40",
+      "level": 3,
+      "author": "KabeerVerse"
+    },
+    {
+      "title": "Swap Any Background in Premiere With AI, No Green Screen Needed | Adobe Video",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Ht9cTDkaos0",
+      "level": 3,
+      "author": "Adobe Video"
+    },
+    {
+      "title": "Premiere AI Masking: Track + Blur Your Subject in Seconds | Adobe Video",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zHntOMjovEI",
+      "level": 3,
+      "author": "Adobe Video"
+    },
+    {
+      "title": "Avid Online Learning — Media Composer: Working with Color Corrections",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=QSrbT0RklNM",
+      "level": 2,
+      "author": "Avid"
+    },
+    {
+      "title": "How To Use CONTENT-AWARE FILL in Photoshop - ADVANCED Method",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=d-iYe3ZIEb8",
+      "level": 3,
+      "author": "Photoshop Training Channel"
+    },
+    {
+      "title": "Use the Content-Aware Fill Tool in Photoshop to Perfect Your Photos | Adobe Photoshop",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=HQwQNT9VXw8",
+      "level": 3,
+      "author": "Adobe Photoshop"
+    },
+    {
+      "title": "How to Get Rid of Distractions with Content-Aware Fill | Photoshop Icebreakers | Adobe Photoshop",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mKmh6IGE98w",
+      "level": 3,
+      "author": "Adobe Photoshop"
+    },
+    {
+      "title": "Colorize Neural Filter in Photoshop | Photoshop",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=UjompsadPSY",
+      "level": 3,
+      "author": "The Visual Center"
+    },
+    {
+      "title": "Create simple shape masks",
+      "type": "Course",
+      "url": "https://support.apple.com/en-euro/guide/final-cut-pro/ver4ff9b020a/mac",
+      "level": 2,
+      "author": "Apple"
+    },
+    {
+      "title": "Quick Start — Kdenlive 26.12 Manual",
+      "type": "Course",
+      "url": "https://docs.kdenlive.org/en/getting_started/quickstart.html",
+      "level": 2,
+      "author": "Kdenlive"
+    },
+    {
+      "title": "Adjust transitions in the inspector and viewer",
+      "type": "Course",
+      "url": "https://support.apple.com/en-euro/guide/final-cut-pro/vercf3c6b27/mac",
+      "level": 2,
+      "author": "Apple"
+    },
+    {
+      "title": "Learn how to slow down video footage | Premiere",
+      "type": "Course",
+      "url": "https://helpx.adobe.com/ph_fil/premiere-pro/how-to/slow-down-video.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Create closed captions",
+      "type": "Course",
+      "url": "https://support.apple.com/en-euro/guide/final-cut-pro/vere399dab5e/mac",
+      "level": 2,
+      "author": "Apple"
+    },
+    {
+      "title": "How to composite green-screen footage with the Ultra Key effect | Premiere",
+      "type": "Course",
+      "url": "https://helpx.adobe.com/ph_fil/premiere-pro/how-to/composite-ultra-key.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Use the Scene Removal Mask",
+      "type": "Course",
+      "url": "https://support.apple.com/en-euro/guide/final-cut-pro/ver8f4ab60c6/mac",
+      "level": 2,
+      "author": "Apple"
+    },
+    {
+      "title": "Adjust transitions in the timeline",
+      "type": "Course",
+      "url": "https://support.apple.com/en-euro/guide/final-cut-pro/vercf3c662c/mac",
+      "level": 2,
+      "author": "Apple"
+    },
+    {
+      "title": "Adjust and arrange closed captions",
+      "type": "Course",
+      "url": "https://support.apple.com/en-euro/guide/final-cut-pro/verf8d5b6e49/mac",
+      "level": 2,
+      "author": "Apple"
+    },
+    {
+      "title": "Use the Color Board effect",
+      "type": "Course",
+      "url": "https://support.apple.com/en-euro/guide/final-cut-pro/ver45fa311f/mac",
+      "level": 2,
+      "author": "Apple"
+    },
+    {
+      "title": "Create custom roles",
+      "type": "Course",
+      "url": "https://support.apple.com/en-euro/guide/final-cut-pro/verdbd5fbb/mac",
+      "level": 2,
+      "author": "Apple"
+    },
+    {
+      "title": "Use wide-gamut HDR color processing",
+      "type": "Course",
+      "url": "https://support.apple.com/en-euro/guide/final-cut-pro/ver1cd9629a5/mac",
+      "level": 2,
+      "author": "Apple"
+    },
+    {
+      "title": "Kdenlive | Paper Cutout Transition Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Fh1xhOzfjBE",
+      "level": 2,
+      "author": "Mint Visual"
+    },
+    {
+      "title": "Picture in Picture with Crop - Kdenlive Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=E4wAZUXFJnA",
+      "level": 2,
+      "author": "Nuxttux Creative Studio"
+    },
+    {
+      "title": "Use the Color Adjustments effect",
+      "type": "Course",
+      "url": "https://support.apple.com/en-euro/guide/final-cut-pro/ver21fdaa1d9/mac",
+      "level": 2,
+      "author": "Apple"
+    },
+    {
+      "title": "Avid Online Learning — Media Composer: Customizing Interface Settings",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=nJ8sB5rJjQM",
+      "level": 2,
+      "author": "Avid"
+    },
+    {
+      "title": "Secondary Color Selection - Kdenlive Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-KgdKX4UVew",
+      "level": 2,
+      "author": "Nuxttux Creative Studio"
+    },
+    {
+      "title": "Create complex masks",
+      "type": "Course",
+      "url": "https://support.apple.com/en-euro/guide/final-cut-pro/verdf1d2b15a/mac",
+      "level": 2,
+      "author": "Apple"
+    },
+    {
+      "title": "Avid Online Learning — Media Composer Power Editing Tips",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=b2jmn-8EV-g",
+      "level": 2,
+      "author": "Avid"
+    },
+    {
+      "title": "Keyframe color corrections",
+      "type": "Course",
+      "url": "https://support.apple.com/en-euro/guide/final-cut-pro/vere6ff000b0/mac",
+      "level": 2,
+      "author": "Apple"
+    },
+    {
+      "title": "Avid Online Learning — Media Composer: Audio efficiency tips",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8lhM2OOGkJE",
+      "level": 2,
+      "author": "Avid"
+    },
+    {
+      "title": "Use custom LUT effects to color correct ProRes RAW video",
+      "type": "Course",
+      "url": "https://support.apple.com/en-euro/guide/final-cut-pro/ver572cacef4/mac",
+      "level": 2,
+      "author": "Apple"
+    },
+    {
+      "title": "Avid Online Learning — Media Composer: Multicamera Workflow",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7N1j81KYm6c",
+      "level": 2,
+      "author": "Avid"
+    },
+    {
+      "title": "Use built-in camera LUTs to color correct ProRes RAW video",
+      "type": "Course",
+      "url": "https://support.apple.com/en-euro/guide/final-cut-pro/ver5d55de8fd/mac",
+      "level": 2,
+      "author": "Apple"
+    },
+    {
+      "title": "Use the Hue/Saturation Curves effect",
+      "type": "Course",
+      "url": "https://support.apple.com/en-euro/guide/final-cut-pro/ver463347c6b/mac",
+      "level": 2,
+      "author": "Apple"
+    },
+    {
+      "title": "Adjust object tracking",
+      "type": "Course",
+      "url": "https://support.apple.com/en-euro/guide/final-cut-pro/verad02b7ceb/mac",
+      "level": 2,
+      "author": "Apple"
+    },
+    {
+      "title": "Edit Magnetic Masks",
+      "type": "Course",
+      "url": "https://support.apple.com/en-euro/guide/final-cut-pro/ver43e886e74/mac",
+      "level": 2,
+      "author": "Apple"
+    },
+    {
+      "title": "Use the Luma Keyer effect",
+      "type": "Course",
+      "url": "https://support.apple.com/en-euro/guide/final-cut-pro/ver40b0028e/mac",
+      "level": 2,
+      "author": "Apple"
+    },
+    {
+      "title": "Use the Green Screen Keyer effect",
+      "type": "Course",
+      "url": "https://support.apple.com/en-euro/guide/final-cut-pro/ver40b003bc/mac",
+      "level": 2,
+      "author": "Apple"
+    },
+    {
+      "title": "Create variable speed effects",
+      "type": "Course",
+      "url": "https://support.apple.com/en-euro/guide/final-cut-pro/ver95783cbbc/mac",
+      "level": 2,
+      "author": "Apple"
+    },
+    {
+      "title": "Adjust effect curves",
+      "type": "Course",
+      "url": "https://support.apple.com/en-euro/guide/final-cut-pro/ver8e3f1f04/mac",
+      "level": 2,
+      "author": "Apple"
+    },
+    {
+      "title": "Create multilingual closed captions",
+      "type": "Course",
+      "url": "https://support.apple.com/en-euro/guide/final-cut-pro/verac5c93e0f/mac",
+      "level": 2,
+      "author": "Apple"
+    },
+    {
+      "title": "Adjust audio effects",
+      "type": "Course",
+      "url": "https://support.apple.com/en-euro/guide/final-cut-pro/verb71ca9ce/mac",
+      "level": 2,
+      "author": "Apple"
+    },
+    {
+      "title": "Change clip speed",
+      "type": "Course",
+      "url": "https://support.apple.com/en-euro/guide/final-cut-pro/ver40b00150/mac",
+      "level": 2,
+      "author": "Apple"
+    },
+    {
+      "title": "Create multicam clips",
+      "type": "Course",
+      "url": "https://support.apple.com/en-euro/guide/final-cut-pro/ver23c764f1/mac",
+      "level": 2,
+      "author": "Apple"
+    },
+    {
+      "title": "Edit compound clips",
+      "type": "Course",
+      "url": "https://support.apple.com/en-euro/guide/final-cut-pro/verca9e8672/mac",
+      "level": 2,
+      "author": "Apple"
+    },
+    {
+      "title": "Create compound clips",
+      "type": "Course",
+      "url": "https://support.apple.com/en-euro/guide/final-cut-pro/verca9e8d33/mac",
+      "level": 2,
+      "author": "Apple"
+    },
+    {
+      "title": "Work with audio roles in compound clips",
+      "type": "Course",
+      "url": "https://support.apple.com/en-euro/guide/final-cut-pro/ver2adbd7173/mac",
+      "level": 2,
+      "author": "Apple"
+    },
+    {
+      "title": "Work with built-in effects",
+      "type": "Course",
+      "url": "https://support.apple.com/en-euro/guide/final-cut-pro/verfc8a4bdc/mac",
+      "level": 2,
+      "author": "Apple"
+    },
+    {
+      "title": "Keyframe audio effects",
+      "type": "Course",
+      "url": "https://support.apple.com/en-euro/guide/final-cut-pro/ver717f5914/mac",
+      "level": 2,
+      "author": "Apple"
+    },
+    {
+      "title": "Create panoramic images with Photomerge",
+      "type": "Article",
+      "url": "https://helpx.adobe.com/photoshop/desktop/repair-retouch/clean-restore-images/create-panoramic-images-with-photomerge.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Paint selections with Quick Selection tool in Photoshop | Photoshop",
+      "type": "Article",
+      "url": "https://helpx.adobe.com/photoshop/desktop/make-selections/automatic-color-based-selections/paint-a-selection-with-quick-selection-tool.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Adjust color with RGB curves in Premiere | Premiere",
+      "type": "Article",
+      "url": "https://helpx.adobe.com/premiere/desktop/correct-color/adjust-and-grade-color/correct-color-using-rgb-curves.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Adjust image shadows and highlights",
+      "type": "Article",
+      "url": "https://helpx.adobe.com/photoshop/desktop/repair-retouch/adjust-light-tone/adjust-shadow-and-highlight-detail.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Adjust sample source overlay in Photoshop | Photoshop",
+      "type": "Article",
+      "url": "https://helpx.adobe.com/photoshop/desktop/repair-retouch/heal-clone/adjust-the-sample-source-overlay-options.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Isolated adjustments using masks",
+      "type": "Article",
+      "url": "https://helpx.adobe.com/premiere/desktop/correct-color/adjust-and-grade-color/isolated-adjustments-using-masks.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Correct color using HSL Secondary Controls",
+      "type": "Article",
+      "url": "https://helpx.adobe.com/premiere/desktop/correct-color/adjust-and-grade-color/correct-color-using-hsl-secondary-controls.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Get Started Fast with Avid Media Composer—Episode 1",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=LLAsHnUMxlc",
+      "level": 2,
+      "author": "Avid"
+    },
+    {
+      "title": "Get Started Fast with Avid Media Composer—Episode 3",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=BaCmCJPcveI",
+      "level": 2,
+      "author": "Avid"
+    },
+    {
+      "title": "Survival Guide ‒ Media Composer® Multicam Editing ‒ Avid®",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=P3kVu28ffPs",
+      "level": 2,
+      "author": "Avid"
+    },
+    {
+      "title": "Create vignettes using Lumetri Color",
+      "type": "Article",
+      "url": "https://helpx.adobe.com/premiere/desktop/add-video-effects/commonly-used-effects/create-vignettes-using-lumetri-color.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Select color range in Photoshop | Photoshop",
+      "type": "Article",
+      "url": "https://helpx.adobe.com/photoshop/desktop/make-selections/freehand-selections/select-a-color-range-in-photoshop.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Select areas by color with Magic Wand in Photoshop | Photoshop",
+      "type": "Article",
+      "url": "https://helpx.adobe.com/photoshop/desktop/make-selections/automatic-color-based-selections/select-areas-by-color-with-the-magic-wand-tool.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Repair image areas with Patch tool in Photoshop | Photoshop",
+      "type": "Article",
+      "url": "https://helpx.adobe.com/photoshop/desktop/repair-retouch/clean-restore-images/repair-a-selected-area-with-the-patch-tool.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Remove red eye in photos with Photoshop | Photoshop",
+      "type": "Article",
+      "url": "https://helpx.adobe.com/photoshop/desktop/repair-retouch/clean-restore-images/remove-red-eye-in-flash-photos.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Intro to adding clips",
+      "type": "Course",
+      "url": "https://support.apple.com/en-euro/guide/final-cut-pro/ver15f852e7/mac",
+      "level": 2,
+      "author": "Apple"
+    },
+    {
+      "title": "Trimming and Assembling Clips in Studio",
+      "type": "Docs",
+      "url": "https://help.runwayml.com/hc/en-us/articles/52685547867667-Trimming-and-Assembling-Clips-in-Studio",
+      "level": 2,
+      "author": "Runway"
+    },
+    {
+      "title": "Expanding a video's aspect ratio with Edit Studio",
+      "type": "Docs",
+      "url": "https://help.runwayml.com/hc/en-us/articles/52264567609363-Expanding-a-video-s-aspect-ratio-with-Edit-Studio",
+      "level": 2,
+      "author": "Runway"
+    },
+    {
+      "title": "Using the Runway Plugin in DaVinci Resolve",
+      "type": "Docs",
+      "url": "https://help.runwayml.com/hc/en-us/articles/55546439725715-Using-the-Runway-Plugin-in-DaVinci-Resolve",
+      "level": 2,
+      "author": "Runway"
+    },
+    {
+      "title": "Editing images with Seedream 5.0 Layers",
+      "type": "Docs",
+      "url": "https://help.runwayml.com/hc/en-us/articles/54653749389971-Editing-images-with-Seedream-5-0-Layers",
+      "level": 2,
+      "author": "Runway"
+    },
+    {
+      "title": "Editing images with Nano Banana 3 Layers and Upscale",
+      "type": "Docs",
+      "url": "https://help.runwayml.com/hc/en-us/articles/58425340294291-Editing-images-with-Nano-Banana-3-Layers-and-Upscale",
+      "level": 2,
+      "author": "Runway"
+    },
+    {
+      "title": "Vary Image",
+      "type": "Docs",
+      "url": "https://help.runwayml.com/hc/en-us/articles/50984866197523-Vary-Image",
+      "level": 2,
+      "author": "Runway"
+    },
+    {
+      "title": "Shotcut Tutorial: Film Restoration",
+      "type": "Video",
+      "url": "https://youtu.be/r3gCM6QNzFY",
+      "level": 2,
+      "author": "Shotcut"
+    },
+    {
+      "title": "Testing Shotcut's new Mask: Draw filter",
+      "type": "Video",
+      "url": "https://youtu.be/N4SQlOceFbI",
+      "level": 2,
+      "author": "MusicalBox Bits & Pieces"
+    },
+    {
+      "title": "Shotcut Tutorial: Track Filters",
+      "type": "Video",
+      "url": "https://youtu.be/siyPPFCQzFY",
+      "level": 2,
+      "author": "Shotcut"
+    },
+    {
+      "title": "Shotcut Tutorial: Normalize and Stabilize",
+      "type": "Video",
+      "url": "https://youtu.be/C3v-jYJJfuM",
+      "level": 2,
+      "author": "Shotcut"
+    },
+    {
+      "title": "Shotcut Tutorial: Including 2D Animations",
+      "type": "Video",
+      "url": "https://youtu.be/Z2mRSpS3WWs",
+      "level": 2,
+      "author": "Shotcut"
+    },
+    {
+      "title": "Add audio and music to a video project | Premiere",
+      "type": "Course",
+      "url": "https://helpx.adobe.com/ph_fil/premiere-pro/how-to/add-music-sound-video-project.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "How to trim and shorten video clips | Premiere",
+      "type": "Course",
+      "url": "https://helpx.adobe.com/ph_fil/premiere-pro/how-to/trim-video-clips.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "How to create an audio mix | Premiere",
+      "type": "Course",
+      "url": "https://helpx.adobe.com/ph_fil/premiere-pro/how-to/create-audio-mix.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Record a voice over and enhance audio | Premiere",
+      "type": "Course",
+      "url": "https://helpx.adobe.com/ph_fil/premiere-pro/how-to/work-with-audio-voice-over.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "How to adjust and apply color effects across clips | Premiere",
+      "type": "Course",
+      "url": "https://helpx.adobe.com/ph_fil/premiere-pro/how-to/adjust-apply-color-effects-clips.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Final Cut Pro workflow",
+      "type": "Course",
+      "url": "https://support.apple.com/en-euro/guide/final-cut-pro/ver4340898f/mac",
+      "level": 2,
+      "author": "Apple"
+    },
+    {
+      "title": "Editing Surround Sound with Kdenlive",
+      "type": "Course",
+      "url": "https://docs.kdenlive.org/en/tips_and_tricks/how-tos/surround_sound.html",
+      "level": 2,
+      "author": "Kdenlive"
+    },
+    {
+      "title": "Multicam editing workflow",
+      "type": "Course",
+      "url": "https://support.apple.com/en-euro/guide/final-cut-pro/ver10e087fd/mac",
+      "level": 2,
+      "author": "Apple"
+    },
+    {
+      "title": "Lift/Gamma/Gain (LGG)",
+      "type": "Course",
+      "url": "https://docs.kdenlive.org/en/tips_and_tricks/how-tos/lift_gamma_gain.html",
+      "level": 2,
+      "author": "Kdenlive"
+    },
+    {
+      "title": "White Balance - An Important Tool",
+      "type": "Course",
+      "url": "https://docs.kdenlive.org/en/tips_and_tricks/how-tos/tutorial-white_balance_lms.html",
+      "level": 2,
+      "author": "Kdenlive"
+    },
+    {
+      "title": "Three-point edit examples",
+      "type": "Course",
+      "url": "https://support.apple.com/en-euro/guide/final-cut-pro/ver549f253e/mac",
+      "level": 2,
+      "author": "Apple"
+    },
+    {
+      "title": "Multichannel audio editing examples",
+      "type": "Course",
+      "url": "https://support.apple.com/en-euro/guide/final-cut-pro/verdcd16ec/mac",
+      "level": 2,
+      "author": "Apple"
+    },
+    {
+      "title": "Multicam editing tips",
+      "type": "Course",
+      "url": "https://support.apple.com/en-euro/guide/final-cut-pro/verb1160b2d/mac",
+      "level": 2,
+      "author": "Apple"
+    },
+    {
+      "title": "Manual color correction workflow",
+      "type": "Course",
+      "url": "https://support.apple.com/en-euro/guide/final-cut-pro/ver9670f9c21/mac",
+      "level": 2,
+      "author": "Apple"
+    },
+    {
+      "title": "Intro to three-point editing",
+      "type": "Course",
+      "url": "https://support.apple.com/en-euro/guide/final-cut-pro/ver549f2208/mac",
+      "level": 2,
+      "author": "Apple"
+    },
+    {
+      "title": "Use the Color Wheels effect",
+      "type": "Course",
+      "url": "https://support.apple.com/en-euro/guide/final-cut-pro/verd5e1fdffd/mac",
+      "level": 2,
+      "author": "Apple"
+    },
+    {
+      "title": "Use the Color Curves effect",
+      "type": "Course",
+      "url": "https://support.apple.com/en-euro/guide/final-cut-pro/verf87ca7b62/mac",
+      "level": 2,
+      "author": "Apple"
+    },
+    {
+      "title": "Color correct ProRes RAW video directly without LUTs",
+      "type": "Course",
+      "url": "https://support.apple.com/en-euro/guide/final-cut-pro/ver0f06b3329/mac",
+      "level": 2,
+      "author": "Apple"
+    },
+    {
+      "title": "Edit multicam clips",
+      "type": "Course",
+      "url": "https://support.apple.com/en-euro/guide/final-cut-pro/ver23c76d65/mac",
+      "level": 2,
+      "author": "Apple"
+    },
+    {
+      "title": "Animate a mask with keyframes",
+      "type": "Course",
+      "url": "https://support.apple.com/en-euro/guide/final-cut-pro/vercef2b6821/mac",
+      "level": 2,
+      "author": "Apple"
+    },
+    {
+      "title": "Mask all objects in a layer",
+      "type": "Article",
+      "url": "https://helpx.adobe.com/photoshop/desktop/make-selections/automatic-color-based-selections/mask-all-objects-in-a-layer.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Adjust Content-Aware Fill settings",
+      "type": "Article",
+      "url": "https://helpx.adobe.com/photoshop/desktop/repair-retouch/remove-objects-fill-space/adjust-content-aware-fill-settings.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Improve Select Subject and Remove Background in Photoshop | Photoshop",
+      "type": "Article",
+      "url": "https://helpx.adobe.com/photoshop/desktop/make-selections/automatic-color-based-selections/improved-select-subject-and-remove-background-results.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Remove wires, people, and distractions in Photoshop | Photoshop",
+      "type": "Article",
+      "url": "https://helpx.adobe.com/photoshop/desktop/repair-retouch/remove-objects-fill-space/remove-wires-people-distractions.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Use Content-Aware Move tool in Photoshop on desktop | Photoshop",
+      "type": "Article",
+      "url": "https://helpx.adobe.com/photoshop/desktop/repair-retouch/remove-objects-fill-space/use-the-content-aware-move-tool.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Remove ambient effects",
+      "type": "Article",
+      "url": "https://helpx.adobe.com/photoshop/desktop/repair-retouch/remove-objects-fill-space/remove-ambient-effects.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Retouch images with Clone Stamp tool in Photoshop | Photoshop",
+      "type": "Article",
+      "url": "https://helpx.adobe.com/photoshop/desktop/repair-retouch/heal-clone/retouch-images-with-the-clone-stamp-tool.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Remove spots with Spot Healing Brush in Photoshop on desktop | Photoshop",
+      "type": "Article",
+      "url": "https://helpx.adobe.com/photoshop/desktop/repair-retouch/clean-restore-images/remove-small-spots-with-the-spot-healing-brush.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Apply effects to existing unassigned masks in Premiere",
+      "type": "Article",
+      "url": "https://helpx.adobe.com/premiere/desktop/add-video-effects/work-with-masks/apply-effects-to-existing-unassigned-masks.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Adjust mask properties",
+      "type": "Article",
+      "url": "https://helpx.adobe.com/premiere/desktop/add-video-effects/work-with-masks/adjust-mask-properties.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Mask tracking tools in Premiere",
+      "type": "Article",
+      "url": "https://helpx.adobe.com/premiere/desktop/add-video-effects/work-with-masks/mask-tracking-tools.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Adjust masks at the clip or frame level (beta)",
+      "type": "Article",
+      "url": "https://helpx.adobe.com/premiere/desktop/add-video-effects/work-with-masks/adjust-masks-at-the-clip-or-frame-level.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Track masks",
+      "type": "Article",
+      "url": "https://helpx.adobe.com/premiere/desktop/add-video-effects/work-with-masks/track-masks.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Apply Sharp and Smooth modes in Object Masking",
+      "type": "Article",
+      "url": "https://helpx.adobe.com/premiere/desktop/add-video-effects/work-with-masks/apply-sharp-and-smooth-modes-in-object-masking.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Create sequences with Paper Edit in Premiere | Premiere",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/premiere/desktop/edit-projects/edit-video-using-text-based-editing/create-a-sequence-with-paper-edit.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Arrange and adjust clips for short videos | Firefly",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/firefly/web/work-with-audio-and-video/work-with-video/arrange-and-edit-clips.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Replace backgrounds with Generate Background in Photoshop | Photoshop",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/photoshop/desktop/repair-retouch/remove-objects-fill-space/replace-background-with-generate-background.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Remove objects with Content-Aware Fill in Photoshop | Photoshop",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/photoshop/desktop/repair-retouch/remove-objects-fill-space/remove-objects-with-content-aware-fill.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Manage scenes and shots",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/firefly/web/work-with-audio-and-video/work-with-video/manage-scenes-and-shots.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Work with Shot editor",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/firefly/web/work-with-audio-and-video/work-with-video/work-with-shot-editor.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Show pauses in transcript",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/firefly/web/firefly-video-editor/work-with-transcript/show-pauses-in-transcript.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Assign speaker using the transcript",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/firefly/web/firefly-video-editor/work-with-transcript/assign-speaker-using-the-transcript.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Generate and edit images with custom models",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/firefly/web/custom-models/get-started-with-custom-models/generate-and-edit-images-with-custom-models.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Use generative remove",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/firefly/web/work-with-images/edit-images/generative-remove.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Modify videos by editing frames",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/firefly/web/work-with-audio-and-video/work-with-video/modify-videos-by-editing-frames.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Modify and reuse generated images",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/firefly/web/work-with-images/generate-images/modify-generated-images.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Edit videos using text prompts",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/firefly/web/create-mood-boards/firefly-boards/edit-videos-using-text-prompts.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Edit images with inline editing tools",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/firefly/web/firefly-ai-assistant/edit-images-with-inline-editing-tools.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Edit video using generated transcript",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/firefly/web/firefly-video-editor/work-with-transcript/edit-video-using-generated-transcript.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Restyle images",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/firefly/web/work-with-images/edit-images/use-precision-flow.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Upscale and enhance image quality",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/firefly/web/work-with-images/edit-images/upscale-images.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Remove background from images",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/firefly/web/work-with-images/edit-images/remove-background.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Remove facial blemishes from images",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/firefly/web/work-with-images/edit-images/remove-skin-blemishes-from-images.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Upscale videos",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/firefly/web/work-with-audio-and-video/work-with-video/upscale-videos.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "High-Quality Compositing with Generative Fill? - Photoshop Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7DX2-ivqJb4",
+      "level": 3,
+      "author": "PiXimperfect"
+    },
+    {
+      "title": "Creating with Edit Studio",
+      "type": "Course",
+      "url": "https://help.runwayml.com/hc/en-us/articles/51683104370451-Creating-with-Edit-Studio",
+      "level": 2,
+      "author": "Runway"
+    },
+    {
+      "title": "FFmpeg CRF: Constant Rate Factor Explained — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/ffmpegcrf/",
+      "level": 2,
+      "author": "Shotstack"
+    },
+    {
+      "title": "Use FFmpeg to crop videos — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/crop-resize-videos-ffmpeg/",
+      "level": 2,
+      "author": "Shotstack"
+    },
+    {
+      "title": "Batch convert videos using FFmpeg — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/ffmpeg-batch-convert/",
+      "level": 2,
+      "author": "Shotstack"
+    },
+    {
+      "title": "How to extract frames from a video? — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/extract-frames-from-video/",
+      "level": 2,
+      "author": "Shotstack"
+    },
+    {
+      "title": "How to trim a video using FFmpeg — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/use-ffmpeg-to-trim-video/",
+      "level": 2,
+      "author": "Shotstack"
+    },
+    {
+      "title": "FFmpeg: Rotate video guide — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/rotate-videos-using-ffmpeg/",
+      "level": 2,
+      "author": "Shotstack"
+    },
+    {
+      "title": "FFmpeg concat: How to merge videos — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/use-ffmpeg-to-concatenate-video/",
+      "level": 2,
+      "author": "Shotstack"
     }
   ]
 }

@@ -2155,6 +2155,1350 @@
       "url": "https://schoolofmotion.com/blog/midi-controlled-animation-after-effects-part-2",
       "author": "School of Motion",
       "level": 2
+    },
+    {
+      "title": "Frame-by-Frame Animation: From Sketch to Post-Production",
+      "type": "Course",
+      "url": "https://motiondesign.school/blog/breakdown-of-frame-by-frame-animation/",
+      "level": 2,
+      "author": "Motion Design School"
+    },
+    {
+      "title": "Eye Rig in After Effects with Shape Layers",
+      "type": "Article",
+      "url": "https://motiondesign.school/blog/eye-rig-with-shape-layers/",
+      "level": 2,
+      "author": "Motion Design School"
+    },
+    {
+      "title": "Common 2D Character Animation Mistakes to Avoid",
+      "type": "Article",
+      "url": "https://schoolofmotion.com/blog/new-to-2d-character-animation-here-are-the-most-common-mistakes-and-how-to-avoid-them",
+      "level": 2,
+      "author": "School of Motion"
+    },
+    {
+      "title": "How to Add Squash and Stretch to Animations More Efficiently",
+      "type": "Article",
+      "url": "https://schoolofmotion.com/blog/how-to-squash-and-stretch-animations-more-efficiently",
+      "level": 2,
+      "author": "School of Motion"
+    },
+    {
+      "title": "Applying Easy Ease to Create Realistic Motion",
+      "type": "Article",
+      "url": "https://www.jamesbushman.com/intro-to-motion-graphics/60-2/",
+      "level": 2,
+      "author": "James Bushman Teaches"
+    },
+    {
+      "title": "Apply and control speed changes in After Effects | After Effects",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/after-effects/desktop/animate-in-after-effects/speed-between-keyframes/speed.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Understanding the Principles of Anticipation",
+      "type": "Article",
+      "url": "https://schoolofmotion.com/blog/understanding-the-principles-of-anticipation",
+      "level": 2,
+      "author": "School of Motion"
+    },
+    {
+      "title": "Animation Principle: Master Natural Movements with Follow Through",
+      "type": "Article",
+      "url": "https://schoolofmotion.com/blog/follow-through-tutorial",
+      "level": 2,
+      "author": "School of Motion"
+    },
+    {
+      "title": "Wave Warp Effect in After Effects",
+      "type": "Article",
+      "url": "https://motiondesign.school/blog/wave-warp-effect-in-after-effects",
+      "level": 2,
+      "author": "Motion Design School"
+    },
+    {
+      "title": "How to Use Masks in After Effects",
+      "type": "Article",
+      "url": "https://schoolofmotion.com/blog/how-to-use-masks-in-after-effects",
+      "level": 2,
+      "author": "School of Motion"
+    },
+    {
+      "title": "How to Create a Glitch Effect in After Effects",
+      "type": "Article",
+      "url": "https://schoolofmotion.com/blog/how-to-create-a-glitch-effect-in-after-effects",
+      "level": 2,
+      "author": "School of Motion"
+    },
+    {
+      "title": "How to Use Track Mattes in After Effects",
+      "type": "Article",
+      "url": "https://schoolofmotion.com/blog/how-to-use-track-mattes-after-effects",
+      "level": 2,
+      "author": "School of Motion"
+    },
+    {
+      "title": "Client Wants a Character? Here’s a Fast way to do it in After Effects",
+      "type": "Article",
+      "url": "https://schoolofmotion.com/blog/quick-character-after-effects",
+      "level": 2,
+      "author": "School of Motion"
+    },
+    {
+      "title": "A Guide to Precomposing in After Effects",
+      "type": "Article",
+      "url": "https://schoolofmotion.com/blog/precomposing-in-after-effects",
+      "level": 2,
+      "author": "School of Motion"
+    },
+    {
+      "title": "How to Move the Anchor Point in After Effects",
+      "type": "Article",
+      "url": "https://schoolofmotion.com/blog/anchor-point-in-after-effects",
+      "level": 2,
+      "author": "School of Motion"
+    },
+    {
+      "title": "Screen Replacement in After Effects: A How To",
+      "type": "Article",
+      "url": "https://schoolofmotion.com/blog/screen-replacement-after-effects-how-to",
+      "level": 2,
+      "author": "School of Motion"
+    },
+    {
+      "title": "Tracking and stabilization motion workflows in After Effects | After Effects",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/after-effects/desktop/animate-in-after-effects/track-motion/tracking-stabilizing-motion-cs5.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Using the After Effects Mask Tracker | After Effects",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/after-effects/desktop/animate-in-after-effects/track-mask/rigid-mask-tracking.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "How to Make Shape Layers in Adobe After Effects  | Motion Graphics Tutorial with C.M. de la Vega",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=YDsMnxvZkHk",
+      "level": 2,
+      "author": "Adobe Video"
+    },
+    {
+      "title": "Learn From the Pros | Working With KeyFrames - Evan Abrams | Adobe Creative Cloud",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=caClwVxmqeE",
+      "level": 2,
+      "author": "Adobe Creative Cloud"
+    },
+    {
+      "title": "Create Keyframe Animations in After Effects | Adobe Creative Cloud",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=sYlzk7rfn0w",
+      "level": 2,
+      "author": "Adobe Creative Cloud"
+    },
+    {
+      "title": "Use Shape Layers & Easing to Create a Complex Wave Animation | Intro to Animation & After Effects",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=MySjLD2Lu1g",
+      "level": 2,
+      "author": "School of Motion"
+    },
+    {
+      "title": "How to Add Squash and Stretch to After Effects Animations...Efficiently!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=LE87fcprUqY",
+      "level": 2,
+      "author": "School of Motion"
+    },
+    {
+      "title": "Movie Rating: Vector Layouts & the Graph Editor",
+      "type": "Article",
+      "url": "https://blog.nobledesktop.com/learn/after-effects/movie-rating-vector-layouts-the-graph-editor",
+      "level": 2,
+      "author": "Noble Desktop"
+    },
+    {
+      "title": "After Effects Graph Editor: How to Make Animation Feel Smooth",
+      "type": "Article",
+      "url": "https://motionist.studio/post/after-effects-graph-editor/",
+      "level": 2,
+      "author": "Motionist"
+    },
+    {
+      "title": "Tutorial: Illustrator to After Effects Field Manual",
+      "type": "Article",
+      "url": "https://schoolofmotion.com/blog/illustrator-to-after-effects",
+      "level": 2,
+      "author": "School of Motion"
+    },
+    {
+      "title": "Learn the quickest ways to create a  typewriter effect in After Effects",
+      "type": "Article",
+      "url": "https://blog.motionarray.com/learn/after-effects/after-effects-typewriter-effects/",
+      "level": 2,
+      "author": "Motion Array"
+    },
+    {
+      "title": "Animating text",
+      "type": "Article",
+      "url": "https://helpx.adobe.com/after-effects/desktop/animating-text/text-animation/animating-text.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Working with Variable Font Axes",
+      "type": "Article",
+      "url": "https://helpx.adobe.com/after-effects/desktop/variable-font-axes/work-with-variable-font-axes/working-with-variable-font-axes.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "How to Create Automatic Follow Through in After Effects",
+      "type": "Article",
+      "url": "https://schoolofmotion.com/blog/automatic-follow-through-after-effects",
+      "level": 2,
+      "author": "School of Motion"
+    },
+    {
+      "title": "Pose to Pose Character Animation in After Effects",
+      "type": "Article",
+      "url": "https://schoolofmotion.com/blog/pose-to-pose-character-animation-after-effects",
+      "level": 2,
+      "author": "School of Motion"
+    },
+    {
+      "title": "Intro to Expression Rigs in After Effects",
+      "type": "Article",
+      "url": "https://schoolofmotion.com/blog/intro-to-expression-rigs-in-after-effects",
+      "level": 2,
+      "author": "School of Motion"
+    },
+    {
+      "title": "How to Animate Impossible Shapes in After Effects",
+      "type": "Article",
+      "url": "https://schoolofmotion.com/blog/animate-advanced-impossible-shapes-after-effects",
+      "level": 2,
+      "author": "School of Motion"
+    },
+    {
+      "title": "Easy Animated Trails with Expressions",
+      "type": "Article",
+      "url": "https://schoolofmotion.com/blog/animated-trails-expressions-after-effects",
+      "level": 2,
+      "author": "School of Motion"
+    },
+    {
+      "title": "Animation 101: Follow-Through in After Effects",
+      "type": "Article",
+      "url": "https://schoolofmotion.com/blog/animation-tricks-follow-through-after-effects",
+      "level": 2,
+      "author": "School of Motion"
+    },
+    {
+      "title": "How to Set Keyframes in After Effects",
+      "type": "Article",
+      "url": "https://schoolofmotion.com/blog/how-to-set-keyframes-after-effects",
+      "level": 2,
+      "author": "School of Motion"
+    },
+    {
+      "title": "Learn How to Merge 2D Cel-Style Animation with Your Cinema 4D Renders",
+      "type": "Article",
+      "url": "https://schoolofmotion.com/blog/2d-3d-cel-animation-animate-c4d-after-effects",
+      "level": 2,
+      "author": "School of Motion"
+    },
+    {
+      "title": "After Effects 101: Basic Keyframe Types",
+      "type": "Article",
+      "url": "https://schoolofmotion.com/blog/after-effects-keyframe-types",
+      "level": 2,
+      "author": "School of Motion"
+    },
+    {
+      "title": "Illustrating and Animating Characters With After Effects and Procreate",
+      "type": "Article",
+      "url": "https://schoolofmotion.com/blog/illustrating-animating-characters-after-effects-procreate",
+      "level": 2,
+      "author": "School of Motion"
+    },
+    {
+      "title": "Facial Rigging Techniques in After Effects",
+      "type": "Article",
+      "url": "https://schoolofmotion.com/blog/facial-rigging-after-effects",
+      "level": 2,
+      "author": "School of Motion"
+    },
+    {
+      "title": "Mastering Text Animation with Expression Controllers in After Effects",
+      "type": "Article",
+      "url": "https://schoolofmotion.com/blog/mastering-text-animation-expression-controllers-after-effects",
+      "level": 2,
+      "author": "School of Motion"
+    },
+    {
+      "title": "Getting Started with Wave and Taper in After Effects",
+      "type": "Article",
+      "url": "https://schoolofmotion.com/blog/wavy-tapered-strokes-after-effects",
+      "level": 2,
+      "author": "School of Motion"
+    },
+    {
+      "title": "Creatively Using Text Animators in After Effects",
+      "type": "Article",
+      "url": "https://schoolofmotion.com/blog/after-effects-text-animator-tapered-stroke",
+      "level": 2,
+      "author": "School of Motion"
+    },
+    {
+      "title": "Amazing Expressions in After Effects",
+      "type": "Article",
+      "url": "https://schoolofmotion.com/blog/amazing-expressions-in-after-effects",
+      "level": 2,
+      "author": "School of Motion"
+    },
+    {
+      "title": "3 Easy Ways to Create 3D Text in After Effects",
+      "type": "Article",
+      "url": "https://schoolofmotion.com/blog/3-easy-ways-to-create-3d-text-in-after-effects",
+      "level": 2,
+      "author": "School of Motion"
+    },
+    {
+      "title": "How to Use the Random Expression in After Effects",
+      "type": "Article",
+      "url": "https://schoolofmotion.com/blog/random-expression-after-effects",
+      "level": 2,
+      "author": "School of Motion"
+    },
+    {
+      "title": "Anchor Point Expressions in After Effects",
+      "type": "Article",
+      "url": "https://schoolofmotion.com/blog/anchor-point-expressions-in-after-effects",
+      "level": 2,
+      "author": "School of Motion"
+    },
+    {
+      "title": "Rotation Expressions in After Effects",
+      "type": "Article",
+      "url": "https://schoolofmotion.com/blog/rotation-expressions-after-effects",
+      "level": 2,
+      "author": "School of Motion"
+    },
+    {
+      "title": "Mastering Layers in After Effects: How to Split, Trim, Slip, and More",
+      "type": "Article",
+      "url": "https://schoolofmotion.com/blog/mastering-layers-after-effects-how-split-trim-slip",
+      "level": 2,
+      "author": "School of Motion"
+    },
+    {
+      "title": "How to use Camera Tracker in After Effects",
+      "type": "Article",
+      "url": "https://schoolofmotion.com/blog/how-to-use-camera-tracker-after-effects",
+      "level": 2,
+      "author": "School of Motion"
+    },
+    {
+      "title": "How to Use the Time Expression in After Effects",
+      "type": "Article",
+      "url": "https://schoolofmotion.com/blog/time-expression-after-effects",
+      "level": 2,
+      "author": "School of Motion"
+    },
+    {
+      "title": "How to Use the Loop Expression in After Effects",
+      "type": "Article",
+      "url": "https://schoolofmotion.com/blog/loop-expression-after-effects",
+      "level": 2,
+      "author": "School of Motion"
+    },
+    {
+      "title": "How to Use the Bounce Expression in After Effects",
+      "type": "Article",
+      "url": "https://schoolofmotion.com/blog/after-effects-bounce-expression",
+      "level": 2,
+      "author": "School of Motion"
+    },
+    {
+      "title": "Quick Tip: Time Remapping in After Effects",
+      "type": "Article",
+      "url": "https://schoolofmotion.com/blog/time-remapping-in-after-effects",
+      "level": 2,
+      "author": "School of Motion"
+    },
+    {
+      "title": "How to Simulate Camera Shake in Adobe After Effects",
+      "type": "Article",
+      "url": "https://schoolofmotion.com/blog/how-to-simulate-camera-shake-adobe-after-effects",
+      "level": 2,
+      "author": "School of Motion"
+    },
+    {
+      "title": "After Effects Tutorial: 3 Most Popular Transitions For Videos",
+      "type": "Course",
+      "url": "https://blog.motionarray.com/learn/after-effects/after-effects-transitions-tutorial/",
+      "level": 2,
+      "author": "Motion Array"
+    },
+    {
+      "title": "Easily Make Your Own Movie Trailer in After Effects (Title Technique)",
+      "type": "Course",
+      "url": "https://blog.motionarray.com/learn/after-effects/movie-trailer-in-after-effects/",
+      "level": 2,
+      "author": "Motion Array"
+    },
+    {
+      "title": "Learn to Use the 3D Camera Tracker in After Effects (3 Handy Fixes)",
+      "type": "Course",
+      "url": "https://blog.motionarray.com/learn/after-effects/after-effects-3d-camera-tracker/",
+      "level": 2,
+      "author": "Motion Array"
+    },
+    {
+      "title": "Title Design Tips - After Effects Tips for Video Editors",
+      "type": "Course",
+      "url": "https://schoolofmotion.com/blog/title-design-tips-after-effects-tips-for-video-editors",
+      "level": 2,
+      "author": "School of Motion"
+    },
+    {
+      "title": "Why You Should Use Adjustment Layers in After Effects (4 Cool Effects)",
+      "type": "Course",
+      "url": "https://blog.motionarray.com/learn/after-effects/adjustment-layers-in-after-effects/",
+      "level": 2,
+      "author": "Motion Array"
+    },
+    {
+      "title": "Remove and Replace Green Screens in After Effects (Just 3 Steps)",
+      "type": "Course",
+      "url": "https://blog.motionarray.com/learn/after-effects/remove-green-screens-in-after-effects/",
+      "level": 2,
+      "author": "Motion Array"
+    },
+    {
+      "title": "Tutorial: Precompose Your Work",
+      "type": "Article",
+      "url": "https://schoolofmotion.com/blog/precomp-animation-after-effects",
+      "level": 2,
+      "author": "School of Motion"
+    },
+    {
+      "title": "Six Essential Expressions for Creative Coding in After Effects",
+      "type": "Article",
+      "url": "https://schoolofmotion.com/blog/six-essential-expressions-creative-coding-after-effects",
+      "level": 2,
+      "author": "School of Motion"
+    },
+    {
+      "title": "Should You Use Motion Blur in After Effects?",
+      "type": "Article",
+      "url": "https://schoolofmotion.com/blog/motion-blur-after-effects",
+      "level": 2,
+      "author": "School of Motion"
+    },
+    {
+      "title": "Animate faster and easier using the Properties panel | After Effects",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/after-effects/desktop/animate-in-after-effects/animate-using-the-properties-panel/properties-panel.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Embedded 3D model animations",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/after-effects/desktop/work-with-3d-composition/animate-embedded-3d-model/embedded-3d-model-animations.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Keyframe interpolation",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/after-effects/desktop/animate-in-after-effects/animation-keyframes/keyframe-interpolation.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Face Tracking",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/after-effects/desktop/animate-in-after-effects/track-faces/facetracking.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Time-stretching and time-remapping",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/after-effects/desktop/animate-in-after-effects/time-stretching-and-time-remapping/time-stretching-time-remapping.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Expression basics",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/after-effects/desktop/work-with-expressions/expression-basics/expression-basics.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Understanding the expression language",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/after-effects/desktop/work-with-expressions/expression-basics/expression-language.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Syntax differences between expression engines",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/after-effects/desktop/work-with-expressions/expression-basics/legacy-and-extend-script-engine.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Using expression controls",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/after-effects/desktop/work-with-expressions/expression-controls/expression-controls.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Expression examples",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/after-effects/desktop/work-with-expressions/expression-examples/expression-examples.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Animating with Puppet tools",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/after-effects/desktop/animate-in-after-effects/animate-with-puppet-tools/animating-puppet-tools.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Managing and animating shape paths and masks",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/after-effects/desktop/animate-in-after-effects/animate-shape-paths-and-masks/animating-shape-paths-masks.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Assorted animation tools",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/after-effects/desktop/animate-in-after-effects/assorted-animation-tools/assorted-animation-tools.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Animating Sketch and Capture shapes using After Effects",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/after-effects/desktop/animate-in-after-effects/assorted-animation-tools/convert-from-sketch-capture-to-photoshop-illustrator-and-animate.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Editing, moving, and copying keyframes",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/after-effects/desktop/animate-in-after-effects/animation-keyframes/editing-moving-copying-keyframes.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Setting, selecting, and deleting keyframes",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/after-effects/desktop/animate-in-after-effects/animation-keyframes/setting-selecting-deleting-keyframes.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Proportional Scrubbing in timeline",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/after-effects/desktop/animate-in-after-effects/animation-keyframes/proportional-scrubbing-in-timeline.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "Work with Data-driven animation",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/after-effects/desktop/animate-in-after-effects/data-driven-animation/data-driven-animations.html",
+      "level": 2,
+      "author": "Adobe"
+    },
+    {
+      "title": "After Effects slow motion tutorial (time stretch)",
+      "type": "Course",
+      "url": "https://blog.motionarray.com/learn/after-effects/after-effects-slow-motion/",
+      "level": 2,
+      "author": "Motion Array"
+    },
+    {
+      "title": "Learn How to Animate Titles in After Effects",
+      "type": "Course",
+      "url": "https://blog.motionarray.com/learn/after-effects/after-effects-title-tutorial/",
+      "level": 2,
+      "author": "Motion Array"
+    },
+    {
+      "title": "How to Create Shape Bursts in After Effects CC",
+      "type": "Course",
+      "url": "https://blog.motionarray.com/learn/after-effects/shape-bursts-after-effects/",
+      "level": 2,
+      "author": "Motion Array"
+    },
+    {
+      "title": "How to Make Animated Shape Transitions in After Effects",
+      "type": "Course",
+      "url": "https://blog.motionarray.com/learn/after-effects/shape-transitions-after-effects/",
+      "level": 2,
+      "author": "Motion Array"
+    },
+    {
+      "title": "Create an Animated Line Graph in After Effects (2020)",
+      "type": "Course",
+      "url": "https://blog.motionarray.com/learn/after-effects/animated-line-graph-after-effects/",
+      "level": 2,
+      "author": "Motion Array"
+    },
+    {
+      "title": "Create 2 Dynamic Looping Backgrounds in After Effects",
+      "type": "Course",
+      "url": "https://blog.motionarray.com/learn/after-effects/after-effects-looping-backgrounds/",
+      "level": 2,
+      "author": "Motion Array"
+    },
+    {
+      "title": "Create 2D liquid titles and transitions in After Effects",
+      "type": "Course",
+      "url": "https://blog.motionarray.com/learn/after-effects/how-to-create-liquid-effects/",
+      "level": 2,
+      "author": "Motion Array"
+    },
+    {
+      "title": "How to create an auto-scaling text box in After Effects",
+      "type": "Course",
+      "url": "https://blog.motionarray.com/learn/after-effects/autoscale-text-after-effects/",
+      "level": 2,
+      "author": "Motion Array"
+    },
+    {
+      "title": "How to Create Basic Camera Shake in After Effects",
+      "type": "Course",
+      "url": "https://blog.motionarray.com/learn/after-effects/how-to-create-basic-camera-shake-in-after-effects/",
+      "level": 2,
+      "author": "Motion Array"
+    },
+    {
+      "title": "Create Custom Logo Animations in After Effects (Tutorial)",
+      "type": "Course",
+      "url": "https://blog.motionarray.com/learn/after-effects/after-effects-logo-animations/",
+      "level": 2,
+      "author": "Motion Array"
+    },
+    {
+      "title": "Create Melting & Stretching Liquid Color Text in After Effects",
+      "type": "Course",
+      "url": "https://blog.motionarray.com/learn/after-effects/liquid-color-text-in-after-effects/",
+      "level": 2,
+      "author": "Motion Array"
+    },
+    {
+      "title": "How to make a wedding invitation video in After Effects",
+      "type": "Course",
+      "url": "https://blog.motionarray.com/learn/after-effects/create-wedding-invitations-after-effects/",
+      "level": 2,
+      "author": "Motion Array"
+    },
+    {
+      "title": "How to Add Neon Text in After Effects CC",
+      "type": "Course",
+      "url": "https://blog.motionarray.com/learn/after-effects/neon-text-after-effects/",
+      "level": 2,
+      "author": "Motion Array"
+    },
+    {
+      "title": "How to Create Light Stroke Paths in Adobe After Effects from Scratch",
+      "type": "Course",
+      "url": "https://blog.motionarray.com/learn/after-effects/tutorials-after-effects/light-stroke-animations/",
+      "level": 2,
+      "author": "Motion Array"
+    },
+    {
+      "title": "Create 5 awesome text animations in After Effects",
+      "type": "Course",
+      "url": "https://blog.motionarray.com/learn/after-effects/how-to-create-5-awesome-text-animations-in-after-effects/",
+      "level": 2,
+      "author": "Motion Array"
+    },
+    {
+      "title": "How to master the Loop Expression in After Effects",
+      "type": "Course",
+      "url": "https://blog.motionarray.com/learn/after-effects/loop-expression-in-after-effects/",
+      "level": 2,
+      "author": "Motion Array"
+    },
+    {
+      "title": "How to create Fade In and Fade Out effects in After Effects",
+      "type": "Course",
+      "url": "https://blog.motionarray.com/learn/after-effects/fade-in-after-effects/",
+      "level": 2,
+      "author": "Motion Array"
+    },
+    {
+      "title": "How to Create Glitch Screen Effects in After Effects",
+      "type": "Course",
+      "url": "https://blog.motionarray.com/learn/after-effects/glitch-transition-after-effects/",
+      "level": 2,
+      "author": "Motion Array"
+    },
+    {
+      "title": "Create Incredible Light Trail Texts in After Effects (No Plugins)",
+      "type": "Course",
+      "url": "https://blog.motionarray.com/learn/after-effects/light-trail-texts-in-after-effects/",
+      "level": 2,
+      "author": "Motion Array"
+    },
+    {
+      "title": "Create RBG text trail animations in Adobe After Effects",
+      "type": "Course",
+      "url": "https://blog.motionarray.com/learn/after-effects/rbg-text/",
+      "level": 2,
+      "author": "Motion Array"
+    },
+    {
+      "title": "Bring Still Photos to Life in After Effects to Create Amazing Effects",
+      "type": "Course",
+      "url": "https://blog.motionarray.com/learn/after-effects/bring-photos-to-life-in-after-effects/",
+      "level": 2,
+      "author": "Motion Array"
+    },
+    {
+      "title": "How to Make Your Text Wavy in After Effects",
+      "type": "Course",
+      "url": "https://blog.motionarray.com/learn/after-effects/wavy-text-effect/",
+      "level": 2,
+      "author": "Motion Array"
+    },
+    {
+      "title": "Easily Create 3D Photos in Adobe After Effects",
+      "type": "Course",
+      "url": "https://blog.motionarray.com/learn/after-effects/3d-photo-after-effects/",
+      "level": 2,
+      "author": "Motion Array"
+    },
+    {
+      "title": "How to Use Alpha & Luma Track Mattes in After Effects",
+      "type": "Course",
+      "url": "https://blog.motionarray.com/learn/after-effects/after-effects-track-mattes/",
+      "level": 2,
+      "author": "Motion Array"
+    },
+    {
+      "title": "How to Make Text Follow a Path in Adobe After Effects",
+      "type": "Course",
+      "url": "https://blog.motionarray.com/learn/after-effects/text-on-path-after-effects/",
+      "level": 2,
+      "author": "Motion Array"
+    },
+    {
+      "title": "Learn to Create a Cut Effect in After Effects",
+      "type": "Course",
+      "url": "https://blog.motionarray.com/learn/after-effects/text-cut-effect-after-effects/",
+      "level": 2,
+      "author": "Motion Array"
+    },
+    {
+      "title": "How to Clone and Interact With Yourself in After Effects CC",
+      "type": "Course",
+      "url": "https://blog.motionarray.com/learn/after-effects/after-effects-clone/",
+      "level": 2,
+      "author": "Motion Array"
+    },
+    {
+      "title": "Tutorial: Learn 4 Trippy Text Effects in After Effects",
+      "type": "Course",
+      "url": "https://blog.motionarray.com/learn/after-effects/text-effects-in-after-effects/",
+      "level": 2,
+      "author": "Motion Array"
+    },
+    {
+      "title": "Create Realistic Clouds & Sky Scene in After Effects (Cloud Animation)",
+      "type": "Course",
+      "url": "https://blog.motionarray.com/learn/after-effects/animate-clouds-in-after-effects/",
+      "level": 2,
+      "author": "Motion Array"
+    },
+    {
+      "title": "Create an Amazing Liquid Transition in After Effects",
+      "type": "Course",
+      "url": "https://blog.motionarray.com/learn/after-effects/liquid-transition-in-after-effects/",
+      "level": 2,
+      "author": "Motion Array"
+    },
+    {
+      "title": "Create Amazing Photo Animations in After Effects",
+      "type": "Course",
+      "url": "https://blog.motionarray.com/learn/after-effects/photo-animations-in-after-effects/",
+      "level": 2,
+      "author": "Motion Array"
+    },
+    {
+      "title": "Tutorial: Learn Particle Effects in After Effects (3 Cool Effects)",
+      "type": "Course",
+      "url": "https://blog.motionarray.com/learn/after-effects/particle-effects-in-after-effects/",
+      "level": 2,
+      "author": "Motion Array"
+    },
+    {
+      "title": "Tutorial: Particle (Thanos) Disintegration Effects in After Effects",
+      "type": "Course",
+      "url": "https://blog.motionarray.com/learn/after-effects/disintegration-effects-in-after-effects/",
+      "level": 2,
+      "author": "Motion Array"
+    },
+    {
+      "title": "Easily Animate Individual Letters in After Effects",
+      "type": "Course",
+      "url": "https://blog.motionarray.com/learn/after-effects/animate-individual-letters-in-after-effects/",
+      "level": 2,
+      "author": "Motion Array"
+    },
+    {
+      "title": "How to Create Animated Sun Rays in Adobe After Effects from Scratch",
+      "type": "Course",
+      "url": "https://blog.motionarray.com/learn/after-effects/how-to-create-animated-sun-rays-in-after-effects/",
+      "level": 2,
+      "author": "Motion Array"
+    },
+    {
+      "title": "Create Incredible Retro Video Effects from Scratch in After Effects",
+      "type": "Course",
+      "url": "https://blog.motionarray.com/learn/after-effects/after-effects-retro-tutorial/",
+      "level": 2,
+      "author": "Motion Array"
+    },
+    {
+      "title": "A Beginner’s Guide to Creating 2D Explosion Effects in After Effects",
+      "type": "Course",
+      "url": "https://blog.motionarray.com/learn/after-effects/2d-explosion-effects-in-after-effects/",
+      "level": 2,
+      "author": "Motion Array"
+    },
+    {
+      "title": "How to Create Audio Wave Effects in After Effects (Spectrum Waveforms)",
+      "type": "Course",
+      "url": "https://blog.motionarray.com/learn/after-effects/after-effects-audio-wave-effects/",
+      "level": 2,
+      "author": "Motion Array"
+    },
+    {
+      "title": "How to Create a HUD Eye Effect in After Effects",
+      "type": "Course",
+      "url": "https://blog.motionarray.com/learn/after-effects/hud-eye-effect-after-effects/",
+      "level": 2,
+      "author": "Motion Array"
+    },
+    {
+      "title": "Creating Dynamic Text Bubble Effects in After Effects",
+      "type": "Course",
+      "url": "https://blog.motionarray.com/learn/after-effects/text-bubble-effects-in-after-effects/",
+      "level": 2,
+      "author": "Motion Array"
+    },
+    {
+      "title": "Learn to Create Amazing Glow Effects in After Effects",
+      "type": "Course",
+      "url": "https://blog.motionarray.com/learn/after-effects/glow-effects-after-effects/",
+      "level": 2,
+      "author": "Motion Array"
+    },
+    {
+      "title": "Make an Eye-Catching Zoom Blur Transition in After Effects",
+      "type": "Course",
+      "url": "https://blog.motionarray.com/learn/after-effects/zoom-blur-transition-after-effects/",
+      "level": 2,
+      "author": "Motion Array"
+    },
+    {
+      "title": "After Effects Beginners Course – Learn After Effects in 1 Hour",
+      "type": "Course",
+      "url": "https://blog.motionarray.com/learn/after-effects/after-effects-beginners-course-learn-after-effects-in-1-hour/",
+      "level": 2,
+      "author": "Motion Array"
+    },
+    {
+      "title": "Create Realistic Spray Paint Animation in After Effects",
+      "type": "Course",
+      "url": "https://blog.motionarray.com/learn/after-effects/after-effects-spray-paint-animation/",
+      "level": 2,
+      "author": "Motion Array"
+    },
+    {
+      "title": "Blending Modes in After Effects: Double Exposure Tutorial",
+      "type": "Course",
+      "url": "https://blog.motionarray.com/learn/after-effects/after-effects-blending-modes/",
+      "level": 2,
+      "author": "Motion Array"
+    },
+    {
+      "title": "Reproduce the Split Diopter Look in After Effects (Tutorial)",
+      "type": "Course",
+      "url": "https://blog.motionarray.com/learn/after-effects/split-diopter-look-in-after-effects/",
+      "level": 2,
+      "author": "Motion Array"
+    },
+    {
+      "title": "Create a Cyc Wall Background in After Effects",
+      "type": "Course",
+      "url": "https://blog.motionarray.com/learn/after-effects/create-a-cyc-wall-background-in-after-effects/",
+      "level": 2,
+      "author": "Motion Array"
+    },
+    {
+      "title": "Learn 2 Popular Animations in After Effects",
+      "type": "Course",
+      "url": "https://blog.motionarray.com/learn/after-effects/after-effects-animation/",
+      "level": 2,
+      "author": "Motion Array"
+    },
+    {
+      "title": "Learn How to Use Masks in After Effects",
+      "type": "Course",
+      "url": "https://blog.motionarray.com/learn/after-effects/learn-how-to-use-masks-in-after-effects/",
+      "level": 2,
+      "author": "Motion Array"
+    },
+    {
+      "title": "How To Render & Export in After Effects: A Tutorial with Tips",
+      "type": "Course",
+      "url": "https://blog.motionarray.com/learn/after-effects/how-to-render-in-after-effects/",
+      "level": 2,
+      "author": "Motion Array"
+    },
+    {
+      "title": "How to Extend Your Backdrop in Adobe After Effects",
+      "type": "Course",
+      "url": "https://blog.motionarray.com/learn/after-effects/extend-backdrop-after-effects/",
+      "level": 2,
+      "author": "Motion Array"
+    },
+    {
+      "title": "Create Your Own Kinetic Typography in After Effects",
+      "type": "Course",
+      "url": "https://blog.motionarray.com/learn/after-effects/after-effects-kinetic-typography/",
+      "level": 2,
+      "author": "Motion Array"
+    },
+    {
+      "title": "Learn Time Remapping & Speed Ramps in After Effects",
+      "type": "Course",
+      "url": "https://blog.motionarray.com/learn/after-effects/time-remapping-in-after-effects/",
+      "level": 2,
+      "author": "Motion Array"
+    },
+    {
+      "title": "How to Replace a Screen in After Effects CC",
+      "type": "Course",
+      "url": "https://blog.motionarray.com/learn/after-effects/screen-replacement-after-effects/",
+      "level": 2,
+      "author": "Motion Array"
+    },
+    {
+      "title": "How To Create Animated Backgrounds in After Effects CC",
+      "type": "Course",
+      "url": "https://blog.motionarray.com/learn/after-effects/animated-backgrounds-after-effects/",
+      "level": 2,
+      "author": "Motion Array"
+    },
+    {
+      "title": "How to Use Master Properties in After Effects",
+      "type": "Course",
+      "url": "https://blog.motionarray.com/learn/after-effects/master-properties-after-effects/",
+      "level": 2,
+      "author": "Motion Array"
+    },
+    {
+      "title": "How to Add Real Camera Shake in After Effects CC",
+      "type": "Course",
+      "url": "https://blog.motionarray.com/learn/after-effects/advanced-camera-shake-after-effects/",
+      "level": 2,
+      "author": "Motion Array"
+    },
+    {
+      "title": "How To Create a Tilt Shift Effect in After Effects CC",
+      "type": "Course",
+      "url": "https://blog.motionarray.com/learn/after-effects/tilt-shift-minuature-effect/",
+      "level": 2,
+      "author": "Motion Array"
+    },
+    {
+      "title": "How to Create a 3D Shallow Depth of Field in After Effects",
+      "type": "Course",
+      "url": "https://blog.motionarray.com/learn/after-effects/3d-shallow-depth-of-field-after-effects/",
+      "level": 2,
+      "author": "Motion Array"
+    },
+    {
+      "title": "How to Create Animated Geometric Lines in After Effects",
+      "type": "Course",
+      "url": "https://blog.motionarray.com/learn/after-effects/geometric-lines-after-effects/",
+      "level": 2,
+      "author": "Motion Array"
+    },
+    {
+      "title": "How to Create a Penrose Triangle in Adobe After Effects",
+      "type": "Course",
+      "url": "https://blog.motionarray.com/learn/after-effects/penrose-triangle-after-effects/",
+      "level": 2,
+      "author": "Motion Array"
+    },
+    {
+      "title": "How to Give Your Strokes Style in Adobe After Effects",
+      "type": "Course",
+      "url": "https://blog.motionarray.com/learn/after-effects/stroke-adobe-after-effects/",
+      "level": 2,
+      "author": "Motion Array"
+    },
+    {
+      "title": "How to Create 3D Glass Text in After Effects CC",
+      "type": "Course",
+      "url": "https://blog.motionarray.com/learn/after-effects/3d-glass-text-after-effects/",
+      "level": 2,
+      "author": "Motion Array"
+    },
+    {
+      "title": "How to Navigate Precomps in Adobe After Effects",
+      "type": "Course",
+      "url": "https://blog.motionarray.com/learn/after-effects/navigate-precomps-after-effects/",
+      "level": 2,
+      "author": "Motion Array"
+    },
+    {
+      "title": "How to Create a Scribble Effect in After Effects CC",
+      "type": "Course",
+      "url": "https://blog.motionarray.com/learn/after-effects/scribble-effect-after-effects/",
+      "level": 2,
+      "author": "Motion Array"
+    },
+    {
+      "title": "How to Animate a 2D Flag Waving in Adobe After Effects",
+      "type": "Course",
+      "url": "https://blog.motionarray.com/learn/after-effects/2d-waving-flag-animation-after-effects/",
+      "level": 2,
+      "author": "Motion Array"
+    },
+    {
+      "title": "How to Create a Double Helix in Adobe After Effects",
+      "type": "Course",
+      "url": "https://blog.motionarray.com/learn/after-effects/double-helix-after-effects/",
+      "level": 2,
+      "author": "Motion Array"
+    },
+    {
+      "title": "How to Create a Write-On Effect in After Effects",
+      "type": "Course",
+      "url": "https://blog.motionarray.com/learn/after-effects/write-on-effect-after-effects/",
+      "level": 2,
+      "author": "Motion Array"
+    },
+    {
+      "title": "How to Create a Halftone Effect in After Effects",
+      "type": "Course",
+      "url": "https://blog.motionarray.com/learn/after-effects/halftone-effect-after-effects/",
+      "level": 2,
+      "author": "Motion Array"
+    },
+    {
+      "title": "How to Create a Light Streak Animation in After Effects",
+      "type": "Course",
+      "url": "https://blog.motionarray.com/learn/after-effects/light-streak-animation-after-effects/",
+      "level": 2,
+      "author": "Motion Array"
+    },
+    {
+      "title": "How to Create a Quick Change Effect in After Effects",
+      "type": "Course",
+      "url": "https://blog.motionarray.com/learn/after-effects/quick-change-effect-after-effects/",
+      "level": 2,
+      "author": "Motion Array"
+    },
+    {
+      "title": "Viewport Zooming and Scaling in After Effects",
+      "type": "Course",
+      "url": "https://schoolofmotion.com/blog/viewport-zooming-and-scaling-in-after-effects",
+      "level": 2,
+      "author": "School of Motion"
+    },
+    {
+      "title": "Pixel Art Stylization in After Effects",
+      "type": "Course",
+      "url": "https://motiondesign.school/blog/pixel-art-stylization-in-after-effects",
+      "level": 2,
+      "author": "Motion Design School"
+    },
+    {
+      "title": "Keyframe Velocity in After Effects",
+      "type": "Course",
+      "url": "https://motiondesign.school/blog/keyframe-velocity",
+      "level": 2,
+      "author": "Motion Design School"
+    },
+    {
+      "title": "Parallax Effect in After Effects",
+      "type": "Course",
+      "url": "https://motiondesign.school/blog/parallax-in-after-effects",
+      "level": 2,
+      "author": "Motion Design School"
+    },
+    {
+      "title": "Tutorial: Creating Depth-of-Field in Cinema 4D, Nuke, & After Effects",
+      "type": "Course",
+      "url": "https://schoolofmotion.com/blog/depth-of-field-cinema-4d-nuke-after-effects",
+      "level": 2,
+      "author": "School of Motion"
+    },
+    {
+      "title": "Tutorial: Create Chromatic Aberration in Nuke and After Effects",
+      "type": "Course",
+      "url": "https://schoolofmotion.com/blog/chromatic-aberration-nuke-after-effects",
+      "level": 2,
+      "author": "School of Motion"
+    },
+    {
+      "title": "Tutorial: Basic Color Theory Tips in After Effects",
+      "type": "Course",
+      "url": "https://schoolofmotion.com/blog/color-theory-after-effects",
+      "level": 2,
+      "author": "School of Motion"
+    },
+    {
+      "title": "The Ultimate Guide to Blending Modes in After Effects",
+      "type": "Course",
+      "url": "https://schoolofmotion.com/blog/blending-modes-after-effects",
+      "level": 2,
+      "author": "School of Motion"
+    },
+    {
+      "title": "Animated Texture with Hold Keyframe in After Effects",
+      "type": "Course",
+      "url": "https://motiondesign.school/blog/animated-texture-with-hold-keyframes",
+      "level": 2,
+      "author": "Motion Design School"
+    },
+    {
+      "title": "Auto-orient in After Effects",
+      "type": "Course",
+      "url": "https://motiondesign.school/blog/auto-orient-in-after-effects",
+      "level": 2,
+      "author": "Motion Design School"
+    },
+    {
+      "title": "Exponential scale in After Effects",
+      "type": "Course",
+      "url": "https://motiondesign.school/blog/exponential-scale-in-after-effects",
+      "level": 2,
+      "author": "Motion Design School"
+    },
+    {
+      "title": "Skater Animation Breakdown in After Effects",
+      "type": "Course",
+      "url": "https://motiondesign.school/blog/skater-animation-breakdown-in-after-effects",
+      "level": 2,
+      "author": "Motion Design School"
+    },
+    {
+      "title": "Stylized Animation in After Effects",
+      "type": "Course",
+      "url": "https://motiondesign.school/blog/stylized-animation-in-ae",
+      "level": 2,
+      "author": "Motion Design School"
+    },
+    {
+      "title": "Running Chair Animation Breakdown in After Effects",
+      "type": "Course",
+      "url": "https://motiondesign.school/blog/running-chair-animation-breakdown-in-after-effects",
+      "level": 2,
+      "author": "Motion Design School"
+    },
+    {
+      "title": "4 Advanced After Effects Expressions Made Easy",
+      "type": "Course",
+      "url": "https://motiondesign.school/blog/4-advanced-after-effects-expressions-made-easy",
+      "level": 2,
+      "author": "Motion Design School"
+    },
+    {
+      "title": "3 ways to Convert Vertex Interpolation in After Effects",
+      "type": "Course",
+      "url": "https://motiondesign.school/blog/3-ways-to-convert-vertex-interpolation-in-after-effects",
+      "level": 2,
+      "author": "Motion Design School"
+    },
+    {
+      "title": "3D Outline Cube in After Effects",
+      "type": "Course",
+      "url": "https://motiondesign.school/blog/3d-outline-cube-in-after-effects",
+      "level": 2,
+      "author": "Motion Design School"
+    },
+    {
+      "title": "Tutorial: Tracking and Keying in After Effects",
+      "type": "Course",
+      "url": "https://schoolofmotion.com/blog/tracking-keying-after-effects-part-1",
+      "level": 2,
+      "author": "School of Motion"
+    },
+    {
+      "title": "Tutorial: The Predki Animation Trick in After Effects",
+      "type": "Course",
+      "url": "https://schoolofmotion.com/blog/after-effects-animation-trick",
+      "level": 2,
+      "author": "School of Motion"
+    },
+    {
+      "title": "Tutorial: Squash and Stretch in After Effects",
+      "type": "Course",
+      "url": "https://schoolofmotion.com/blog/squash-stretch-after-effects",
+      "level": 2,
+      "author": "School of Motion"
+    },
+    {
+      "title": "Tutorial: Rigging and Rolling a Cube in After Effects",
+      "type": "Course",
+      "url": "https://schoolofmotion.com/blog/rolling-rigging-cube-after-effects",
+      "level": 2,
+      "author": "School of Motion"
+    },
+    {
+      "title": "Tutorial: Make Vines and Leaves with Trapcode Particular in After Effects",
+      "type": "Course",
+      "url": "https://schoolofmotion.com/blog/vines-leaves-particular-after-effects",
+      "level": 2,
+      "author": "School of Motion"
+    },
+    {
+      "title": "Tutorial: Kinetic Typography in After Effects",
+      "type": "Course",
+      "url": "https://schoolofmotion.com/blog/kinetic-typography-after-effects-part-3",
+      "level": 2,
+      "author": "School of Motion"
+    },
+    {
+      "title": "Tutorial: Illustrator to After Effects",
+      "type": "Course",
+      "url": "https://schoolofmotion.com/blog/illustrator-to-after-effects-2",
+      "level": 2,
+      "author": "School of Motion"
+    },
+    {
+      "title": "Tutorial: How to Create Morphing Letters in After Effects",
+      "type": "Course",
+      "url": "https://schoolofmotion.com/blog/morphing-letters-after-effects",
+      "level": 2,
+      "author": "School of Motion"
+    },
+    {
+      "title": "Tutorial: Faking the C4D MoGraph Module in After Effects",
+      "type": "Course",
+      "url": "https://schoolofmotion.com/blog/faking-c4d-mograph-module-after-effects",
+      "level": 2,
+      "author": "School of Motion"
+    },
+    {
+      "title": "Tutorial: Create a Write-On Effect in After Effects",
+      "type": "Course",
+      "url": "https://schoolofmotion.com/blog/write-on-after-effects",
+      "level": 2,
+      "author": "School of Motion"
+    },
+    {
+      "title": "Tutorial: Create a Gear Rig Using Expressions After Effects",
+      "type": "Course",
+      "url": "https://schoolofmotion.com/blog/gear-rig-expression-after-effects",
+      "level": 2,
+      "author": "School of Motion"
+    },
+    {
+      "title": "Tutorial: Create a 3D Scene from a Photo in After Effects",
+      "type": "Course",
+      "url": "https://schoolofmotion.com/blog/3d-photo-after-effects",
+      "level": 2,
+      "author": "School of Motion"
+    },
+    {
+      "title": "Tutorial: Create Cyriak Style Hands in After Effects",
+      "type": "Course",
+      "url": "https://schoolofmotion.com/blog/cyriak-hands-after-effects",
+      "level": 2,
+      "author": "School of Motion"
+    },
+    {
+      "title": "Tutorial: Animating Type with Text Animators in After Effects",
+      "type": "Course",
+      "url": "https://schoolofmotion.com/blog/text-animators-after-effects",
+      "level": 2,
+      "author": "School of Motion"
+    },
+    {
+      "title": "Tutorial: Animate a Walk Cycle in After Effects with Jenny LeClue",
+      "type": "Course",
+      "url": "https://schoolofmotion.com/blog/walk-cycle-after-effects",
+      "level": 2,
+      "author": "School of Motion"
+    },
+    {
+      "title": "Tutorial: After Effects Expressions 101",
+      "type": "Course",
+      "url": "https://schoolofmotion.com/blog/after-effects-expressions-101",
+      "level": 2,
+      "author": "School of Motion"
+    },
+    {
+      "title": "Tutorial: Advanced Squash and Stretch Rig in After Effects",
+      "type": "Course",
+      "url": "https://schoolofmotion.com/blog/squash-and-stretch-rig-in-after-effects",
+      "level": 2,
+      "author": "School of Motion"
+    },
+    {
+      "title": "The Secret to Making Real 3D Text in After Effects",
+      "type": "Course",
+      "url": "https://schoolofmotion.com/blog/the-secret-to-making-real-3d-text-in-after-effects",
+      "level": 2,
+      "author": "School of Motion"
+    },
+    {
+      "title": "Tutorial: Make a Better Glow in After Effects",
+      "type": "Course",
+      "url": "https://schoolofmotion.com/blog/glows-after-effects",
+      "level": 2,
+      "author": "School of Motion"
+    },
+    {
+      "title": "The MoGraph Secret Weapon: Using the Graph Editor in After Effects",
+      "type": "Course",
+      "url": "https://schoolofmotion.com/blog/graph-editor-after-effects",
+      "level": 2,
+      "author": "School of Motion"
+    },
+    {
+      "title": "Tricks for Creating a Hand-Drawn Look in After Effects",
+      "type": "Course",
+      "url": "https://schoolofmotion.com/blog/tricks-for-creating-a-hand-drawn-look-in-after-effects",
+      "level": 2,
+      "author": "School of Motion"
+    },
+    {
+      "title": "Create lower thirds using After Effects — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/create-lower-third-animation-after-effects/",
+      "level": 2,
+      "author": "Shotstack"
     }
   ]
 }

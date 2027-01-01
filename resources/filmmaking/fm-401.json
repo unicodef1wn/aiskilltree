@@ -1514,12 +1514,6 @@
       "level": 1
     },
     {
-      "title": "TTS",
-      "type": "Repo",
-      "url": "https://github.com/coqui-ai/TTS/blob/main/README.md",
-      "level": 1
-    },
-    {
       "title": "Retrieval-based-Voice-Conversion-WebUI",
       "type": "Repo",
       "url": "https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI/blob/main/README.md",
@@ -3167,6 +3161,748 @@
       "url": "https://blog.frame.io/2024/08/28/insider-tips-resolve-object-removal-tool/",
       "author": "Frame.io",
       "level": 3
+    },
+    {
+      "title": "Use a Cheat Sheet for DaVinci Resolve Color Management Setup",
+      "type": "Article",
+      "url": "https://blog.frame.io/2023/12/04/color-management-cheat-sheet-davinci-resolve/",
+      "level": 3,
+      "author": "Frame.io"
+    },
+    {
+      "title": "How to fix crushed blacks in DaVinci Resolve - Frame.io Insider",
+      "type": "Article",
+      "url": "https://blog.frame.io/2024/05/06/how-a-pro-colorist-handles-crushed-blacks-in-resolve/",
+      "level": 3,
+      "author": "Frame.io"
+    },
+    {
+      "title": "Insider Tips: Remote Grades for Faster Edits in DaVinci Resolve",
+      "type": "Article",
+      "url": "https://blog.frame.io/2023/08/02/insider-tips-remote-grades-davinci-resolve/",
+      "level": 3,
+      "author": "Frame.io Insider"
+    },
+    {
+      "title": "How to Use a Color Chart in Resolve and What to Look Out For",
+      "type": "Article",
+      "url": "https://blog.frame.io/2023/11/06/how-to-use-a-color-chart-in-davinci-resolve/",
+      "level": 3,
+      "author": "Frame.io"
+    },
+    {
+      "title": "How to Color Grade in DaVinci Resolve",
+      "type": "Article",
+      "url": "https://borisfx.com/blog/how-to-color-grade-in-davinci-resolve-quick-guide/",
+      "level": 3,
+      "author": "Boris FX"
+    },
+    {
+      "title": "Bleach Bypass in DaVinci Resolve: Complete Guide",
+      "type": "Article",
+      "url": "https://borisfx.com/blog/bleach-bypass-in-davinci-resolve-step-by-step-guide/",
+      "level": 3,
+      "author": "Boris FX"
+    },
+    {
+      "title": "Advanced Cosmetic Fixes: DaVinci Resolve Tutorial",
+      "type": "Article",
+      "url": "https://www.filmmakersacademy.com/blog-davinci-cosmetic-fixes/",
+      "level": 3,
+      "author": "Filmmakers Academy"
+    },
+    {
+      "title": "How to Add LUTs to Davinci Resolve in 4 Steps",
+      "type": "Article",
+      "url": "https://borisfx.com/blog/how-to-add-luts-to-davinci-resolve-in-4-steps/",
+      "level": 3,
+      "author": "Boris FX"
+    },
+    {
+      "title": "How to Color Grade in DaVinci Resolve 16",
+      "type": "Article",
+      "url": "https://motionarray.com/learn/davinci-resolve/davinci-resolve-color-grading/",
+      "level": 3,
+      "author": "Motion Array"
+    },
+    {
+      "title": "Make a Clip Black and White in DaVinci Resolve",
+      "type": "Article",
+      "url": "https://borisfx.com/blog/make-a-clip-black-and-white-in-davinci-resolve/",
+      "level": 3,
+      "author": "Boris FX"
+    },
+    {
+      "title": "Doing It All In DaVinci",
+      "type": "Article",
+      "url": "https://www.filmmakersacademy.com/blog-doing-it-all-in-davinci-part-4-power-windows-and-tracking/",
+      "level": 3,
+      "author": "Filmmakers Academy"
+    },
+    {
+      "title": "Learn to Restore and Recover Color in DaVinci Resolve 17",
+      "type": "Article",
+      "url": "https://motionarray.com/learn/davinci-resolve/restore-color-in-davinci-resolve/",
+      "level": 3,
+      "author": "Motion Array"
+    },
+    {
+      "title": "Basic to Advanced: Resolve’s ‘Deliver’ Window Demystified",
+      "type": "Article",
+      "url": "https://www.premiumbeat.com/blog/basic-to-advanced-resolves-deliver-window-demystified/",
+      "level": 3,
+      "author": "PremiumBeat"
+    },
+    {
+      "title": "Working with Powergrades in DaVinci Resolve",
+      "type": "Article",
+      "url": "https://www.premiumbeat.com/blog/powergrades-in-davinici-resolve/",
+      "level": 3,
+      "author": "PremiumBeat"
+    },
+    {
+      "title": "Insider Tips: Correctly Using HEX Color Values in Resolve",
+      "type": "Article",
+      "url": "https://blog.frame.io/2024/07/24/insider-tips-correctly-using-hex-color-values-in-resolve/",
+      "level": 3,
+      "author": "Frame.io Insider"
+    },
+    {
+      "title": "Insider Tips: Easily Fix Color Space Artifacts in Resolve",
+      "type": "Article",
+      "url": "https://blog.frame.io/2024/03/06/insider-tips-easily-fix-color-space-artifacts-in-resolve/",
+      "level": 3,
+      "author": "Frame.io Insider"
+    },
+    {
+      "title": "Basics of Color Grading in DaVinci Resolve 20 (Step by Step Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=IK-xSIAxtIU",
+      "level": 3,
+      "author": "Shot by Reality"
+    },
+    {
+      "title": "Everything You Need to Know About the HDR Color Palette in DaVinci Resolve",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=CFSLtQ3_LME",
+      "level": 3,
+      "author": "Yes Jmo"
+    },
+    {
+      "title": "Master Cinematic HDR Color Grading Like A Pro - DaVinci Resolve Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=quzmXmt4vkE",
+      "level": 3,
+      "author": "Pascal Basel"
+    },
+    {
+      "title": "Color Grade HDR and SDR with Resolve 17 with the New High Dynamic Range Wheels",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=GHqnSNBUY8k",
+      "level": 3,
+      "author": "James Jackson Films"
+    },
+    {
+      "title": "DaVinci Resolve FREE Color Grading COURSE for Beginners | Part 1",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=oWw2uffC82o",
+      "level": 3,
+      "author": "The Lazy Filmmaker"
+    },
+    {
+      "title": "The Correct Way to Use Resolve’s Film Look Creator",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1AHNkgabU_k",
+      "level": 3,
+      "author": "Waqas Qazi"
+    },
+    {
+      "title": "HDR Grading Color Wheels | Davinci Resolve",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=FYqIZQ48ki0",
+      "level": 3,
+      "author": "Raoul Enoiu"
+    },
+    {
+      "title": "Colour grading in Davinci Resolve for beginners using HDR Wheels (free footage included)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=JsVd2sb78fU",
+      "level": 3,
+      "author": "Daryl Chris"
+    },
+    {
+      "title": "Color Grading in DaVinci Resolve: Which Color Wheels to Use and When",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ppStuyr398I",
+      "level": 3,
+      "author": "CROMO Filming | Editing | Coloring"
+    },
+    {
+      "title": "Nodes for Noobs | Resolve Color Page Tutorial | Serial, Parallel & Layer Nodes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2-99zFvVnT8",
+      "level": 3,
+      "author": "Phillip R Peck"
+    },
+    {
+      "title": "How to Get Perfect Skin Tones Every Time in DaVinci Resolve with Dylan Batista",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=KgRQacG6Ib4",
+      "level": 3,
+      "author": "Adorama Cinema"
+    },
+    {
+      "title": "Color Nodes Made EASY for Beginners In DaVinci Resolve 20",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=U3vzpYHi4R8",
+      "level": 3,
+      "author": "Thom Lyons | Visual+Aid Productions"
+    },
+    {
+      "title": "Understanding Nodes in Color Grading // Davinci Resolve 18",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=YfyriApWIJY",
+      "level": 3,
+      "author": "Alex Bjorstorp"
+    },
+    {
+      "title": "Davinci Resolve 20 - Episode 24 - Color Grading: Adjusting and Fixing Skin Tones",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8l03v3Uq7hE",
+      "level": 3,
+      "author": "chinfat"
+    },
+    {
+      "title": "How to Craft Visual Style Using High and Low Contrast Looks",
+      "type": "Article",
+      "url": "https://blog.frame.io/2020/03/02/crafting-style-using-contrast-looks/",
+      "level": 3,
+      "author": "Frame.io Insider"
+    },
+    {
+      "title": "A Beginner’s Guide to Color Curves for Powerful Correction",
+      "type": "Article",
+      "url": "https://blog.frame.io/2017/09/20/beginners-guide-to-color-curves/",
+      "level": 3,
+      "author": "Frame.io Insider"
+    },
+    {
+      "title": "Can You Really Emulate the Look of Film with a LUT?",
+      "type": "Article",
+      "url": "https://blog.frame.io/2023/05/29/35mm-film-look-lut/",
+      "level": 3,
+      "author": "Frame.io Insider"
+    },
+    {
+      "title": "What’s in Resolve’s New Film Look Creator Plugin?",
+      "type": "Article",
+      "url": "https://blog.frame.io/2024/08/15/what-is-resolves-new-film-look-creator-plugin/",
+      "level": 3,
+      "author": "Frame.io Insider"
+    },
+    {
+      "title": "How to Emulate the Look of Film in Any NLE",
+      "type": "Article",
+      "url": "https://blog.frame.io/2019/10/21/emulating-film-look/",
+      "level": 3,
+      "author": "Frame.io Insider"
+    },
+    {
+      "title": "How a Pro Colorist Uses Film Grain",
+      "type": "Article",
+      "url": "https://blog.frame.io/2023/08/14/how-a-pro-colorist-uses-film-grain/",
+      "level": 3,
+      "author": "Frame.io Insider"
+    },
+    {
+      "title": "Video Tutorial: Navigate the Basics of the Color Wheels",
+      "type": "Article",
+      "url": "https://www.premiumbeat.com/blog/color-wheel-basics/",
+      "level": 3,
+      "author": "PremiumBeat"
+    },
+    {
+      "title": "DaVinci Resolve Tutorial: Extreme Color Looks",
+      "type": "Article",
+      "url": "https://www.premiumbeat.com/blog/davinci-resolve-tutorial-extreme-color-looks/",
+      "level": 3,
+      "author": "PremiumBeat"
+    },
+    {
+      "title": "How To Make Someone Look Ill Without Makeup in DaVinci Resolve",
+      "type": "Article",
+      "url": "https://www.premiumbeat.com/blog/create-illness-davinci-resolve/",
+      "level": 3,
+      "author": "PremiumBeat"
+    },
+    {
+      "title": "Blockbuster Looks in DaVinci Resolve: The Matrix",
+      "type": "Article",
+      "url": "https://www.premiumbeat.com/blog/blockbuster-looks-in-davinci-resolve-the-matrix/",
+      "level": 3,
+      "author": "PremiumBeat"
+    },
+    {
+      "title": "Using Film Emulation LUTs for Cinematic Color Grading Looks",
+      "type": "Article",
+      "url": "https://www.premiumbeat.com/blog/using-film-emulation-luts-for-cinematic-color-grading-looks/",
+      "level": 3,
+      "author": "PremiumBeat"
+    },
+    {
+      "title": "Blockbuster Looks in DaVinci Resolve: Transformers",
+      "type": "Article",
+      "url": "https://www.premiumbeat.com/blog/blockbuster-looks-in-davinci-resolve-transformers/",
+      "level": 3,
+      "author": "PremiumBeat"
+    },
+    {
+      "title": "Utilizing Remote Grades in DaVinci Resolve",
+      "type": "Article",
+      "url": "https://www.premiumbeat.com/blog/using-remote-grades-in-resolve/",
+      "level": 3,
+      "author": "PremiumBeat"
+    },
+    {
+      "title": "Tips for Coloring Talking Head Interviews in DaVinci Resolve",
+      "type": "Article",
+      "url": "https://www.premiumbeat.com/blog/tips-for-coloring-talking-head-interviews-in-davinci-resolve/",
+      "level": 3,
+      "author": "PremiumBeat"
+    },
+    {
+      "title": "Instagram Looks in DaVinci Resolve: Part 1",
+      "type": "Article",
+      "url": "https://www.premiumbeat.com/blog/instagram-looks-in-davinci-resolve-part-1/",
+      "level": 3,
+      "author": "PremiumBeat"
+    },
+    {
+      "title": "Post-Production Tips: Using a LUT at the Beginning of a Node Tree",
+      "type": "Article",
+      "url": "https://www.premiumbeat.com/blog/using-luts-beginning-node-tree/",
+      "level": 3,
+      "author": "PremiumBeat"
+    },
+    {
+      "title": "Everything You Need to Know About the LUT Browser in DaVinci Resolve 15",
+      "type": "Article",
+      "url": "https://www.premiumbeat.com/blog/lut-browser-davinci-resolve-15/",
+      "level": 3,
+      "author": "PremiumBeat"
+    },
+    {
+      "title": "A Look At DaVinci Resolve’s New Node Graph Feature",
+      "type": "Article",
+      "url": "https://www.premiumbeat.com/blog/resolves-new-node-graph-feature/",
+      "level": 3,
+      "author": "PremiumBeat"
+    },
+    {
+      "title": "Organize Your DaVinci Resolve Work Area with New Compound Nodes",
+      "type": "Article",
+      "url": "https://www.premiumbeat.com/blog/organize-your-davinci-resolve-work-area-with-new-compound-nodes/",
+      "level": 3,
+      "author": "PremiumBeat"
+    },
+    {
+      "title": "Moving Projects From Premiere Pro to DaVinci Resolve Without Rendering",
+      "type": "Article",
+      "url": "https://www.premiumbeat.com/blog/from-premiere-pro-to-davinci-without-rendering/",
+      "level": 3,
+      "author": "PremiumBeat"
+    },
+    {
+      "title": "Color Grading Quick Tip: Keyframing In DaVinci Resolve",
+      "type": "Article",
+      "url": "https://www.premiumbeat.com/blog/color-grading-quick-tip-keyframing-davinci-resolve/",
+      "level": 3,
+      "author": "PremiumBeat"
+    },
+    {
+      "title": "Complete Guide : GRADING a Project in DaVinci Resolve - Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=lyxJzFHDa0I",
+      "level": 3,
+      "author": "Douglas Dutton"
+    },
+    {
+      "title": "Resolve’s Secret Look Building Tool | Color Grading Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=t4lGtOTAYZg",
+      "level": 3,
+      "author": "Waqas Qazi"
+    },
+    {
+      "title": "Learn PRO-Level Color Grading in 64 Minutes [DaVinci Resolve Tutorial]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hvwQIQcXFbI",
+      "level": 3,
+      "author": "European filmmaker"
+    },
+    {
+      "title": "Bring Underwater Footage Back to Life - Easy!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=kZTCYnlO3jg",
+      "level": 3,
+      "author": "Vladislav Novickij"
+    },
+    {
+      "title": "Davinci Resolve 20 - Episode 16 - The Curves, RGB and Beyond",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=cv_GL9QH-5Q",
+      "level": 3,
+      "author": "chinfat"
+    },
+    {
+      "title": "Resolve Color Management | DaVinci Resolve 17 Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=MOqR3HezDpY",
+      "level": 3,
+      "author": "Waqas Qazi"
+    },
+    {
+      "title": "How to Export Videos in DaVinci Resolve: A Simple Breakdown",
+      "type": "Article",
+      "url": "https://www.premiumbeat.com/blog/how-to-export-davinci-resolve/",
+      "level": 3,
+      "author": "PremiumBeat"
+    },
+    {
+      "title": "How to Effectively Reduce Noise in DaVinci Resolve",
+      "type": "Article",
+      "url": "https://www.premiumbeat.com/blog/reduce-noise-davinci-resolve/",
+      "level": 3,
+      "author": "PremiumBeat"
+    },
+    {
+      "title": "Popular Fashion Looks in Resolve",
+      "type": "Article",
+      "url": "https://www.premiumbeat.com/blog/popular-fashion-looks-resolve/",
+      "level": 3,
+      "author": "PremiumBeat"
+    },
+    {
+      "title": "The Curves Tool: An Introduction to Color Correction Curves",
+      "type": "Article",
+      "url": "https://www.premiumbeat.com/blog/introduction-to-color-correction-curves/",
+      "level": 3,
+      "author": "PremiumBeat"
+    },
+    {
+      "title": "DaVinci Resolve Tutorial: Using Offline Reference Clips",
+      "type": "Article",
+      "url": "https://www.premiumbeat.com/blog/davinci-resolve-tutorial-using-offline-reference-clips/",
+      "level": 3,
+      "author": "PremiumBeat"
+    },
+    {
+      "title": "The Basics of Color Grading with Curves",
+      "type": "Article",
+      "url": "https://www.premiumbeat.com/blog/color-grading-with-curves/",
+      "level": 3,
+      "author": "PremiumBeat"
+    },
+    {
+      "title": "Video Tutorial: How to Revive Dry Landscapes in DaVinci Resolve",
+      "type": "Article",
+      "url": "https://www.premiumbeat.com/blog/revive-dry-landscapes-in-davinci-resolve/",
+      "level": 3,
+      "author": "PremiumBeat"
+    },
+    {
+      "title": "DaVinci Resolve Workflow: How to Prep for a Color Session",
+      "type": "Article",
+      "url": "https://www.premiumbeat.com/blog/davinci-resolve-workflow-how-to-prep-for-a-color-session/",
+      "level": 3,
+      "author": "PremiumBeat"
+    },
+    {
+      "title": "Better Black and White in DaVinci Resolve",
+      "type": "Article",
+      "url": "https://www.premiumbeat.com/blog/better-black-and-white-in-davinci-resolve/",
+      "level": 3,
+      "author": "PremiumBeat"
+    },
+    {
+      "title": "Video Tutorial: Using Chroma Dark in DaVinci Resolve",
+      "type": "Article",
+      "url": "https://www.premiumbeat.com/blog/video-tutorial-using-chroma-dark-in-davinci-resolve/",
+      "level": 3,
+      "author": "PremiumBeat"
+    },
+    {
+      "title": "Printer Light Hotkeys in DaVinci Resolve",
+      "type": "Article",
+      "url": "https://www.premiumbeat.com/blog/printer-light-hotkeys-in-davinci-resolve/",
+      "level": 3,
+      "author": "PremiumBeat"
+    },
+    {
+      "title": "Video Tutorial: Soft Clipping in DaVinci Resolve",
+      "type": "Article",
+      "url": "https://www.premiumbeat.com/blog/video-tutorial-soft-clipping-in-davinci-resolve/",
+      "level": 3,
+      "author": "PremiumBeat"
+    },
+    {
+      "title": "DaVinci Resolve 15 Video Crash Course — Delivering Your Content",
+      "type": "Article",
+      "url": "https://www.premiumbeat.com/blog/davinci-resolve-15-delivery-page/",
+      "level": 3,
+      "author": "PremiumBeat"
+    },
+    {
+      "title": "Glowing Results: Grading Skin Tones in DaVinci Resolve",
+      "type": "Article",
+      "url": "https://www.premiumbeat.com/blog/grading-skin-tones-davinci-resolve/",
+      "level": 3,
+      "author": "PremiumBeat"
+    },
+    {
+      "title": "DaVinci Resolve Tip: Create a Duotone Look in 2 Steps",
+      "type": "Article",
+      "url": "https://www.premiumbeat.com/blog/davinci-resolve-tip-create-a-duotone-look-in-2-steps/",
+      "level": 3,
+      "author": "PremiumBeat"
+    },
+    {
+      "title": "Color Grading Tutorial: LUTs in DaVinci Resolve",
+      "type": "Article",
+      "url": "https://www.premiumbeat.com/blog/color-grading-tutorial-luts-in-davinci-resolve/",
+      "level": 3,
+      "author": "PremiumBeat"
+    },
+    {
+      "title": "Color Grading: Using DaVinci Resolve’s Multiple Split Screens",
+      "type": "Article",
+      "url": "https://www.premiumbeat.com/blog/using-resolves-multiple-split-screens/",
+      "level": 3,
+      "author": "PremiumBeat"
+    },
+    {
+      "title": "DaVinci Resolve: Working with Memory Colors",
+      "type": "Article",
+      "url": "https://www.premiumbeat.com/blog/davinci-resolve-tutorial-what-are-memory-colors-and-how-are-they-changing/",
+      "level": 3,
+      "author": "PremiumBeat"
+    },
+    {
+      "title": "Color Grading: Working with Hue vs. Curves in DaVinci Resolve",
+      "type": "Article",
+      "url": "https://www.premiumbeat.com/blog/hue-vs-curves-davinci-resolve/",
+      "level": 3,
+      "author": "PremiumBeat"
+    },
+    {
+      "title": "The Isolated Color Look in DaVinci Resolve",
+      "type": "Article",
+      "url": "https://www.premiumbeat.com/blog/isolated-color-look-resolve/",
+      "level": 3,
+      "author": "PremiumBeat"
+    },
+    {
+      "title": "DaVinci Resolve Tips: Pull Better Keys",
+      "type": "Article",
+      "url": "https://www.premiumbeat.com/blog/davinci-resolve-tips-pull-better-keys/",
+      "level": 3,
+      "author": "PremiumBeat"
+    },
+    {
+      "title": "Color Grading: Bleach Bypass Looks in DaVinci Resolve",
+      "type": "Article",
+      "url": "https://www.premiumbeat.com/blog/color-grading-bleach-bypass-look-in-davinci-resolve/",
+      "level": 3,
+      "author": "PremiumBeat"
+    },
+    {
+      "title": "Can We Match a 2019 Cinema Camera to a 2012 Nikon DSLR?",
+      "type": "Article",
+      "url": "https://www.premiumbeat.com/blog/color-match-cinema-camera/",
+      "level": 3,
+      "author": "PremiumBeat"
+    },
+    {
+      "title": "How To Use The Shared Node Feature In DaVinci Resolve 15",
+      "type": "Article",
+      "url": "https://www.premiumbeat.com/blog/shared-nodes-davinci-resolve-15/",
+      "level": 3,
+      "author": "PremiumBeat"
+    },
+    {
+      "title": "Speed Up Your Color Workflow Using Scene Cut Detection",
+      "type": "Article",
+      "url": "https://www.premiumbeat.com/blog/speed-color-workflow-using-scene-cut-detection/",
+      "level": 3,
+      "author": "PremiumBeat"
+    },
+    {
+      "title": "3 Ways to Store and Share Grades in DaVinci Resolve",
+      "type": "Article",
+      "url": "https://www.premiumbeat.com/blog/store-and-share-grades-in-davinci-resolve/",
+      "level": 3,
+      "author": "PremiumBeat"
+    },
+    {
+      "title": "DaVinci Resolve Tip: Use Color Keys to Fix White Balance",
+      "type": "Article",
+      "url": "https://www.premiumbeat.com/blog/davinci-resolve-tip-use-color-keys-to-fix-white-balance/",
+      "level": 3,
+      "author": "PremiumBeat"
+    },
+    {
+      "title": "Convert Power Windows to Bezier Curves in DaVinci Resolve 12",
+      "type": "Article",
+      "url": "https://www.premiumbeat.com/blog/convert-power-windows-to-bezier-curves-in-davinci-resolve-12/",
+      "level": 3,
+      "author": "PremiumBeat"
+    },
+    {
+      "title": "DaVinci Resolve Tip: Using a Color Chart to Match Your Shots",
+      "type": "Article",
+      "url": "https://www.premiumbeat.com/blog/davinci-resolve-tip-using-a-color-chart-to-match-your-shots/",
+      "level": 3,
+      "author": "PremiumBeat"
+    },
+    {
+      "title": "DaVinci Resolve Tip: Emulating Photoshop’s Vibrance",
+      "type": "Article",
+      "url": "https://www.premiumbeat.com/blog/davinci-resolve-tip-emulating-photoshops-vibrance/",
+      "level": 3,
+      "author": "PremiumBeat"
+    },
+    {
+      "title": "The Easiest Way to Grade Underwater Footage | DaVinci Resolve 17 Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=DASrWI7OMyc",
+      "level": 3,
+      "author": "Waqas Qazi"
+    },
+    {
+      "title": "How to Use Keyframes in DaVinci Resolve Color Page | Color Grading Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=I4vPd5wcVgg",
+      "level": 3,
+      "author": "Vinny G Nali"
+    },
+    {
+      "title": "Davinci Wide Gamut ~ Color Grading Tutorial Davinci Resolve 18",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=XXs5KUyTu-s",
+      "level": 3,
+      "author": "Frenchie Color Grading"
+    },
+    {
+      "title": "The ONLY NODE TREE You'll EVER NEED | Davinci Resolve",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=h0q0716uIVI",
+      "level": 3,
+      "author": "Patrik Westli"
+    },
+    {
+      "title": "How to Build an ACES Pipeline Between DaVinci Resolve and After Effects",
+      "type": "Article",
+      "url": "https://blog.frame.io/2021/08/23/aces-after-effects-resolve-workflow/",
+      "level": 3,
+      "author": "Frame.io"
+    },
+    {
+      "title": "Cut Digital Saturation with Resolve's Luminance vs Saturation",
+      "type": "Article",
+      "url": "https://blog.frame.io/2023/09/06/insider-tips-davinci-resolve-luminance-vs-saturation/",
+      "level": 3,
+      "author": "Frame.io"
+    },
+    {
+      "title": "The Correct BRAW Color Grading Setup in DaVinci Resolve",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ncSE8rGx1RU",
+      "level": 3,
+      "author": "Shot by Reality"
+    },
+    {
+      "title": "Color grading log footage in DaVinci Resolve for beginners (color managed workflow)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=iaYi6zNNCKc",
+      "level": 3,
+      "author": "Jason Roberts Video"
+    },
+    {
+      "title": "Color Space Transform | DaVinci Resolve 18 Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_nhlHD4wiDU",
+      "level": 3,
+      "author": "Envato"
+    },
+    {
+      "title": "How to Use Color Warper and Curves (DaVinci Resolve Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_qTEKmclHJY",
+      "level": 3,
+      "author": "Bill Blakely"
+    },
+    {
+      "title": "How to use CUSTOM CURVES in Davinci Resolve! | EASY Tutorial (FREE & STUDIO)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=kAzdsPBJPMs",
+      "level": 3,
+      "author": "Aparicio Co"
+    },
+    {
+      "title": "Colour Grading with Custom DCTL Tools – DaVinci Resolve",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=jcuffJj2FyU",
+      "level": 3,
+      "author": "Colour by Conor"
+    },
+    {
+      "title": "Color Grading Workflow Tutorial for DaVinci Resolve",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1V6MCsk-_90",
+      "level": 3,
+      "author": "Stocksy United - Stock Photography & Video Co-op"
+    },
+    {
+      "title": "Creating a FILM LOOK Just Got SOOO EASY!! | DaVinci Resolve 19 Color Grading Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=d2m6eh_p1MU",
+      "level": 3,
+      "author": "Joris Hermans"
+    },
+    {
+      "title": "Make your videos look like film | Color Grading Tutorial | Davinci Resolve Basics | Cineprint16",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=TzkGfDc1iMA",
+      "level": 3,
+      "author": "Daiki Shinomiya"
+    },
+    {
+      "title": "How to get FILM look in Davinci Resolve! | EASY Tutorial (FREE & STUDIO)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1tmra4Jepk8",
+      "level": 3,
+      "author": "Aparicio Co"
+    },
+    {
+      "title": "Beginner to Pro Color Grading Workflows in Davinci Resolve with Dylan Batista",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=nLAv1AbGekU",
+      "level": 3,
+      "author": "Adorama Cinema"
+    },
+    {
+      "title": "DaVinci Resolve  Color Grading Workflow - Image Pipeline Explained",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Fhh0o43-IxQ",
+      "level": 3,
+      "author": "Nathan Carter"
+    },
+    {
+      "title": "The 2 MUST-KNOW Color Grading Workflows in DaVinci Resolve",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zzGe4KWCuFs",
+      "level": 3,
+      "author": "DaVinci Dojo"
     }
   ]
 }

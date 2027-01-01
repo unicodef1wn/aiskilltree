@@ -837,6 +837,923 @@
       "url": "https://gdquest.com/tutorial/godot/2d/top-down-movement/",
       "author": "GDQuest",
       "level": 2
+    },
+    {
+      "title": "Vision Cones · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/vision-cones",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Critical Hits · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/critical-hits",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Hit Points & Damage · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/hit-points-and-damage",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Trick Taking · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/trick-taking",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Role Selection · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/role-selection",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Roll and Write · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/roll-and-write",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Set Collection · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/set-collection",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Needs and Moods · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/needs-and-moods",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Tech Tree · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/tech-tree",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Card Drafting · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/card-drafting",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Deck Building · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/deck-building",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Network Building · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/network-building",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Tile Placement · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/tile-placement",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Worker Placement · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/worker-placement",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Countdown Timer · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/countdown-timer",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Day / Night Cycle · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/day-night-cycle",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Quick Time Events · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/quick-time-events",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Real-Time vs Turn-Based · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/real-time-vs-turn-based",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Real-World Clock · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/real-world-clock",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Simultaneous Turns · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/simultaneous-turns",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Base Building · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/base-building",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Dice Rolls & Probability Curves · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/dice-rolls",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Continues and Credits · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/continues-and-credits",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Ladder Climbing · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/climbing",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Coyote Time & Input Buffering · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/coyote-time-and-input-buffering",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Branching Dialogue · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/branching-dialogue",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Bonus Fruit · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/bonus-fruit",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Collect Everything to Clear · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/collect-everything-to-clear",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Digging · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/digging",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Formation and Dive · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/formation-and-dive",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Trap the Enemy · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/trap-the-enemy",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "In-Game Level Editor & Instant Play-Test · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/level-editor",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Procedural Dungeon Generation · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/procedural-generation",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Patrol Routes · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/patrol-routes",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Crafting Recipes · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/crafting-recipes",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Daily & Seeded Runs · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/daily-seeded-runs",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Clues & Deduction · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/clues-and-deduction",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Hidden Information · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/hidden-information",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Mid-Level Checkpoints · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/checkpoints",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Character Switching · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/character-switching",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Elastic Structures · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/elastic-structures",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Attract Mode · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/attract-mode",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Last Enemy Speeds Up · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/last-enemy-speeds-up",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Rescue the Humans · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/rescue-the-humans",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Ship Customisation & Loadouts · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/customisation",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Farming & Crop Growth · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/farming-and-growing",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Production Chains & Bottlenecks · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/production-chains",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "2D Heightmap Terraforming · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/terraforming",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "City Zoning & Organic Growth · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/zoning-and-placement",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Weighted Loot Tables · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/loot-tables",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Pity Timers & Bad-Luck Protection · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/pity-timer",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Random Encounters & Step Accumulators · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/random-encounters",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Combo Chains · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/combo-chains",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Knockback & Hitstun · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/knockback-and-hitstun",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Stamina · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/stamina",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Status Effects · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/status-effects",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Perfect Information · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/perfect-information",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Quest Log & Journal · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/quest-log-journal",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Teaching Through Level Design · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/teaching-through-level-design",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Permadeath · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/permadeath",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Time Rewind · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/rewind",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Save Points · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/save-points",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Time Limit Death · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/time-limit-death",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Cosmetic Unlocks · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/cosmetic-unlocks",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Daily Rewards · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/daily-rewards",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Player Trading · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/player-trading",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Fog of War · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/fog-of-war",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Hub World · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/hub-world",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Linear Levels · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/linear-levels",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Linked Portals & Momentum Transfer · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/portals",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "World Map & Branching Level Select · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/world-map-level-select",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Light & Shadow · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/light-and-shadow",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Noise Detection · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/noise-detection",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Diplomacy · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/diplomacy",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Logistics and Routes · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/logistics-and-routes",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Knowledge-Gated Progress · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/knowledge-gated-progress",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Ball Angles · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/ball-angles",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Elemental Weaknesses · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/elemental-weaknesses",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Turn-Based Combat · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/turn-based-combat",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Extra Lives at Score Thresholds · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/extra-life-at-score-thresholds",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Idle Progress · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/idle-progress",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Fluid Simulation · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/fluid-simulation",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Block Pushing · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/block-pushing",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Ability Gating · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/ability-gating",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Achievements & Toast Notifications · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/achievements",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Attributes & Derived Stats · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/attributes-stats",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Chain Reactions · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/chain-reactions",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Falling Blocks · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/falling-blocks",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Single-Use Consumables · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/consumables",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Currency & Shops · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/currency-and-shops",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Chain Bonus · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/chain-bonus",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Collectibles · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/collectibles",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Combo Multiplier · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/combo-multiplier",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Alternating Players · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/alternating-players",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Making maps with noise functions",
+      "type": "Article",
+      "url": "https://www.redblobgames.com/maps/terrain-from-noise/",
+      "level": 2,
+      "author": "Amit Patel"
+    },
+    {
+      "title": "Noise Functions and Map Generation",
+      "type": "Article",
+      "url": "https://www.redblobgames.com/articles/noise/introduction.html",
+      "level": 2,
+      "author": "Amit Patel"
+    },
+    {
+      "title": "Curved Paths",
+      "type": "Article",
+      "url": "https://www.redblobgames.com/articles/curved-paths/",
+      "level": 2,
+      "author": "Amit Patel"
+    },
+    {
+      "title": "2D Visibility",
+      "type": "Article",
+      "url": "https://www.redblobgames.com/articles/visibility/",
+      "level": 2,
+      "author": "Amit Patel"
+    },
+    {
+      "title": "Flow Field Pathfinding for Tower Defense",
+      "type": "Article",
+      "url": "https://www.redblobgames.com/pathfinding/tower-defense/",
+      "level": 2,
+      "author": "Amit Patel"
+    },
+    {
+      "title": "Introduction to the A* Algorithm",
+      "type": "Article",
+      "url": "https://www.redblobgames.com/pathfinding/a-star/introduction.html",
+      "level": 2,
+      "author": "Amit Patel"
+    },
+    {
+      "title": "Hexagonal Grids",
+      "type": "Article",
+      "url": "https://www.redblobgames.com/grids/hexagons/",
+      "level": 2,
+      "author": "Amit Patel"
+    },
+    {
+      "title": "Line drawing on a grid",
+      "type": "Article",
+      "url": "https://www.redblobgames.com/grids/line-drawing/",
+      "level": 2,
+      "author": "Amit Patel"
+    },
+    {
+      "title": "Grids and Graphs",
+      "type": "Article",
+      "url": "https://www.redblobgames.com/pathfinding/grids/graphs.html",
+      "level": 2,
+      "author": "Amit Patel"
+    },
+    {
+      "title": "Grid edges",
+      "type": "Article",
+      "url": "https://www.redblobgames.com/grids/edges/",
+      "level": 2,
+      "author": "Amit Patel"
+    },
+    {
+      "title": "Automap · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/automap",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Flip-Screen Rooms · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/flip-screen-rooms",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Approval Meters · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/approval-meters",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Circle drawing on a grid",
+      "type": "Article",
+      "url": "https://www.redblobgames.com/grids/circle-drawing/",
+      "level": 2,
+      "author": "Amit Patel"
+    },
+    {
+      "title": "All-pairs shortest paths",
+      "type": "Article",
+      "url": "https://www.redblobgames.com/pathfinding/all-pairs/",
+      "level": 2,
+      "author": "Amit Patel"
+    },
+    {
+      "title": "Auction & Bidding · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/auction-and-bidding",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Action Points · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/action-points",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Cooldowns · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/cooldowns",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Area Control · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/area-control",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Economy Loop · Phaser 4 Tutorials | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/game-mechanics/economy-loop",
+      "level": 2,
+      "author": "Phaser Studio"
+    },
+    {
+      "title": "Procedural map generation on a sphere",
+      "type": "Article",
+      "url": "https://www.redblobgames.com/x/1843-planet-generation/",
+      "level": 2,
+      "author": "Amit Patel"
+    },
+    {
+      "title": "Improving heuristics for A* search",
+      "type": "Article",
+      "url": "https://www.redblobgames.com/pathfinding/heuristics/differential.html",
+      "level": 2,
+      "author": "Amit Patel"
+    },
+    {
+      "title": "Phoneme modification for Procedural Name Generation",
+      "type": "Article",
+      "url": "https://www.redblobgames.com/x/1645-phoneme-namegen/",
+      "level": 2,
+      "author": "Amit Patel"
+    },
+    {
+      "title": "Breadth First Search: multiple start points",
+      "type": "Article",
+      "url": "https://www.redblobgames.com/pathfinding/distance-to-any/",
+      "level": 2,
+      "author": "Amit Patel"
+    },
+    {
+      "title": "Subclass Sandbox · Behavioral Patterns · Game Programming Patterns",
+      "type": "Article",
+      "url": "https://gameprogrammingpatterns.com/subclass-sandbox.html",
+      "level": 2,
+      "author": "Robert Nystrom"
+    },
+    {
+      "title": "Double Buffer · Sequencing Patterns · Game Programming Patterns",
+      "type": "Article",
+      "url": "https://gameprogrammingpatterns.com/double-buffer.html",
+      "level": 2,
+      "author": "Robert Nystrom"
+    },
+    {
+      "title": "Game Loop · Sequencing Patterns · Game Programming Patterns",
+      "type": "Article",
+      "url": "https://gameprogrammingpatterns.com/game-loop.html",
+      "level": 2,
+      "author": "Robert Nystrom"
+    },
+    {
+      "title": "Update Method · Sequencing Patterns · Game Programming Patterns",
+      "type": "Article",
+      "url": "https://gameprogrammingpatterns.com/update-method.html",
+      "level": 2,
+      "author": "Robert Nystrom"
+    },
+    {
+      "title": "Bytecode · Behavioral Patterns · Game Programming Patterns",
+      "type": "Article",
+      "url": "https://gameprogrammingpatterns.com/bytecode.html",
+      "level": 2,
+      "author": "Robert Nystrom"
+    },
+    {
+      "title": "Type Object · Behavioral Patterns · Game Programming Patterns",
+      "type": "Article",
+      "url": "https://gameprogrammingpatterns.com/type-object.html",
+      "level": 2,
+      "author": "Robert Nystrom"
+    },
+    {
+      "title": "Component · Decoupling Patterns · Game Programming Patterns",
+      "type": "Article",
+      "url": "https://gameprogrammingpatterns.com/component.html",
+      "level": 2,
+      "author": "Robert Nystrom"
+    },
+    {
+      "title": "Event Queue · Decoupling Patterns · Game Programming Patterns",
+      "type": "Article",
+      "url": "https://gameprogrammingpatterns.com/event-queue.html",
+      "level": 2,
+      "author": "Robert Nystrom"
+    },
+    {
+      "title": "Service Locator · Decoupling Patterns · Game Programming Patterns",
+      "type": "Article",
+      "url": "https://gameprogrammingpatterns.com/service-locator.html",
+      "level": 2,
+      "author": "Robert Nystrom"
+    },
+    {
+      "title": "Data Locality · Optimization Patterns · Game Programming Patterns",
+      "type": "Article",
+      "url": "https://gameprogrammingpatterns.com/data-locality.html",
+      "level": 2,
+      "author": "Robert Nystrom"
+    },
+    {
+      "title": "Dirty Flag · Optimization Patterns · Game Programming Patterns",
+      "type": "Article",
+      "url": "https://gameprogrammingpatterns.com/dirty-flag.html",
+      "level": 2,
+      "author": "Robert Nystrom"
+    },
+    {
+      "title": "Object Pool · Optimization Patterns · Game Programming Patterns",
+      "type": "Article",
+      "url": "https://gameprogrammingpatterns.com/object-pool.html",
+      "level": 2,
+      "author": "Robert Nystrom"
+    },
+    {
+      "title": "Spatial Partition · Optimization Patterns · Game Programming Patterns",
+      "type": "Article",
+      "url": "https://gameprogrammingpatterns.com/spatial-partition.html",
+      "level": 2,
+      "author": "Robert Nystrom"
     }
   ]
 }

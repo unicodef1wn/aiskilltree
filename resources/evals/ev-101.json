@@ -2,12 +2,6 @@
   "skill": "AI Security, Red-Teaming & Failure Modes",
   "resources": [
     {
-      "title": "Project: Build a 25-prompt hallucination audit sheet",
-      "type": "Docs",
-      "url": "https://genai.owasp.org/llm-top-ten/",
-      "level": 1
-    },
-    {
       "title": "Anthropic — Evaluate & Mitigate Hallucinations",
       "type": "Docs",
       "url": "https://docs.anthropic.com/en/docs/test-and-evaluate/strengthen-guardrails/reduce-hallucinations",
@@ -1183,6 +1177,265 @@
       "url": "https://docs.cloud.google.com/docs/security/genai-security-bps",
       "author": "Google Cloud",
       "level": 2
+    },
+    {
+      "title": "Monitoring Machine Learning Systems - Made With ML by Anyscale",
+      "type": "Docs",
+      "url": "https://madewithml.com/courses/mlops/monitoring/",
+      "level": 3,
+      "author": "Made With ML"
+    },
+    {
+      "title": "Scaling Machine Learning Systems",
+      "type": "Docs",
+      "url": "https://mlsysbook.ai/vol2/12_ops_scale/12_ops_scale.html",
+      "level": 3,
+      "author": "Machine Learning Systems"
+    },
+    {
+      "title": "Good Data Analysis  |  Machine Learning  |  Google for Developers",
+      "type": "Docs",
+      "url": "https://developers.google.com/machine-learning/guides/good-data-analysis",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "LLMOps - The Full Stack",
+      "type": "Docs",
+      "url": "https://fullstackdeeplearning.com/llm-bootcamp/spring-2023/llmops/",
+      "level": 2,
+      "author": "Full Stack Deep Learning"
+    },
+    {
+      "title": "How to create LLM test datasets with synthetic data",
+      "type": "Docs",
+      "url": "https://www.evidentlyai.com/llm-guide/llm-test-dataset-synthetic-data",
+      "level": 3,
+      "author": "Evidently AI"
+    },
+    {
+      "title": "What is prompt injection? Example attacks, defenses and testing.",
+      "type": "Docs",
+      "url": "https://www.evidentlyai.com/llm-guide/prompt-injection-llm",
+      "level": 3,
+      "author": "Evidently AI"
+    },
+    {
+      "title": "Monitoring ML systems in production. Which metrics should you track?",
+      "type": "Docs",
+      "url": "https://www.evidentlyai.com/blog/ml-monitoring-metrics",
+      "level": 3,
+      "author": "Evidently AI"
+    },
+    {
+      "title": "Which test is the best? We compared 5 methods to detect data drift on large datasets",
+      "type": "Docs",
+      "url": "https://www.evidentlyai.com/blog/data-drift-detection-large-datasets",
+      "level": 3,
+      "author": "Evidently AI"
+    },
+    {
+      "title": "5 methods to detect drift in ML embeddings",
+      "type": "Docs",
+      "url": "https://www.evidentlyai.com/blog/embedding-drift-detection",
+      "level": 3,
+      "author": "Evidently AI"
+    },
+    {
+      "title": "Lecture 3: Troubleshooting & Testing - The Full Stack",
+      "type": "Docs",
+      "url": "https://fullstackdeeplearning.com/course/2022/lecture-3-troubleshooting-and-testing/",
+      "level": 3,
+      "author": "Full Stack Deep Learning"
+    },
+    {
+      "title": "Lecture 4: Data Management - The Full Stack",
+      "type": "Docs",
+      "url": "https://fullstackdeeplearning.com/course/2022/lecture-4-data-management/",
+      "level": 3,
+      "author": "Full Stack Deep Learning"
+    },
+    {
+      "title": "Lecture 5: Deployment - The Full Stack",
+      "type": "Docs",
+      "url": "https://fullstackdeeplearning.com/course/2022/lecture-5-deployment/",
+      "level": 3,
+      "author": "Full Stack Deep Learning"
+    },
+    {
+      "title": "Lecture 6: Continual Learning - The Full Stack",
+      "type": "Docs",
+      "url": "https://fullstackdeeplearning.com/course/2022/lecture-6-continual-learning/",
+      "level": 3,
+      "author": "Full Stack Deep Learning"
+    },
+    {
+      "title": "Lecture 7: Troubleshooting Deep Neural Networks - The Full Stack",
+      "type": "Docs",
+      "url": "https://fullstackdeeplearning.com/spring2021/lecture-7/",
+      "level": 3,
+      "author": "Full Stack Deep Learning"
+    },
+    {
+      "title": "Lecture 8: Data Management - The Full Stack",
+      "type": "Docs",
+      "url": "https://fullstackdeeplearning.com/spring2021/lecture-8/",
+      "level": 3,
+      "author": "Full Stack Deep Learning"
+    },
+    {
+      "title": "Rules of Machine Learning:  |  Google for Developers",
+      "type": "Docs",
+      "url": "https://developers.google.com/machine-learning/guides/rules-of-ml",
+      "level": 3,
+      "author": "Google"
+    },
+    {
+      "title": "LLM regression testing workflow step by step: code tutorial",
+      "type": "Docs",
+      "url": "https://www.evidentlyai.com/blog/llm-testing-tutorial",
+      "level": 3,
+      "author": "Evidently AI"
+    },
+    {
+      "title": "A tutorial on regression testing for LLMs",
+      "type": "Docs",
+      "url": "https://www.evidentlyai.com/blog/llm-regression-testing-tutorial",
+      "level": 3,
+      "author": "Evidently AI"
+    },
+    {
+      "title": "Batch inference and ML monitoring with Evidently and Prefect",
+      "type": "Docs",
+      "url": "https://www.evidentlyai.com/blog/batch-inference-monitoring",
+      "level": 3,
+      "author": "Evidently AI"
+    },
+    {
+      "title": "A tutorial on building ML and data monitoring dashboards with Evidently and Streamlit",
+      "type": "Docs",
+      "url": "https://www.evidentlyai.com/blog/ml-model-monitoring-dashboard-tutorial",
+      "level": 3,
+      "author": "Evidently AI"
+    },
+    {
+      "title": "Monitoring NLP models in production: a tutorial on detecting drift in text data",
+      "type": "Docs",
+      "url": "https://www.evidentlyai.com/blog/tutorial-detecting-drift-in-text-data",
+      "level": 3,
+      "author": "Evidently AI"
+    },
+    {
+      "title": "How to set up ML Monitoring with Evidently. A tutorial from CS 329S: Machine Learning Systems Design.",
+      "type": "Docs",
+      "url": "https://www.evidentlyai.com/blog/tutorial-evidently-ml-monitoring-cs329s",
+      "level": 3,
+      "author": "Evidently AI"
+    },
+    {
+      "title": "How to set up ML monitoring with email alerts using Evidently and AWS SES",
+      "type": "Docs",
+      "url": "https://www.evidentlyai.com/blog/ml-monitoring-with-email-alerts-tutorial",
+      "level": 3,
+      "author": "Evidently AI"
+    },
+    {
+      "title": "How to start with ML model monitoring. A step-by-step guide.",
+      "type": "Docs",
+      "url": "https://www.evidentlyai.com/blog/mlops-monitoring",
+      "level": 3,
+      "author": "Evidently AI"
+    },
+    {
+      "title": "Monitoring unstructured data for LLM and NLP with text descriptors",
+      "type": "Docs",
+      "url": "https://www.evidentlyai.com/blog/unstructured-data-monitoring",
+      "level": 3,
+      "author": "Evidently AI"
+    },
+    {
+      "title": "ML serving and monitoring with FastAPI and Evidently",
+      "type": "Docs",
+      "url": "https://www.evidentlyai.com/blog/fastapi-tutorial",
+      "level": 3,
+      "author": "Evidently AI"
+    },
+    {
+      "title": "Batch ML monitoring blueprint: Evidently, Prefect, PostgreSQL, and Grafana",
+      "type": "Docs",
+      "url": "https://www.evidentlyai.com/blog/batch-ml-monitoring-architecture",
+      "level": 3,
+      "author": "Evidently AI"
+    },
+    {
+      "title": "How to detect, evaluate and visualize historical drifts in the data",
+      "type": "Docs",
+      "url": "https://www.evidentlyai.com/blog/tutorial-3-historical-data-drift",
+      "level": 3,
+      "author": "Evidently AI"
+    },
+    {
+      "title": "A simple way to create ML Model Cards in Python",
+      "type": "Docs",
+      "url": "https://www.evidentlyai.com/blog/ml-model-card-tutorial",
+      "level": 3,
+      "author": "Evidently AI"
+    },
+    {
+      "title": "MLOps Principles",
+      "type": "Docs",
+      "url": "https://ml-ops.org/content/mlops-principles",
+      "level": 2,
+      "author": "SIG MLOps"
+    },
+    {
+      "title": "Testing Machine Learning Systems: Code, Data and Models - Made With ML by Anyscale",
+      "type": "Docs",
+      "url": "https://madewithml.com/courses/mlops/testing/",
+      "level": 3,
+      "author": "Made With ML"
+    },
+    {
+      "title": "AI Agent Security - OWASP Cheat Sheet Series",
+      "type": "Docs",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/AI_Agent_Security_Cheat_Sheet.html",
+      "level": 2,
+      "author": "OWASP"
+    },
+    {
+      "title": "MCP Security - OWASP Cheat Sheet Series",
+      "type": "Docs",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/MCP_Security_Cheat_Sheet.html",
+      "level": 2,
+      "author": "OWASP"
+    },
+    {
+      "title": "Secure AI Model Ops - OWASP Cheat Sheet Series",
+      "type": "Docs",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/Secure_AI_Model_Ops_Cheat_Sheet.html",
+      "level": 2,
+      "author": "OWASP"
+    },
+    {
+      "title": "Testing and Validating Guardrails | Promptfoo",
+      "type": "Docs",
+      "url": "https://www.promptfoo.dev/docs/guides/testing-guardrails/",
+      "level": 2,
+      "author": "Promptfoo"
+    },
+    {
+      "title": "RAG Security - OWASP Cheat Sheet Series",
+      "type": "Docs",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/RAG_Security_Cheat_Sheet.html",
+      "level": 2,
+      "author": "OWASP"
+    },
+    {
+      "title": "LLM Prompt Injection Prevention - OWASP Cheat Sheet Series",
+      "type": "Docs",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/LLM_Prompt_Injection_Prevention_Cheat_Sheet.html",
+      "level": 2,
+      "author": "OWASP"
     }
   ]
 }

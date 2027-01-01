@@ -2,12 +2,6 @@
   "skill": "CSS, Web & GSAP Animation",
   "resources": [
     {
-      "title": "Figma Official Design Systems Guide",
-      "type": "Docs",
-      "url": "https://www.figma.com/resource-library/design-systems/",
-      "level": 1
-    },
-    {
       "title": "Framer Complete Course 2026",
       "type": "Video",
       "url": "https://www.youtube.com/watch?v=1w6HIurOqjw",
@@ -1144,6 +1138,1861 @@
       "url": "https://web.dev/learn/css/view-transitions-spas",
       "author": "Google",
       "level": 2
+    },
+    {
+      "title": "MorphSVG | GSAP | Docs & Learning",
+      "type": "Docs",
+      "url": "https://gsap.com/docs/v3/Plugins/MorphSVGPlugin",
+      "level": 2,
+      "author": "GSAP"
+    },
+    {
+      "title": "Flip | GSAP | Docs & Learning",
+      "type": "Docs",
+      "url": "https://gsap.com/docs/v3/Plugins/Flip",
+      "level": 2,
+      "author": "GSAP"
+    },
+    {
+      "title": "Theatre.js Tutorial: Animations with Three.js | Codrops",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2023/03/30/mastering-theatre-js-animations-learn-to-create-dynamic-visuals/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Three.js Cloth Simulation Exported from Blender | Codrops",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2025/08/20/exporting-a-cloth-simulation-from-blender-to-an-interactive-three-js-scene/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Building Trionn with GSAP, Three.js and Lenis | Codrops",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2026/07/15/the-architecture-behind-trionn-coordinating-gsap-three-js-lenis-and-web-audio/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "CSS Scroll-Driven Animations: scroll() and view() | Codrops",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2024/01/17/a-practical-introduction-to-scroll-driven-animations-with-css-scroll-and-view/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "A Stop-Motion Crayon Cursor with p5.brush | Codrops",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2025/02/06/building-a-playful-stop-motion-crayon-cursor-in-p5-js/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Seamless Infinite Scroll with GSAP and Lenis | Codrops",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2026/05/28/the-never-ending-story-building-a-seamless-infinite-scroll-experience-with-gsap-lenis/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Kinetic SVG Typography Animation with GSAP | Codrops",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2023/01/31/bringing-letters-to-life-coding-a-kinetic-svg-typography-animation/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Pixel Distortion Effect with Three.js",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2022/01/12/pixel-distortion-effect-with-three-js/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Making Gooey Image Hover Effects with Three.js",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2019/10/23/making-gooey-image-hover-effects-with-three-js/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "The Making of “The Aviator”: Animating a Basic 3D Scene with Three.js",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2016/04/26/the-aviator-animating-basic-3d-scene-threejs/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "3D Typing Effects with Three.js",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2022/11/08/3d-typing-effects-with-three-js/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "How to Create a Pixel-to-Voxel Video Drop Effect with Three.js and Rapier",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2026/01/05/how-to-create-a-pixel-to-voxel-video-drop-effect-with-three-js-and-rapier/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "WebGPU Gommage Effect: Dissolving MSDF Text into Dust and Petals with Three.js & TSL",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2026/01/28/webgpu-gommage-effect-dissolving-msdf-text-into-dust-and-petals-with-three-js-tsl/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Progressive Blur Effect using WebGL with OGL and GLSL Shaders",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2024/07/02/progressive-blur-effect-using-webgl-with-ogl-and-glsl-shaders/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Spring Loaders with Rebound and Canvas",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2016/03/08/spring-loaders-rebound-canvas/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "CSS Glitch Effect",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2017/12/21/css-glitch-effect/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Exploring 3D Effects with 2D Optical Illusions",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2024/02/28/exploring-3d-effects-with-2d-optical-illusions/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "3D Particle Explorations",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2017/12/12/3d-particle-explorations/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Ambient Canvas Backgrounds",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2018/12/13/ambient-canvas-backgrounds/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "WebGL Distortion Hover Effects",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2018/04/10/webgl-distortion-hover-effects/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Stack Motion Hover Effects",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2017/03/15/stack-motion-hover-effects/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Animated Border Menus",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2013/09/30/animated-border-menus/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Loading Effects for Grid Items with CSS Animations",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2013/07/02/loading-effects-for-grid-items-with-css-animations/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Fullscreen Layout with Page Transitions",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2013/04/23/fullscreen-layout-with-page-transitions/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Grid Item Animation Layout",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2015/04/15/grid-item-animation-layout/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Animated SVG Icons with Snap.svg",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2013/11/05/animated-svg-icons-with-snap-svg/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Transitions for Off-Canvas Navigations",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2013/08/28/transitions-for-off-canvas-navigations/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Medium-Style Page Transition",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2013/10/30/medium-style-page-transition/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Dynamic Grid with Transitions",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2013/06/19/dynamic-grid-with-transitions/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "On-Scroll Animated Header",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2013/06/06/on-scroll-animated-header/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Animated Animals in CSS and SVG",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2016/03/21/animated-animals-css-svg/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Polaroid Stack to Grid Intro Animation",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2016/02/17/polaroid-stack-to-grid-intro-animation/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Transition Effect with CSS Masks",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2016/09/29/transition-effect-with-css-masks/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Creative SVG Letter Animations",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2016/03/02/creative-svg-letter-animations/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Icon Animations Powered by mo.js",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2016/02/23/icon-animations-powered-by-mo-js/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Animated Mesh Lines",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2019/01/08/animated-mesh-lines/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Animated SVG Frame Slideshow",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2017/11/15/animated-svg-frame-slideshow/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Line Maker: Animated Decorative Lines",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2016/10/12/animated-decorative-lines/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Fancy SVG Letter Animation",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2016/09/13/fancy-svg-letter-animation/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Item Reveal Animations with SVG",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2016/06/29/item-reveal-animations-with-svg/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Ideas for CSS Button Hover Animations",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2021/02/17/ideas-for-css-button-hover-animations/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Rotating Loading Animation of 3D Shapes with Three.js",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2021/02/03/rotating-loading-animation-of-3d-shapes-with-three-js/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Thumbnail to Full Width Image Animation",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2020/08/19/thumbnail-to-full-width-image-animation/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Interactive Animated Landscape",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2018/12/20/interactive-animated-landscape/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Gradient Topography Animation",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2018/01/24/gradient-topography-animation/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Decorative Letter Animations",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2018/01/10/decorative-letter-animations/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Expanding Grid Item Animation",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2017/11/08/expanding-grid-item-animation/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Morphing Page Transition",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2017/08/08/morphing-page-transition/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Organic Shape Animations with SVG clipPath",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2017/06/28/organic-shape-animations-with-svg-clippath/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Ideas for Grid to Slideshow Switch Animations",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2023/05/04/ideas-for-grid-to-slideshow-switch-animations/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Expanding Rounded Menu Animation",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2022/03/15/expanding-rounded-menu-animation/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Animated Grid Previews",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2018/10/31/animated-grids-layout/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Animated Image Pieces",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2017/07/26/animated-image-pieces/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Create an Abstract Image Slideshow with OGL, GLSL, and GSAP",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2021/08/16/abstract-image-carousel-ogl-glsl-gsap/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Animated Heat Distortion Effects with WebGL",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2016/05/03/animated-heat-distortion-effects-webgl/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "On-Scroll Morphing Background Shapes",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2017/05/23/on-scroll-morphing-background-shapes/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "WebGL Video Transitions with Curtains.js",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2020/10/07/webgl-video-transitions-with-curtains-js/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Circular SVG Text Animation",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2021/03/03/circular-svg-text-animation/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Experimental Triangle Image Transitions with WebGL",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2020/08/27/experimental-triangle-image-transitions-with-webgl/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Scrolling Letters Animation",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2018/02/13/scrolling-letters-animation/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "How to Create a Fullscreen Video Opening Animation",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2015/09/17/how-to-create-a-fullscreen-video-opening-animation/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Creating Grid-to-Fullscreen Animations with Three.js",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2019/05/22/creating-grid-to-fullscreen-animations-with-three-js/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Interlude: A Starter for Custom Page Transitions in Astro",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2026/10/07/interlude-astro-page-transitions/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "A Playful Clip Menu with GSAP’s easeReverse",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2026/04/22/a-playful-clip-menu-with-gsaps-easereverse/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Animating in Frames: Repeating Image Transition",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2025/04/28/animating-in-frames-repeating-image-transition/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Image To Grid Transition",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2022/05/19/image-to-grid-transition/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Grid Flow Animation",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2023/07/27/grid-flow-animation/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "On-Scroll 3D Carousel",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2025/05/07/on-scroll-3d-carousel/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Recreating a Dave Whyte Animation in React-Three-Fiber",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2020/12/17/recreating-a-dave-whyte-animation-in-react-three-fiber/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "How to Code the K72 Marquee Hover Animation",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2021/06/30/how-to-code-the-k72-marquee-hover-animation/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Creating an Infinite Auto-Scrolling Gallery using WebGL with OGL and GLSL Shaders",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2021/01/05/creating-an-infinite-auto-scrolling-gallery-using-webgl-with-ogl-and-glsl-shaders/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "How to Add Smooth Scrolling with Inner Image Animations to a Web Page",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2019/07/10/how-to-add-smooth-scrolling-with-inner-image-animations-to-a-web-page/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "How to Code a Crosshair Mouse Cursor with Distortion Hover Effect",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2021/05/26/how-to-code-a-crosshair-mouse-cursor-with-distortion-hover-effect/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Creating Custom Page Transitions in Astro with Barba.js and GSAP",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2026/04/08/creating-custom-page-transitions-in-astro-with-barba-js-and-gsap/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Animating 160,000 Cubes in Three.js to Visualize Dithering",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2026/04/01/animating-160000-cubes-in-three-js-to-visualize-dithering/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Interactive Video Projection Mapping with Three.js",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2025/08/28/interactive-video-projection-mapping-with-three-js/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Animated Product Grid Preview with GSAP & Clip-Path",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2025/05/27/animated-product-grid-preview-with-gsap-clip-path/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "From Product to Cart: Adding Guiding Animations to the Shopping Experience",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2024/11/21/from-product-to-cart-adding-guiding-animations-to-the-shopping-experience/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Interactive 3D Device Showcase with Threepipe",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2024/08/07/interactive-3d-device-showcase-with-threepipe/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Animating Multi-Page Navigations with Browser View Transitions and Astro",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2023/10/03/animating-multi-page-navigations-with-browser-view-transitions-and-astro/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Making CSS View Transitions Easy with Velvette",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2024/01/19/making-css-view-transitions-easy-with-velvette/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Creating a Glowing Text Marquee Animation",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2024/06/26/creating-a-glowing-text-marquee-animation/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Coding the Sliced Image Hover Effect from Quai Network",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2023/06/21/coding-the-sliced-image-hover-effect-from-quai-network/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "WebGL Shader Techniques for Dynamic Image Transitions",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2025/01/22/webgl-shader-techniques-for-dynamic-image-transitions/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Recreating the Gradient Mask Hover Effect from Evervault",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2023/05/17/recreating-the-gradient-mask-hover-effect-from-evervault/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Getting Creative with Infinite Loop Scrolling",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2023/01/11/getting-creative-with-infinite-loop-scrolling/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Creating the Morphing Effect of the Luma Dream Machine Website",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2024/12/09/creating-the-morphing-effect-of-the-luma-dream-machine-website/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "How to Create a Gooey Search Interaction with Framer Motion and React",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2024/11/18/how-to-create-a-gooey-search-interaction-with-framer-motion-and-react/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Model Texture Transition and Procedural Radial Noise using WebGL",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2024/05/02/model-texture-transition-and-procedural-radial-noise-using-webgl/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Making Stagger Reveal Animations for Text",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2020/06/17/making-stagger-reveal-animations-for-text/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "On-Scroll Sliced Text Animation",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2023/12/05/on-scroll-sliced-text-animation/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Building a 3D Chess Game with Animated Characters in Three.js and WebGPU",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2026/12/16/3d-chess-game-threejs-webgpu/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Animating with Agents: Building a Kinetic Type Site with GSAP and the Animaxxing Skills",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2026/10/26/animating-agents-gsap-animaxxing/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Building Parallel Page Transitions with GSAP and React Router",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2026/10/08/building-parallel-page-transitions-with-gsap-and-react-router/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Building an Interactive Crumpled Paper Effect with Houdini VAT and Three.js",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2026/09/19/crumbled-paper-houdini-vat-threejs/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Building an Endless Interactive Glass Xylophone with Three.js",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2026/08/04/building-an-endless-interactive-glass-xylophone-with-three-js/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Building an Interactive Wave Propagation Cube Grid with Three.js",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2026/07/09/building-an-interactive-wave-propagation-cube-grid-with-three-js/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Tropical Particles Rain Animation with Three.js",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2021/03/17/tropical-particles-rain-animation-with-three-js/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "How to Create and Animate Rotated Overlays",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2019/04/18/how-to-create-and-animate-rotated-overlays/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Lines to Content Layout Animation",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2022/04/05/lines-to-content-layout-animation/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Grid View Switch Animation",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2023/04/12/grid-view-switch-animation/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Rapid Image Layers Animation",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2020/04/07/rapid-image-layers-animation/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Dynamic Tooltip Reveal Animations",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2023/11/08/dynamic-tooltip-reveal-animations/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Building a Minimal Architecture Studio Landing Page with Astro & GSAP",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2026/10/09/architecture-studio-astro-gsap/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Animating SVG Text on a Path",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2020/02/26/animating-svg-text-on-a-path/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Repetition Image Hover Effects",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2022/02/22/repetition-image-hover-effects/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Exploring 3D Image Rotations on Scroll",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2026/06/18/exploring-3d-image-rotations-on-scroll/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Consecutive Scroll Animations with One Element",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2024/11/20/consecutive-scroll-animations-with-one-element/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Smooth Scrolling Image Effects",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2019/07/23/smooth-scrolling-image-effects/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Built to Move: A Closer Look at the Animations Behind Eduard Bodak’s Portfolio",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2025/07/29/built-to-move-a-closer-look-at-the-animations-behind-eduard-bodaks-portfolio/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Building Persistent Page Transitions with WebGPU and Vanilla JavaScript",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2026/06/30/building-persistent-page-transitions-with-webgpu-and-vanilla-javascript/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "ZERO: The Engineering Behind a Defiant Interactive Narrative",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2026/07/17/zero-the-engineering-behind-a-defiant-interactive-narrative/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "How to Create an Interactive 3D Character with Three.js",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2019/10/14/how-to-create-an-interactive-3d-character-with-three-js/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Building Responsive, Scroll-Triggered Curved Path Animations with GSAP",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2025/12/17/building-responsive-scroll-triggered-curved-path-animations-with-gsap/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "How to Create a Cover Page Transition",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2022/07/06/how-to-create-a-cover-page-transition/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Joffrey Spitzer Portfolio: A Minimalist Astro + GSAP Build with Reveals, Flip Transitions and Subtle Motion",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2026/02/18/joffrey-spitzer-portfolio-a-minimalist-astro-gsap-build-with-reveals-flip-transitions-and-subtle-motion/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Animate Anything Along an SVG Path",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2022/01/19/animate-anything-along-an-svg-path/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "1820 Productions: Minimal Design, Maximal Motion",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2026/02/13/1820-productions-minimal-design-maximal-motion/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Building a Scroll-Driven Dual-Wave Text Animation with GSAP",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2026/01/15/building-a-scroll-driven-dual-wave-text-animation-with-gsap/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Arnaud Rocca’s Portfolio: From a GSAP-Powered Motion System to Fluid WebGL",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2026/03/31/arnaud-roccas-portfolio-from-a-gsap-powered-motion-system-to-fluid-webgl/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Creating a Smooth Horizontal Parallax Gallery: From DOM to WebGL",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2026/02/19/creating-a-smooth-horizontal-parallax-gallery-from-dom-to-webgl/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Building an Infinite Marquee Along an SVG Path with React & Motion",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2025/06/17/building-an-infinite-marquee-along-an-svg-path-with-react-motion/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Motion Paths – Past, Present and Future",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2019/12/03/motion-paths-past-present-and-future/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Building a Scroll-Driven 3D Gallery Using a Blender Camera Path with Three.js and GSAP",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2026/07/07/building-a-scroll-driven-3d-gallery-using-a-blender-camera-path-with-three-js-and-gsap/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Creating a Typography Motion Trail Effect with Three.js",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2021/07/21/creating-a-typography-motion-trail-effect-with-three-js/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "How to Build Cinematic 3D Scroll Experiences with GSAP",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2025/11/19/how-to-build-cinematic-3d-scroll-experiences-with-gsap/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Warhol Arts: A Digital Playground of Pop, Pixels, and Pure Motion",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2025/04/01/warhol-arts-a-digital-playground-of-pop-pixels-and-pure-motion/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Custom Cursor Effects",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2019/01/31/custom-cursor-effects/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "How to Create Smooth WebGL Transitions on Scroll using Phenomenon",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2019/03/22/how-to-create-smooth-webgl-transitions-on-scroll-using-phenomenon/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Building 4WIDE: Turning Distortion, Blur, and Motion into a Coherent Experience",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2026/04/23/building-4wide-turning-distortion-blur-and-motion-into-a-coherent-experience/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Elastic Grid Scroll: Creating Lag-Based Layout Animations with GSAP ScrollSmoother",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2025/06/03/elastic-grid-scroll-creating-lag-based-layout-animations-with-gsap-scrollsmoother/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "How to Create Interactive, Droplet-like Metaballs with Three.js and GLSL",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2025/06/09/how-to-create-interactive-droplet-like-metaballs-with-three-js-and-glsl/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Creating an Interactive Mouse Effect with Instancing in Three.js",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2023/12/13/creating-an-interactive-mouse-effect-with-instancing-in-three-js/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Building Seamless 3D Transitions with Webflow, GSAP, and Three.js",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2026/03/18/building-seamless-3d-transitions-with-webflow-gsap-and-three-js/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Animating Responsive Grid Layout Transitions with GSAP Flip",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2026/01/20/animating-responsive-grid-layout-transitions-with-gsap-flip/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Crafting Scroll Based Animations in Three.js",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2022/01/05/crafting-scroll-based-animations-in-three-js/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Building a Scroll-Revealed WebGL Gallery with GSAP, Three.js, Astro and Barba.js",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2026/02/02/building-a-scroll-revealed-webgl-gallery-with-gsap-three-js-astro-and-barba-js/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "How to Create Motion Hover Effects with Image Distortions using Three.js",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2019/10/21/how-to-create-motion-hover-effects-with-image-distortions-using-three-js/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "From Shader Uniforms to Clip-Path Wipes: How GSAP Drives My Portfolio",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2026/05/06/from-shader-uniforms-to-clip-path-wipes-how-gsap-drives-my-portfolio/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Creating 3D Scroll-Driven Text Animations with CSS and GSAP",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2025/11/04/creating-3d-scroll-driven-text-animations-with-css-and-gsap/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Scroll, Refraction and Shader Effects in Three.js and React",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2019/12/16/scroll-refraction-and-shader-effects-in-three-js-and-react/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "How to Animate SVG Shapes on Scroll",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2022/06/08/how-to-animate-svg-shapes-on-scroll/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Interactive WebGL Hover Effects",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2020/04/14/interactive-webgl-hover-effects/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Building Horeca: Advanced Motion Design in Webflow Without the Performance Trade-Offs",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2026/06/10/building-horeca-advanced-motion-design-in-webflow-without-the-performance-trade-offs/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "How To Create Kinetic Image Animations with React Three Fiber",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2025/07/09/how-to-create-kinetic-image-animations-with-react-three-fiber/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Building an Interactive Image Grid with Three.js",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2025/03/18/building-an-interactive-image-grid-with-three-js/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Creating a Menu Image Animation on Hover",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2020/07/01/creating-a-menu-image-animation-on-hover/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Creating an Animated Displaced Sphere with a Custom Three.js Material",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2024/07/09/creating-an-animated-displaced-sphere-with-a-custom-three-js-material/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Choreographing Kinetic Typography on Scroll with GSAP",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2026/11/10/kinetic-typography-gsap/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Sticky Grid Scroll: Building a Scroll-Driven Animated Grid",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2026/03/02/sticky-grid-scroll-building-a-scroll-driven-animated-grid/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "How to Create an Organic Text Distortion Effect with Infinite Scrolling",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2024/11/06/how-to-create-an-organic-text-distortion-effect-with-infinite-scrolling/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Building an Animated Testimonial Hero Using the GSAP Timeline and Dynamic CMS Data",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2026/08/18/building-an-animated-testimonial-hero-using-the-gsap-timeline-and-dynamic-cms-data/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Building an On-Scroll 3D Circle Text Animation with Three.js and Shaders",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2025/02/03/building-an-on-scroll-3d-circle-text-animation-with-three-js-and-shaders/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Building an Infinite Parallax Grid with GSAP and Seamless Tiling",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2025/06/11/building-an-infinite-parallax-grid-with-gsap-and-seamless-tiling/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Building a Scroll-Reactive 3D Gallery with Three.js, Velocity, and Mood-Based Backgrounds",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2026/03/09/building-a-scroll-reactive-3d-gallery-with-three-js-velocity-and-mood-based-backgrounds/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Animate a Camera Fly-through on Scroll Using Theatre.js and React Three Fiber",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2023/02/14/animate-a-camera-fly-through-on-scroll-using-theatre-js-and-react-three-fiber/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Reactive Depth: Building a Scroll-Driven 3D Image Tube with React Three Fiber",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2026/02/17/reactive-depth-building-a-scroll-driven-3d-image-tube-with-react-three-fiber/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "How to Create an Interactive Animated SVG Drum Kit",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2016/03/16/interactive-animated-svg-drum-kit/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Superhero Animation Effect with SVG Filters",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2021/08/09/superhero-animation-effect-with-svg-filters/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "SVG Mask Transitions on Scroll with GSAP and ScrollTrigger",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2026/03/11/svg-mask-transitions-on-scroll-with-gsap-and-scrolltrigger/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Building Async Page Transitions in Vanilla JavaScript",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2026/02/26/building-async-page-transitions-in-vanilla-javascript/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Building a Layered Zoom Scroll Effect with GSAP ScrollSmoother and ScrollTrigger",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2025/10/29/building-a-layered-zoom-scroll-effect-with-gsap-scrollsmoother-and-scrolltrigger/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Buildings Wave Animation with Three.js",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2019/01/30/buildings-wave-animation-with-three-js/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Creating a Thumbnail Flow Animation with GSAP MotionPath",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2026/06/04/creating-a-thumbnail-flow-animation-with-gsap-motionpath/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Building an Infinite GSAP Scroll Gallery with Parallax and Flip Transitions",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2026/07/30/building-an-infinite-gsap-scroll-gallery-with-parallax-and-flip-transitions/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "How to Code an On-Scroll Folding 3D Cardboard Box Animation with Three.js and GSAP",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2022/12/13/how-to-code-an-on-scroll-folding-3d-cardboard-box-animation-with-three-js-and-gsap/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Typography That Leaves a Trace: Building Scroll-Driven Ghost Trails with GSAP",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2026/10/13/scroll-driven-ghost-trails/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Coding a 3D Audio Visualizer with Three.js, GSAP & Web Audio API",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2025/06/18/coding-a-3d-audio-visualizer-with-three-js-gsap-web-audio-api/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Dynamic CSS Masks with Custom Properties and GSAP",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2021/05/04/dynamic-css-masks-with-custom-properties-and-gsap/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Rock the Stage with a Smooth WebGL Shader Transformation on Scroll",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2021/07/13/rock-the-stage-with-a-smooth-webgl-shader-transformation-on-scroll/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Crafting a Scrollable and Draggable Parallax Slider",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2020/12/01/crafting-a-scrollable-and-draggable-parallax-slider/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Building a WebGL Carousel with React Three Fiber and GSAP",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2023/04/27/building-a-webgl-carousel-with-react-three-fiber-and-gsap/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Recreating Palmer’s Draggable Product Grid with GSAP",
+      "type": "Article",
+      "url": "https://tympanus.net/codrops/2025/09/01/recreating-palmers-draggable-product-grid-with-gsap/",
+      "level": 2,
+      "author": "Codrops"
+    },
+    {
+      "title": "Draggable",
+      "type": "Docs",
+      "url": "https://gsap.com/docs/v3/Plugins/Draggable",
+      "level": 2,
+      "author": "GSAP"
+    },
+    {
+      "title": "SplitText",
+      "type": "Docs",
+      "url": "https://gsap.com/docs/v3/Plugins/SplitText",
+      "level": 2,
+      "author": "GSAP"
+    },
+    {
+      "title": "ScrollSmoother",
+      "type": "Docs",
+      "url": "https://gsap.com/docs/v3/Plugins/ScrollSmoother",
+      "level": 2,
+      "author": "GSAP"
+    },
+    {
+      "title": "Creating Accessible UI Animations — Smashing Magazine",
+      "type": "Article",
+      "url": "https://www.smashingmagazine.com/2023/11/creating-accessible-ui-animations/",
+      "level": 2,
+      "author": "Smashing Magazine"
+    },
+    {
+      "title": "Using the View Transition API",
+      "type": "Docs",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/View_Transition_API/Using",
+      "level": 2,
+      "author": "MDN"
+    },
+    {
+      "title": "Using element-scoped view transitions",
+      "type": "Docs",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/View_Transition_API/Using_element-scoped",
+      "level": 2,
+      "author": "MDN"
+    },
+    {
+      "title": "Understanding timeline insets",
+      "type": "Docs",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Scroll-driven_animations/Timeline_insets",
+      "level": 2,
+      "author": "MDN"
+    },
+    {
+      "title": "Understanding timeline range names",
+      "type": "Docs",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Scroll-driven_animations/Timeline_range_names",
+      "level": 2,
+      "author": "MDN"
+    },
+    {
+      "title": "Using view transition types",
+      "type": "Docs",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/View_Transition_API/Using_types",
+      "level": 2,
+      "author": "MDN"
+    },
+    {
+      "title": "Scroll-driven animation timelines",
+      "type": "Docs",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Scroll-driven_animations/Timelines",
+      "level": 2,
+      "author": "MDN"
+    },
+    {
+      "title": "Web Animations API Concepts",
+      "type": "Docs",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Web_Animations_API/Web_Animations_API_Concepts",
+      "level": 2,
+      "author": "MDN"
+    },
+    {
+      "title": "Keyframe Formats",
+      "type": "Docs",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Web_Animations_API/Keyframe_Formats",
+      "level": 2,
+      "author": "MDN"
+    },
+    {
+      "title": "Web animation API tips and tricks",
+      "type": "Docs",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Web_Animations_API/Tips",
+      "level": 2,
+      "author": "MDN"
+    },
+    {
+      "title": "The Position Parameter",
+      "type": "Docs",
+      "url": "https://gsap.com/resources/position-parameter",
+      "level": 2,
+      "author": "GSAP"
+    },
+    {
+      "title": "Keyframes",
+      "type": "Docs",
+      "url": "https://gsap.com/resources/keyframes",
+      "level": 2,
+      "author": "GSAP"
+    },
+    {
+      "title": "Common GSAP mistakes",
+      "type": "Docs",
+      "url": "https://gsap.com/resources/mistakes",
+      "level": 2,
+      "author": "GSAP"
+    },
+    {
+      "title": "ScrollTrigger tips & mistakes",
+      "type": "Docs",
+      "url": "https://gsap.com/resources/st-mistakes",
+      "level": 2,
+      "author": "GSAP"
+    },
+    {
+      "title": "Sequencing animations",
+      "type": "Docs",
+      "url": "https://gsap.com/resources/getting-started/timelines",
+      "level": 2,
+      "author": "GSAP"
+    },
+    {
+      "title": "GSAP & React",
+      "type": "Docs",
+      "url": "https://gsap.com/resources/React",
+      "level": 2,
+      "author": "GSAP"
+    },
+    {
+      "title": "Control and Callbacks",
+      "type": "Docs",
+      "url": "https://gsap.com/resources/getting-started/control",
+      "level": 2,
+      "author": "GSAP"
+    },
+    {
+      "title": "Upgrading CSS Animation With Motion Curves — Smashing Magazine",
+      "type": "Article",
+      "url": "https://www.smashingmagazine.com/2016/08/css-animations-motion-curves/",
+      "level": 2,
+      "author": "Smashing Magazine"
+    },
+    {
+      "title": "A Pure CSS3 Cycling Slideshow — Smashing Magazine",
+      "type": "Article",
+      "url": "https://www.smashingmagazine.com/2012/04/pure-css3-cycling-slideshow/",
+      "level": 2,
+      "author": "Smashing Magazine"
+    },
+    {
+      "title": "The Guide To CSS Animation: Principles and Examples — Smashing Magazine",
+      "type": "Article",
+      "url": "https://www.smashingmagazine.com/2011/09/the-guide-to-css-animation-principles-and-examples/",
+      "level": 2,
+      "author": "Smashing Magazine"
+    },
+    {
+      "title": "Making The Transition From After Effects To CSS Transitions And Keyframes — Smashing Magazine",
+      "type": "Article",
+      "url": "https://www.smashingmagazine.com/2017/12/after-effects-css-transitions-keyframes/",
+      "level": 2,
+      "author": "Smashing Magazine"
+    },
+    {
+      "title": "CSS GPU Animation: Doing It Right — Smashing Magazine",
+      "type": "Article",
+      "url": "https://www.smashingmagazine.com/2016/12/gpu-animation-doing-it-right/",
+      "level": 2,
+      "author": "Smashing Magazine"
+    },
+    {
+      "title": "Animating Clipped Elements In SVG — Smashing Magazine",
+      "type": "Article",
+      "url": "https://www.smashingmagazine.com/2015/12/animating-clipped-elements-svg/",
+      "level": 2,
+      "author": "Smashing Magazine"
+    },
+    {
+      "title": "Creating Cel Animations With SVG — Smashing Magazine",
+      "type": "Article",
+      "url": "https://www.smashingmagazine.com/2015/09/creating-cel-animations-with-svg/",
+      "level": 2,
+      "author": "Smashing Magazine"
+    },
+    {
+      "title": "A Quick Look Into The Math Of Animations With JavaScript — Smashing Magazine",
+      "type": "Article",
+      "url": "https://www.smashingmagazine.com/2011/10/quick-look-math-animations-javascript/",
+      "level": 2,
+      "author": "Smashing Magazine"
+    },
+    {
+      "title": "How To Create An Animated HTML Graph With CSS And jQuery — Smashing Magazine",
+      "type": "Article",
+      "url": "https://www.smashingmagazine.com/2011/09/create-an-animated-bar-graph-with-html-css-and-jquery/",
+      "level": 2,
+      "author": "Smashing Magazine"
+    },
+    {
+      "title": "An Introduction To CSS Keyframes Animation — Smashing Magazine",
+      "type": "Article",
+      "url": "https://www.smashingmagazine.com/2011/05/an-introduction-to-css3-keyframe-animations/",
+      "level": 2,
+      "author": "Smashing Magazine"
+    },
+    {
+      "title": "Smashing Animations Part 8: Theming Animations Using CSS Relative Colour — Smashing Magazine",
+      "type": "Article",
+      "url": "https://www.smashingmagazine.com/2026/01/smashing-animations-part-8-css-relative-colour/",
+      "level": 2,
+      "author": "Smashing Magazine"
+    },
+    {
+      "title": "Smashing Animations Part 3: SMIL’s Not Dead Baby, SMIL’s Not Dead — Smashing Magazine",
+      "type": "Article",
+      "url": "https://www.smashingmagazine.com/2025/05/smashing-animations-part-3-smil-not-dead/",
+      "level": 2,
+      "author": "Smashing Magazine"
+    },
+    {
+      "title": "Smashing Animations Part 2: How CSS Masking Can Add An Extra Dimension — Smashing Magazine",
+      "type": "Article",
+      "url": "https://www.smashingmagazine.com/2025/05/smashing-animations-part-2-css-masking-add-extra-dimension/",
+      "level": 2,
+      "author": "Smashing Magazine"
+    },
+    {
+      "title": "Infinite-Scrolling Logos In Flat HTML And Pure CSS — Smashing Magazine",
+      "type": "Article",
+      "url": "https://www.smashingmagazine.com/2024/04/infinite-scrolling-logos-html-css/",
+      "level": 2,
+      "author": "Smashing Magazine"
+    },
+    {
+      "title": "The View Transitions API And Delightful UI Animations (Part 2) — Smashing Magazine",
+      "type": "Article",
+      "url": "https://www.smashingmagazine.com/2024/01/view-transitions-api-ui-animations-part2/",
+      "level": 2,
+      "author": "Smashing Magazine"
+    },
+    {
+      "title": "Shines, Perspective, And Rotations: Fancy CSS 3D Effects For Images — Smashing Magazine",
+      "type": "Article",
+      "url": "https://www.smashingmagazine.com/2023/07/shines-perspective-rotations-css-3d-effects-images/",
+      "level": 2,
+      "author": "Smashing Magazine"
+    },
+    {
+      "title": "Introducing Framer Motion — Smashing Magazine",
+      "type": "Article",
+      "url": "https://www.smashingmagazine.com/2020/10/introduction-to-framer-motion/",
+      "level": 2,
+      "author": "Smashing Magazine"
+    },
+    {
+      "title": "Ambient Animations In Web Design: Practical Applications (Part 2) — Smashing Magazine",
+      "type": "Article",
+      "url": "https://www.smashingmagazine.com/2025/10/ambient-animations-web-design-practical-applications-part2/",
+      "level": 2,
+      "author": "Smashing Magazine"
+    },
+    {
+      "title": "Creating Custom Lottie Animations With SVGator — Smashing Magazine",
+      "type": "Article",
+      "url": "https://www.smashingmagazine.com/2024/09/creating-custom-lottie-animations-svgator/",
+      "level": 2,
+      "author": "Smashing Magazine"
+    },
+    {
+      "title": "Creating The “Moving Highlight” Navigation Bar With JavaScript And CSS — Smashing Magazine",
+      "type": "Article",
+      "url": "https://www.smashingmagazine.com/2025/06/creating-moving-highlight-navigation-bar-javascript-css/",
+      "level": 2,
+      "author": "Smashing Magazine"
+    },
+    {
+      "title": "The Times You Need A Custom @property Instead Of A CSS Variable — Smashing Magazine",
+      "type": "Article",
+      "url": "https://www.smashingmagazine.com/2024/05/times-need-custom-property-instead-css-variable/",
+      "level": 2,
+      "author": "Smashing Magazine"
+    },
+    {
+      "title": "How To Create A Particle Trail Animation In JavaScript — Smashing Magazine",
+      "type": "Article",
+      "url": "https://www.smashingmagazine.com/2020/04/particle-trail-animation-javascript/",
+      "level": 2,
+      "author": "Smashing Magazine"
+    },
+    {
+      "title": "Timing Charts: A Blueprint For SMIL Animations — Smashing Magazine",
+      "type": "Article",
+      "url": "https://www.smashingmagazine.com/2026/08/timing-charts-blueprint-smil-animations/",
+      "level": 2,
+      "author": "Smashing Magazine"
+    },
+    {
+      "title": "Keyframes Tokens: Standardizing Animation Across Projects — Smashing Magazine",
+      "type": "Article",
+      "url": "https://www.smashingmagazine.com/2025/11/keyframes-tokens-standardizing-animation-across-projects/",
+      "level": 2,
+      "author": "Smashing Magazine"
+    },
+    {
+      "title": "Smashing Animations Part 1: How Classic Cartoons Inspire Modern CSS — Smashing Magazine",
+      "type": "Article",
+      "url": "https://www.smashingmagazine.com/2025/05/smashing-animations-part-1-classic-cartoons-inspire-css/",
+      "level": 2,
+      "author": "Smashing Magazine"
+    },
+    {
+      "title": "Transitioning Top-Layer Entries And The Display Property In CSS — Smashing Magazine",
+      "type": "Article",
+      "url": "https://www.smashingmagazine.com/2025/01/transitioning-top-layer-entries-display-property-css/",
+      "level": 2,
+      "author": "Smashing Magazine"
+    },
+    {
+      "title": "An Introduction To CSS Scroll-Driven Animations: Scroll And View Progress Timelines — Smashing Magazine",
+      "type": "Article",
+      "url": "https://www.smashingmagazine.com/2024/12/introduction-css-scroll-driven-animations/",
+      "level": 2,
+      "author": "Smashing Magazine"
+    },
+    {
+      "title": "The View Transitions API And Delightful UI Animations (Part 1) — Smashing Magazine",
+      "type": "Article",
+      "url": "https://www.smashingmagazine.com/2023/12/view-transitions-api-ui-animations-part1/",
+      "level": 2,
+      "author": "Smashing Magazine"
+    },
+    {
+      "title": "The Path To Awesome CSS Easing With The linear() Function — Smashing Magazine",
+      "type": "Article",
+      "url": "https://www.smashingmagazine.com/2023/09/path-css-easing-linear-function/",
+      "level": 2,
+      "author": "Smashing Magazine"
+    },
+    {
+      "title": "Easy SVG Customization And Animation: A Practical Guide — Smashing Magazine",
+      "type": "Article",
+      "url": "https://www.smashingmagazine.com/2023/01/svg-customization-animation-practical-guide/",
+      "level": 2,
+      "author": "Smashing Magazine"
+    },
+    {
+      "title": "Delightful UI Animations With Shared Element Transitions API (Part 2) — Smashing Magazine",
+      "type": "Article",
+      "url": "https://www.smashingmagazine.com/2022/10/ui-animations-shared-element-transitions-api-part2/",
+      "level": 2,
+      "author": "Smashing Magazine"
+    },
+    {
+      "title": "Delightful UI Animations With Shared Element Transitions API (Part 1) — Smashing Magazine",
+      "type": "Article",
+      "url": "https://www.smashingmagazine.com/2022/10/ui-animations-shared-element-transitions-api-part1/",
+      "level": 2,
+      "author": "Smashing Magazine"
+    },
+    {
+      "title": "Composable CSS Animation In Vue With AnimXYZ — Smashing Magazine",
+      "type": "Article",
+      "url": "https://www.smashingmagazine.com/2021/10/composable-css-animation-vue-animxyz/",
+      "level": 2,
+      "author": "Smashing Magazine"
+    },
+    {
+      "title": "Orchestrating Complexity With Web Animations API — Smashing Magazine",
+      "type": "Article",
+      "url": "https://www.smashingmagazine.com/2021/09/orchestrating-complexity-web-animations-api/",
+      "level": 2,
+      "author": "Smashing Magazine"
+    },
+    {
+      "title": "Understanding Easing Functions For CSS Animations And Transitions — Smashing Magazine",
+      "type": "Article",
+      "url": "https://www.smashingmagazine.com/2021/04/easing-functions-css-animations-transitions/",
+      "level": 2,
+      "author": "Smashing Magazine"
+    },
+    {
+      "title": "Animating React Components With GreenSock — Smashing Magazine",
+      "type": "Article",
+      "url": "https://www.smashingmagazine.com/2020/09/animating-react-components-greensock/",
+      "level": 2,
+      "author": "Smashing Magazine"
+    },
+    {
+      "title": "Designing With Reduced Motion For Motion Sensitivities — Smashing Magazine",
+      "type": "Article",
+      "url": "https://www.smashingmagazine.com/2020/09/design-reduced-motion-sensitivities/",
+      "level": 2,
+      "author": "Smashing Magazine"
+    },
+    {
+      "title": "Including Animation In Your Design System — Smashing Magazine",
+      "type": "Article",
+      "url": "https://www.smashingmagazine.com/2019/02/animation-design-system/",
+      "level": 2,
+      "author": "Smashing Magazine"
+    },
+    {
+      "title": "HTML5 SVG Fill Animation With CSS3 And Vanilla JavaScript — Smashing Magazine",
+      "type": "Article",
+      "url": "https://www.smashingmagazine.com/2019/01/html5-svg-fill-animation-css3-vanilla-javascript/",
+      "level": 2,
+      "author": "Smashing Magazine"
+    },
+    {
+      "title": "Smashing Animations Part 6: Magnificent SVGs With <use> And CSS Custom Properties — Smashing Magazine",
+      "type": "Article",
+      "url": "https://www.smashingmagazine.com/2025/11/smashing-animations-part-6-svgs-css-custom-properties/",
+      "level": 2,
+      "author": "Smashing Magazine"
+    },
+    {
+      "title": "Smashing Animations Part 5: Building Adaptive SVGs With <symbol>, <use>, And CSS Media Queries — Smashing Magazine",
+      "type": "Article",
+      "url": "https://www.smashingmagazine.com/2025/10/smashing-animations-part-5-building-adaptive-svgs/",
+      "level": 2,
+      "author": "Smashing Magazine"
+    },
+    {
+      "title": "Ambient Animations In Web Design: Principles And Implementation (Part 1) — Smashing Magazine",
+      "type": "Article",
+      "url": "https://www.smashingmagazine.com/2025/09/ambient-animations-web-design-principles-implementation/",
+      "level": 2,
+      "author": "Smashing Magazine"
+    },
+    {
+      "title": "How To Create Advanced Animations With CSS — Smashing Magazine",
+      "type": "Article",
+      "url": "https://www.smashingmagazine.com/2022/10/advanced-animations-css/",
+      "level": 2,
+      "author": "Smashing Magazine"
+    },
+    {
+      "title": "Building Tactile UX: Honoring Intentional Design With Lottie — Smashing Magazine",
+      "type": "Article",
+      "url": "https://www.smashingmagazine.com/2026/08/building-tactile-ux-honoring-intentional-design-lottie/",
+      "level": 2,
+      "author": "Smashing Magazine"
+    },
+    {
+      "title": "Putting Gears In Motion: Animating Cars With HTML And SVG — Smashing Magazine",
+      "type": "Article",
+      "url": "https://www.smashingmagazine.com/2023/02/putting-gears-motion-animating-cars-with-html-svg/",
+      "level": 2,
+      "author": "Smashing Magazine"
+    },
+    {
+      "title": "React gesture animations | hover, drag, press | Motion for React",
+      "type": "Docs",
+      "url": "https://motion.dev/docs/react-gestures",
+      "level": 2,
+      "author": "Motion"
+    },
+    {
+      "title": "React drag animation guide | Motion for React",
+      "type": "Docs",
+      "url": "https://motion.dev/docs/react-drag",
+      "level": 2,
+      "author": "Motion"
+    },
+    {
+      "title": "Reorder | React drag-to-reorder animation | Motion for React",
+      "type": "Docs",
+      "url": "https://motion.dev/docs/react-reorder",
+      "level": 2,
+      "author": "Motion"
+    },
+    {
+      "title": "useAnimate | Manual React animation controls | Motion for React",
+      "type": "Docs",
+      "url": "https://motion.dev/docs/react-use-animate",
+      "level": 2,
+      "author": "Motion"
+    },
+    {
+      "title": "React hover animation guide | Motion for React",
+      "type": "Docs",
+      "url": "https://motion.dev/docs/react-hover-animation",
+      "level": 2,
+      "author": "Motion"
+    },
+    {
+      "title": "React motion component | Motion for React",
+      "type": "Docs",
+      "url": "https://motion.dev/docs/react-motion-component",
+      "level": 2,
+      "author": "Motion"
+    },
+    {
+      "title": "useScroll | React scroll-linked animations | Motion for React",
+      "type": "Docs",
+      "url": "https://motion.dev/docs/react-use-scroll",
+      "level": 2,
+      "author": "Motion"
+    },
+    {
+      "title": "AnimatePresence | React exit animations | Motion for React",
+      "type": "Docs",
+      "url": "https://motion.dev/docs/react-animate-presence",
+      "level": 2,
+      "author": "Motion"
+    },
+    {
+      "title": "Motion Values | composable React values  | Motion for React",
+      "type": "Docs",
+      "url": "https://motion.dev/docs/react-motion-value",
+      "level": 2,
+      "author": "Motion"
+    },
+    {
+      "title": "useTransform | Composable React animation values | Motion for React",
+      "type": "Docs",
+      "url": "https://motion.dev/docs/react-use-transform",
+      "level": 2,
+      "author": "Motion"
+    },
+    {
+      "title": "Create accessible animations in React | Guide | Motion for React",
+      "type": "Docs",
+      "url": "https://motion.dev/docs/react-accessibility",
+      "level": 2,
+      "author": "Motion"
+    },
+    {
+      "title": "Reduce bundle size of Framer Motion | Motion for React",
+      "type": "Docs",
+      "url": "https://motion.dev/docs/react-reduce-bundle-size",
+      "level": 2,
+      "author": "Motion"
+    },
+    {
+      "title": "Precise Timing With Web Animations API — Smashing Magazine",
+      "type": "Article",
+      "url": "https://www.smashingmagazine.com/2022/06/precise-timing-web-animations-api/",
+      "level": 2,
+      "author": "Smashing Magazine"
+    },
+    {
+      "title": "Respecting Users’ Motion Preferences — Smashing Magazine",
+      "type": "Article",
+      "url": "https://www.smashingmagazine.com/2021/10/respecting-users-motion-preferences/",
+      "level": 2,
+      "author": "Smashing Magazine"
+    },
+    {
+      "title": "React transitions | Configure Motion animations | Motion for React",
+      "type": "Docs",
+      "url": "https://motion.dev/docs/react-transitions",
+      "level": 2,
+      "author": "Motion"
+    },
+    {
+      "title": "React Animation | Keyframes, Transitions & Gestures | Motion for React",
+      "type": "Docs",
+      "url": "https://motion.dev/docs/react-animation",
+      "level": 2,
+      "author": "Motion"
+    },
+    {
+      "title": "Layout Animation | React FLIP & Shared Element | Motion for React",
+      "type": "Docs",
+      "url": "https://motion.dev/docs/react-layout-animations",
+      "level": 2,
+      "author": "Motion"
+    },
+    {
+      "title": "React scroll animation | scroll-linked & parallax | Motion for React",
+      "type": "Docs",
+      "url": "https://motion.dev/docs/react-scroll-animations",
+      "level": 2,
+      "author": "Motion"
+    },
+    {
+      "title": "SVG Animation in React | Paths, Morph & Line Drawing | Motion for React",
+      "type": "Docs",
+      "url": "https://motion.dev/docs/react-svg-animation",
+      "level": 2,
+      "author": "Motion"
+    },
+    {
+      "title": "Stealing Game Animation Techniques to Engage Users",
+      "type": "Course",
+      "url": "https://css-tricks.com/stealing-game-animation-techniques-to-engage-users",
+      "level": 2,
+      "author": "CSS-Tricks"
+    },
+    {
+      "title": "A Guide to SVG Animations (SMIL)",
+      "type": "Course",
+      "url": "https://css-tricks.com/guide-svg-animations-smil",
+      "level": 2,
+      "author": "CSS-Tricks"
+    },
+    {
+      "title": "Remixable Scrollytelling With Animation Timelines",
+      "type": "Course",
+      "url": "https://css-tricks.com/scrollytelling-css-animation-timelines",
+      "level": 2,
+      "author": "CSS-Tricks"
+    },
+    {
+      "title": "A First Look at Scroll-Triggered Animations",
+      "type": "Course",
+      "url": "https://css-tricks.com/css-scroll-triggered-animations-first-look",
+      "level": 2,
+      "author": "CSS-Tricks"
+    },
+    {
+      "title": "Staggering Scroll-Driven Animations with animation-range-start",
+      "type": "Course",
+      "url": "https://css-tricks.com/staggering-scroll-driven-animations-with-animation-range-start",
+      "level": 2,
+      "author": "CSS-Tricks"
+    },
+    {
+      "title": "Using Scroll-Driven Animations for Opposing Scroll Directions",
+      "type": "Course",
+      "url": "https://css-tricks.com/scroll-driven-animations-opposing-scroll-directions",
+      "level": 2,
+      "author": "CSS-Tricks"
     }
   ]
 }

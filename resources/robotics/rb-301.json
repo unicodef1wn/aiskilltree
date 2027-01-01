@@ -106,13 +106,6 @@
       "author": "gazebosim"
     },
     {
-      "title": "Use ROS 2 to interact with Gazebo",
-      "type": "Docs",
-      "url": "https://github.com/gazebosim/docs/blob/HEAD/harmonic/ros2_integration.md",
-      "level": 1,
-      "author": "gazebosim"
-    },
-    {
       "title": "Launch Gazebo from ROS 2",
       "type": "Docs",
       "url": "https://github.com/gazebosim/docs/blob/HEAD/harmonic/ros2_launch_gazebo.md",
@@ -2341,12 +2334,6 @@
       "type": "Video",
       "url": "https://www.youtube.com/watch?v=CQFbuYnStp0",
       "author": "Age of Robotics"
-    },
-    {
-      "title": "How to Build a Digital Twin URDF for Your Robot Arm — ROS 2 + RViz + Gazebo (Full Guide)",
-      "type": "Video",
-      "url": "https://www.youtube.com/watch?v=9oQ5RwYwg0U",
-      "author": "OmArTronics plus"
     },
     {
       "title": "Gazebo + ROS 2: The 4 Mistakes That Break Every Beginner Simulation",
@@ -5956,41 +5943,6 @@
       "level": 3
     },
     {
-      "title": "Navigating with Speed Limits - Nav2 Docs",
-      "type": "Course",
-      "url": "https://docs.nav2.org/rolling/tutorials/general_tutorials/navigation2_with_speed_filter/navigation2_with_speed_filter/",
-      "author": "Nav2",
-      "level": 3
-    },
-    {
-      "title": "Lidar-Free, Vision-Based Navigation - Nav2 Docs",
-      "type": "Course",
-      "url": "https://docs.nav2.org/rolling/tutorials/general_tutorials/isaac_perceptor/",
-      "author": "Nav2",
-      "level": 3
-    },
-    {
-      "title": "Ground Terrain Segmentation using 3D Lidar - Nav2 Docs",
-      "type": "Course",
-      "url": "https://docs.nav2.org/rolling/tutorials/general_tutorials/navigation2_with_ground_consistency_layer/navigation2_with_ground_consistency_layer/",
-      "author": "Nav2",
-      "level": 3
-    },
-    {
-      "title": "Using VIO to Augment Robot Odometry - Nav2 Docs",
-      "type": "Course",
-      "url": "https://docs.nav2.org/rolling/tutorials/general_tutorials/integrating_vio/integrating_vio/",
-      "author": "Nav2",
-      "level": 3
-    },
-    {
-      "title": "Dynamic Object Following - Nav2 Docs",
-      "type": "Course",
-      "url": "https://docs.nav2.org/rolling/tutorials/general_tutorials/navigation2_dynamic_point_following/navigation2_dynamic_point_following/",
-      "author": "Nav2",
-      "level": 3
-    },
-    {
       "title": "OpenCV: Introduction to SIFT (Scale-Invariant Feature Transform)",
       "type": "Course",
       "url": "https://docs.opencv.org/4.13.0/da/df5/tutorial_py_sift_intro.html",
@@ -6026,20 +5978,6 @@
       "level": 3
     },
     {
-      "title": "Navigating with Semantic Segmentation (Nvidia Jetson) - Nav2 Docs",
-      "type": "Course",
-      "url": "https://docs.nav2.org/rolling/tutorials/general_tutorials/navigation2_with_semantic_segmentation/navigation2_with_semantic_segmentation/",
-      "author": "Nav2",
-      "level": 3
-    },
-    {
-      "title": "AI Depth Estimation with Nav2 Costmap - Nav2 Docs",
-      "type": "Course",
-      "url": "https://docs.nav2.org/rolling/tutorials/general_tutorials/depth_ai_integration/depth_ai_integration/",
-      "author": "Nav2",
-      "level": 3
-    },
-    {
       "title": "OpenCV: Harris Corner Detection",
       "type": "Course",
       "url": "https://docs.opencv.org/4.13.0/dc/d0d/tutorial_py_features_harris.html",
@@ -6065,13 +6003,6 @@
       "type": "Course",
       "url": "https://docs.opencv.org/4.13.0/d1/d89/tutorial_py_orb.html",
       "author": "OpenCV",
-      "level": 3
-    },
-    {
-      "title": "Camera Calibration - Nav2 Docs",
-      "type": "Course",
-      "url": "https://docs.nav2.org/rolling/tutorials/general_tutorials/camera_calibration/camera_calibration/",
-      "author": "Nav2",
       "level": 3
     },
     {
@@ -6103,13 +6034,6 @@
       "level": 2
     },
     {
-      "title": "Installing Gazebo with ROS #",
-      "type": "Course",
-      "url": "https://gazebosim.org/docs/harmonic/ros_installation/",
-      "author": "Gazebo",
-      "level": 2
-    },
-    {
       "title": "Using Collision Monitor",
       "type": "Course",
       "url": "https://docs.nav2.org/rolling/tutorials/general_tutorials/using_collision_monitor/using_collision_monitor/",
@@ -6121,13 +6045,6 @@
       "type": "Course",
       "url": "https://docs.ros.org/en/jazzy/Tutorials/Intermediate/Tf2/Writing-A-Tf2-Static-Broadcaster-Cpp.html",
       "author": "ROS 2",
-      "level": 2
-    },
-    {
-      "title": "ROS 2 Gazebo Vendor Packages #",
-      "type": "Course",
-      "url": "https://gazebosim.org/docs/harmonic/ros2_gz_vendor_pkgs/",
-      "author": "Gazebo",
       "level": 2
     },
     {
@@ -6262,6 +6179,2904 @@
       "url": "https://docs.nav2.org/rolling/tutorials/general_tutorials/roscon_uk_2025_state_estimation/",
       "author": "Nav2",
       "level": 2
+    },
+    {
+      "title": "FEUP's Duckie Town - Tutorial",
+      "type": "Course",
+      "url": "https://sites.google.com/g.uporto.pt/feupsduckietown/simulation/tutorial",
+      "level": 2,
+      "author": "Universidade do Porto"
+    },
+    {
+      "title": "AgileX Limo Campus Guide Robot",
+      "type": "Course",
+      "url": "https://github.com/mmuzaffark/limo-ros2-campus-guide-robot",
+      "level": 3,
+      "author": "LIMO Campus Guide project"
+    },
+    {
+      "title": "Lab 10: SLAM and Frontier Exploration in the Garage",
+      "type": "Course",
+      "url": "https://mems-intro-to-robotics.github.io/labs/lab_10/",
+      "level": 3,
+      "author": "Duke MEMS"
+    },
+    {
+      "title": "Python - MuJoCo Documentation",
+      "type": "Docs",
+      "url": "https://mujoco.readthedocs.io/en/stable/python.html",
+      "level": 3,
+      "author": "MuJoCo"
+    },
+    {
+      "title": "Tutorial 3: The Turtlebot 4",
+      "type": "Course",
+      "url": "https://github.com/vicoslab/dis_tutorial3",
+      "level": 3,
+      "author": "ViCoS Lab"
+    },
+    {
+      "title": "ROS 2 Navigation",
+      "type": "Course",
+      "url": "https://w3.cs.jmu.edu/spragunr/CS354/labs/nav_intro/nav_intro.shtml",
+      "level": 3,
+      "author": "James Madison University"
+    },
+    {
+      "title": "ROS2 Mapping and Navigation",
+      "type": "Course",
+      "url": "https://w3.cs.jmu.edu/spragunr/CS354/labs/cartographer/slam.shtml",
+      "level": 3,
+      "author": "James Madison University"
+    },
+    {
+      "title": "Modeling - MuJoCo Documentation",
+      "type": "Docs",
+      "url": "https://mujoco.readthedocs.io/en/stable/modeling.html",
+      "level": 3,
+      "author": "MuJoCo"
+    },
+    {
+      "title": "Visualization",
+      "type": "Docs",
+      "url": "https://mujoco.readthedocs.io/en/stable/programming/visualization.html",
+      "level": 3,
+      "author": "MuJoCo"
+    },
+    {
+      "title": "Exercise 5 - Path Planning",
+      "type": "Course",
+      "url": "https://github.com/henki-robotics/robotics_essentials_ros2/blob/main/5-path_planning/README.md",
+      "level": 3,
+      "author": "Henki Robotics"
+    },
+    {
+      "title": "6.1 ROS 2 Nav2 Setup and Configuration",
+      "type": "Course",
+      "url": "https://github.com/Seeed-Projects/mobile-robot-full-stack-course/blob/main/docs/M06-Localization-Navigation-and-Path-Planning/6.1_Nav2_Setup_and_Configuration/README_en_US.md",
+      "level": 3,
+      "author": "Seeed Studio"
+    },
+    {
+      "title": "Launching Navigation",
+      "type": "Course",
+      "url": "https://docs.clearpathrobotics.com/docs/ros/tutorials/navigation_demos/nav2/",
+      "level": 3,
+      "author": "Clearpath Robotics"
+    },
+    {
+      "title": "Launching Localization",
+      "type": "Course",
+      "url": "https://docs.clearpathrobotics.com/docs/ros/tutorials/navigation_demos/localization/",
+      "level": 3,
+      "author": "Clearpath Robotics"
+    },
+    {
+      "title": "Lab 2: UR5e Joint and TCP Control in Isaac Sim",
+      "type": "Course",
+      "url": "https://robotics-lab-msn.github.io/labs/isaac-sim-lab-2.html",
+      "level": 2,
+      "author": "Arizona State University"
+    },
+    {
+      "title": "Authoring a Camera Sensor USD Asset",
+      "type": "Course",
+      "url": "https://docs.isaacsim.omniverse.nvidia.com/latest/sensors/isaacsim_sensors_camera_usd_tutorial.html",
+      "level": 2,
+      "author": "NVIDIA"
+    },
+    {
+      "title": "Tutorial 7: Simulation - Basic issues",
+      "type": "Course",
+      "url": "https://sir.upc.edu/projects/rostutorials/7-gazebo_basics_tutorial/index.html",
+      "level": 2,
+      "author": "Universitat Politècnica de Catalunya"
+    },
+    {
+      "title": "Lab 3: Wafer Handling with Contact Physics",
+      "type": "Course",
+      "url": "https://robotics-lab-msn.github.io/labs/digital-twin-lab-3.html",
+      "level": 2,
+      "author": "Arizona State University"
+    },
+    {
+      "title": "Tutorial 8: Simulation - Sensors",
+      "type": "Course",
+      "url": "https://sir.upc.edu/projects/rostutorials/8-gazebo_sensors_tutorial/index.html",
+      "level": 2,
+      "author": "Universitat Politècnica de Catalunya"
+    },
+    {
+      "title": "Global and Local Path Planning",
+      "type": "Course",
+      "url": "https://github.com/Seeed-Projects/mobile-robot-full-stack-course/blob/main/docs/M06-Localization-Navigation-and-Path-Planning/6.2_Global_and_Local_Path_Planning/README_en_US.md",
+      "level": 3,
+      "author": "Seeed Studio"
+    },
+    {
+      "title": "Pick and Place Example",
+      "type": "Course",
+      "url": "https://docs.isaacsim.omniverse.nvidia.com/latest/robot_setup_tutorials/tutorial_pickplace_example.html",
+      "level": 2,
+      "author": "NVIDIA"
+    },
+    {
+      "title": "SLAM and Navigation Demo",
+      "type": "Course",
+      "url": "https://github.com/henki-robotics/robotics_essentials_ros2/blob/main/2-slam_and_navigation_demo",
+      "level": 3,
+      "author": "Henki Robotics"
+    },
+    {
+      "title": "Lab 4: Vision Trained in Simulation",
+      "type": "Course",
+      "url": "https://robotics-lab-msn.github.io/labs/digital-twin-lab-4.html",
+      "level": 2,
+      "author": "Arizona State University"
+    },
+    {
+      "title": "Tutorial 10: Robot Control",
+      "type": "Course",
+      "url": "https://sir.upc.edu/projects/rostutorials/10-gazebo_control_tutorial/index.html",
+      "level": 2,
+      "author": "Universitat Politècnica de Catalunya"
+    },
+    {
+      "title": "Lab 5: Fault Detection from Motion",
+      "type": "Course",
+      "url": "https://robotics-lab-msn.github.io/labs/digital-twin-lab-5.html",
+      "level": 2,
+      "author": "Arizona State University"
+    },
+    {
+      "title": "Hello Robot",
+      "type": "Course",
+      "url": "https://docs.isaacsim.omniverse.nvidia.com/latest/core_api_tutorials/tutorial_core_hello_robot.html",
+      "level": 2,
+      "author": "NVIDIA"
+    },
+    {
+      "title": "Setup a Manipulator",
+      "type": "Course",
+      "url": "https://docs.isaacsim.omniverse.nvidia.com/latest/robot_setup_tutorials/tutorial_import_assemble_manipulator.html",
+      "level": 2,
+      "author": "NVIDIA"
+    },
+    {
+      "title": "Lab 3: TurtleBot 3 ROS2 Integration, Sensors, Localization, and Navigation",
+      "type": "Course",
+      "url": "https://robotics-lab-msn.github.io/labs/isaac-sim-lab-3.html",
+      "level": 2,
+      "author": "Arizona State University"
+    },
+    {
+      "title": "Adding a Manipulator Robot",
+      "type": "Course",
+      "url": "https://docs.isaacsim.omniverse.nvidia.com/latest/core_api_tutorials/tutorial_core_adding_manipulator.html",
+      "level": 2,
+      "author": "NVIDIA"
+    },
+    {
+      "title": "Lab 1: First steps in Isaac Sim",
+      "type": "Course",
+      "url": "https://robotics-lab-msn.github.io/labs/isaac-sim-lab-1.html",
+      "level": 2,
+      "author": "Arizona State University"
+    },
+    {
+      "title": "Articulate a Basic Robot",
+      "type": "Course",
+      "url": "https://docs.isaacsim.omniverse.nvidia.com/latest/robot_setup_tutorials/tutorial_gui_simple_robot.html",
+      "level": 2,
+      "author": "NVIDIA"
+    },
+    {
+      "title": "Configure a Manipulator",
+      "type": "Course",
+      "url": "https://docs.isaacsim.omniverse.nvidia.com/latest/robot_setup_tutorials/tutorial_configure_manipulator.html",
+      "level": 2,
+      "author": "NVIDIA"
+    },
+    {
+      "title": "Add Camera and Sensors",
+      "type": "Course",
+      "url": "https://docs.isaacsim.omniverse.nvidia.com/latest/robot_setup_tutorials/tutorial_gui_camera_sensors.html",
+      "level": 2,
+      "author": "NVIDIA"
+    },
+    {
+      "title": "CSCI 4302 Lab 4: Collision Avoidance",
+      "type": "Course",
+      "url": "https://introduction-to-autonomous-robots.github.io/lab-collision-avoidance.html",
+      "level": 2,
+      "author": "CSCI 4302"
+    },
+    {
+      "title": "CSCI 4302 Lab 3: Oriented Grasping",
+      "type": "Course",
+      "url": "https://introduction-to-autonomous-robots.github.io/lab-oriented-grasping.html",
+      "level": 2,
+      "author": "CSCI 4302"
+    },
+    {
+      "title": "CSCI 4302 Lab 6: Bin Picking",
+      "type": "Course",
+      "url": "https://introduction-to-autonomous-robots.github.io/lab-bin-picking.html",
+      "level": 2,
+      "author": "CSCI 4302"
+    },
+    {
+      "title": "Lab 8 – Hardware-in-the-Loop Simulation",
+      "type": "Course",
+      "url": "https://felipenmartins.github.io/Robotics-Simulation-Labs/Lab8/",
+      "level": 2,
+      "author": "Robotics Simulation Labs"
+    },
+    {
+      "title": "TUTORIAL T2d: Sensing",
+      "type": "Course",
+      "url": "https://sir.upc.edu/projects/ris_tutorials/ros/sensing/sensing.html",
+      "level": 2,
+      "author": "Universitat Politècnica de Catalunya"
+    },
+    {
+      "title": "Tutorial T4: Visual servoing using Matlab",
+      "type": "Course",
+      "url": "https://sir.upc.edu/projects/ris_tutorials/advanced/tutorialT4/tutorialT4.html",
+      "level": 2,
+      "author": "Universitat Politècnica de Catalunya"
+    },
+    {
+      "title": "Minimal example: asynchronous mode",
+      "type": "Course",
+      "url": "https://juanjqo.github.io/tutorial-dqrobotics-with-coppeliasim/get_started/coppeliasim_basics/minimal_example.html",
+      "level": 2,
+      "author": "DQ Robotics"
+    },
+    {
+      "title": "Minimal example: synchronous mode",
+      "type": "Course",
+      "url": "https://juanjqo.github.io/tutorial-dqrobotics-with-coppeliasim/get_started/coppeliasim_basics/synchronous.html",
+      "level": 2,
+      "author": "DQ Robotics"
+    },
+    {
+      "title": "SLAM Clean Robot",
+      "type": "Docs",
+      "url": "https://courses.ece.cornell.edu/ece5990/ECE5725_Fall2018_Projects/pw444_js3439/index.html",
+      "level": 3,
+      "author": "Cornell University"
+    },
+    {
+      "title": "A Machine Learning Approach to Visual Odometry",
+      "type": "Docs",
+      "url": "https://robots.stanford.edu/cs223b07/project6.html",
+      "level": 3,
+      "author": "Stanford University"
+    },
+    {
+      "title": "Practical P2: Using ROS to implement a real robotic system",
+      "type": "Docs",
+      "url": "https://sir.upc.edu/projects/ris_tutorials/ros/practicalP2/practicalP2.html",
+      "level": 3,
+      "author": "Universitat Politècnica de Catalunya"
+    },
+    {
+      "title": "EKF SLAM — PythonRobotics  documentation",
+      "type": "Course",
+      "url": "https://atsushisakai.github.io/PythonRobotics/modules/4_slam/ekf_slam/ekf_slam.html",
+      "level": 3,
+      "author": "PythonRobotics contributors"
+    },
+    {
+      "title": "EKF-SLAM · Hello SLAM",
+      "type": "Course",
+      "url": "https://hello-slam.optikflows.com/chapters/kalman-filters/ekf-slam",
+      "level": 2,
+      "author": "Hello SLAM"
+    },
+    {
+      "title": "IMU - Lego Spike Python Coding",
+      "type": "Course",
+      "url": "https://damom73.github.io/lego-spike-tutorials/hub/imu/",
+      "level": 2,
+      "author": "Lego Spike Python Coding"
+    },
+    {
+      "title": "FastSLAM · Hello SLAM",
+      "type": "Course",
+      "url": "https://hello-slam.optikflows.com/chapters/particle-filters/fast-slam",
+      "level": 2,
+      "author": "Hello SLAM"
+    },
+    {
+      "title": "3D Object Recognition based on Correspondence Grouping — Point Cloud Library 1.15.1-dev documentation",
+      "type": "Course",
+      "url": "https://pointclouds.org/documentation/tutorials/correspondence_grouping.html",
+      "level": 3,
+      "author": "Point Cloud Library contributors"
+    },
+    {
+      "title": "Clustering of Pointclouds into Supervoxels - Theoretical primer — Point Cloud Library 1.15.1-dev documentation",
+      "type": "Course",
+      "url": "https://pointclouds.org/documentation/tutorials/supervoxel_clustering.html",
+      "level": 3,
+      "author": "Point Cloud Library contributors"
+    },
+    {
+      "title": "Cluster Recognition and 6DOF Pose Estimation using VFH descriptors — Point Cloud Library 1.15.1-dev documentation",
+      "type": "Course",
+      "url": "https://pointclouds.org/documentation/tutorials/vfh_recognition.html",
+      "level": 3,
+      "author": "Point Cloud Library contributors"
+    },
+    {
+      "title": "Conditional Euclidean Clustering — Point Cloud Library 1.15.1-dev documentation",
+      "type": "Course",
+      "url": "https://pointclouds.org/documentation/tutorials/conditional_euclidean_clustering.html",
+      "level": 3,
+      "author": "Point Cloud Library contributors"
+    },
+    {
+      "title": "How to extract NARF Features from a range image — Point Cloud Library 1.15.1-dev documentation",
+      "type": "Course",
+      "url": "https://pointclouds.org/documentation/tutorials/narf_feature_extraction.html",
+      "level": 3,
+      "author": "Point Cloud Library contributors"
+    },
+    {
+      "title": "Euclidean Cluster Extraction — Point Cloud Library 1.15.1-dev documentation",
+      "type": "Course",
+      "url": "https://pointclouds.org/documentation/tutorials/cluster_extraction.html",
+      "level": 3,
+      "author": "Point Cloud Library contributors"
+    },
+    {
+      "title": "Region growing segmentation — Point Cloud Library 1.15.1-dev documentation",
+      "type": "Course",
+      "url": "https://pointclouds.org/documentation/tutorials/region_growing_segmentation.html",
+      "level": 3,
+      "author": "Point Cloud Library contributors"
+    },
+    {
+      "title": "Estimating Surface Normals in a PointCloud — Point Cloud Library 1.15.1-dev documentation",
+      "type": "Course",
+      "url": "https://pointclouds.org/documentation/tutorials/normal_estimation.html",
+      "level": 3,
+      "author": "Point Cloud Library contributors"
+    },
+    {
+      "title": "Point Feature Histograms (PFH) descriptors — Point Cloud Library 1.15.1-dev documentation",
+      "type": "Course",
+      "url": "https://pointclouds.org/documentation/tutorials/pfh_estimation.html",
+      "level": 3,
+      "author": "Point Cloud Library contributors"
+    },
+    {
+      "title": "Fast Point Feature Histograms (FPFH) descriptors — Point Cloud Library 1.15.1-dev documentation",
+      "type": "Course",
+      "url": "https://pointclouds.org/documentation/tutorials/fpfh_estimation.html",
+      "level": 3,
+      "author": "Point Cloud Library contributors"
+    },
+    {
+      "title": "Moment of inertia and eccentricity based descriptors — Point Cloud Library 1.15.1-dev documentation",
+      "type": "Course",
+      "url": "https://pointclouds.org/documentation/tutorials/moment_of_inertia.html",
+      "level": 3,
+      "author": "Point Cloud Library contributors"
+    },
+    {
+      "title": "RoPs (Rotational Projection Statistics) feature — Point Cloud Library 1.15.1-dev documentation",
+      "type": "Course",
+      "url": "https://pointclouds.org/documentation/tutorials/rops_feature.html",
+      "level": 3,
+      "author": "Point Cloud Library contributors"
+    },
+    {
+      "title": "Globally Aligned Spatial Distribution (GASD) descriptors — Point Cloud Library 1.15.1-dev documentation",
+      "type": "Course",
+      "url": "https://pointclouds.org/documentation/tutorials/gasd_estimation.html",
+      "level": 3,
+      "author": "Point Cloud Library contributors"
+    },
+    {
+      "title": "Removing outliers using a Conditional or RadiusOutlier removal — Point Cloud Library 1.15.1-dev documentation",
+      "type": "Course",
+      "url": "https://pointclouds.org/documentation/tutorials/remove_outliers.html",
+      "level": 3,
+      "author": "Point Cloud Library contributors"
+    },
+    {
+      "title": "How to extract NARF keypoint from a range image — Point Cloud Library 1.15.1-dev documentation",
+      "type": "Course",
+      "url": "https://pointclouds.org/documentation/tutorials/narf_keypoint_extraction.html",
+      "level": 3,
+      "author": "Point Cloud Library contributors"
+    },
+    {
+      "title": "The PCL Registration API — Point Cloud Library 1.15.1-dev documentation",
+      "type": "Course",
+      "url": "https://pointclouds.org/documentation/tutorials/registration_api.html",
+      "level": 3,
+      "author": "Point Cloud Library contributors"
+    },
+    {
+      "title": "Plane model segmentation — Point Cloud Library 1.15.1-dev documentation",
+      "type": "Course",
+      "url": "https://pointclouds.org/documentation/tutorials/planar_segmentation.html",
+      "level": 3,
+      "author": "Point Cloud Library contributors"
+    },
+    {
+      "title": "Cylinder model segmentation — Point Cloud Library 1.15.1-dev documentation",
+      "type": "Course",
+      "url": "https://pointclouds.org/documentation/tutorials/cylinder_segmentation.html",
+      "level": 3,
+      "author": "Point Cloud Library contributors"
+    },
+    {
+      "title": "Min-Cut Based Segmentation — Point Cloud Library 1.15.1-dev documentation",
+      "type": "Course",
+      "url": "https://pointclouds.org/documentation/tutorials/min_cut_segmentation.html",
+      "level": 3,
+      "author": "Point Cloud Library contributors"
+    },
+    {
+      "title": "Estimating VFH signatures for a set of points — Point Cloud Library 1.15.1-dev documentation",
+      "type": "Course",
+      "url": "https://pointclouds.org/documentation/tutorials/vfh_estimation.html",
+      "level": 3,
+      "author": "Point Cloud Library contributors"
+    },
+    {
+      "title": "Filtering a PointCloud using a PassThrough filter — Point Cloud Library 1.15.1-dev documentation",
+      "type": "Course",
+      "url": "https://pointclouds.org/documentation/tutorials/passthrough.html",
+      "level": 3,
+      "author": "Point Cloud Library contributors"
+    },
+    {
+      "title": "Downsampling a PointCloud using a VoxelGrid filter — Point Cloud Library 1.15.1-dev documentation",
+      "type": "Course",
+      "url": "https://pointclouds.org/documentation/tutorials/voxel_grid.html",
+      "level": 3,
+      "author": "Point Cloud Library contributors"
+    },
+    {
+      "title": "Removing outliers using a StatisticalOutlierRemoval filter — Point Cloud Library 1.15.1-dev documentation",
+      "type": "Course",
+      "url": "https://pointclouds.org/documentation/tutorials/statistical_outlier.html",
+      "level": 3,
+      "author": "Point Cloud Library contributors"
+    },
+    {
+      "title": "How to create a range image from a point cloud — Point Cloud Library 1.15.1-dev documentation",
+      "type": "Course",
+      "url": "https://pointclouds.org/documentation/tutorials/range_image_creation.html",
+      "level": 3,
+      "author": "Point Cloud Library contributors"
+    },
+    {
+      "title": "Color-based region growing segmentation — Point Cloud Library 1.15.1-dev documentation",
+      "type": "Course",
+      "url": "https://pointclouds.org/documentation/tutorials/region_growing_rgb_segmentation.html",
+      "level": 3,
+      "author": "Point Cloud Library contributors"
+    },
+    {
+      "title": "Filtering a PointCloud using ModelOutlierRemoval — Point Cloud Library 1.15.1-dev documentation",
+      "type": "Course",
+      "url": "https://pointclouds.org/documentation/tutorials/model_outlier_removal.html",
+      "level": 3,
+      "author": "Point Cloud Library contributors"
+    },
+    {
+      "title": "Smoothing and normal estimation based on polynomial reconstruction — Point Cloud Library 1.15.1-dev documentation",
+      "type": "Course",
+      "url": "https://pointclouds.org/documentation/tutorials/resampling.html",
+      "level": 3,
+      "author": "Point Cloud Library contributors"
+    },
+    {
+      "title": "Normal Estimation Using Integral Images — Point Cloud Library 1.15.1-dev documentation",
+      "type": "Course",
+      "url": "https://pointclouds.org/documentation/tutorials/normal_estimation_using_integral_images.html",
+      "level": 3,
+      "author": "Point Cloud Library contributors"
+    },
+    {
+      "title": "LiDAR Integration and Point Cloud Preprocessing",
+      "type": "Course",
+      "url": "https://github.com/Seeed-Projects/mobile-robot-full-stack-course/blob/main/docs/M03-LiDAR-and-Multi-Sensor-Fusion/3.1_LiDAR_Integration_and_Point_Cloud_Preprocessing/README_en_US.md",
+      "level": 3,
+      "author": "Seeed Projects"
+    },
+    {
+      "title": "Depth Cameras and 3D Visual Perception",
+      "type": "Course",
+      "url": "https://github.com/Seeed-Projects/mobile-robot-full-stack-course/blob/main/docs/M02-Fundamentals-of-Vision-Systems/2.2_Depth_Cameras_and_3D_Visual_Perception/README_en_US.md",
+      "level": 3,
+      "author": "Seeed Projects"
+    },
+    {
+      "title": "Using the Distance Sensor in VEXcode VR with Python – VEX Library",
+      "type": "Course",
+      "url": "https://kb.vex.com/hc/en-us/articles/4408162310420-Using-the-Distance-Sensor-in-VEXcode-VR-with-Python",
+      "level": 2,
+      "author": "VEX Robotics"
+    },
+    {
+      "title": "Motion Estimation",
+      "type": "Course",
+      "url": "https://github.com/Seeed-Projects/mobile-robot-full-stack-course/blob/main/docs/M05-3D-Reconstruction-and-SLAM/5.1_Motion_Estimation_VO_VIO_LIO/README_en_US.md",
+      "level": 3,
+      "author": "Seeed Projects"
+    },
+    {
+      "title": "Using the Eye Sensor in VEXcode VR with Python – VEX Library",
+      "type": "Course",
+      "url": "https://kb.vex.com/hc/en-us/articles/4408465469076-Using-the-Eye-Sensor-in-VEXcode-VR-with-Python",
+      "level": 2,
+      "author": "VEX Robotics"
+    },
+    {
+      "title": "3D Geometric Mapping",
+      "type": "Course",
+      "url": "https://github.com/Seeed-Projects/mobile-robot-full-stack-course/blob/main/docs/M05-3D-Reconstruction-and-SLAM/5.3_3D_Geometric_Mapping_Point_Cloud_to_Dense_Reconstruction/README_en_US.md",
+      "level": 3,
+      "author": "Seeed Projects"
+    },
+    {
+      "title": "EKF and State Estimation",
+      "type": "Course",
+      "url": "https://github.com/Seeed-Projects/mobile-robot-full-stack-course/blob/main/docs/M03-LiDAR-and-Multi-Sensor-Fusion/3.4_EKF_and_State_Estimation/README_en_US.md",
+      "level": 3,
+      "author": "Seeed Projects"
+    },
+    {
+      "title": "Understanding the Coordinate System in VEXcode VR – VEX Library",
+      "type": "Course",
+      "url": "https://kb.vex.com/hc/en-us/articles/360041366072-Understanding-the-Coordinate-System-in-VEXcode-VR",
+      "level": 2,
+      "author": "VEX Robotics"
+    },
+    {
+      "title": "Multi-Sensor Time Synchronization and Spatial Alignment",
+      "type": "Course",
+      "url": "https://github.com/Seeed-Projects/mobile-robot-full-stack-course/blob/main/docs/M03-LiDAR-and-Multi-Sensor-Fusion/3.3_Multi-Sensor_Time_Synchronization_and_Spatial_Alignment/README_en_US.md",
+      "level": 3,
+      "author": "Seeed Projects"
+    },
+    {
+      "title": "Semantic Mapping",
+      "type": "Course",
+      "url": "https://github.com/Seeed-Projects/mobile-robot-full-stack-course/blob/main/docs/M05-3D-Reconstruction-and-SLAM/5.4_Semantic_Mapping_From_Geometry_to_Scene_Understanding/README_en_US.md",
+      "level": 3,
+      "author": "Seeed Projects"
+    },
+    {
+      "title": "Camera Calibration",
+      "type": "Course",
+      "url": "https://github.com/Seeed-Projects/mobile-robot-full-stack-course/blob/main/docs/M02-Fundamentals-of-Vision-Systems/2.3_Camera_Calibration/README_en_US.md",
+      "level": 3,
+      "author": "Seeed Projects"
+    },
+    {
+      "title": "Multi-Camera BEV Stitching",
+      "type": "Course",
+      "url": "https://github.com/Seeed-Projects/mobile-robot-full-stack-course/blob/main/docs/M02-Fundamentals-of-Vision-Systems/2.4_Multi-Camera_BEV_Stitching/README_en_US.md",
+      "level": 3,
+      "author": "Seeed Projects"
+    },
+    {
+      "title": "ros2_documentation/source/Integrations-and-related/Simulators/Webots/Setting-Up-Simulation-Webots-Basic.rst at rolling · ros2/ros2_documentation · GitHub",
+      "type": "Course",
+      "url": "https://github.com/ros2/ros2_documentation/blob/rolling/source/Integrations-and-related/Simulators/Webots/Setting-Up-Simulation-Webots-Basic.rst",
+      "level": 2,
+      "author": "ROS 2"
+    },
+    {
+      "title": "State Estimation",
+      "type": "Course",
+      "url": "https://github.com/duckietown-udem/udem-fall19-public/blob/master/notebooks/07-state-estimation.md",
+      "level": 2,
+      "author": "Duckietown UdeM"
+    },
+    {
+      "title": "Setting up the Simulator | Student Robotics",
+      "type": "Course",
+      "url": "https://studentrobotics.org/docs/simulator/setting_up_simulator",
+      "level": 2,
+      "author": "Student Robotics"
+    },
+    {
+      "title": "ros2_documentation/source/Integrations-and-related/Simulators/Webots/Setting-Up-Simulation-Webots-Advanced.rst at rolling · ros2/ros2_documentation · GitHub",
+      "type": "Course",
+      "url": "https://github.com/ros2/ros2_documentation/blob/rolling/source/Integrations-and-related/Simulators/Webots/Setting-Up-Simulation-Webots-Advanced.rst",
+      "level": 2,
+      "author": "ROS 2"
+    },
+    {
+      "title": "Computer Vision",
+      "type": "Course",
+      "url": "https://github.com/duckietown-udem/udem-fall19-public/blob/master/notebooks/06-computer-vision.md",
+      "level": 2,
+      "author": "Duckietown UdeM"
+    },
+    {
+      "title": "ros2_documentation/source/Integrations-and-related/Simulators/Webots/Simulation-Reset-Handler.rst at rolling · ros2/ros2_documentation · GitHub",
+      "type": "Course",
+      "url": "https://github.com/ros2/ros2_documentation/blob/rolling/source/Integrations-and-related/Simulators/Webots/Simulation-Reset-Handler.rst",
+      "level": 2,
+      "author": "ROS 2"
+    },
+    {
+      "title": "gazebo_tutorials/wide_angle_camera/tutorial.md at master · osrf/gazebo_tutorials · GitHub",
+      "type": "Course",
+      "url": "https://github.com/osrf/gazebo_tutorials/blob/master/wide_angle_camera/tutorial.md",
+      "level": 3,
+      "author": "Open Source Robotics Foundation"
+    },
+    {
+      "title": "How to set up NVIDIA Robotics Isaac Lab with Isaac Sim and how to add a robot",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0FIYWtu6ipw",
+      "level": 2,
+      "author": "The Robot Queen"
+    },
+    {
+      "title": "Isaac Sim Four-Wheel Drive: ROS2 Jackal | Tutorial #8",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7HZSxIcxYsA",
+      "level": 2,
+      "author": "SPARC Lab"
+    },
+    {
+      "title": "Easily Learn ROS2 Jazzy Using Turtlesim Simulation : Step-by-step tutorial for Learning ROS2 Jazzy",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=k3NHSOq64xc",
+      "level": 2,
+      "author": "Aleksandar Haber PhD"
+    },
+    {
+      "title": "ROS 2 Jazzy URDF Tutorial: Build a Robot Description Package From Scratch",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ZTl-ZOoxAGc",
+      "level": 2,
+      "author": "Robotics & ROS 2 Lab"
+    },
+    {
+      "title": "Differential Drive Robot in ROS 2: Unicycle, Trajectories & Turtlesim | Robotics by Joon Episode 2",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-uJ-q_xHqc8",
+      "level": 2,
+      "author": "Robotics by Joon"
+    },
+    {
+      "title": "Gazebo and ROS | ROS2 Developers Open Class #147",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=5NMNVABJRbY",
+      "level": 2,
+      "author": "The Construct Robotics Institute"
+    },
+    {
+      "title": "Differential Drive Robot- SLAM and NAV using ROS2",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=3EN_qY_s1Xc",
+      "level": 2,
+      "author": "Regmi Susan"
+    },
+    {
+      "title": "Sensing Depth with 3D Computer Vision - Dr. Benjamin Busam",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=BX70wZHrZMA",
+      "level": 3,
+      "author": "2d3d.ai"
+    },
+    {
+      "title": "06 - Point Cloud Registration: RANSAC + ICP Algorithm Explained | Open3D Python",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=gv6VWirNH3I",
+      "level": 3,
+      "author": "PardesLine"
+    },
+    {
+      "title": "9.3 Working with Point Clouds using Open3D and NumPy | Eyes of the Robot",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1XpsHAx9HPw",
+      "level": 3,
+      "author": "Adsorp AI"
+    },
+    {
+      "title": "ROS: How to convert Depth Image to 3D PointCloud",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=qLPJzQzCbtE",
+      "level": 3,
+      "author": "IVSR DT"
+    },
+    {
+      "title": "SPRING 2023 GRASP on Robotics: Luca Carlone, MIT, “Next-Generation Robot Perception",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=NPWM9XiGPx0",
+      "level": 3,
+      "author": "GRASP Lab"
+    },
+    {
+      "title": "[ICCV'23] Luca Carlone: From SLAM to Spatial Perception",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=jDume0pA2-Q",
+      "level": 3,
+      "author": "SAIR Lab"
+    },
+    {
+      "title": "Odometry in FTC - Kuriosity Robotics Software guide series",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=C3-W0wvE6ME",
+      "level": 2,
+      "author": "Kuriosity Robotics"
+    },
+    {
+      "title": "Simulate Robotiq Grippers With NVIDIA Isaac Sim and Newton",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=K2ui16FdLZw",
+      "level": 2,
+      "author": "NVIDIA Omniverse"
+    },
+    {
+      "title": "From Sketch to Simulation｜ROS Developers Open Class 183",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=IyvU03j-37I",
+      "level": 2,
+      "author": "The Construct Robotics Institute"
+    },
+    {
+      "title": "Training a Robot from Scratch in Simulation, from URDF to OpenUSD",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_HMk7I-vSBQ",
+      "level": 2,
+      "author": "NVIDIA Omniverse"
+    },
+    {
+      "title": "ROS2 - Add Collision Tags to a Robot URDF",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=qwLamA6KjPE",
+      "level": 2,
+      "author": "Robotics Back-End"
+    },
+    {
+      "title": "Troubleshooting Sensors",
+      "type": "Course",
+      "url": "https://kb.vex.com/hc/en-us/articles/14933260683540-Troubleshooting-Sensors-in-VEXcode-VR",
+      "level": 2,
+      "author": "VEX Robotics"
+    },
+    {
+      "title": "Install Gazebo in ROS2 (Iron Irwini) and Run Differential Drive Robot Example",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ZSY0x2mXmps",
+      "level": 2,
+      "author": "Aleksandar Haber PhD"
+    },
+    {
+      "title": "How to Change the Default Gazebo Camera View",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fiRRzJV1YIw",
+      "level": 2,
+      "author": "Automatic Addison"
+    },
+    {
+      "title": "ROS2 Control pipeline in Gazebo (Part 2) | ROS2 Developers Open Class #144",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=3RPaWrOGYPU",
+      "level": 2,
+      "author": "The Construct Robotics Institute"
+    },
+    {
+      "title": "Position Control of Mobile Robot in Gazebo, Python, ROS2 Jazzy from Scratch | ROS2 Jazzy Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=iJ3ssRn37JY",
+      "level": 2,
+      "author": "Aleksandar Haber PhD"
+    },
+    {
+      "title": "Understanding the Dashboard in VEXcode VR – VEX Library",
+      "type": "Course",
+      "url": "https://kb.vex.com/hc/en-us/articles/360041790771-Understanding-the-Dashboard-in-VEXcode-VR",
+      "level": 2,
+      "author": "VEX Robotics"
+    },
+    {
+      "title": "Coordinate Transformations in Robotics  | ROS Developers Open Class #203",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=MDGaTaCg8HI",
+      "level": 2,
+      "author": "The Construct Robotics Institute"
+    },
+    {
+      "title": "ROS2 Jazzy and Gazebo Implementation of Potential Field Method for Robot Path Planning Using Lidar",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=NkhlJlSBKHU",
+      "level": 2,
+      "author": "Aleksandar Haber PhD"
+    },
+    {
+      "title": "How to broadcast a TF in ROS2 | ROS2 Developers Open Class #143",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_Q1uoKk0Gus",
+      "level": 2,
+      "author": "The Construct Robotics Institute"
+    },
+    {
+      "title": "How to Teach LiDAR-Based Obstacle Detection Zones in ROS 2 (C++)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=eIZb-QTh9jc",
+      "level": 2,
+      "author": "The Construct Robotics Institute"
+    },
+    {
+      "title": "Exploring ROS2 with wheeled robot - #2 - How to subscribe to ROS2 laser scan topic",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2-qO79V_Cik",
+      "level": 2,
+      "author": "The Construct Robotics Institute"
+    },
+    {
+      "title": "[ROS2 Q&A] 227 - Work with ROS2 Depth Camera Data",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=G0U-s0KOqa0",
+      "level": 2,
+      "author": "The Construct Robotics Institute"
+    },
+    {
+      "title": "ArmBot Fusion360 to URDF in ROS2 | Part2",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=N9ZoPvS-z2o",
+      "level": 2,
+      "author": "The Construct Robotics Institute"
+    },
+    {
+      "title": "ros2_control Tutorial: Drive a Simulated Robot in Gazebo | Lecture 22",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6x0Oh48JKMs",
+      "level": 2,
+      "author": "Adaptive AgroTech"
+    },
+    {
+      "title": "[ROS Projects] Create a Hopper Robot in Gazebo Step by Step Part1",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=wgJG2Xp8FZA",
+      "level": 2,
+      "author": "The Construct Robotics Institute"
+    },
+    {
+      "title": "Basics of Point-Cloud Processing | Making Vehicles and Robots See",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-k8CKky5Aqc",
+      "level": 3,
+      "author": "MATLAB"
+    },
+    {
+      "title": "Gentle Introduction to Point Cloud Registration using Open3D",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=3pjCWuTLLrQ",
+      "level": 3,
+      "author": "Amnah's Lab"
+    },
+    {
+      "title": "ENB339 lecture 10: perceiving depth & 3D reconstruction",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=C38o9P3SNW4",
+      "level": 3,
+      "author": "Peter Corke"
+    },
+    {
+      "title": "How to get your robot to see in 3D! (Depth Cameras in ROS)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=T9xZ22i9-Ys",
+      "level": 3,
+      "author": "Articulated Robotics"
+    },
+    {
+      "title": "OpenCV Python Depth Map Stereo Vision for Depth Estimation (Algorithm and Code)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=gffZ3S9pBUE",
+      "level": 3,
+      "author": "Kevin Wood | Robotics & AI"
+    },
+    {
+      "title": "Gazebo tutorials: Sensors",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=WcFyGPEfhHc",
+      "level": 3,
+      "author": "Gazebo Sim"
+    },
+    {
+      "title": "Guest  Lecture by Minghan Zhu - Equivariant Learning for Robotic 3D Perception",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=n8C4vNyc2v4",
+      "level": 3,
+      "author": "UMich-CURLY"
+    },
+    {
+      "title": "Adrien Gaidon: Self-supervised 3D vision",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=3YZNiM2l8Z0",
+      "level": 3,
+      "author": "Oxford ML and Physics Seminars"
+    },
+    {
+      "title": "[SGP-2022] Deep Learning on Point Clouds",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=gm_oW0bdzHs",
+      "level": 3,
+      "author": "SU Lab UC San Diego"
+    },
+    {
+      "title": "RGB-D Perception in Robotics | Dieter Fox | Robotics@MIT",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-2DPn65LpSI",
+      "level": 3,
+      "author": "Robotics@MIT"
+    },
+    {
+      "title": "3D Point Cloud Processing (OS Edition)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=LGhtbmZfSXA",
+      "level": 3,
+      "author": "Dr. Florent Poux"
+    },
+    {
+      "title": "Fusion 360 and ROS2 | Fusion 360 to URDF ROS2 Part-1| robotics engineering | robot operating system",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2oTZWEOGFJ4",
+      "level": 2,
+      "author": "Aryan Jagushte"
+    },
+    {
+      "title": "Create a URDF with ROS2 [1H Crash Course]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=dZ_CyyEvBE0",
+      "level": 2,
+      "author": "Robotics Back-End"
+    },
+    {
+      "title": "How to use a 2D camera in ROS and simulate in Gazebo",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=jgXeIXrckBc",
+      "level": 2,
+      "author": "Robotics with Fra"
+    },
+    {
+      "title": "Robot localization using imu | ros simulation | Simulating IMU Sensors in Gazebo with ROS",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2ksGkBlzr-c",
+      "level": 2,
+      "author": "Nex-dynamics robot"
+    },
+    {
+      "title": "[Morpheus Chair] Gazebo Simulation with MoveIt! for your Robot Arm | S4.Ep.4",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ALolv6DZSvM",
+      "level": 2,
+      "author": "The Construct Robotics Institute"
+    },
+    {
+      "title": "Motor as a Sensor",
+      "type": "Course",
+      "url": "https://damom73.github.io/lego-spike-tutorials/motors/motor-sensor/",
+      "level": 2,
+      "author": "Lego Spike Python Coding"
+    },
+    {
+      "title": "Gentle Introduction to Global Point Cloud Registration using Open3D",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hHUec_cQMok",
+      "level": 3,
+      "author": "Amnah's Lab"
+    },
+    {
+      "title": "Eye Sensor",
+      "type": "Course",
+      "url": "https://kb.vex.com/hc/en-us/articles/360043552751-Using-the-Eye-Sensor-in-VEXcode-VR",
+      "level": 2,
+      "author": "VEX Robotics"
+    },
+    {
+      "title": "Drive Base as a Sensor",
+      "type": "Course",
+      "url": "https://damom73.github.io/lego-spike-tutorials/drivebase/drivebase-sensor/",
+      "level": 2,
+      "author": "Lego Spike Python Coding"
+    },
+    {
+      "title": "#ROSDevCon19: Table segmentation with PCL ROS by LUCA MARCHIONNI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=EORZFBCXdvw",
+      "level": 3,
+      "author": "The Construct Robotics Institute"
+    },
+    {
+      "title": "Exploring the Common Sensors for Nav2 - ROS 2 Jazzy",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=VSzkBNJegS4",
+      "level": 3,
+      "author": "Automatic Addison"
+    },
+    {
+      "title": "Location Sensor",
+      "type": "Course",
+      "url": "https://kb.vex.com/hc/en-us/articles/360043171352-Using-the-Location-Sensor-in-VEXcode-VR",
+      "level": 2,
+      "author": "VEX Robotics"
+    },
+    {
+      "title": "Gyro Driving",
+      "type": "Course",
+      "url": "https://damom73.github.io/lego-spike-tutorials/drivebase/gyro-driving/",
+      "level": 2,
+      "author": "Lego Spike Python Coding"
+    },
+    {
+      "title": "How to Teach ROS 2 EKF Sensor Fusion with Wheel & Laser Odometry",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9o_2EZnQoOA",
+      "level": 2,
+      "author": "The Construct Robotics Institute"
+    },
+    {
+      "title": "Bumper Sensor",
+      "type": "Course",
+      "url": "https://kb.vex.com/hc/en-us/articles/360042621111-Using-the-Bumper-Sensor-in-VEXcode-VR",
+      "level": 2,
+      "author": "VEX Robotics"
+    },
+    {
+      "title": "Colour Sensor",
+      "type": "Course",
+      "url": "https://damom73.github.io/lego-spike-tutorials/sensors/colour/",
+      "level": 2,
+      "author": "Lego Spike Python Coding"
+    },
+    {
+      "title": "Understanding Coordinate Transformations for Navigation - ROS 2 Jazzy",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=eDyHFa1LmpQ",
+      "level": 2,
+      "author": "Automatic Addison"
+    },
+    {
+      "title": "Force Sensor",
+      "type": "Course",
+      "url": "https://damom73.github.io/lego-spike-tutorials/sensors/force/",
+      "level": 2,
+      "author": "Lego Spike Python Coding"
+    },
+    {
+      "title": "Distance Sensor",
+      "type": "Course",
+      "url": "https://damom73.github.io/lego-spike-tutorials/sensors/distance/",
+      "level": 2,
+      "author": "Lego Spike Python Coding"
+    },
+    {
+      "title": "Lab 30: Introduction to point cloud processing · subodh-malgonde/Robotics Wiki · GitHub",
+      "type": "Course",
+      "url": "https://github.com/subodh-malgonde/Robotics/wiki/Lab-30:-Introduction-to-point-cloud-processing",
+      "level": 3,
+      "author": "github.com"
+    },
+    {
+      "title": "How to design a 2 wheel differential drive robot in Webots? // Webots tutorial 2 // Kajal Gada",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ebGJzymXv-o",
+      "level": 2,
+      "author": "Kajal Gada"
+    },
+    {
+      "title": "Exploring ROS2 with wheeled robot - #1 - Launch ROS2 Simulation",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=T4iRJqESQAk",
+      "level": 2,
+      "author": "The Construct Robotics Institute"
+    },
+    {
+      "title": "Setting Up Sensors - Nav2 Docs",
+      "type": "Course",
+      "url": "https://docs.nav2.org/rolling/configuration_and_development/first_time_robot_setup_guide/sensors/setup_sensors/",
+      "level": 3,
+      "author": "docs.nav2.org"
+    },
+    {
+      "title": "Demonstration of using a stereo camera in ROS2 on a real robot",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=C9Iw-PxsYjY",
+      "level": 2,
+      "author": "Julian Francis"
+    },
+    {
+      "title": "OpenCV: Omnidirectional Camera Calibration",
+      "type": "Course",
+      "url": "https://docs.opencv.org/4.13.0/dd/d12/tutorial_omnidir_calib_main.html",
+      "level": 3,
+      "author": "docs.opencv.org"
+    },
+    {
+      "title": "Lab 29: Introduction to point cloud processing · robotic-picker-sp22/fetch-picker Wiki · GitHub",
+      "type": "Course",
+      "url": "https://github.com/robotic-picker-sp22/fetch-picker/wiki/Lab-29:-Introduction-to-point-cloud-processing",
+      "level": 3,
+      "author": "github.com"
+    },
+    {
+      "title": "Webots tutorial 3: Controller code to drive a differential drive robot // Webots Tutorial Python",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=CDOrTKQAOqs",
+      "level": 2,
+      "author": "Kajal Gada"
+    },
+    {
+      "title": "How Robots Perceive The World | ROS Developers Open Class #201",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=gaXQ4oszEnc",
+      "level": 2,
+      "author": "The Construct Robotics Institute"
+    },
+    {
+      "title": "Build a Differential Drive Robot in Webots 2025a | Webots Tutorial 3 🤖",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=AZlNoCJvHXY",
+      "level": 2,
+      "author": "Kajal Gada"
+    },
+    {
+      "title": "[ROS Q&A] 126 - How to configure the differential drive ROS controller",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9OWxX7PA4SU",
+      "level": 2,
+      "author": "The Construct Robotics Institute"
+    },
+    {
+      "title": "Lab 32: Point cloud segmentation · robotic-picker-sp22/fetch-picker Wiki · GitHub",
+      "type": "Course",
+      "url": "https://github.com/robotic-picker-sp22/fetch-picker/wiki/Lab-32:-Point-cloud-segmentation",
+      "level": 3,
+      "author": "github.com"
+    },
+    {
+      "title": "Laser-based Odometry for ROS2 with BotBox | Robotics Developers Open Class 187",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=HGfJnU2p2YM",
+      "level": 2,
+      "author": "The Construct Robotics Institute"
+    },
+    {
+      "title": "Lab 32: Point cloud segmentation via clustering · robotic-picker-sp22/fetch-picker Wiki · GitHub",
+      "type": "Course",
+      "url": "https://github.com/robotic-picker-sp22/fetch-picker/wiki/Lab-32:-Point-cloud-segmentation-via-clustering",
+      "level": 3,
+      "author": "github.com"
+    },
+    {
+      "title": "ArmBot Fusion360 to URDF in ROS2 | Part 1",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_ZFo6wPXjeQ",
+      "level": 2,
+      "author": "The Construct Robotics Institute"
+    },
+    {
+      "title": "Lab 28: Recording and publishing point clouds · robotic-picker-sp22/fetch-picker Wiki · GitHub",
+      "type": "Course",
+      "url": "https://github.com/robotic-picker-sp22/fetch-picker/wiki/Lab-28:-Recording-and-publishing-point-clouds",
+      "level": 3,
+      "author": "github.com"
+    },
+    {
+      "title": "[Exploring ROS using a 2 Wheeled Robot] #1: Basics of Robot Modeling using URDF",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=jmCR225ORs0",
+      "level": 2,
+      "author": "The Construct Robotics Institute"
+    },
+    {
+      "title": "Lab 30: AR tag perception · robotic-picker-sp22/fetch-picker Wiki · GitHub",
+      "type": "Course",
+      "url": "https://github.com/robotic-picker-sp22/fetch-picker/wiki/Lab-30:-AR-tag-perception",
+      "level": 3,
+      "author": "github.com"
+    },
+    {
+      "title": "Spawn a URDF model in Gazebo with ROS2 | ROS2 Developers Open Class #142",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mDS_M95MQGA",
+      "level": 2,
+      "author": "The Construct Robotics Institute"
+    },
+    {
+      "title": "How to Export a 3D Robot Model to ROS2 | Onshape CAD to URDF",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=TJeCpGnX508",
+      "level": 2,
+      "author": "The Construct Robotics Institute"
+    },
+    {
+      "title": "Saving rendered images and 3D re-projection — Isaac Lab Documentation",
+      "type": "Course",
+      "url": "https://isaac-sim.github.io/IsaacLab/v2.1.1/source/how-to/save_camera_output.html",
+      "level": 3,
+      "author": "isaac-sim.github.io"
+    },
+    {
+      "title": "EXP 06 — RGB-D Depth Perception & Vision-Triggered Robot Control",
+      "type": "Course",
+      "url": "https://rptapaskar.github.io/ROS_LAB_ADVANCED/exp06.html",
+      "level": 3,
+      "author": "rptapaskar.github.io"
+    },
+    {
+      "title": "OakD Camera Topics · RAS 598: Mobile Robotics - Course Website",
+      "type": "Course",
+      "url": "https://ras-mobile-robotics.github.io/tutorials/oakd.html",
+      "level": 3,
+      "author": "ras-mobile-robotics.github.io"
+    },
+    {
+      "title": "GitHub - LimHyungTae/pcl_tutorial: ROS PCL Library Tutorial for everyone · GitHub",
+      "type": "Course",
+      "url": "https://github.com/LimHyungTae/pcl_tutorial",
+      "level": 3,
+      "author": "github.com"
+    },
+    {
+      "title": "Introduction to Perception — Industrial Training  documentation",
+      "type": "Course",
+      "url": "https://industrial-training-master.readthedocs.io/en/latest/_source/session4/2-Introduction-to-Perception.html",
+      "level": 3,
+      "author": "industrial-training-master.readthedocs.io"
+    },
+    {
+      "title": "EXP 07 — Experimental Characterisation of Odometry Accuracy & Drift",
+      "type": "Course",
+      "url": "https://rptapaskar.github.io/ROS_LAB_ADVANCED/exp07.html",
+      "level": 3,
+      "author": "rptapaskar.github.io"
+    },
+    {
+      "title": "Point cloud processing (PCL) | ROS 2 Lyrical Luth | Code The Robot",
+      "type": "Course",
+      "url": "https://codetherobot.com/lessons/ros2-lyrical/51-point-cloud-processing-pcl",
+      "level": 3,
+      "author": "codetherobot.com"
+    },
+    {
+      "title": "GitHub - methylDragon/pcl-ros-tutorial: A fairly in-depth tutorial for the Point Cloud Library (with ROS integration notes!) · GitHub",
+      "type": "Course",
+      "url": "https://github.com/methylDragon/pcl-ros-tutorial",
+      "level": 3,
+      "author": "github.com"
+    },
+    {
+      "title": "EXP 08 — Comparative Evaluation of LiDAR and RGB-D Ranging Performance",
+      "type": "Course",
+      "url": "https://rptapaskar.github.io/ROS_LAB_ADVANCED/exp08.html",
+      "level": 3,
+      "author": "rptapaskar.github.io"
+    },
+    {
+      "title": "GitHub - noshluk2/ROS2-Point-Cloud-Clustering-and-Segmentation-for-Autonomous-Behaviour: This repository contains code for ros2 based course which teaches about",
+      "type": "Course",
+      "url": "https://github.com/noshluk2/ROS2-Point-Cloud-Clustering-and-Segmentation-for-Autonomous-Behaviour",
+      "level": 3,
+      "author": "github.com"
+    },
+    {
+      "title": "EXP 09 — Sensor Fusion & Localisation for Robot Pose Estimation",
+      "type": "Course",
+      "url": "https://rptapaskar.github.io/ROS_LAB_ADVANCED/exp09.html",
+      "level": 3,
+      "author": "rptapaskar.github.io"
+    },
+    {
+      "title": "EXP 03 — ROS 2 Node, Topic & Multi-Sensor Interfacing",
+      "type": "Course",
+      "url": "https://rptapaskar.github.io/ROS_LAB_ADVANCED/exp03.html",
+      "level": 3,
+      "author": "rptapaskar.github.io"
+    },
+    {
+      "title": "ROS 2 | TurtleSim Motion Control [Tutorial]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=nR22zaHZDvk",
+      "level": 2,
+      "author": "Tinker Twins"
+    },
+    {
+      "title": "Isaac Sim ROS2 TF Tree & Odometry in RViz2 | Tutorial #11",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=cOP6DNNfB8A",
+      "level": 2,
+      "author": "SPARC Lab"
+    },
+    {
+      "title": "Perception · RAS 598: Mobile Robotics - Course Website",
+      "type": "Course",
+      "url": "https://ras-mobile-robotics.github.io/assignments/perception.html",
+      "level": 3,
+      "author": "RAS 598 Mobile Robotics"
+    },
+    {
+      "title": "Lecture 12 — Camera & Computer Vision",
+      "type": "Course",
+      "url": "https://kazimbalti.github.io/ros2-robot-programming-course/L12-limo-camera-vision.html",
+      "level": 3,
+      "author": "ROS 2 Robot Programming Course"
+    },
+    {
+      "title": "Difference of Normals Based Segmentation — Point Cloud Library 1.15.1-dev documentation",
+      "type": "Course",
+      "url": "https://pointclouds.org/documentation/tutorials/don_segmentation.html",
+      "level": 3,
+      "author": "Point Cloud Library contributors"
+    },
+    {
+      "title": "How to Teach ROS 2 LiDAR Subscribers in C++",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6S4w5O-uJy4",
+      "level": 2,
+      "author": "The Construct Robotics Institute"
+    },
+    {
+      "title": "CSCI 4302 - Lab 2 - Point Clouds",
+      "type": "Course",
+      "url": "https://introduction-to-autonomous-robots.github.io/lab-point-clouds.html",
+      "level": 3,
+      "author": "Introduction to Autonomous Robots"
+    },
+    {
+      "title": "gazebo_tutorials/ros_depth_camera/tutorial.md at master · osrf/gazebo_tutorials · GitHub",
+      "type": "Course",
+      "url": "https://github.com/osrf/gazebo_tutorials/blob/master/ros_depth_camera/tutorial.md",
+      "level": 3,
+      "author": "Open Source Robotics Foundation"
+    },
+    {
+      "title": "Dense RGB-D SLAM - Open3D primary (d40a92d) documentation",
+      "type": "Course",
+      "url": "https://www.open3d.org/docs/latest/tutorial/t_reconstruction_system/dense_slam.html",
+      "level": 3,
+      "author": "Open3D contributors"
+    },
+    {
+      "title": "How to extract borders from range images — Point Cloud Library 1.15.1-dev documentation",
+      "type": "Course",
+      "url": "https://pointclouds.org/documentation/tutorials/range_image_border_extraction.html",
+      "level": 3,
+      "author": "Point Cloud Library contributors"
+    },
+    {
+      "title": "How to Teach ROS 2 Camera Image Subscribers in C++",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=X2mAHkbqgOQ",
+      "level": 2,
+      "author": "The Construct Robotics Institute"
+    },
+    {
+      "title": "Identifying ground returns using ProgressiveMorphologicalFilter segmentation — Point Cloud Library 1.15.1-dev documentation",
+      "type": "Course",
+      "url": "https://pointclouds.org/documentation/tutorials/progressive_morphological_filtering.html",
+      "level": 3,
+      "author": "Point Cloud Library contributors"
+    },
+    {
+      "title": "Isaac Sim IMU Sensor: Publish to ROS2 | Tutorial #10 Part 2",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Gz114JAp7FM",
+      "level": 2,
+      "author": "SPARC Lab"
+    },
+    {
+      "title": "Lidar and Mobile Robot Simulation From Scratch in ROS2 Jazzy and Gazebo - ROS2 Jazzy Tutorials",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=wOa1m8hzrgQ",
+      "level": 2,
+      "author": "Aleksandar Haber PhD"
+    },
+    {
+      "title": "ROS2 TurtleBot3 Simulation | LiDAR + Camera Navigation in Gazebo (Step-by-Step) 🚀",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=QcUaRgyFrkw",
+      "level": 2,
+      "author": "Vinay Verma - Computer Vision and Tech"
+    },
+    {
+      "title": "ROS 2 Sensor Fusion: Wheel Odometry + IMU with robot_localization | Lecture 26",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=3qqYZmcB5bM",
+      "level": 2,
+      "author": "Adaptive AgroTech"
+    },
+    {
+      "title": "How to Teach ROS 2 Multiple Waypoint Navigation with Fused Odometry",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=k6abDAhfPpk",
+      "level": 2,
+      "author": "The Construct Robotics Institute"
+    },
+    {
+      "title": "Sensor Fusion and Robot Localization Using ROS 2 Jazzy",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=XOQTF38lmtE",
+      "level": 2,
+      "author": "Automatic Addison"
+    },
+    {
+      "title": "Sensor Fusion in ROS 2 | ROS Developers Open Class #209",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ajjqebzFI44",
+      "level": 2,
+      "author": "The Construct Robotics Institute"
+    },
+    {
+      "title": "ROS2 - Create a Xacro Macro",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=XH6Fvv7p5n0",
+      "level": 2,
+      "author": "Robotics Back-End"
+    },
+    {
+      "title": "Model and optimize meshes in Blender for simulations",
+      "type": "Docs",
+      "url": "https://github.com/gazebosim/gz-sim/blob/main/tutorials/model_and_optimize_meshes.md",
+      "level": 2,
+      "author": "Gazebo"
+    },
+    {
+      "title": "Wheel Slip systems",
+      "type": "Docs",
+      "url": "https://github.com/gazebosim/gz-sim/blob/main/tutorials/wheel_slip_systems.md",
+      "level": 2,
+      "author": "Gazebo"
+    },
+    {
+      "title": "Automatic Inertia Calculation for SDFormat Links",
+      "type": "Docs",
+      "url": "https://github.com/gazebosim/gz-sim/blob/main/tutorials/auto_inertia_calculation.md",
+      "level": 2,
+      "author": "Gazebo"
+    },
+    {
+      "title": "Create System Plugins",
+      "type": "Docs",
+      "url": "https://github.com/gazebosim/gz-sim/blob/main/tutorials/create_system_plugins.md",
+      "level": 2,
+      "author": "Gazebo"
+    },
+    {
+      "title": "Detachable Joints",
+      "type": "Docs",
+      "url": "https://github.com/gazebosim/gz-sim/blob/main/tutorials/detachable_joints.md",
+      "level": 2,
+      "author": "Gazebo"
+    },
+    {
+      "title": "Introduction to Pybullet",
+      "type": "Docs",
+      "url": "https://saisriteja.github.io/pybullet/2022/09/22/PyBulletTutorial.html",
+      "level": 3,
+      "author": "Teja’s Blog"
+    },
+    {
+      "title": "Entity creation",
+      "type": "Docs",
+      "url": "https://github.com/gazebosim/gz-sim/blob/main/tutorials/entity_creation.md",
+      "level": 2,
+      "author": "Gazebo"
+    },
+    {
+      "title": "Joint Controllers",
+      "type": "Docs",
+      "url": "https://github.com/gazebosim/gz-sim/blob/main/tutorials/joint_controller.md",
+      "level": 2,
+      "author": "Gazebo"
+    },
+    {
+      "title": "Adding system plugins",
+      "type": "Docs",
+      "url": "https://github.com/gazebosim/gz-sim/blob/main/tutorials/adding_system_plugins.md",
+      "level": 2,
+      "author": "Gazebo"
+    },
+    {
+      "title": "Apply Force and Torque",
+      "type": "Docs",
+      "url": "https://github.com/gazebosim/gz-sim/blob/main/tutorials/apply_force_torque.md",
+      "level": 2,
+      "author": "Gazebo"
+    },
+    {
+      "title": "Physics engines",
+      "type": "Docs",
+      "url": "https://github.com/gazebosim/gz-sim/blob/main/tutorials/physics.md",
+      "level": 2,
+      "author": "Gazebo"
+    },
+    {
+      "title": "Python interfaces",
+      "type": "Docs",
+      "url": "https://github.com/gazebosim/gz-sim/blob/main/tutorials/python_interfaces.md",
+      "level": 2,
+      "author": "Gazebo"
+    },
+    {
+      "title": "Authoring a Multibody Simulation",
+      "type": "Docs",
+      "url": "https://drake.mit.edu/tutorials/authoring_multibody_simulation.html",
+      "level": 3,
+      "author": "Drake"
+    },
+    {
+      "title": "Robot Control Lab 2",
+      "type": "Docs",
+      "url": "https://mim-ml-teaching.github.io/public-rc-2025-26/lab2-public/lab2.html",
+      "level": 3,
+      "author": "Robot Control course"
+    },
+    {
+      "title": "Package Delivery",
+      "type": "Course",
+      "url": "https://jderobot.github.io/RoboticsAcademy/exercises/Drones/package_delivery",
+      "level": 3,
+      "author": "JdeRobot"
+    },
+    {
+      "title": "Drone Hangar",
+      "type": "Course",
+      "url": "https://jderobot.github.io/RoboticsAcademy/exercises/Drones/drone_hangar",
+      "level": 3,
+      "author": "JdeRobot"
+    },
+    {
+      "title": "Hydroelastic Contact: Nonconvex Mesh",
+      "type": "Docs",
+      "url": "https://drake.mit.edu/tutorials/hydroelastic_contact_nonconvex_mesh.html",
+      "level": 3,
+      "author": "Drake"
+    },
+    {
+      "title": "Lab 1: Colab + MuJoCo",
+      "type": "Docs",
+      "url": "https://mim-ml-teaching.github.io/public-rc-2025-26/lab1-public/lab1.html",
+      "level": 3,
+      "author": "Robot Control course"
+    },
+    {
+      "title": "Inverse kinematics",
+      "type": "Docs",
+      "url": "https://mim-ml-teaching.github.io/public-rc-2025-26/lab13-public/lab13.html",
+      "level": 3,
+      "author": "Robot Control course"
+    },
+    {
+      "title": "Hydroelastic Contact: Basics",
+      "type": "Docs",
+      "url": "https://drake.mit.edu/tutorials/hydroelastic_contact_basics.html",
+      "level": 3,
+      "author": "Drake"
+    },
+    {
+      "title": "PyPlot Animation with MultibodyPlant",
+      "type": "Docs",
+      "url": "https://drake.mit.edu/tutorials/pyplot_animation_multibody_plant.html",
+      "level": 3,
+      "author": "Drake"
+    },
+    {
+      "title": "Tomatoes Harvesting",
+      "type": "Course",
+      "url": "https://jderobot.github.io/RoboticsAcademy/exercises/IndustrialRobots/tomatoes_harvesting",
+      "level": 3,
+      "author": "JdeRobot"
+    },
+    {
+      "title": "Ch. 23 - Multi-Body\n  Dynamics",
+      "type": "Course",
+      "url": "https://underactuated.mit.edu/multibody.html",
+      "level": 3,
+      "author": "MIT, Russ Tedrake"
+    },
+    {
+      "title": "Follow Person RR",
+      "type": "Course",
+      "url": "https://jderobot.github.io/RoboticsAcademy/exercises/MobileRobots/follow_person",
+      "level": 3,
+      "author": "JdeRobot"
+    },
+    {
+      "title": "Ch. 10 - Deep Perception for\nManipulation",
+      "type": "Course",
+      "url": "https://manipulation.mit.edu/deep_perception.html",
+      "level": 3,
+      "author": "MIT, Russ Tedrake"
+    },
+    {
+      "title": "Labyrinth Escape",
+      "type": "Course",
+      "url": "https://jderobot.github.io/RoboticsAcademy/exercises/Drones/labyrinth_escape",
+      "level": 3,
+      "author": "JdeRobot"
+    },
+    {
+      "title": "3D Reconstruction",
+      "type": "Course",
+      "url": "https://jderobot.github.io/RoboticsAcademy/exercises/ComputerVision/3d_reconstruction",
+      "level": 3,
+      "author": "JdeRobot"
+    },
+    {
+      "title": "BubbleRob tutorial | CoppeliaSim User Manual",
+      "type": "Docs",
+      "url": "https://manual.coppeliarobotics.com/bubbleRobTutorial.html",
+      "level": 2,
+      "author": "Coppelia Robotics"
+    },
+    {
+      "title": "webots/docs/guide/controller-programming.md at master · cyberbotics/webots · GitHub",
+      "type": "Docs",
+      "url": "https://github.com/cyberbotics/webots/blob/master/docs/guide/controller-programming.md",
+      "level": 2,
+      "author": "Cyberbotics"
+    },
+    {
+      "title": "Tutorial 5: Simulation — 240AR060 - Introduction to ROS",
+      "type": "Course",
+      "url": "https://sir.upc.edu/projects/ros2tutorials/5-simulation/index.html",
+      "level": 2,
+      "author": "Universitat Politècnica de Catalunya"
+    },
+    {
+      "title": "ME 449 Assignment 1 - Northwestern Mechatronics Wiki",
+      "type": "Course",
+      "url": "https://hades.mech.northwestern.edu/index.php/ME_449_Assignment_1",
+      "level": 2,
+      "author": "Northwestern University"
+    },
+    {
+      "title": "Ch. 2 - Let's get you a robot",
+      "type": "Course",
+      "url": "https://manipulation.mit.edu/robot.html",
+      "level": 3,
+      "author": "MIT, Russ Tedrake"
+    },
+    {
+      "title": "Machine Vision",
+      "type": "Course",
+      "url": "https://jderobot.github.io/RoboticsAcademy/exercises/IndustrialRobots/machine_vision",
+      "level": 3,
+      "author": "JdeRobot"
+    },
+    {
+      "title": "Building a clean model tutorial | CoppeliaSim User Manual",
+      "type": "Docs",
+      "url": "https://manual.coppeliarobotics.com/buildingAModelTutorial.html",
+      "level": 2,
+      "author": "Coppelia Robotics"
+    },
+    {
+      "title": "Ch. 9 - Object Detection and\nSegmentation",
+      "type": "Course",
+      "url": "https://manipulation.mit.edu/segmentation.html",
+      "level": 3,
+      "author": "MIT, Russ Tedrake"
+    },
+    {
+      "title": "Tutorial 7: Control — 240AR060 - Introduction to ROS",
+      "type": "Course",
+      "url": "https://sir.upc.edu/projects/ros2tutorials/7-control/index.html",
+      "level": 2,
+      "author": "Universitat Politècnica de Catalunya"
+    },
+    {
+      "title": "webots/docs/guide/tutorial-2-modification-of-the-environment.md at master · cyberbotics/webots · GitHub",
+      "type": "Docs",
+      "url": "https://github.com/cyberbotics/webots/blob/master/docs/guide/tutorial-2-modification-of-the-environment.md",
+      "level": 2,
+      "author": "Cyberbotics"
+    },
+    {
+      "title": "Ch. 2 - The Simple Pendulum",
+      "type": "Course",
+      "url": "https://underactuated.mit.edu/pend.html",
+      "level": 3,
+      "author": "MIT, Russ Tedrake"
+    },
+    {
+      "title": "Follow Road",
+      "type": "Course",
+      "url": "https://jderobot.github.io/RoboticsAcademy/exercises/Drones/follow_road",
+      "level": 3,
+      "author": "JdeRobot"
+    },
+    {
+      "title": "Inverse kinematics tutorial | CoppeliaSim User Manual",
+      "type": "Docs",
+      "url": "https://manual.coppeliarobotics.com/inverseKinematicsTutorial.html",
+      "level": 2,
+      "author": "Coppelia Robotics"
+    },
+    {
+      "title": "webots/docs/guide/running-extern-robot-controllers.md at master · cyberbotics/webots · GitHub",
+      "type": "Docs",
+      "url": "https://github.com/cyberbotics/webots/blob/master/docs/guide/running-extern-robot-controllers.md",
+      "level": 2,
+      "author": "Cyberbotics"
+    },
+    {
+      "title": "Ch. 3 - Acrobots, Cart-Poles, and Quadrotors",
+      "type": "Course",
+      "url": "https://underactuated.mit.edu/acrobot.html",
+      "level": 3,
+      "author": "MIT, Russ Tedrake"
+    },
+    {
+      "title": "Visual Lander",
+      "type": "Course",
+      "url": "https://jderobot.github.io/RoboticsAcademy/exercises/Drones/visual_lander",
+      "level": 3,
+      "author": "JdeRobot"
+    },
+    {
+      "title": "ROS2 tutorial | CoppeliaSim User Manual",
+      "type": "Docs",
+      "url": "https://manual.coppeliarobotics.com/rosTutorial.html",
+      "level": 2,
+      "author": "Coppelia Robotics"
+    },
+    {
+      "title": "webots/docs/guide/tutorial-5-compound-solid-and-physics-attributes.md at master · cyberbotics/webots · GitHub",
+      "type": "Docs",
+      "url": "https://github.com/cyberbotics/webots/blob/master/docs/guide/tutorial-5-compound-solid-and-physics-attributes.md",
+      "level": 2,
+      "author": "Cyberbotics"
+    },
+    {
+      "title": "Ch. 4 - Simple Models\nof Walking and Running",
+      "type": "Course",
+      "url": "https://underactuated.mit.edu/simple_legs.html",
+      "level": 3,
+      "author": "MIT, Russ Tedrake"
+    },
+    {
+      "title": "Follow Turtlebot",
+      "type": "Course",
+      "url": "https://jderobot.github.io/RoboticsAcademy/exercises/Drones/follow_turtlebot",
+      "level": 3,
+      "author": "JdeRobot"
+    },
+    {
+      "title": "Line following BubbleRob tutorial | CoppeliaSim User Manual",
+      "type": "Docs",
+      "url": "https://manual.coppeliarobotics.com/lineFollowingBubbleRobTutorial.html",
+      "level": 2,
+      "author": "Coppelia Robotics"
+    },
+    {
+      "title": "webots/docs/guide/tutorial-7-your-first-proto.md at master · cyberbotics/webots · GitHub",
+      "type": "Docs",
+      "url": "https://github.com/cyberbotics/webots/blob/master/docs/guide/tutorial-7-your-first-proto.md",
+      "level": 2,
+      "author": "Cyberbotics"
+    },
+    {
+      "title": "F1 Pursuit",
+      "type": "Course",
+      "url": "https://jderobot.github.io/RoboticsAcademy/exercises/AutonomousCars/f1_pursuit",
+      "level": 3,
+      "author": "JdeRobot"
+    },
+    {
+      "title": "Ch. 18 - System Identification",
+      "type": "Course",
+      "url": "https://underactuated.mit.edu/sysid.html",
+      "level": 3,
+      "author": "MIT, Russ Tedrake"
+    },
+    {
+      "title": "External controller tutorial | CoppeliaSim User Manual",
+      "type": "Docs",
+      "url": "https://manual.coppeliarobotics.com/externalControllerTutorial.html",
+      "level": 2,
+      "author": "Coppelia Robotics"
+    },
+    {
+      "title": "Visual 3D Odometry",
+      "type": "Course",
+      "url": "https://jderobot.github.io/RoboticsAcademy/exercises/ComputerVision/visual_odom",
+      "level": 3,
+      "author": "JdeRobot"
+    },
+    {
+      "title": "Plugin tutorial | CoppeliaSim User Manual",
+      "type": "Docs",
+      "url": "https://manual.coppeliarobotics.com/pluginTutorial.html",
+      "level": 2,
+      "author": "Coppelia Robotics"
+    },
+    {
+      "title": "Basic Computer Vision",
+      "type": "Course",
+      "url": "https://jderobot.github.io/RoboticsAcademy/exercises/ComputerVision/basic_computer_vision",
+      "level": 3,
+      "author": "JdeRobot"
+    },
+    {
+      "title": "webots/docs/guide/samples-devices.md at master · cyberbotics/webots · GitHub",
+      "type": "Docs",
+      "url": "https://github.com/cyberbotics/webots/blob/master/docs/guide/samples-devices.md",
+      "level": 2,
+      "author": "Cyberbotics"
+    },
+    {
+      "title": "Visual Odometry with RGBD",
+      "type": "Course",
+      "url": "https://jderobot.github.io/RoboticsAcademy/exercises/ComputerVision/visual_odometry",
+      "level": 3,
+      "author": "JdeRobot"
+    },
+    {
+      "title": "Tutorial 8: The Supervisor (30 Minutes) A Supervisor oversees a world and can set or get information about it",
+      "type": "Course",
+      "url": "https://github.com/cyberbotics/webots/blob/master/docs/guide/tutorial-8-the-supervisor.md",
+      "level": 3,
+      "author": "Cyberbotics"
+    },
+    {
+      "title": "Tutorial 1: Your First Simulation in Webots (30 Minutes)",
+      "type": "Course",
+      "url": "https://github.com/cyberbotics/webots/blob/master/docs/guide/tutorial-1-your-first-simulation-in-webots.md",
+      "level": 3,
+      "author": "Cyberbotics"
+    },
+    {
+      "title": "Tutorial 6: 4-Wheeled Robot (60 Minutes)",
+      "type": "Course",
+      "url": "https://github.com/cyberbotics/webots/blob/master/docs/guide/tutorial-6-4-wheels-robot.md",
+      "level": 3,
+      "author": "Cyberbotics"
+    },
+    {
+      "title": "Tutorial 5: Compound Solid and Physics Attributes (15 Minutes) The aim of this tutorial is to explore in more detail the physics simulation by creating a solid with several bounding objects",
+      "type": "Course",
+      "url": "https://github.com/cyberbotics/webots/blob/master/docs/guide/tutorial-5-compound-solid-and-physics-attributes.md?plain=1",
+      "level": 3,
+      "author": "Cyberbotics"
+    },
+    {
+      "title": "Trajectory Optimization",
+      "type": "Course",
+      "url": "https://www.roboticsbook.org/S75_drone_planning.html",
+      "level": 2,
+      "author": "Frank Dellaert and Seth Hutchinson"
+    },
+    {
+      "title": "Tutorial 4: More about Controllers (30 Minutes) Now we start to tackle the topics related to programming robot controllers",
+      "type": "Course",
+      "url": "https://github.com/cyberbotics/webots/blob/master/docs/guide/tutorial-4-more-about-controllers.md",
+      "level": 3,
+      "author": "Cyberbotics"
+    },
+    {
+      "title": "Lab 3 – Vision-based Line-following Behavior",
+      "type": "Course",
+      "url": "https://felipenmartins.github.io/Robotics-Simulation-Labs/Lab3/",
+      "level": 3,
+      "author": "Felipe Martins"
+    },
+    {
+      "title": "Feature-based Visual Odometry",
+      "type": "Course",
+      "url": "https://learn-vslam.github.io/feature_based_vo.html",
+      "level": 3,
+      "author": "Visual SLAM Tutorials"
+    },
+    {
+      "title": "Perception",
+      "type": "Course",
+      "url": "https://www.roboticsbook.org/S24_sorter_perception.html",
+      "level": 2,
+      "author": "Frank Dellaert and Seth Hutchinson"
+    },
+    {
+      "title": "Lab 1 – Webots Robot Simulator",
+      "type": "Course",
+      "url": "https://felipenmartins.github.io/Robotics-Simulation-Labs/Lab1/",
+      "level": 3,
+      "author": "Felipe Martins"
+    },
+    {
+      "title": "Direct Visual Odometry",
+      "type": "Course",
+      "url": "https://learn-vslam.github.io/direct_vo.html",
+      "level": 3,
+      "author": "Visual SLAM Tutorials"
+    },
+    {
+      "title": "Tutorial 3: Appearance (20 Minutes) The aim of this tutorial is to familiarize yourself with some nodes related to the graphical rendering",
+      "type": "Course",
+      "url": "https://github.com/cyberbotics/webots/blob/master/docs/guide/tutorial-3-appearance.md",
+      "level": 3,
+      "author": "Cyberbotics"
+    },
+    {
+      "title": "Moving in Three Dimensions",
+      "type": "Course",
+      "url": "https://www.roboticsbook.org/S71_drone_state.html",
+      "level": 2,
+      "author": "Frank Dellaert and Seth Hutchinson"
+    },
+    {
+      "title": "Lab 4 – Odometry-based Localization",
+      "type": "Course",
+      "url": "https://felipenmartins.github.io/Robotics-Simulation-Labs/Lab4/",
+      "level": 3,
+      "author": "Felipe Martins"
+    },
+    {
+      "title": "Cameras, Sensors and Projection Model",
+      "type": "Course",
+      "url": "https://learn-vslam.github.io/camera_projection.html",
+      "level": 3,
+      "author": "Visual SLAM Tutorials"
+    },
+    {
+      "title": "Multi-rotor Aircraft",
+      "type": "Course",
+      "url": "https://www.roboticsbook.org/S72_drone_actions.html",
+      "level": 2,
+      "author": "Frank Dellaert and Seth Hutchinson"
+    },
+    {
+      "title": "Lab 9 – Path planning with Dijkstra",
+      "type": "Course",
+      "url": "https://felipenmartins.github.io/Robotics-Simulation-Labs/Lab9/",
+      "level": 3,
+      "author": "Felipe Martins"
+    },
+    {
+      "title": "Neural Radiance Fields for Drones",
+      "type": "Course",
+      "url": "https://www.roboticsbook.org/S76_drone_learning.html",
+      "level": 2,
+      "author": "Frank Dellaert and Seth Hutchinson"
+    },
+    {
+      "title": "Lab 2 – Line-follower with State Machine",
+      "type": "Course",
+      "url": "https://felipenmartins.github.io/Robotics-Simulation-Labs/Lab2/",
+      "level": 3,
+      "author": "Felipe Martins"
+    },
+    {
+      "title": "Sensors for Sorting Trash",
+      "type": "Course",
+      "url": "https://www.roboticsbook.org/S23_sorter_sensing.html",
+      "level": 2,
+      "author": "Frank Dellaert and Seth Hutchinson"
+    },
+    {
+      "title": "Lab 5 – Go-to-goal behavior with PID",
+      "type": "Course",
+      "url": "https://felipenmartins.github.io/Robotics-Simulation-Labs/Lab5/",
+      "level": 3,
+      "author": "Felipe Martins"
+    },
+    {
+      "title": "Lab 6 – Trajectory Tracking Controller",
+      "type": "Course",
+      "url": "https://felipenmartins.github.io/Robotics-Simulation-Labs/Lab6/",
+      "level": 3,
+      "author": "Felipe Martins"
+    },
+    {
+      "title": "Lab 7 - Combine Behaviors to Complete a Mission",
+      "type": "Course",
+      "url": "https://felipenmartins.github.io/Robotics-Simulation-Labs/Lab7/",
+      "level": 3,
+      "author": "Felipe Martins"
+    },
+    {
+      "title": "Understanding Monocular SLAM implementation in Python OpenCV",
+      "type": "Article",
+      "url": "https://learnopencv.com/monocular-slam-in-python/",
+      "level": 3,
+      "author": "LearnOpenCV"
+    },
+    {
+      "title": "Stereo Camera Depth Estimation With OpenCV (Python/C++)",
+      "type": "Article",
+      "url": "https://learnopencv.com/depth-perception-using-stereo-camera-python-c/",
+      "level": 3,
+      "author": "LearnOpenCV"
+    },
+    {
+      "title": "Camera Calibration using OpenCV",
+      "type": "Article",
+      "url": "https://learnopencv.com/camera-calibration-using-opencv/",
+      "level": 3,
+      "author": "LearnOpenCV"
+    },
+    {
+      "title": "Depth Estimation Using Stereo Matching",
+      "type": "Article",
+      "url": "https://learnopencv.com/depth-estimation-using-stereo-matching/",
+      "level": 3,
+      "author": "LearnOpenCV"
+    },
+    {
+      "title": "OpenCV: Detection of ArUco Markers",
+      "type": "Course",
+      "url": "https://docs.opencv.org/4.13.0/d5/dae/tutorial_aruco_detection.html",
+      "level": 3,
+      "author": "OpenCV contributors"
+    },
+    {
+      "title": "ROS2 Nav2 Tutorial",
+      "type": "Course",
+      "url": "https://roboticsbackend.com/ros2-nav2-tutorial/",
+      "level": 3,
+      "author": "The Robotics Back-End"
+    },
+    {
+      "title": "pybullet-tutorials/manipulator-motion-control/README.md at main · mrudorfer/pybullet-tutorials · GitHub",
+      "type": "Course",
+      "url": "https://github.com/mrudorfer/pybullet-tutorials/blob/main/manipulator-motion-control/README.md",
+      "level": 3,
+      "author": "PyBullet tutorial contributors"
+    },
+    {
+      "title": "ROS2 Nav2 - Generate a Map with slam_toolbox",
+      "type": "Course",
+      "url": "https://roboticsbackend.com/ros2-nav2-generate-a-map-with-slam_toolbox/",
+      "level": 3,
+      "author": "The Robotics Back-End"
+    },
+    {
+      "title": "Graph based SLAM",
+      "type": "Course",
+      "url": "https://atsushisakai.github.io/PythonRobotics/modules/4_slam/graph_slam/graph_slam.html",
+      "level": 3,
+      "author": "PythonRobotics contributors"
+    },
+    {
+      "title": "FastSLAM1.0",
+      "type": "Course",
+      "url": "https://atsushisakai.github.io/PythonRobotics/modules/4_slam/FastSLAM1/FastSLAM1.html",
+      "level": 3,
+      "author": "PythonRobotics contributors"
+    },
+    {
+      "title": "How to integrate OpenCV with a ROS2 C++ node - The Construct",
+      "type": "Course",
+      "url": "https://www.theconstruct.ai/how-to-integrate-opencv-with-a-ros2-c-node/",
+      "level": 3,
+      "author": "The Construct"
+    },
+    {
+      "title": "Adding sensors on a robot",
+      "type": "Course",
+      "url": "https://isaac-sim.github.io/IsaacLab/main/source/how-to/add_sensors_on_robot.html",
+      "level": 3,
+      "author": "NVIDIA"
+    },
+    {
+      "title": "Extended Kalman Filter Localization",
+      "type": "Course",
+      "url": "https://atsushisakai.github.io/PythonRobotics/modules/2_localization/extended_kalman_filter_localization_files/extended_kalman_filter_localization.html",
+      "level": 3,
+      "author": "PythonRobotics contributors"
+    },
+    {
+      "title": "Saving rendered images and 3D re-projection",
+      "type": "Course",
+      "url": "https://isaac-sim.github.io/IsaacLab/v2.1.0/source/how-to/save_camera_output.html",
+      "level": 3,
+      "author": "NVIDIA"
+    },
+    {
+      "title": "GPS/IMU Fusion Localization with Bias Estimation",
+      "type": "Course",
+      "url": "https://atsushisakai.github.io/PythonRobotics/modules/2_localization/gps_imu_fusion/gps_imu_fusion.html",
+      "level": 3,
+      "author": "PythonRobotics contributors"
+    },
+    {
+      "title": "Unscented Kalman Filter localization",
+      "type": "Course",
+      "url": "https://atsushisakai.github.io/PythonRobotics/modules/2_localization/unscented_kalman_filter_localization/unscented_kalman_filter_localization.html",
+      "level": 3,
+      "author": "PythonRobotics contributors"
+    },
+    {
+      "title": "Ensemble Kalman Filter Localization",
+      "type": "Course",
+      "url": "https://atsushisakai.github.io/PythonRobotics/modules/2_localization/ensamble_kalman_filter_localization_files/ensamble_kalman_filter_localization.html",
+      "level": 3,
+      "author": "PythonRobotics contributors"
+    },
+    {
+      "title": "Lidar to grid map",
+      "type": "Course",
+      "url": "https://atsushisakai.github.io/PythonRobotics/modules/3_mapping/lidar_to_grid_map_tutorial/lidar_to_grid_map_tutorial.html",
+      "level": 3,
+      "author": "PythonRobotics contributors"
+    },
+    {
+      "title": "Object shape recognition using rectangle fitting",
+      "type": "Course",
+      "url": "https://atsushisakai.github.io/PythonRobotics/modules/3_mapping/rectangle_fitting/rectangle_fitting.html",
+      "level": 3,
+      "author": "PythonRobotics contributors"
+    },
+    {
+      "title": "Histogram filter localization",
+      "type": "Course",
+      "url": "https://atsushisakai.github.io/PythonRobotics/modules/2_localization/histogram_filter_localization/histogram_filter_localization.html",
+      "level": 3,
+      "author": "PythonRobotics contributors"
+    },
+    {
+      "title": "Point cloud Sampling",
+      "type": "Course",
+      "url": "https://atsushisakai.github.io/PythonRobotics/modules/3_mapping/point_cloud_sampling/point_cloud_sampling.html",
+      "level": 3,
+      "author": "PythonRobotics contributors"
+    },
+    {
+      "title": "Normal vector estimation",
+      "type": "Course",
+      "url": "https://atsushisakai.github.io/PythonRobotics/modules/3_mapping/normal_vector_estimation/normal_vector_estimation.html",
+      "level": 3,
+      "author": "PythonRobotics contributors"
+    },
+    {
+      "title": "Gazebo  : Tutorial : Intermediate: Velodyne",
+      "type": "Course",
+      "url": "https://classic.gazebosim.org/tutorials?cat=guided_i&tut=guided_i1",
+      "level": 3,
+      "author": "Gazebo"
+    },
+    {
+      "title": "Autonomous Docking with AprilTags Using Nav2 – ROS 2 Jazzy",
+      "type": "Course",
+      "url": "https://automaticaddison.com/autonomous-docking-with-apriltags-using-nav2-ros-2-jazzy/",
+      "level": 3,
+      "author": "Automatic Addison"
+    },
+    {
+      "title": "Gazebo  : Tutorial : Sensor Noise Model",
+      "type": "Course",
+      "url": "https://classic.gazebosim.org/tutorials?tut=sensor_noise&cat=sensors",
+      "level": 3,
+      "author": "Gazebo"
+    },
+    {
+      "title": "How to Simulate a Robotic Arm in Gazebo – ROS 2",
+      "type": "Course",
+      "url": "https://automaticaddison.com/how-to-simulate-a-robotic-arm-in-gazebo-ros-2/",
+      "level": 3,
+      "author": "Automatic Addison"
+    },
+    {
+      "title": "Gazebo  : Tutorial : Contact Sensor",
+      "type": "Course",
+      "url": "https://classic.gazebosim.org/tutorials?tut=contact_sensor&cat=sensors",
+      "level": 3,
+      "author": "Gazebo"
+    },
+    {
+      "title": "How to Configure MoveIt 2 for a Simulated Robot Arm",
+      "type": "Course",
+      "url": "https://automaticaddison.com/how-to-configure-moveit-2-for-a-simulated-robot-arm/",
+      "level": 3,
+      "author": "Automatic Addison"
+    },
+    {
+      "title": "Gazebo  : Tutorial : Force/Torque Sensor",
+      "type": "Course",
+      "url": "https://classic.gazebosim.org/tutorials?tut=force_torque_sensor&cat=sensors",
+      "level": 3,
+      "author": "Gazebo"
+    },
+    {
+      "title": "Gazebo  : Tutorial : Logical Camera Sensor",
+      "type": "Course",
+      "url": "https://classic.gazebosim.org/tutorials?tut=logical_camera_sensor&cat=sensors",
+      "level": 3,
+      "author": "Gazebo"
+    },
+    {
+      "title": "Gazebo  : Tutorial : Intermediate: Sensor Noise",
+      "type": "Course",
+      "url": "https://classic.gazebosim.org/tutorials?cat=guided_i&tut=guided_i3",
+      "level": 3,
+      "author": "Gazebo"
+    },
+    {
+      "title": "Navigation and SLAM Using the ROS 2 Navigation Stack",
+      "type": "Course",
+      "url": "https://automaticaddison.com/navigation-and-slam-using-the-ros-2-navigation-stack/",
+      "level": 3,
+      "author": "Automatic Addison"
+    },
+    {
+      "title": "Gazebo  : Tutorial : Camera Distortion",
+      "type": "Course",
+      "url": "https://classic.gazebosim.org/tutorials?tut=camera_distortion&cat=sensors",
+      "level": 3,
+      "author": "Gazebo"
+    },
+    {
+      "title": "Working With ROS and OpenCV in ROS Noetic",
+      "type": "Course",
+      "url": "https://automaticaddison.com/working-with-ros-and-opencv-in-ros-noetic/",
+      "level": 3,
+      "author": "Automatic Addison"
+    },
+    {
+      "title": "Gazebo  : Tutorial : Create a Video with a Camera",
+      "type": "Course",
+      "url": "https://classic.gazebosim.org/tutorials?tut=camera_save&cat=sensors",
+      "level": 3,
+      "author": "Gazebo"
+    },
+    {
+      "title": "Getting Started With OpenCV in ROS 2 Foxy Fitzroy (Python)",
+      "type": "Course",
+      "url": "https://automaticaddison.com/getting-started-with-opencv-in-ros-2-foxy-fitzroy-python/",
+      "level": 3,
+      "author": "Automatic Addison"
+    },
+    {
+      "title": "Gazebo  : Tutorial : Lockstep of physics and sensors",
+      "type": "Course",
+      "url": "https://classic.gazebosim.org/tutorials?tut=lockstep_physics_sensors&cat=sensors",
+      "level": 3,
+      "author": "Gazebo"
+    },
+    {
+      "title": "A two-drone scenario",
+      "type": "Course",
+      "url": "https://vnav.mit.edu/labs/lab2/exercises.html",
+      "level": 3,
+      "author": "MIT VNAV"
+    },
+    {
+      "title": "Practice with Perspective Projection",
+      "type": "Course",
+      "url": "https://vnav.mit.edu/labs/lab5/exercises.html",
+      "level": 3,
+      "author": "MIT VNAV"
+    },
+    {
+      "title": "Nister’s 5-point Algorithm",
+      "type": "Course",
+      "url": "https://vnav.mit.edu/labs/lab6/exercises.html",
+      "level": 3,
+      "author": "MIT VNAV"
+    },
+    {
+      "title": "Accounting for Measurement Covariances in Nonlinear Least Squares",
+      "type": "Course",
+      "url": "https://vnav.mit.edu/labs/lab7/exercises.html",
+      "level": 3,
+      "author": "MIT VNAV"
+    },
+    {
+      "title": "Running ORB-SLAM3",
+      "type": "Course",
+      "url": "https://vnav.mit.edu/labs/lab9.5/exercises.html",
+      "level": 3,
+      "author": "MIT VNAV"
+    },
+    {
+      "title": "Bags of Visual Words",
+      "type": "Course",
+      "url": "https://vnav.mit.edu/labs/lab8/exercises.html",
+      "level": 3,
+      "author": "MIT VNAV"
+    },
+    {
+      "title": "Object Localization",
+      "type": "Course",
+      "url": "https://vnav.mit.edu/labs/lab8.5/exercises.html",
+      "level": 3,
+      "author": "MIT VNAV"
+    },
+    {
+      "title": "Feature-based methods for SLAM",
+      "type": "Course",
+      "url": "https://vnav.mit.edu/labs/lab9/exercises.html",
+      "level": 3,
+      "author": "MIT VNAV"
+    },
+    {
+      "title": "Introduction to SLAM from a Photogrammetric Perspective (Cyrill Stachniss)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=NW8hUcbjuIQ",
+      "level": 3,
+      "author": "Cyrill Stachniss"
+    },
+    {
+      "title": "Advanced Mobile Robotics: Lecture 7-1a - Kalman Filters for Localization",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=J_3hZj5mVc4",
+      "level": 3,
+      "author": "Carlotta A. Berry, PhD"
+    },
+    {
+      "title": "#33 Kalman Filter | Introduction to Robotics",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=E9QL8XWJIh8",
+      "level": 3,
+      "author": "NPTEL-NOC IITM"
+    },
+    {
+      "title": "Lecture 04-Particle Filtering",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=aYm40Iv3mGM",
+      "level": 3,
+      "author": "UMich-CURLY"
+    },
+    {
+      "title": "The Stereo Vision Trick Every Industrial Robot Uses (Code Walkthrough)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=GrI8Zdjlj4A",
+      "level": 3,
+      "author": "Elliot Uncrewed - ubicoders"
+    },
+    {
+      "title": "Advanced Mobile Robotics: Lecture 7-1b - Extended Kalman Filters",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=phOplRDeyZg",
+      "level": 3,
+      "author": "Carlotta A. Berry, PhD"
+    },
+    {
+      "title": "Lecture 46 - ROS 2 Services, Actions & Launch Files",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=kJ6yDF4bQzE",
+      "level": 3,
+      "author": "NPTEL-NOC IITM"
+    },
+    {
+      "title": "Lecture 50 - RRT Path Planning with PX4, ROS 2 & Gazebo",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ro903djNR-Y",
+      "level": 3,
+      "author": "NPTEL-NOC IITM"
+    },
+    {
+      "title": "Lecture 51 - Structure from Motion Part 1",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=H6ZZ5jZrjdY",
+      "level": 3,
+      "author": "NPTEL-NOC IITM"
+    },
+    {
+      "title": "Lecture 18-RGB-D Visual Odometry",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=wlLiHqNi2J4",
+      "level": 3,
+      "author": "UMich-CURLY"
+    },
+    {
+      "title": "Stanford AA274A Principles of Robotic Autonomy | Autumn 2019 | EKF SLAM",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fkug1jGSgzU",
+      "level": 3,
+      "author": "Stanford Online"
+    },
+    {
+      "title": "ICP & Point Cloud Registration - Part 1: Known Data Association & SVD (Cyrill Stachniss, 2021)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=dhzLQfDBx2Q",
+      "level": 3,
+      "author": "Cyrill Stachniss"
+    },
+    {
+      "title": "Lecture 16-Point Cloud Registration I",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=OgkH45ofXiw",
+      "level": 3,
+      "author": "UMich-CURLY"
+    },
+    {
+      "title": "ICP & Point Cloud Registration - Part 2: Unknown Data Association (Cyrill Stachniss, 2021)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ktRqKxddjJk",
+      "level": 3,
+      "author": "Cyrill Stachniss"
+    },
+    {
+      "title": "ICP & Point Cloud Registration - Part 3: Non-linear Least Squares (Cyrill Stachniss, 2021)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=CJE59i8oxIE",
+      "level": 3,
+      "author": "Cyrill Stachniss"
+    },
+    {
+      "title": "Lecture 23 - Camera calibration PART 1",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=3nJLNz_0ptE",
+      "level": 3,
+      "author": "NPTEL-NOC IITM"
+    },
+    {
+      "title": "Lecture 30 - Backend for monocular SLAM/SFM Part 2",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=B7CKaLv7MBA",
+      "level": 3,
+      "author": "NPTEL-NOC IITM"
+    },
+    {
+      "title": "L01 Expectation (Perception in Robotics)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0y63AnAhD8k&list=PLRXYrdEUvBoCwKsQHJzafQYb7Nut0S2bn&index=1",
+      "level": 3,
+      "author": "Gonzalo Ferrer"
+    },
+    {
+      "title": "Lecture 28 - Reconstruction PART 2",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=3_stZDeyZM8",
+      "level": 3,
+      "author": "NPTEL-NOC IITM"
+    },
+    {
+      "title": "Motion Models (Nived Chebrolu)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=IVTV7vJgIkU",
+      "level": 3,
+      "author": "Cyrill Stachniss"
+    },
+    {
+      "title": "L02 Gaussians (Perception in Robotics)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ja7VCtiyKps&list=PLRXYrdEUvBoCwKsQHJzafQYb7Nut0S2bn&index=2",
+      "level": 3,
+      "author": "Gonzalo Ferrer"
+    },
+    {
+      "title": "Lecture 29 - Backend for monocular SLAM/SFM Part 1",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=NX0lcsXF-tM",
+      "level": 3,
+      "author": "NPTEL-NOC IITM"
+    },
+    {
+      "title": "Graph-based SLAM using Pose Graphs (Cyrill Stachniss)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=uHbRKvD8TWg",
+      "level": 3,
+      "author": "Cyrill Stachniss"
+    },
+    {
+      "title": "L13: Rigid Body Transformations and Lie algebra (Perception in Robotics 2020)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_95xHwEUmYE&list=PLRXYrdEUvBoCwKsQHJzafQYb7Nut0S2bn&index=13",
+      "level": 3,
+      "author": "Gonzalo Ferrer"
+    },
+    {
+      "title": "Hierarchical Pose Graphs for SLAM (Cyrill Stachniss)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=uRSow8nMEw8",
+      "level": 3,
+      "author": "Cyrill Stachniss"
+    },
+    {
+      "title": "Point Cloud Registration - Part 2- ICP Applications: Motion Segmentation and Sensor Calibration",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ZslmNnoUfJ4",
+      "level": 3,
+      "author": "NPTEL-NOC IITM"
+    },
+    {
+      "title": "Robust Least Squares for Graph-Based SLAM (Cyrill Stachniss)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=z60RbiY18I8",
+      "level": 3,
+      "author": "Cyrill Stachniss"
+    },
+    {
+      "title": "Lecture 20 _ Loop closure in SLAM",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=q_mYbcSkr3I",
+      "level": 3,
+      "author": "NPTEL-NOC IITM"
+    },
+    {
+      "title": "Introduction to SLAM (Cyrill Stachniss)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0I30M6yTklo",
+      "level": 3,
+      "author": "Cyrill Stachniss"
+    },
+    {
+      "title": "Environment Perception and Sensors for AMRs",
+      "type": "Course",
+      "url": "https://rptapaskar.github.io/Autonomous-Mobile-Robots/ch2.html",
+      "level": 2,
+      "author": "Rakesh P. Tapaskar"
+    },
+    {
+      "title": "Grid-based SLAM (RBPF)",
+      "type": "Course",
+      "url": "https://hello-slam.optikflows.com/chapters/particle-filters/grid-based-slam",
+      "level": 2,
+      "author": "Hello SLAM"
+    },
+    {
+      "title": "Perception with Graphical Models",
+      "type": "Course",
+      "url": "https://www.roboticsbook.org/S34_vacuum_perception.html",
+      "level": 2,
+      "author": "Frank Dellaert and Seth Hutchinson"
+    },
+    {
+      "title": "Mobile Robot Localization",
+      "type": "Course",
+      "url": "https://rptapaskar.github.io/Autonomous-Mobile-Robots/ch3.html",
+      "level": 2,
+      "author": "Rakesh P. Tapaskar"
+    },
+    {
+      "title": "Occupancy Grid Maps",
+      "type": "Course",
+      "url": "https://hello-slam.optikflows.com/chapters/particle-filters/grid-maps",
+      "level": 2,
+      "author": "Hello SLAM"
+    },
+    {
+      "title": "Sensor Models with Continuous State",
+      "type": "Course",
+      "url": "https://www.roboticsbook.org/S43_logistics_sensing.html",
+      "level": 2,
+      "author": "Frank Dellaert and Seth Hutchinson"
+    },
+    {
+      "title": "Mapping and Occupancy Grid Methods",
+      "type": "Course",
+      "url": "https://rptapaskar.github.io/Autonomous-Mobile-Robots/ch4.html",
+      "level": 2,
+      "author": "Rakesh P. Tapaskar"
+    },
+    {
+      "title": "Least-Squares SLAM",
+      "type": "Course",
+      "url": "https://hello-slam.optikflows.com/chapters/graph-slam/least-squares-slam",
+      "level": 2,
+      "author": "Hello SLAM"
+    },
+    {
+      "title": "Path Planning for Mobile Robots",
+      "type": "Course",
+      "url": "https://rptapaskar.github.io/Autonomous-Mobile-Robots/ch5.html",
+      "level": 2,
+      "author": "Rakesh P. Tapaskar"
+    },
+    {
+      "title": "Monte Carlo Localization",
+      "type": "Course",
+      "url": "https://hello-slam.optikflows.com/chapters/particle-filters/particle-filter",
+      "level": 2,
+      "author": "Hello SLAM"
+    },
+    {
+      "title": "Cameras for Robot Vision",
+      "type": "Course",
+      "url": "https://www.roboticsbook.org/S53_diffdrive_sensing.html",
+      "level": 2,
+      "author": "Frank Dellaert and Seth Hutchinson"
+    },
+    {
+      "title": "Nonlinear Least Squares",
+      "type": "Course",
+      "url": "https://hello-slam.optikflows.com/chapters/graph-slam/least-squares",
+      "level": 2,
+      "author": "Hello SLAM"
+    },
+    {
+      "title": "Computer Vision 101",
+      "type": "Course",
+      "url": "https://www.roboticsbook.org/S54_diffdrive_perception.html",
+      "level": 2,
+      "author": "Frank Dellaert and Seth Hutchinson"
+    },
+    {
+      "title": "Landmark Graph-based SLAM",
+      "type": "Course",
+      "url": "https://hello-slam.optikflows.com/chapters/graph-slam/landmark-graph-slam",
+      "level": 2,
+      "author": "Hello SLAM"
+    },
+    {
+      "title": "Sensing for Autonomous Vehicles",
+      "type": "Course",
+      "url": "https://www.roboticsbook.org/S63_driving_sensing.html",
+      "level": 2,
+      "author": "Frank Dellaert and Seth Hutchinson"
+    },
+    {
+      "title": "Dynamic Bayesian Networks",
+      "type": "Course",
+      "url": "https://www.roboticsbook.org/S33_vacuum_sensing.html",
+      "level": 2,
+      "author": "Frank Dellaert and Seth Hutchinson"
+    },
+    {
+      "title": "Sensing for Drones",
+      "type": "Course",
+      "url": "https://www.roboticsbook.org/S73_drone_sensing.html",
+      "level": 2,
+      "author": "Frank Dellaert and Seth Hutchinson"
+    },
+    {
+      "title": "Visual SLAM",
+      "type": "Course",
+      "url": "https://www.roboticsbook.org/S74_drone_perception.html",
+      "level": 2,
+      "author": "Frank Dellaert and Seth Hutchinson"
+    },
+    {
+      "title": "Motion Model for the Differential Drive Robot",
+      "type": "Course",
+      "url": "https://www.roboticsbook.org/S52_diffdrive_actions.html",
+      "level": 2,
+      "author": "Frank Dellaert and Seth Hutchinson"
+    },
+    {
+      "title": "Kalman & Extended Kalman Filters",
+      "type": "Course",
+      "url": "https://hello-slam.optikflows.com/chapters/kalman-filters/kalman",
+      "level": 2,
+      "author": "Hello SLAM"
+    },
+    {
+      "title": "Introduction to SLAM",
+      "type": "Course",
+      "url": "https://hello-slam.optikflows.com/chapters/introduction/intro",
+      "level": 2,
+      "author": "Hello SLAM"
+    },
+    {
+      "title": "Motion & Sensor Models",
+      "type": "Course",
+      "url": "https://hello-slam.optikflows.com/chapters/kalman-filters/models",
+      "level": 2,
+      "author": "Hello SLAM"
+    },
+    {
+      "title": "Recursive Bayes Filter",
+      "type": "Course",
+      "url": "https://hello-slam.optikflows.com/chapters/kalman-filters/bayes",
+      "level": 2,
+      "author": "Hello SLAM"
+    },
+    {
+      "title": "ROS 2 Navigation Tuning Guide – Nav2",
+      "type": "Course",
+      "url": "https://automaticaddison.com/ros-2-navigation-tuning-guide-nav2/",
+      "level": 2,
+      "author": "Automatic Addison"
+    },
+    {
+      "title": "Autonomous Navigation for a Mobile Robot Using ROS 2 Lyrical",
+      "type": "Course",
+      "url": "https://automaticaddison.com/autonomous-navigation-for-a-mobile-robot-using-ros-2-lyrical/",
+      "level": 2,
+      "author": "Automatic Addison"
+    },
+    {
+      "title": "Building a Map of the Environment Using SLAM – ROS 2 Jazzy",
+      "type": "Course",
+      "url": "https://automaticaddison.com/building-a-map-of-the-environment-using-slam-ros-2-jazzy/",
+      "level": 2,
+      "author": "Automatic Addison"
+    },
+    {
+      "title": "Configure MoveIt 2 for a Simulated Robot Arm – ROS 2 Jazzy",
+      "type": "Course",
+      "url": "https://automaticaddison.com/configure-moveit-2-for-a-simulated-robot-arm-ros-2-jazzy/",
+      "level": 2,
+      "author": "Automatic Addison"
+    },
+    {
+      "title": "Use ROS 2 Simulation Interfaces to Interact with Gazebo #",
+      "type": "Course",
+      "url": "https://gazebosim.org/docs/harmonic/ros2_sim_interfaces/",
+      "level": 2,
+      "author": "Gazebo"
+    },
+    {
+      "title": "Create a Pick and Place Task Using MoveIt 2 and Perception",
+      "type": "Course",
+      "url": "https://automaticaddison.com/create-a-pick-and-place-task-using-moveit-2-and-perception/",
+      "level": 2,
+      "author": "Automatic Addison"
+    },
+    {
+      "title": "How to Set Up the ROS Navigation Stack on a Robot",
+      "type": "Course",
+      "url": "https://automaticaddison.com/how-to-set-up-the-ros-navigation-stack-on-a-robot/",
+      "level": 2,
+      "author": "Automatic Addison"
+    },
+    {
+      "title": "Setting Up the ROS Navigation Stack for a Simulated Robot",
+      "type": "Course",
+      "url": "https://automaticaddison.com/setting-up-the-ros-navigation-stack-for-a-simulated-robot/",
+      "level": 2,
+      "author": "Automatic Addison"
+    },
+    {
+      "title": "Building a Custom RViz Panel ",
+      "type": "Course",
+      "url": "https://docs.ros.org/en/jazzy/Tutorials/Intermediate/RViz/RViz-Custom-Panel/RViz-Custom-Panel.html",
+      "level": 2,
+      "author": "ROS 2"
+    },
+    {
+      "title": "Sensor Fusion and Robot Localization Using ROS 2 Lyrical",
+      "type": "Course",
+      "url": "https://automaticaddison.com/sensor-fusion-and-robot-localization-using-ros-2-lyrical/",
+      "level": 2,
+      "author": "Automatic Addison"
+    },
+    {
+      "title": "How to Simulate a Robotic Arm in Gazebo – ROS 2 Jazzy",
+      "type": "Course",
+      "url": "https://automaticaddison.com/how-to-simulate-a-robotic-arm-in-gazebo-ros-2-jazzy/",
+      "level": 2,
+      "author": "Automatic Addison"
+    },
+    {
+      "title": "How to Simulate a Mobile Robot in Gazebo – ROS 2 Jazzy",
+      "type": "Course",
+      "url": "https://automaticaddison.com/how-to-simulate-a-mobile-robot-in-gazebo-ros-2-jazzy/",
+      "level": 2,
+      "author": "Automatic Addison"
+    },
+    {
+      "title": "Marker: Sending Basic Shapes (C++) ",
+      "type": "Course",
+      "url": "https://docs.ros.org/en/jazzy/Tutorials/Intermediate/RViz/Marker-Sending-Basic-Shapes/Marker-Sending-Basic-Shapes.html",
+      "level": 2,
+      "author": "ROS 2"
+    },
+    {
+      "title": "Pick and Place Using MoveIt 2 and Perception – ROS 2 Jazzy",
+      "type": "Course",
+      "url": "https://automaticaddison.com/pick-and-place-task-using-moveit-2-and-perception-ros2-jazzy/",
+      "level": 2,
+      "author": "Automatic Addison"
+    },
+    {
+      "title": "How to Convert Camera Pixels to Robot Base Frame Coordinates",
+      "type": "Course",
+      "url": "https://automaticaddison.com/how-to-convert-camera-pixels-to-robot-base-frame-coordinates/",
+      "level": 2,
+      "author": "Automatic Addison"
+    },
+    {
+      "title": "Omni-Directional Wheeled Robot Simulation in Python",
+      "type": "Course",
+      "url": "https://automaticaddison.com/omni-directional-wheeled-robot-simulation-in-python/",
+      "level": 2,
+      "author": "Automatic Addison"
+    },
+    {
+      "title": "Understanding Coordinate Transformations for Navigation",
+      "type": "Course",
+      "url": "https://automaticaddison.com/understanding-coordinate-transformations-for-navigation/",
+      "level": 2,
+      "author": "Automatic Addison"
+    },
+    {
+      "title": "How to Convert Camera Pixels to Real-World Coordinates",
+      "type": "Course",
+      "url": "https://automaticaddison.com/how-to-convert-camera-pixels-to-real-world-coordinates/",
+      "level": 2,
+      "author": "Automatic Addison"
+    },
+    {
+      "title": "Coordinate Frames and Transforms for ROS-based Mobile Robots",
+      "type": "Course",
+      "url": "https://automaticaddison.com/coordinate-frames-and-transforms-for-ros-based-mobile-robots/",
+      "level": 2,
+      "author": "Automatic Addison"
+    },
+    {
+      "title": "Create a Launch File for a Simulated Robotic Arm – ROS 2",
+      "type": "Course",
+      "url": "https://automaticaddison.com/create-a-launch-file-for-a-simulated-robotic-arm-ros-2/",
+      "level": 2,
+      "author": "Automatic Addison"
+    },
+    {
+      "title": "How to Build a Simulated Mobile Robot Base Using ROS",
+      "type": "Course",
+      "url": "https://automaticaddison.com/how-to-build-a-simulated-mobile-robot-base-using-ros/",
+      "level": 2,
+      "author": "Automatic Addison"
+    },
+    {
+      "title": "Coordinate Frame Basics and the Right-Hand Rule of Robotics",
+      "type": "Course",
+      "url": "https://automaticaddison.com/coordinate-frame-basics-and-the-right-hand-rule-of-robotics/",
+      "level": 2,
+      "author": "Automatic Addison"
+    },
+    {
+      "title": "Exploring the Common Sensors for Nav2",
+      "type": "Course",
+      "url": "https://automaticaddison.com/exploring-the-common-sensors-for-nav2/",
+      "level": 2,
+      "author": "Automatic Addison"
+    },
+    {
+      "title": "How to Build a Simulated Robot Arm Using ROS",
+      "type": "Course",
+      "url": "https://automaticaddison.com/how-to-build-a-simulated-robot-arm-using-ros/",
+      "level": 2,
+      "author": "Automatic Addison"
+    },
+    {
+      "title": "How to Move a Simulated Robot Arm to a Goal Using ROS",
+      "type": "Course",
+      "url": "https://automaticaddison.com/how-to-move-a-simulated-robot-arm-to-a-goal-using-ros/",
+      "level": 2,
+      "author": "Automatic Addison"
+    },
+    {
+      "title": "How to Send a Simulated Robot to Goal Locations Using ROS",
+      "type": "Course",
+      "url": "https://automaticaddison.com/how-to-send-a-simulated-robot-to-goal-locations-using-ros/",
+      "level": 2,
+      "author": "Automatic Addison"
+    },
+    {
+      "title": "Calculating Wheel Odometry for a Differential Drive Robot",
+      "type": "Course",
+      "url": "https://automaticaddison.com/calculating-wheel-odometry-for-a-differential-drive-robot/",
+      "level": 2,
+      "author": "Automatic Addison"
+    },
+    {
+      "title": "How to Build a Simulated Mobile Manipulator Using ROS",
+      "type": "Course",
+      "url": "https://automaticaddison.com/how-to-build-a-simulated-mobile-manipulator-using-ros/",
+      "level": 2,
+      "author": "Automatic Addison"
     }
   ]
 }

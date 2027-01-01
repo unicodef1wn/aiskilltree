@@ -511,6 +511,2036 @@
       "url": "https://zapier.com/blog/how-chatham-oaks-books-clients-with-zapier-canvas/",
       "author": "Zapier",
       "level": 2
+    },
+    {
+      "title": "How to Brief an Automation Project",
+      "type": "Article",
+      "url": "https://mikeautomations.com/en/blog/how-to-brief-an-automation-project/",
+      "level": 3,
+      "author": "Mike Automations"
+    },
+    {
+      "title": "How do you hand over n8n workflows to clients? Here's the format I'm working on - Tips & Tricks - n8n Community",
+      "type": "Article",
+      "url": "https://community.n8n.io/t/how-do-you-hand-over-n8n-workflows-to-clients-heres-the-format-im-working-on/322030",
+      "level": 3,
+      "author": "n8n Community"
+    },
+    {
+      "title": "White-label automation for agencies: scoping a client workflow before you quote | Minimolo Studio",
+      "type": "Article",
+      "url": "https://minimolo.net/en/guides/agency-client-workflow-scope/",
+      "level": 3,
+      "author": "Minimolo Studio"
+    },
+    {
+      "title": "How to create a project timeline to manage client expectations",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2021/06/22/how-to-create-a-project-timeline-to-manage-client-expectations/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "How to convince a potential client to sign off on your proposal",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2019/04/30/how-to-get-clients-to-approve-freelance-proposals/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "Freelance Client Discovery & Project Scoping",
+      "type": "Article",
+      "url": "https://www.desofec.com/tutorials/freelance-client-discovery",
+      "level": 2,
+      "author": "desofec.com"
+    },
+    {
+      "title": "How to Find Your First AI Automation Client",
+      "type": "Article",
+      "url": "https://www.agenticautomationacademy.com/guides/find-first-ai-automation-client",
+      "level": 2,
+      "author": "agenticautomationacademy.com"
+    },
+    {
+      "title": "How to Get AI Automation Clients as a Freelancer",
+      "type": "Article",
+      "url": "https://fiazulhassan.com/blog/how-to-get-ai-automation-clients-freelancer/",
+      "level": 2,
+      "author": "fiazulhassan.com"
+    },
+    {
+      "title": "Automate marketing agency client onboarding",
+      "type": "Article",
+      "url": "https://n8n.io/workflows/8122-automate-marketing-agency-client-onboarding-typeform-to-gdrive-openai-research/",
+      "level": 2,
+      "author": "n8n.io"
+    },
+    {
+      "title": "AI Automation Agency Contract: 14 Clauses + Template",
+      "type": "Article",
+      "url": "https://licensesaas.com/blog/ai-automation-agency-contract",
+      "level": 2,
+      "author": "licensesaas.com"
+    },
+    {
+      "title": "How to Sell Paid Discovery Workshops as Your AI Agency's First Engagement",
+      "type": "Article",
+      "url": "https://www.agencyscript.com/blog/ai-agency-discovery-workshop-selling",
+      "level": 2,
+      "author": "agencyscript.com"
+    },
+    {
+      "title": "AI Receptionist Pilot: 8 Test Calls Before Your First Client",
+      "type": "Article",
+      "url": "https://strideaiacademy.com/blog/ai-receptionist-pilot",
+      "level": 2,
+      "author": "Авторский учебный материал"
+    },
+    {
+      "title": "6.2. Resource Estimation",
+      "type": "Course",
+      "url": "https://ecampusontario.pressbooks.pub/essentialsofprojectmanagement/chapter/6-2-resource-estimation/",
+      "level": 2,
+      "author": "ecampusontario.pressbooks.pub"
+    },
+    {
+      "title": "How to make every project a dream project: An interview with Sean McCabe",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2014/03/03/how-make-every-project-dream-project-interview-sean-mccabe/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "The 4 levels of a balanced freelance portfolio",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2014/04/04/4-levels-balanced-freelance-portfolio/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "AI Automation Case Study Template (Fill-In Version)",
+      "type": "Article",
+      "url": "https://strideaiacademy.com/blog/ai-automation-case-study-template",
+      "level": 2,
+      "author": "Авторский учебный материал"
+    },
+    {
+      "title": "5 ways to improve your freelance portfolio",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2017/06/01/5-ways-to-improve-your-freelance-portfolio/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "AI Agency Retainer Pricing: Automation, SEO, Consulting",
+      "type": "Article",
+      "url": "https://strideaiacademy.com/blog/ai-agency-retainer-pricing",
+      "level": 2,
+      "author": "Авторский учебный материал"
+    },
+    {
+      "title": "5 Best Portfolio Sites for Writers",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2014/02/26/5-best-portfolio-sites-writers/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "AI Automation Agency Pricing: How to Price Your Services",
+      "type": "Article",
+      "url": "https://strideaiacademy.com/blog/ai-automation-agency-pricing",
+      "level": 2,
+      "author": "Авторский учебный материал"
+    },
+    {
+      "title": "AI Automation Agency Client Retention: Keep Clients Longer",
+      "type": "Article",
+      "url": "https://strideaiacademy.com/blog/ai-automation-agency-client-retention",
+      "level": 2,
+      "author": "Авторский учебный материал"
+    },
+    {
+      "title": "AI Automation Agency Mistakes (and How to Avoid Each)",
+      "type": "Article",
+      "url": "https://strideaiacademy.com/blog/ai-automation-agency-mistakes",
+      "level": 2,
+      "author": "Авторский учебный материал"
+    },
+    {
+      "title": "AI Automation Proposal Template (Copy and Fill In)",
+      "type": "Article",
+      "url": "https://strideaiacademy.com/blog/ai-automation-proposal-template",
+      "level": 2,
+      "author": "Авторский учебный материал"
+    },
+    {
+      "title": "8 ways to land more clients as a freelance developer",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2017/07/11/8-ways-to-land-more-clients-as-a-freelance-developer/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "3 stages of client relationships and how they impact your profits",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2017/03/06/3-stages-of-client-relationships/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "How to communicate effectively with clients",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2014/05/05/how-communicate-effectively-clients/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "Reduce stress and keep clients happy by becoming \"Joey Reliable\"",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2014/03/10/reduce-stress-and-keep-freelance-clients-happy-reliable/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "3 Ways to Deliver an A+ Client Experience",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2026/08/03/3-ways-to-deliver-an-a-client-experience/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "Land more clients by following these 5 steps",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2017/08/01/land-more-clients-by-following-these-5-steps/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "Phone calls with prospective clients are an anxious freelancer's worst nightmare",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2017/07/17/phone-calls-with-prospective-clients-are-an-anxious-freelancers-worst-nightmare/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "5 client red flags you should never ignore",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2016/07/18/5-client-red-flags-you-should-never-ignore/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "\"I will do this, not that\": How to set boundaries with your clients",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2014/05/12/i-will-do-not-how-set-boundaries-your-clients/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "How to land freelance clients with keywords and numbers",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2014/05/05/how-land-freelance-clients-keywords-and-numbers/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "7 Places to find clients right now",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2014/05/01/7-places-find-clients-right-now/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "How to use reviews and testimonials to land more clients",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2014/04/15/how-use-reviews-and-testimonials-get-more-clients/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "Stop Relying on Referrals: 3 Simple Shifts That Bring Premium Clients to You",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2025/10/03/stop-relying-on-referrals-3-simple-shifts-that-bring-premium-clients-to-you/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "Do you tell your clients you're on vacation?",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2017/04/28/do-you-tell-your-clients-youre-on-vacation/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "Feeling the pain – when you lose a client you love",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2017/02/23/losing-a-client-you-love/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "8 steps to captivating clients on LinkedIn",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2017/01/26/captivate-clients-linkedin/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "The case for attending your client's conference",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2016/09/02/client_conference/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "5 ways to avoid working with clients who don't pay",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2016/08/05/5-ways-to-avoid-working-with-clients-who-dont-pay/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "Don't sweat: how to take the angst out of client meetings",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2015/04/29/dont-sweat-how-take-angst-out-client-meetings/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "The client shuffle: how to handle multiple clients at once",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2015/04/13/client-shuffle-how-handle-multiple-clients-once/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "7 Ways to get repeat freelance clients",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2014/04/17/7-ways-get-repeat-freelance-clients/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "4 Client-attracting freelance websites (& why they work)",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2014/03/13/4-client-attracting-freelance-websites-why-they-work/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "8.3 Estimating the Resources",
+      "type": "Course",
+      "url": "https://pressbooks.ulib.csuohio.edu/projectmanagement2ndedition/chapter/8-3-estimating-the-resources/",
+      "level": 2,
+      "author": "Project Management, Cleveland State University"
+    },
+    {
+      "title": "The 2022 Guide to Freelance Project Management (and how it works)",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2022/02/09/the-2022-guide-to-freelance-project-management-and-how-it-works/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "The 6 best freelancer hacks for meeting project deadlines",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2018/04/26/freelancer-hacks-for-meeting-project-deadlines/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "Hourly rate or project fee: What makes freelancers more money?",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2014/05/13/hourly-rate-or-project-fee-what-makes-freelancers-more-money/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "Project Management for Freelancers: You Can Do It!",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2013/11/11/project-management-freelancers-you-can-do-it-2/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "Why requests for proposals are bad for your business",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2018/05/17/why-requests-for-proposals-are-bad-for-your-business/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "A deadbeat client bankrupts a project and stiffs over 100 workers",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2016/08/10/a-deadbeat-client-bankrupts-a-project-and-stiffs-over-100-workers/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "Portfolios 101: what you need to know to get started",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2015/01/30/portfolios-101-what-you-need-know-get-started/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "5 ways to win clients with a stellar portfolio of your work",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2015/05/06/5-ways-win-clients-stellar-portfolio-your-work/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "How to Land Freelance Work with Social Media",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2013/12/10/how-freelance-get-clients-social-media/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "How to Land (and Keep) Freelance Clients with Email Marketing",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2014/01/07/how-land-and-keep-freelance-clients-emails-and-newsletters/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "What Freelancers Can Do When a Client is Wrong",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2013/12/31/what-freelance-do-when-client-wrong/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "5 tips for telling your story to potential clients",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2015/03/12/5-tips-telling-your-story-potential-clients/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "6 reasons to fire your client",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2015/03/06/6-reasons-fire-your-client/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "How to Fight Scope-Creep (Politely)",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2015/02/18/how-fight-scope-creep-politely/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "Clients judge your website in a split-second. Here's what they look for.",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2014/10/27/clients-judge-your-website-split-second/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "Secrets of Client Negotiation: The Poker Face",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2014/02/25/secrets-client-negotiation-poker-face/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "4 Reasons Clients Can't Find Your Freelance Business Online",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2014/01/27/4-reasons-clients-cant-find-your-freelance-business-online/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "What to Do When a Client Doesn’t Pay: 10 Rules to Live By",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2013/11/08/what-do-when-client-doesnt-pay-10-rules-live-2/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "6 Essential Steps to Win Clients in a Difficult Market",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2022/12/15/6-essential-steps-to-win-clients-in-a-difficult-market/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "How to Get More Clients as a Freelancer",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2022/11/10/how-to-get-more-clients-as-a-freelancer/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "How to secure client data when you work remotely",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2020/02/18/how-to-secure-client-data-when-you-work-remotely/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "3 steps to connecting to your ideal clients",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2018/04/13/3-steps-to-connecting-to-your-ideal-clients/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "Dear clients, you get what you pay for",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2015/01/23/dear-clients-you-get-what-you-pay/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "“Let’s keep in touch”: how to stay connected to former clients",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2015/01/05/lets-keep-touch-how-stay-connected-former-clients/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "5 stages of unresponsive clients",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2014/10/23/5-stages-unresponsive-clients/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "What to Do When Your Friend Becomes Your Client",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2014/02/20/when-your-client-friend/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "What to do when your client is slow to respond",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2014/02/19/what-do-your-client-slow-respond/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "3 Ways to Make Your Clients Love You",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2014/01/24/3-ways-make-your-clients-love-you/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "The Office Episode: Working On-Site from a Client's Office",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2014/01/09/office-episode-working-site-clients-office/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "3 Kinds of Things Clients Say That Make You Crazy (and What To Do About Them)",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2013/10/11/3-kinds-things-clients-say-make-you-crazy-and-what-do-about-them/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "How Freelancers Turn Prospects Into Clients",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2013/08/14/winning-clients-how-land-client-your-dreams/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "How to charge late fees when clients don’t pay on time",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2019/04/16/how-charge-late-fees-when-clients-dont-pay-time/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "Wining and dining your freelance clients just got more expensive",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2018/01/10/wining-and-dining-your-freelance-clients-just-got-more-expensive/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "How to “train” your client to pay promptly – 8 essential tips",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2016/02/04/how-train-your-client-pay-promptly-8-essential-tips/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "3 magic words for dealing with a deadbeat client",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2015/10/06/3-magic-words-dealing-deadbeat-client/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "Seasonal allergy tips to help you not sneeze on your client",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2014/05/09/seasonal-allergy-tips-help-you-not-sneeze-your-client/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "10 project management tips for freelancers",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2018/06/11/10-project-management-tips-for-freelancers/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "How to build a portfolio from scratch (with little experience)",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2014/05/28/how-build-portfolio-scratch-little-experience/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "A step-by-step guide to project proposals",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2014/05/14/guide-freelance-project-proposals/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "How to use Instagram Stories to make an epic portfolio",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2018/07/02/how-to-use-instagram-stories-to-make-an-epic-portfolio/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "Why your portfolio doesn't matter",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2015/07/10/your-portfolio/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "What if a client forbids you from including something in your portfolio?",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2014/06/06/what-if-client-forbids-you-including-something-your-portfolio/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "Hot jobs, portfolio wizardry, and more that you may have missed this week",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2014/05/30/hot-jobs-portfolio-wizardry-and-more-you-may-have-missed-week/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "The best portfolio websites for designers and visual artists",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2014/05/29/best-portfolio-websites-designers-and-visual-artists/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "Is your portfolio turning away clients?",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2014/05/16/your-portfolio-turning-away-clients/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "A handsy client, a complicated work triangle & and stolen graphics – this month's Feedback from the Inferno",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2016/07/05/a-handsy-client-a-complicated-work-triangle-and-stolen-graphics-this-months-feedback-from-the-inferno/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "5 reasons clients don't want to work with you (and how to fix it)",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2016/06/06/5-reasons-clients-dont/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "How to use psychology to avoid clients from hell",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2016/05/10/psychology-clients-from-hell/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "How to make sure you don't end up with a client from hell",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2016/04/29/how-to-make-sure-you-dont-end-up-with-a-client-from-hell/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "How to become irresistible to clients",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2016/04/20/how-to-become-irresistible-to-clients-2/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "6 steps to winning clients with cold emails",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2015/10/27/6-steps-winning-clients-cold-emails/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "How to Grow Your Freelance Career—by Getting Rid of Your Clients",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2015/10/16/how-grow-your-freelance-career-getting-rid-your-clients/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "What to do when a current client disappears",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2015/06/23/what-do-when-current-client-disappears/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "“I’m not happy”: What to do when a client hates your work",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2014/08/15/im-not-happy-what-do-when-client-hates-your-work/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "Big clients: How to find them and what they want",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2014/06/19/big-clients/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "What to do when good clients send bad referrals your way",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2019/07/11/what-to-do-when-good-clients-send-bad-referrals/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "Got remote clients? Here's how to plan effective digital meetings",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2019/06/19/plan-ahead-tips-to-make-digital-client-meetings-more-effective/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "What booksellers can teach freelancers about client development",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2018/06/01/what-booksellers-can-teach-freelancers-about-client-development/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "10 things to make clear in a new client relationship",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2016/05/23/10-things-to-make-clear-in-a-new-client-relationship/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "How to avoid this common mistake and start attracting better clients",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2016/04/25/how-to-avoid-this-common-mistake-and-start-attracting-better-clients-2/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "How to make your clients feel valued",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2016/04/21/how-to-make-your-clients-feel-valued/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "How to catch your dream client",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2016/01/13/how-catch-your-dream-client/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "How to Manage 5 Types of “Taker” Clients",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2015/12/30/how-manage-5-types-taker-clients/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "How to give your client the 'pink slip'",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2015/12/30/how-give-your-client-pink-slip/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "The simple trick to get a client to respond to your emails",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2015/12/11/simple-trick-get-client-respond-your-emails/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "Surviving client calls: Tips for the phone-phobic",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2015/11/30/surviving-client-calls-tips-phone-phobic/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "Stop chasing clients; start chasing relationships",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2015/10/19/stop-chasing-clients-start-chasing-relationships/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "What to do when a client \"dumps\" you",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2015/09/22/what-do-when-client-dumps-you/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "How to deal with conflict like Mr. Spock",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2015/07/22/what-mr-spock-can-teach-us-about-dealing-toxic-clients/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "5 ways to land clients offline",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2015/07/16/get-clients-without-internet/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "What to do when your potential client pulls a disappearing act",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2015/06/15/poof-what-do-when-your-potential-client-pulls-disappearing-act/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "5 Questions NOT to Ask Your Client",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2015/06/12/5-questions-not-ask-your-client/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "My client didn't give me a deadline. Now what?",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2015/06/04/my-client-didnt-give-me-deadline-now-what/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "Boundaries: good for you, good for clients!",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2015/05/27/boundaries-good-you-good-clients/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "How to break up with a client...without burning bridges",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2015/05/20/how-break-clientwithout-burning-bridges/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "How to handle needy clients",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2015/05/12/how-handle-needy-clients/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "Why being weird gets me more clients",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2014/10/21/why-being-weird-gets-me-more-clients/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "How to not seem nervous when you’re presenting to clients and freaking out inside",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2014/07/30/how-not-seem-nervous-when-youre-presenting-clients-and-freaking-out-inside3/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "Dealing with client feedback",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2014/06/13/dealing-with-client-feedback-again/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "What your clients are secretly thinking (but won't say)",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2014/05/14/what-your-clients-are-secretly-thinking-wont-say/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "5 communication skills you need to deal with difficult clients",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2019/07/30/5-communication-skills-to-deal-with-difficult-clients/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "4 effective platforms for your freelance portfolio",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2019/04/03/the-power-of-a-great-portfolio/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "Should freelancers ask potential clients what their budget is? 8 freelance experts sound off",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2017/08/17/should-freelancers-ask-potential-clients-what-their-budget-is-8-freelance-experts-sound-off/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "Maintain your sanity by managing client expectations",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2017/08/25/maintain-your-sanity-by-managing-client-expectations-2/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "A marketing plan to start getting clients today",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2017/08/31/a-marketing-plan-to-start-getting-clients-today/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "How to build a brand that attracts your dream clients",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2018/12/26/how-to-build-a-brand-that-attracts-your-dream-clients/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "3 incentive programs that can help increase your clientele",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2018/01/29/3-incentive-programs-that-can-help-increase-your-clientele/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "Why clients aren’t lined up outside your door (and what to do about it)",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2018/01/02/why-clients-arent-lined-up-outside-your-door-and-what-to-do-about-it/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "5 steps to successfully pitch an idea to your dream client",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2017/11/02/5-steps-to-successfully-pitch-an-idea-to-your-dream-client/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "When and how to charge for meetings with prospective clients",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2017/10/09/when-and-how-to-charge-for-meetings-with-prospective-clients/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "3 tips for attracting and sustaining high-value clients",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2017/09/19/3-tips-for-attracting-and-sustaining-high-value-clients/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "3 effective ways to reach the right clients and generate more revenue",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2019/04/29/3-effective-ways-to-reach-the-right-clients-and-generate-more-revenue/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "When freelancing and friendship don't mix: a cautionary tale",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2019/03/19/freelance-isnt-free-not-even-when-the-client-is-a-friend/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "Tips for managing client communications and expectations",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2019/01/25/how-to-deal-with-dissatisfied-clients/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "How to win new clients through cold emailing",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2018/02/07/how-to-win-new-clients-through-cold-emailing/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "8 ways freelancers can stand out from competitors and get more clients",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2017/12/05/8-ways-freelancers-can-stand-out-from-competitors-and-get-more-clients-2/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "How to earn a client's trust",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2017/11/29/how-to-earn-a-clients-trust/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "How to land more of your ideal clients",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2017/08/23/how-to-land-more-of-your-ideal-clients/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "8 tips for working with clients from long distances",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2017/08/30/8-tips-for-working-with-clients-from-long-distances/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "4 ways to get work by nagging clients (nicely)",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2017/08/14/4-ways-to-get-work-by-nagging-clients-nicely/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "Requirements In Context Part 2: The Functional View From 10,000 Feet",
+      "type": "Article",
+      "url": "https://modernanalyst.com/Community/CommunityBlog/tabid/182/ID/5334/Requirements-In-Context-Part-2-The-Functional-View-From-10000-Feet.aspx",
+      "level": 2,
+      "author": "modernanalyst.com"
+    },
+    {
+      "title": "Calculating Rates: Hourly vs. Project-based",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2015/10/26/calculating-rates-hourly-vs-project-based/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "How to create an online portfolio that grabs clients' attention",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2018/07/26/how-to-create-an-online-portfolio-that-grabs-clients-attention/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "3 must-have project management apps for freelancers",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2025/01/31/must-have-project-management-apps-for-freelancers/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "How to start (and finish) a big creative project",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2024/11/21/how-to-start-and-finish-a-big-creative-project-2/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "Manage a hectic workload with these project management tools",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2020/08/21/manage-your-workload-with-these-project-management-tools/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "5 steps to building a rock-solid writing portfolio",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2021/05/19/5-steps-to-building-a-rock-solid-writing-portfolio/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "Build a portfolio that actually stands out",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2020/07/07/build-a-portfolio-that-actually-stands-out/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "Use Case Points: an analysis phase estimating technique",
+      "type": "Article",
+      "url": "https://modernanalyst.com/Resources/Articles/tabid/115/ID/1905/categoryId/35/Use-Case-Points-an-analysis-phase-estimating-technique.aspx",
+      "level": 2,
+      "author": "modernanalyst.com"
+    },
+    {
+      "title": "The freelancer’s post-project dinner party",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2015/04/14/freelancers-post-project-dinner-party/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "Software Sizing During Requirements Analysis",
+      "type": "Article",
+      "url": "https://modernanalyst.com/Resources/Articles/tabid/115/ID/512/categoryId/35/Software-Sizing-During-Requirements-Analysis.aspx",
+      "level": 2,
+      "author": "modernanalyst.com"
+    },
+    {
+      "title": "Why every project needs a creative brief",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2014/06/03/why-every-project-needs-creative-brief/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "Make sure every project is a good fit",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2020/12/01/make-sure-every-project-is-a-good-fit/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "Documenting Requirements for Outsourced Projects",
+      "type": "Article",
+      "url": "https://modernanalyst.com/Resources/Articles/tabid/115/ID/3770/Documenting-Requirements-for-Outsourced-Projects.aspx",
+      "level": 2,
+      "author": "modernanalyst.com"
+    },
+    {
+      "title": "Do Your Homework: How Freelancers Avoid Bad Clients",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2013/09/19/do-your-homework-how-freelance-experts-avoid-bad-clients/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "Avoid toxic clients with a clear project scope",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2018/09/28/how-to-deal-with-problem-clients/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "How to write an engaging proposal that will win you the gig",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2021/04/19/how-to-write-an-engaging-proposal-that-will-win-you-the-gig/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "How to manage your digital footprint for better work and better clients",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2024/07/09/how-to-manage-your-digital-footprint-for-better-work-and-better-clients/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "Geeky Skills to Work Smarter: Starting on the Right Foot With Clients",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2024/03/12/geeky-skills-to-work-smarter-starting-on-the-right-foot-with-clients/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "How one freelancer relentlessly pursued a deadbeat client – and won",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2015/10/27/how-one-freelancer-relentlessly-pursued-deadbeat-client-and-won/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "Build a sales pipeline to bring in more clients",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2020/05/21/build-a-sales-pipeline-to-bring-in-more-clients/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "5 strategies for landing clients in a crisis",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2020/05/06/5-strategies-for-landing-clients-in-a-crisis/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "Freelancers share deadbeat client stories & best advice",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2015/12/01/freelancers-share-deadbeat-client-stories-best-advice/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "How to land your first client: Marketing strategies that work",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2018/10/24/how-to-land-your-first-client-marketing-strategies-that-work/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "4 ways to land inbound freelance clients (and drive traffic to your blog)",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2018/08/21/4-ways-land-inbound-freelance-clients-and-drive-traffic-to-your-blog/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "Balancing Multiple Clients and Tasks: 6 Best Practices",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2025/01/27/balancing-multiple-clients-and-tasks-6-best-practices/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "Maximize Client Referrals by Partnering with Complementary Freelancers",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2025/01/16/maximize-client-referrals-by-partnering-with-complementary-freelancers/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "How to encrypt emails and protect clients' data",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2024/09/06/how-to-encrypt-emails-and-protect-clients-data/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "3 Surprising Ways Creative Freelancers Can Find New Clients",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2024/07/29/3-surprising-ways-creative-freelancers-can-find-new-clients/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "6 Tips for Running Successful Brand Strategy Sessions with Your Client",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2023/05/10/6-tips-for-running-successful-brand-strategy-sessions-with-your-client/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "6 early warning signs of a bad freelance client (and what to do when you have one)",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2022/02/01/6-early-warning-signs-of-a-bad-freelance-client/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "How to tell prospective clients what you do",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2021/02/23/how-to-tell-prospective-clients-what-you-do/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "4 skills to use on your next client discovery call",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2021/02/09/4-skills-to-use-on-your-next-client-discovery-call/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "5 ways to land new clients right now",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2021/02/18/5-ways-to-land-new-clients-right-now/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "How to fire a toxic client",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2020/08/26/how-to-fire-a-toxic-client/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "How to negotiate with a new client",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2020/07/08/how-to-negotiate-with-a-new-client/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "No good deed goes unpunished – how one freelancer lost $1050 from a deadbeat client",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2016/01/29/no-good-deed-goes-unpunished-how-one-freelancer-lost-1100-deadbeat-client/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "6 ways to solve creative differences with your client",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2017/05/02/6-ways-to-solve-creative-differences-with-your-client-2/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "8 simple ways to impress your clients",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2016/03/03/8-simple-ways-impress-your-clients/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "4 steps to on-boarding great clients before you even speak with them",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2015/12/03/4-steps-boarding-great-clients-you-even-speak-them/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "Don't give it all away: 5 tips for pitching prospective clients",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2015/11/03/5-ways-set-boundaries-prospective-clients/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "How to fire your client",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2015/02/12/how-fire-your-client/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "Wondering if a client will pay? How a former CIA analyst sizes up new clients",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2018/12/04/wondering-if-a-client-will-pay-how-a-former-cia-analyst-sizes-up-new-clients/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "5 steps to creating a client directory",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2018/07/19/5-steps-to-creating-a-client-directory/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "Help your clients R.E.S.E.T their branding this Spring",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2024/03/06/help-your-clients-r-e-s-e-t-their-branding-this-spring/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "Should you be friends with your clients?",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2015/09/28/should-you-be-friends-your-clients/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "This client dined & dashed... on a $7500 tab",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2015/11/18/his-wife-was-pregnant-he-was-owed-thousands-dollars-would-you-do-what-freelancer-did-deadbeat-client/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "\"I can get it cheaper\": What to do when a client rejects your fee",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2014/08/05/i-can-get-it-cheaper-what-do-when-client-rejects-your-fee/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "How to do client onboarding right",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2021/04/01/how-to-do-client-onboarding-right/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "How mind mapping can help you communicate with clients",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2020/10/08/how-mind-mapping-can-help-you-communicate-with-clients/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "This freelancer went undercover to get the scoop on a serial deadbeat client",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2016/03/29/he-went-undercover-get-scoop-serial-deadbeat-client/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "Client can't get his act together? It almost cost this freelancer $7000",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2015/12/10/clients-indecisiveness-almost-cost-freelancer-7000/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "My best client's best friend stiffed me – now what?",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2016/08/24/my-best-clients-best-friend-stiffed-me-now-what/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "Danger signs: How to know when a client is going under",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2016/02/03/danger-signs-how-know-when-client-going-under/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "Ask the right questions at client interviews",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2015/11/24/ask-right-questions-client-interviews/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "Ask Kate: How do I tell a client goodbye?",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2015/09/15/ask-kate-how-do-i-tell-client-good-bye/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "Give 'em options: A simple trick to keep clients happy",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2015/08/11/give-em-options-simple-trick-keep-clients-happy/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "Freelancing 101: How to Begin Getting Clients",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2013/10/21/freelancing-101-how-to-begin-getting-clients/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "What do your clients need from you right now?",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2020/08/03/what-do-your-clients-need-from-you-right-now/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "Does it matter if a client looks good on paper?",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2020/04/01/does-it-matter-if-a-client-looks-good-on-paper/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "How to bridge the divide between you and your clients",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2019/09/06/how-to-bridge-the-divide-between-you-and-your-clients/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "Attract better-paying clients through specialization",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2018/10/05/attract-better-clients-through-specialization/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "How to communicate with difficult clients",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2018/09/12/how-to-communicate-with-difficult-clients/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "How to speak your client's language",
+      "type": "Article",
+      "url": "https://blog.freelancersunion.org/2018/08/16/how-to-speak-your-clients-language/",
+      "level": 2,
+      "author": "Freelancers Union"
+    },
+    {
+      "title": "How to Create a Demo for Your AI Automation Service That Closes Deals | Ciela AI",
+      "type": "Article",
+      "url": "https://demos.kingstonesystems.com/blogs/how-to-create-demo-for-ai-automation-service",
+      "level": 2,
+      "author": "Авторский учебный материал"
+    },
+    {
+      "title": "Client Onboarding for AI Automation Agencies (Discovery to First Build)",
+      "type": "Article",
+      "url": "https://clientvenue.com/blog/ai-automation-agency-onboarding",
+      "level": 2,
+      "author": "Авторский учебный материал"
+    },
+    {
+      "title": "How to Manage Multiple AI Automation Clients Without Burning Out | Ciela AI",
+      "type": "Article",
+      "url": "https://demos.kingstonesystems.com/blogs/how-to-manage-multiple-ai-automation-clients-without-burnout",
+      "level": 2,
+      "author": "Авторский учебный материал"
+    },
+    {
+      "title": "AI Automation Client Onboarding: Process and Checklist",
+      "type": "Article",
+      "url": "https://strideaiacademy.com/blog/ai-automation-client-onboarding",
+      "level": 2,
+      "author": "Авторский учебный материал"
+    },
+    {
+      "title": "Discovery Call Script for an AI Agency (With Timings)",
+      "type": "Article",
+      "url": "https://strideaiacademy.com/blog/discovery-call-script-for-ai-agency",
+      "level": 2,
+      "author": "Авторский учебный материал"
+    },
+    {
+      "title": "AI Automation Agency SOPs: The 8 You Need (With Template)",
+      "type": "Article",
+      "url": "https://strideaiacademy.com/blog/ai-automation-agency-sop",
+      "level": 2,
+      "author": "Авторский учебный материал"
+    },
+    {
+      "title": "Requirements Workshop Technique: Exploring the Power of Collaboration — Business Analyst Learnings",
+      "type": "Article",
+      "url": "https://www.businessanalystlearnings.com/ba-techniques/2013/2/28/requirements-workshop-technique-exploring-the-power-of-collaboration",
+      "level": 2,
+      "author": "businessanalystlearnings.com"
+    },
+    {
+      "title": "Solution Scope – An Insight",
+      "type": "Article",
+      "url": "https://www.modernanalyst.com/Resources/Articles/tabid/115/ID/2366/Solution-Scope-An-Insight.aspx",
+      "level": 2,
+      "author": "modernanalyst.com"
+    },
+    {
+      "title": "Workflow automation consultant handover: Keep Control 2026",
+      "type": "Article",
+      "url": "https://www.clearpilotconsulting.com/blogs/workflow-automation-consultant-what-handover-should-include",
+      "level": 2,
+      "author": "clearpilotconsulting.com"
+    },
+    {
+      "title": "How to Deploy AI Agents Across the Enterprise | IBM",
+      "type": "Article",
+      "url": "https://www.ibm.com/think/topics/ai-agent-deployment",
+      "level": 3,
+      "author": "Авторский учебный материал"
+    },
+    {
+      "title": "Project scope: definition, scope statement + 8 steps [2026] • Asana",
+      "type": "Article",
+      "url": "https://asana.com/resources/project-scope",
+      "level": 2,
+      "author": "asana.com"
+    },
+    {
+      "title": "Every Client Onboarding Template You’ll Ever Need (Free Examples)",
+      "type": "Article",
+      "url": "https://www.process.st/client-onboarding-template/",
+      "level": 2,
+      "author": "process.st"
+    },
+    {
+      "title": "14 Client Onboarding Checklists for Finance, IT, Medical, SaaS, Real Estate…",
+      "type": "Article",
+      "url": "https://www.process.st/client-onboarding-checklists/",
+      "level": 2,
+      "author": "process.st"
+    },
+    {
+      "title": "Scope of Work vs Statement of Work: When to Use Each [2026] • Asana",
+      "type": "Article",
+      "url": "https://asana.com/resources/scope-work-vs-statement-work",
+      "level": 2,
+      "author": "asana.com"
+    },
+    {
+      "title": "How To Document Client Processes (Without Losing Your Mind)",
+      "type": "Article",
+      "url": "https://www.process.st/document-client-processes/",
+      "level": 2,
+      "author": "process.st"
+    },
+    {
+      "title": "Process Mapping Before You Automate: A Discovery Workshop Template",
+      "type": "Article",
+      "url": "https://automationace.com/blog/process-mapping-before-you-automate-discovery-workshop",
+      "level": 2,
+      "author": "automationace.com"
+    },
+    {
+      "title": "How to write a statement of work, with an example",
+      "type": "Article",
+      "url": "https://hourhaven.com/blog/statement-of-work/",
+      "level": 2,
+      "author": "hourhaven.com"
+    },
+    {
+      "title": "Using process-led approach in consulting pre-sales / discovery framework",
+      "type": "Article",
+      "url": "https://support.elements.cloud/en/articles/9718161-using-process-led-approach-in-consulting-pre-sales-discovery-framework",
+      "level": 2,
+      "author": "support.elements.cloud"
+    },
+    {
+      "title": "AI Consulting Services Roadmap",
+      "type": "Article",
+      "url": "https://www.rusaka.com/resources/guides/artificial-intelligence-consulting-services-for-financial-services-implementation-guide",
+      "level": 2,
+      "author": "rusaka.com"
+    },
+    {
+      "title": "Freelance Project Management: Run Client Projects Solo",
+      "type": "Article",
+      "url": "https://clickup.com/blog/freelance-project-management/",
+      "level": 2,
+      "author": "clickup.com"
+    },
+    {
+      "title": "Project Management for Freelancers: A Client-Ready System – 4dev.com",
+      "type": "Article",
+      "url": "https://www.4dev.com/blog/project-management-for-freelancers/",
+      "level": 2,
+      "author": "4dev.com"
+    },
+    {
+      "title": "AI Consulting Engagement Models: Project, Retainer & Advisory - IABAC",
+      "type": "Article",
+      "url": "https://iabac.org/blog/ai-consulting-engagement-models",
+      "level": 2,
+      "author": "iabac.org"
+    },
+    {
+      "title": "How to Write an AI Project Brief Before Hiring a Freelance AI Expert - PangaeaX",
+      "type": "Article",
+      "url": "https://www.pangaeax.com/blogs/how-to-write-ai-project-brief-for-freelance-ai-expert/",
+      "level": 2,
+      "author": "pangaeax.com"
+    },
+    {
+      "title": "How to Automate Client Onboarding: 7 Steps\n – Workflow Lift",
+      "type": "Article",
+      "url": "https://workflowlift.com/blogs/news/how-to-automate-client-onboarding",
+      "level": 2,
+      "author": "workflowlift.com"
+    },
+    {
+      "title": "How We're Using n8n to Automate Client Onboarding & Creative Project Management at a Branding Agency - General - n8n Community",
+      "type": "Article",
+      "url": "https://community.n8n.io/t/how-were-using-n8n-to-automate-client-onboarding-creative-project-management-at-a-branding-agency/303252",
+      "level": 2,
+      "author": "community.n8n.io"
+    },
+    {
+      "title": "Planning Client Onboarding Automation: Contract to Kickoff",
+      "type": "Article",
+      "url": "https://advenno.com/guides/client-onboarding-automation",
+      "level": 2,
+      "author": "advenno.com"
+    },
+    {
+      "title": "How to build a client onboarding checklist with AI",
+      "type": "Article",
+      "url": "https://www.agencyscript.com/blog/solutions/ai-client-onboarding-checklist",
+      "level": 2,
+      "author": "agencyscript.com"
+    },
+    {
+      "title": "AI Automation Agency: Scope, Costs and Vetting (2026)",
+      "type": "Article",
+      "url": "https://orizn.ai/en/blog/ai-automation-agency-guide",
+      "level": 2,
+      "author": "orizn.ai"
+    },
+    {
+      "title": "AI Automation Proposal Template: What to Include",
+      "type": "Article",
+      "url": "https://www.boostlocalbiz.com/blog/ai-automation-proposal-template",
+      "level": 2,
+      "author": "boostlocalbiz.com"
+    },
+    {
+      "title": "AI Implementation Consultant Buying Guide",
+      "type": "Article",
+      "url": "https://www.trustifytechnology.com/insights/ai-implementation-consultant/",
+      "level": 2,
+      "author": "trustifytechnology.com"
+    },
+    {
+      "title": "AI Agents vs Traditional Automation: How Agency Partners Should Scope the Work",
+      "type": "Article",
+      "url": "https://www.rcreative.marketing/blog/ai-agents-vs-traditional-automation-how-agency-partners-should-scope-the-work.php",
+      "level": 2,
+      "author": "rcreative.marketing"
+    },
+    {
+      "title": "Turn Discovery Call Notes into a Client Proposal with AI",
+      "type": "Article",
+      "url": "https://brainbaby.ai/blog/ai-discovery-call-to-proposal",
+      "level": 2,
+      "author": "brainbaby.ai"
+    },
+    {
+      "title": "AI Automation Agency Brief: 15 Questions Before You Request a Proposal — Working Weekends",
+      "type": "Article",
+      "url": "https://workingweekends.co/blogs/insights/ai-automation-agency-brief",
+      "level": 2,
+      "author": "workingweekends.co"
+    },
+    {
+      "title": "Commission AI consulting: agree scope, deliverables and acceptance",
+      "type": "Article",
+      "url": "https://www.envisiontech.dev/en/ai-world/guides/commission-ai-consulting/",
+      "level": 2,
+      "author": "envisiontech.dev"
+    },
+    {
+      "title": "AI Consulting Scope and Deliverables",
+      "type": "Article",
+      "url": "https://www.netsysgroup.com/blog/ai-consulting-scope-and-deliverables",
+      "level": 2,
+      "author": "netsysgroup.com"
+    },
+    {
+      "title": "Kick off client projects after Stripe payment with Google Drive, ClickUp, Gmail, Sheets, and Slack",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/12567-kick-off-client-projects-after-stripe-payment-with-google-drive-clickup-gmail-sheets-and-slack/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Manage client onboarding and project handoff with Google Sheets and Gmail",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/19014-manage-client-onboarding-and-project-handoff-with-google-sheets-and-gmail/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Create and remove WordPress client projects with Hetzner, Docker, and Cloudflare DNS",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/21808-create-and-remove-wordpress-client-projects-with-hetzner-docker-and-cloudflare-dns/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Onboard new clients with forms, data tables and staged email reminders",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/25394-onboard-new-clients-with-forms-data-tables-and-staged-email-reminders/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Automate newsletter creation & client delivery with GPT-4O, Google Sheets",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/5694-automate-newsletter-creation-and-client-delivery-with-gpt-4o-google-sheets/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Streamline client onboarding with PDF, Trello, Slack, Gmail & Airtable",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/8930-streamline-client-onboarding-with-pdf-trello-slack-gmail-and-airtable/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Automate freelance project intake with custom proposals using Jotform & Gemini",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/9577-automate-freelance-project-intake-with-custom-proposals-using-jotform-and-gemini/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "AI-powered client onboarding with Jotform, Asana, Slack, and HubSpot",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/9628-ai-powered-client-onboarding-with-jotform-asana-slack-and-hubspot/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Generate client-ready workflow diagrams from sales call transcripts with Claude",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/15810-generate-client-ready-workflow-diagrams-from-sales-call-transcripts-with-claude/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Qualify and route client leads with OpenAI, Supabase, and Gmail",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/18772-qualify-and-route-client-leads-with-openai-supabase-and-gmail/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Qualify agency leads and draft email replies with OpenAI, HubSpot, Gmail and Slack",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/21332-qualify-agency-leads-and-draft-email-replies-with-openai-hubspot-gmail-and-slack/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Onboard AI receptionist clients with Saybooked forms and email reminders",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/24529-onboard-ai-receptionist-clients-with-saybooked-forms-and-email-reminders/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Automate loan agency lead management with Twilio, Google Sheets & Drive",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/6564-automate-loan-agency-lead-management-with-twilio-google-sheets-and-drive/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Automate GoHighLevel client onboarding with Google Drive, Gmail, Calendar & Slack",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/9138-automate-gohighlevel-client-onboarding-with-google-drive-gmail-calendar-and-slack/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Monitor client meeting health with Fireflies, GPT-4o-mini, Google Sheets and Slack alerts",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/15070-monitor-client-meeting-health-with-fireflies-gpt-4o-mini-google-sheets-and-slack-alerts/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Send client recap emails after Fireflies meetings using GPT-4o-mini, Gmail and Sheets",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/15099-send-client-recap-emails-after-fireflies-meetings-using-gpt-4o-mini-gmail-and-sheets/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Re-engage old clients with Claude 3.7 Sonnet, Gmail and Google Sheets",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/14217-re-engage-old-clients-with-claude-37-sonnet-gmail-and-google-sheets/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Automate job discovery & AI proposals across Upwork, Freelancer, Guru & PPH with OpenRouter",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/7782-automate-job-discovery-and-ai-proposals-across-upwork-freelancer-guru-and-pph-with-openrouter/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Generate client proposals with OpenAI, Google Sheets, Slides, Gmail, and Drive",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/12211-generate-client-proposals-with-openai-google-sheets-slides-gmail-and-drive/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Send personalized client emails with Google Sheets, Gemini and Gmail",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/15513-send-personalized-client-emails-with-google-sheets-gemini-and-gmail/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Find missing client assets with Google Sheets, Drive, and Gmail",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/19687-find-missing-client-assets-with-google-sheets-drive-and-gmail/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Review agency asset readiness and approvals with Google Sheets and Gmail",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/21009-review-agency-asset-readiness-and-approvals-with-google-sheets-and-gmail/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Automate client billing detail collection & invoicing with Outlook and QuickBooks",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/7086-automate-client-billing-detail-collection-and-invoicing-with-outlook-and-quickbooks/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Generate secure social media connection links for clients with Upload-Post",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/8596-generate-secure-social-media-connection-links-for-clients-with-upload-post/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "GPT 4.1 - Freelancer.com job alert system with auto proposal generator",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/9270-gpt-41-freelancercom-job-alert-system-with-auto-proposal-generator/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Generate freelance proposal PDFs from Tally with GPT-4o and Gmail",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/16170-generate-freelance-proposal-pdfs-from-tally-with-gpt-4o-and-gmail/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Generate consulting sales proposals with Google Gemini and Google Slides",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/19723-generate-consulting-sales-proposals-with-google-gemini-and-google-slides/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Automate client renewal alerts from GoHighLevel to Gmail, Slack & Google Sheets",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/10147-automate-client-renewal-alerts-from-gohighlevel-to-gmail-slack-and-google-sheets/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Generate and send personalized client proposals with OpenAI, SendGrid, Slack, and Google Sheets",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/16491-generate-and-send-personalized-client-proposals-with-openai-sendgrid-slack-and-google-sheets/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Triage Japanese freelance gig emails with Gmail, Gemini, Sheets, Drive, and Calendar",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/16921-triage-japanese-freelance-gig-emails-with-gmail-gemini-sheets-drive-and-calendar/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Log Telegram client updates to Notion and Google Sheets with Gemini",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/18509-log-telegram-client-updates-to-notion-and-google-sheets-with-gemini/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Run budget-capped client AI agents with OpenAI and n8n data tables",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/20333-run-budget-capped-client-ai-agents-with-openai-and-n8n-data-tables/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Draft client-approved email replies with OpenAI and email",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/20885-draft-client-approved-email-replies-with-openai-and-email/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Get client-approved social posts with Google Sheets, Gemini, Gmail and PostWire",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/23363-get-client-approved-social-posts-with-google-sheets-gemini-gmail-and-postwire/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Check Japan Freelance Act compliance on orders with Gemini, Gmail and Sheets",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/23650-check-japan-freelance-act-compliance-on-orders-with-gemini-gmail-and-sheets/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Monitor client SSL, DMARC and SPF weekly with Google Sheets, Apify and Slack",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/25808-monitor-client-ssl-dmarc-and-spf-weekly-with-google-sheets-apify-and-slack/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Test and diagnose client contact forms with Claude and Gmail",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/25995-test-and-diagnose-client-contact-forms-with-claude-and-gmail/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Triage client scope creep and draft change orders with Gemini, Sheets and Gmail",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/26833-triage-client-scope-creep-and-draft-change-orders-with-gemini-sheets-and-gmail/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Client billing detail collection & invoice generation with Gmail and QuickBooks",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/6505-client-billing-detail-collection-and-invoice-generation-with-gmail-and-quickbooks/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Weekly client re-engagement system with GoHighLevel, Gmail, Sheets, and Slack",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/9237-weekly-client-re-engagement-system-with-gohighlevel-gmail-sheets-and-slack/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "Track freelance jobs from Apify and get instant WhatsApp alerts for new leads",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/9941-track-freelance-jobs-from-apify-and-get-instant-whatsapp-alerts-for-new-leads/",
+      "level": 2,
+      "author": "n8n"
+    },
+    {
+      "title": "The 6-step client onboarding checklist (with template)",
+      "type": "Article",
+      "url": "https://zapier.com/blog/client-onboarding-checklist/",
+      "level": 2,
+      "author": "Zapier"
+    },
+    {
+      "title": "How to Automate the Finances of Your Freelance Business",
+      "type": "Article",
+      "url": "https://zapier.com/blog/how-to-automate-finances-for-freelancers/",
+      "level": 2,
+      "author": "Zapier"
+    },
+    {
+      "title": "What does a PR agency do?",
+      "type": "Article",
+      "url": "https://zapier.com/blog/what-does-a-pr-agency-do/",
+      "level": 2,
+      "author": "Zapier"
+    },
+    {
+      "title": "How Jet Agency fuels innovation with Zapier and AI",
+      "type": "Article",
+      "url": "https://zapier.com/blog/jet-agency-innovates-with-zapier/",
+      "level": 2,
+      "author": "Zapier"
     }
   ]
 }

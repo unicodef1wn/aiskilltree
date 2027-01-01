@@ -908,18 +908,6 @@
       "level": 1
     },
     {
-      "title": "What is Salesforce? | Salesforce in 7 Minutes | Introduction to Salesforce | Simplilearn",
-      "type": "Video",
-      "url": "https://www.youtube.com/watch?v=EfK0SURQ8X0",
-      "level": 1
-    },
-    {
-      "title": "Watch This To Generate 1000s of Leads (In Any Niche)",
-      "type": "Video",
-      "url": "https://www.youtube.com/watch?v=Mst4hreQYl0",
-      "level": 1
-    },
-    {
       "title": "How to Identify Gatekeepers, Decision-Makers, Influencers, & Blockers",
       "type": "Article",
       "url": "https://blog.hubspot.com/sales/identify-sales-prospects-influencers-decision-makers-ht",
@@ -4248,6 +4236,1959 @@
       "url": "https://docs.n8n.io/build/integrate-ai/test-and-improve-ai-workflows/run-quick-evaluations",
       "author": "n8n",
       "level": 3
+    },
+    {
+      "title": "Track Slack EOD updates and post executive summaries with Google Sheets and Gemini",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/16496-track-slack-eod-updates-and-post-executive-summaries-with-google-sheets-and-gemini/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Split and review multi-document PDFs with pdfRest, GPT-4.1-mini, and Google Drive",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/20573-split-and-review-multi-document-pdfs-with-pdfrest-gpt-41-mini-and-google-drive/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Automated n8n workflow audit & export tool (JSON + Excel)",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/10852-automated-n8n-workflow-audit-and-export-tool-json-excel/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Answer masked customer support tickets with Claude and Google Gemini RAG",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/20667-answer-masked-customer-support-tickets-with-claude-and-google-gemini-rag/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Chat with your business knowledge base using Google Gemini and Qdrant",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/15778-chat-with-your-business-knowledge-base-using-google-gemini-and-qdrant/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Build a RAG system by uploading PDFs to the Google Gemini File Search Store",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/11197-build-a-rag-system-by-uploading-pdfs-to-the-google-gemini-file-search-store/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Monitor bitcoin arbitrage between Binance & Upbit with GPT analysis & email",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/11396-monitor-bitcoin-arbitrage-between-binance-and-upbit-with-gpt-analysis-and-email/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Build document RAG system with Kimi-K2, Gemini embeddings and Qdrant",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/6574-build-document-rag-system-with-kimi-k2-gemini-embeddings-and-qdrant/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "WordPress blog generation with AI Research, Image Creation & Auto Publishing",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/11358-wordpress-blog-generation-with-ai-research-image-creation-and-auto-publishing/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Create LinkedIn content with Perplexity research, GPT-4 & Google Sheets",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/9185-create-linkedin-content-with-perplexity-research-gpt-4-and-google-sheets/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Detect search intent drift in Google SERPs with Claude and WhatsApp alerts",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/20007-detect-search-intent-drift-in-google-serps-with-claude-and-whatsapp-alerts/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Send cited research newsletters from a form with Claude, Tavily and Gmail",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/21178-send-cited-research-newsletters-from-a-form-with-claude-tavily-and-gmail/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Analyze Google Ads search terms with AI and send wastage alerts",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/14449-analyze-google-ads-search-terms-with-ai-and-send-wastage-alerts/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Build an SEO chatbot with GPT-4o-mini using your Google Sheets data",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/14979-build-an-seo-chatbot-with-gpt-4o-mini-using-your-google-sheets-data/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Track personal finances in Google Sheets with AI agent via Slack",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/10056-track-personal-finances-in-google-sheets-with-ai-agent-via-slack/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Secure AI agent webhook with HMAC, replay protection, and OpenAI GPT-5",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/14486-secure-ai-agent-webhook-with-hmac-replay-protection-and-openai-gpt-5/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Guard AI agent Postgres writes using OpenAI, FirstHelm, and Slack approvals",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/22054-guard-ai-agent-postgres-writes-using-openai-firsthelm-and-slack-approvals/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "AI chatbot for Max Messenger with voice recognition (GigaChat +SaluteSpeech)",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/12022-ai-chatbot-for-max-messenger-with-voice-recognition-gigachat-salutespeech/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "🔥📈🤖 AI agent for n8n creators leaderboard - find popular workflows",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/2940-ai-agent-for-n8n-creators-leaderboard-find-popular-workflows/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Route Claude multi-agent tasks from webhook and send summaries to WhatsApp",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/20120-route-claude-multi-agent-tasks-from-webhook-and-send-summaries-to-whatsapp/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Create AI-powered website chatbot with Langflow backend and custom branding",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/4645-create-ai-powered-website-chatbot-with-langflow-backend-and-custom-branding/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Route chatbot requests to humans with OpenAI and Google Sheets",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/16315-route-chatbot-requests-to-humans-with-openai-and-google-sheets/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Telegram bot starter template setup & AI agent chatbot",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/2402-telegram-bot-starter-template-setup-and-ai-agent-chatbot/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Add Project Tasks to Google Sheets with GPT-4.1-mini Chat Assistant",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/10230-add-project-tasks-to-google-sheets-with-gpt-41-mini-chat-assistant/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Voice & text Telegram assistant with GPT-4.1-mini and conversation memory",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/9981-voice-and-text-telegram-assistant-with-gpt-41-mini-and-conversation-memory/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Automated inbox organization for Outlook using GPT-4.1 agent",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/6454-automated-inbox-organization-for-outlook-using-gpt-41-agent/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "WhatsApp support assistant with GPT-4 Mini & Google Sheets data training",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/6452-whatsapp-support-assistant-with-gpt-4-mini-and-google-sheets-data-training/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "AI invoice agent",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/7905-ai-invoice-agent/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "🤖🧑‍💻 AI agent for top n8n creators leaderboard reporting",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/2942-ai-agent-for-top-n8n-creators-leaderboard-reporting/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Voice & text assistant with Telegram, Gemini AI, Calendar, Gmail & Notion",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/8648-voice-and-text-assistant-with-telegram-gemini-ai-calendar-gmail-and-notion/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Create a multi-model AI chatbot with Telegram, AIMLAPI, and Google Sheets",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/7045-create-a-multi-model-ai-chatbot-with-telegram-aimlapi-and-google-sheets/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Build a retrieval-based chatbot with Telegram, OpenAI and Google Drive PDF backup",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/6994-build-a-retrieval-based-chatbot-with-telegram-openai-and-google-drive-pdf-backup/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Phase-based blog creation system with specialized AI sub-agents",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/10524-phase-based-blog-creation-system-with-specialized-ai-sub-agents/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Reliable AI agent output without structured output parser - w/ OpenAI & Switch",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/4316-reliable-ai-agent-output-without-structured-output-parser-w-openai-and-switch/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Run an English website chatbot with OpenAI GPT-5 and Qdrant",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/20208-run-an-english-website-chatbot-with-openai-gpt-5-and-qdrant/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "✍️ AI agent to create Linkedin posts for blog promotion with GPT-4o",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/3500-ai-agent-to-create-linkedin-posts-for-blog-promotion-with-gpt-4o/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Brand DNA generator using JotForm, Google Search, Gemini AI & Notion",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/10617-brand-dna-generator-using-jotform-google-search-gemini-ai-and-notion/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Build a website-powered customer support chatbot with Decodo, Pinecone and Gemini",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/12146-build-a-website-powered-customer-support-chatbot-with-decodo-pinecone-and-gemini/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Automated lead qualification voice agent with OpenAI GPT, Twilio, Elevenlabs and Gmail",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/9862-automated-lead-qualification-voice-agent-with-openai-gpt-twilio-elevenlabs-and-gmail/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Build a restaurant voice assistant with VAPI and PostgreSQL for bookings & orders",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/5847-build-a-restaurant-voice-assistant-with-vapi-and-postgresql-for-bookings-and-orders/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Create an automated customer support assistant with GPT-4o and GoHighLevel SMS",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/4223-create-an-automated-customer-support-assistant-with-gpt-4o-and-gohighlevel-sms/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Send new Spitogatos.gr listings with agent details to Google Sheets and Telegram via Apify",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/20185-send-new-spitogatosgr-listings-with-agent-details-to-google-sheets-and-telegram-via-apify/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Run a WhatsApp support agent with memory using OpenAI, Google Sheets and Gmail",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/20147-run-a-whatsapp-support-agent-with-memory-using-openai-google-sheets-and-gmail/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Track AI agent token costs and store receipts with the n8n API and Data Tables",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/15177-track-ai-agent-token-costs-and-store-receipts-with-the-n8n-api-and-data-tables/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "AI chatbot call center: demo call back (production-ready, part 6)",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/4050-ai-chatbot-call-center-demo-call-back-production-ready-part-6/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Create a Slack chatbot with GPT-4o for automated responses",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/7734-create-a-slack-chatbot-with-gpt-4o-for-automated-responses/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Build an OpenAI HR assistant for Telegram attendance and salary reports",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/13441-build-an-openai-hr-assistant-for-telegram-attendance-and-salary-reports/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Create a session-based Telegram chatbot with GPT-4o-mini and Google Sheets",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/3798-create-a-session-based-telegram-chatbot-with-gpt-4o-mini-and-google-sheets/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Score and route B2B leads with Google Gemini, Google Sheets, Slack, and Gmail",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/18925-score-and-route-b2b-leads-with-google-gemini-google-sheets-slack-and-gmail/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Send personalized B2B cold outreach emails with Google Gemini and Gmail",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/16031-send-personalized-b2b-cold-outreach-emails-with-google-gemini-and-gmail/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Generate fact-checked research reports with Bright Data, OpenAI and Gemini",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/18129-generate-fact-checked-research-reports-with-bright-data-openai-and-gemini/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Automatically create invoices from Gmail labels with GPT-4O + QuickBooks",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/6504-automatically-create-invoices-from-gmail-labels-with-gpt-4o-quickbooks/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Gmail AI search assistant on Telegram (Gemini-powered)",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/5044-gmail-ai-search-assistant-on-telegram-gemini-powered/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "AI-powered WhatsApp chatbot 🤖📲 for text, voice, images & PDFs with memory 🧠",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/3586-ai-powered-whatsapp-chatbot-for-text-voice-images-and-pdfs-with-memory/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "IT support chatbot with Google Drive, Pinecone & Gemini | AI doc processing",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/3192-it-support-chatbot-with-google-drive-pinecone-and-gemini-or-ai-doc-processing/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Create a human-like Evolution API WhatsApp agent with Redis, PostgreSQL and Gemini",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/13407-create-a-human-like-evolution-api-whatsapp-agent-with-redis-postgresql-and-gemini/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Store chat data in Supabase PostgreSQL for WhatsApp/Slack chatbot",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/3867-store-chat-data-in-supabase-postgresql-for-whatsappslack-chatbot/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Route Synap marking and moderation requests to reviewers in Slack",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/22410-route-synap-marking-and-moderation-requests-to-reviewers-in-slack/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Check Apify crawl quality before refreshing a chatbot knowledge base",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/20417-check-apify-crawl-quality-before-refreshing-a-chatbot-knowledge-base/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Create a self-updating RAG chatbot with Google Drive, Gemini, and Supabase",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/9007-create-a-self-updating-rag-chatbot-with-google-drive-gemini-and-supabase/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Build a website RAG support chatbot with Firecrawl, Pinecone, and Gemini",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/19587-build-a-website-rag-support-chatbot-with-firecrawl-pinecone-and-gemini/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Monitor Google Maps reviews with sentiment analysis & RAG agent using Pinecone",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/11381-monitor-google-maps-reviews-with-sentiment-analysis-and-rag-agent-using-pinecone/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "WhatsApp RAG chatbot with Supabase, Gemini 2.5 Flash, and OpenAI embeddings",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/6771-whatsapp-rag-chatbot-with-supabase-gemini-25-flash-and-openai-embeddings/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Create content strategies with dual AI research agents using SerpApi, GPT-4 & Sheets",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/6519-create-content-strategies-with-dual-ai-research-agents-using-serpapi-gpt-4-and-sheets/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "WooCommerce AI post-sales chatbot with GPT-4o, RAG, Google Drive and Telegram",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/3329-woocommerce-ai-post-sales-chatbot-with-gpt-4o-rag-google-drive-and-telegram/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "RAG-powered document chat with Google Drive, OpenAI, and Pinecone Assistant",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/9942-rag-powered-document-chat-with-google-drive-openai-and-pinecone-assistant/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Extract embedded images from Google Drive documents with VLM run agent",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/9326-extract-embedded-images-from-google-drive-documents-with-vlm-run-agent/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Document analysis & chatbot creation with Llama Parser, Gemini LLM & Pinecone DB",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/3606-document-analysis-and-chatbot-creation-with-llama-parser-gemini-llm-and-pinecone-db/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Store persistent AI agent memory with Claude, Voyage AI, Postgres, and Redis",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/20119-store-persistent-ai-agent-memory-with-claude-voyage-ai-postgres-and-redis/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Build a multichannel customer support AI assistant with Chatwoot & OpenRouter",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/8260-build-a-multichannel-customer-support-ai-assistant-with-chatwoot-and-openrouter/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "📩 Automated email management system with GPT-5, multi-agent AI & Pinecone DB | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/8490-automated-email-management-system-with-gpt-5-multi-agent-ai-and-pinecone-db/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Run a skills-based knowledge chatbot with Google Sheets and GPT-4o-mini",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/16117-run-a-skills-based-knowledge-chatbot-with-google-sheets-and-gpt-4o-mini/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Build a knowledge-based WhatsApp assistant with RAG, Gemini, Supabase & Google Docs",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/8865-build-a-knowledge-based-whatsapp-assistant-with-rag-gemini-supabase-and-google-docs/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Create a travel support RAG chatbot with Google Drive, Pinecone and OpenAI",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/15632-create-a-travel-support-rag-chatbot-with-google-drive-pinecone-and-openai/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Ai email auto-responder system- AI RAG agent for email inbox",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/4748-ai-email-auto-responder-system-ai-rag-agent-for-email-inbox/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "AI-powered knowledge assistant using Google Sheets, OpenAI, and Supabase Vector Search",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/4477-ai-powered-knowledge-assistant-using-google-sheets-openai-and-supabase-vector-search/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Document-based RAG chat assistant with Google Drive, Supabase & OpenAI",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/9398-document-based-rag-chat-assistant-with-google-drive-supabase-and-openai/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Build a RAG document chatbot with Supabase vector search and OpenRouter",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/15751-build-a-rag-document-chatbot-with-supabase-vector-search-and-openrouter/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Sync Notion knowledge base with Vapi assistants and Pinecone using OpenAI",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/18098-sync-notion-knowledge-base-with-vapi-assistants-and-pinecone-using-openai/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Create custom PDF documents from templates with Gemini & Google Drive",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/5808-create-custom-pdf-documents-from-templates-with-gemini-and-google-drive/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Summarize RB2B website visitors in Slack with Google Sheets and Claude",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/19005-summarize-rb2b-website-visitors-in-slack-with-google-sheets-and-claude/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Send PDF document summaries with CoreNexis OCR, GPT-4.1-mini, GPT-4o-mini and Gmail",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/15956-send-pdf-document-summaries-with-corenexis-ocr-gpt-41-mini-gpt-4o-mini-and-gmail/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Convert images to 3D models with Fal AI Trellis and store in Google Drive",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/3894-convert-images-to-3d-models-with-fal-ai-trellis-and-store-in-google-drive/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Find and analyze salvage car deals with Apify, Google Sheets and Gemini",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/19659-find-and-analyze-salvage-car-deals-with-apify-google-sheets-and-gemini/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Transcribe media URLs to AI-summarized Google Drive notes with Apify Whisper",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/18421-transcribe-media-urls-to-ai-summarized-google-drive-notes-with-apify-whisper/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Update HubSpot contacts from Gmail auto-replies using Claude and Slack",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/21671-update-hubspot-contacts-from-gmail-auto-replies-using-claude-and-slack/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Track marketing revenue attribution with Google Sheets, Anthropic Claude, and Gmail",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/17854-track-marketing-revenue-attribution-with-google-sheets-anthropic-claude-and-gmail/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Send AI-enhanced economic calendar alerts to Telegram with Gemini-2.0-Flash",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/5450-send-ai-enhanced-economic-calendar-alerts-to-telegram-with-gemini-20-flash/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Approve and audit expense claims with Google Gemini and Google Sheets",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/18919-approve-and-audit-expense-claims-with-google-gemini-and-google-sheets/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Generate monthly marketing reports with GA4, Search Console, HighLevel, Claude and Slack",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/21894-generate-monthly-marketing-reports-with-ga4-search-console-highlevel-claude-and-slack/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "AI email support system: Gmail, Gemini, GPT-4, Slack & Google Sheets workflow",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/6288-ai-email-support-system-gmail-gemini-gpt-4-slack-and-google-sheets-workflow/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Build an AI chat agent for your Zendesk knowledge base with GPT-4.1 and InfraNodus GraphRAG",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/11571-build-an-ai-chat-agent-for-your-zendesk-knowledge-base-with-gpt-41-and-infranodus-graphrag/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Deploy AI-powered website chatbot with DeepSeek and custom branding",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/7416-deploy-ai-powered-website-chatbot-with-deepseek-and-custom-branding/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Create YouTube shorts scripts from video links with Gemini AI and Telegram",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/5805-create-youtube-shorts-scripts-from-video-links-with-gemini-ai-and-telegram/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "🌲 AI agent for sustainability report audit with Gmail and GPT-40",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/3420-ai-agent-for-sustainability-report-audit-with-gmail-and-gpt-40/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Generate branded prospect websites with Claude, Jina, GitHub Pages, and Gmail",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/18533-generate-branded-prospect-websites-with-claude-jina-github-pages-and-gmail/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Export AI agent conversation logs from Postgres to Google Sheets",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/4464-export-ai-agent-conversation-logs-from-postgres-to-google-sheets/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Validate JSON payloads against a schema with detailed error messages (no AI)",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/14208-validate-json-payloads-against-a-schema-with-detailed-error-messages-no-ai/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Automate GitHub, JIRA release notes with Google Gemini & notification over email",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/6129-automate-github-jira-release-notes-with-google-gemini-and-notification-over-email/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Automate Instagram influencer lead collection with Apify, GPT and PostgreSQL",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/9885-automate-instagram-influencer-lead-collection-with-apify-gpt-and-postgresql/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Automate invoice data extraction with OCR.Space, GPT & Google Sheets",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/10269-automate-invoice-data-extraction-with-ocrspace-gpt-and-google-sheets/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Score Salesforce deal momentum and explain it with Gmail, Calendar, Gemini, and Slack",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/18109-score-salesforce-deal-momentum-and-explain-it-with-gmail-calendar-gemini-and-slack/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Qualify and call back inbound leads with OpenAI, Bland AI, Airtable and SendGrid",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/15779-qualify-and-call-back-inbound-leads-with-openai-bland-ai-airtable-and-sendgrid/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "AI-powered email automation for business: Summarize & respond with RAG",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/2852-ai-powered-email-automation-for-business-summarize-and-respond-with-rag/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Transform old photos into animated videos with FLUX & Kling AI for social media",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/5755-transform-old-photos-into-animated-videos-with-flux-and-kling-ai-for-social-media/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Send AI-personalized deal follow-ups from Zoho CRM via email, Slack and WhatsApp with Gemini",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/14803-send-ai-personalized-deal-follow-ups-from-zoho-crm-via-email-slack-and-whatsapp-with-gemini/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Build a PDF Document RAG System with Mistral OCR, Qdrant and Gemini AI",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/4400-build-a-pdf-document-rag-system-with-mistral-ocr-qdrant-and-gemini-ai/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Extract structured data from D&B company reports with GPT-4o",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/8868-extract-structured-data-from-dandb-company-reports-with-gpt-4o/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Generate & post unique MCQ polls to Telegram with Gemini AI and Google Sheets",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/9264-generate-and-post-unique-mcq-polls-to-telegram-with-gemini-ai-and-google-sheets/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "AI chatbot call center: Telegram call in (production-ready, part 1a)",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/4044-ai-chatbot-call-center-telegram-call-in-production-ready-part-1a/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Qualify website leads with Claude, GoHighLevel, Slack and Gmail",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/22576-qualify-website-leads-with-claude-gohighlevel-slack-and-gmail/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Run an AI SDR sales pipeline with OpenAI, Google Sheets, Gmail and Calendar",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/13529-run-an-ai-sdr-sales-pipeline-with-openai-google-sheets-gmail-and-calendar/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Generate personalized cold outreach icebreakers with GPT-4 and Google Sheets",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/6097-generate-personalized-cold-outreach-icebreakers-with-gpt-4-and-google-sheets/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Automate candidate rejections with Google Sheets, GPT-4o-mini, Gmail & ClickUp",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/8525-automate-candidate-rejections-with-google-sheets-gpt-4o-mini-gmail-and-clickup/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Optimize restaurant menu margins with Google Drive, Sheets and GPT-4o",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/19886-optimize-restaurant-menu-margins-with-google-drive-sheets-and-gpt-4o/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Enrich domain SEO and AI traffic metrics with Apify Semrush and Google Sheets",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/26684-enrich-domain-seo-and-ai-traffic-metrics-with-apify-semrush-and-google-sheets/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Process email invoices with OCR, GPT-4, Slack, QuickBooks and Google Sheets",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/14272-process-email-invoices-with-ocr-gpt-4-slack-quickbooks-and-google-sheets/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Qualify leads from Gemini chat to Google Sheets and Slack with self-optimization",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/12907-qualify-leads-from-gemini-chat-to-google-sheets-and-slack-with-self-optimization/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Mine pharma complaint trends and trigger CAPA alerts with Claude and Slack",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/19132-mine-pharma-complaint-trends-and-trigger-capa-alerts-with-claude-and-slack/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Route AI tasks between OpenAI agents with confidence-based email fallback",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/13965-route-ai-tasks-between-openai-agents-with-confidence-based-email-fallback/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Transcribe meetings and log action items to Notion with AssemblyAI and Gemini",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/15974-transcribe-meetings-and-log-action-items-to-notion-with-assemblyai-and-gemini/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Send AI stock watchlist alerts with Google Sheets, Groq, and Slack",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/17331-send-ai-stock-watchlist-alerts-with-google-sheets-groq-and-slack/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Handle LINE vet booking requests with Gemini, Gmail and Google Calendar",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/22538-handle-line-vet-booking-requests-with-gemini-gmail-and-google-calendar/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Build a RAG system with automatic citations using Qdrant, Gemini & OpenAI",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/5023-build-a-rag-system-with-automatic-citations-using-qdrant-gemini-and-openai/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Clean travel photos by removing people with Google Gemini and Google Drive",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/20340-clean-travel-photos-by-removing-people-with-google-gemini-and-google-drive/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Create and publish SEO blog posts using Google Sheets, Gemini/OpenAI, Ideogram, and WordPress",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/12939-create-and-publish-seo-blog-posts-using-google-sheets-geminiopenai-ideogram-and-wordpress/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Manage mobile canary rollouts with Anthropic Claude and WhatsApp alerts",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/19259-manage-mobile-canary-rollouts-with-anthropic-claude-and-whatsapp-alerts/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Log daily ChatAgent pipeline and WhatsApp inbox metrics to Google Sheets",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/26888-log-daily-chatagent-pipeline-and-whatsapp-inbox-metrics-to-google-sheets/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Track German public tenders and send deadline alerts with Gemini and email",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/23634-track-german-public-tenders-and-send-deadline-alerts-with-gemini-and-email/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Screen DPDP consent manager registrations with GPT-4o, Google Sheets and Gmail",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/12268-screen-dpdp-consent-manager-registrations-with-gpt-4o-google-sheets-and-gmail/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Send a weekly AI‑written WordPress blog digest via Gmail using GPT-4o",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/15392-send-a-weekly-aiwritten-wordpress-blog-digest-via-gmail-using-gpt-4o/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Summarize meeting transcripts with GPT-4o, Jira, Notion, Slack, and Sheets",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/19780-summarize-meeting-transcripts-with-gpt-4o-jira-notion-slack-and-sheets/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Score customer health and churn risk with Salesforce, Gemini, and Gmail",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/16716-score-customer-health-and-churn-risk-with-salesforce-gemini-and-gmail/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Screen US healthcare providers with Gemini, NPI Registry, OIG and Gmail",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/24268-screen-us-healthcare-providers-with-gemini-npi-registry-oig-and-gmail/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Generate live sales demo briefings from HubSpot, web research, Slack and Sheets with Gemini",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/21202-generate-live-sales-demo-briefings-from-hubspot-web-research-slack-and-sheets-with-gemini/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Monitor competitor posts with Feeds, Anthropic Claude and Postgres",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/25154-monitor-competitor-posts-with-feeds-anthropic-claude-and-postgres/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Generate monthly BigQuery KPI PDF reports with Claude, Google Docs, Outlook and Teams",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/16538-generate-monthly-bigquery-kpi-pdf-reports-with-claude-google-docs-outlook-and-teams/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "🌳 EU green legislation tracker with GPT-4o, Google Sheets and Tasks",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/3644-eu-green-legislation-tracker-with-gpt-4o-google-sheets-and-tasks/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Monitor core web vitals with Lighthouse, Gemini AI, Telegram alerts & Google Sheets",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/6490-monitor-core-web-vitals-with-lighthouse-gemini-ai-telegram-alerts-and-google-sheets/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Domain availability checker chatbot with Google Gemini and WHMCS",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/7527-domain-availability-checker-chatbot-with-google-gemini-and-whmcs/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Auto-reply to Instagram DMs with an AI chatbot and Google Gemini history",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/14026-auto-reply-to-instagram-dms-with-an-ai-chatbot-and-google-gemini-history/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Screen Magento 2 orders for fraud with OpenAI, miniOrange MCP and Jira",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/24431-screen-magento-2-orders-for-fraud-with-openai-miniorange-mcp-and-jira/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "🤖 Build a Documentation Expert Chatbot with Gemini RAG Pipeline",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/6137-build-a-documentation-expert-chatbot-with-gemini-rag-pipeline/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Smart CSM assignment & AI welcome emails for HubSpot deal wins with Gmail",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/10398-smart-csm-assignment-and-ai-welcome-emails-for-hubspot-deal-wins-with-gmail/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Triage tender bid decisions with GPT-6-Luna and Google Sheets",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/20440-triage-tender-bid-decisions-with-gpt-6-luna-and-google-sheets/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Create a branded AI chatbot for websites with Flowise multi-agent chatflows",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/4651-create-a-branded-ai-chatbot-for-websites-with-flowise-multi-agent-chatflows/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Generate and deploy Notion chat assistants with OpenAI and n8n API",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/17483-generate-and-deploy-notion-chat-assistants-with-openai-and-n8n-api/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Evaluate AI support agent quality and regressions with Google Sheets, Groq and Gmail",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/19899-evaluate-ai-support-agent-quality-and-regressions-with-google-sheets-groq-and-gmail/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Approve invoices with Claude vision, Google Drive, and Google Sheets",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/18294-approve-invoices-with-claude-vision-google-drive-and-google-sheets/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Automatic blog post generation from WooCommerce products with GPT-4.1-mini",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/5445-automatic-blog-post-generation-from-woocommerce-products-with-gpt-41-mini/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Generate workflow audit docs from JSON with Claude Sonnet and Notion",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/16658-generate-workflow-audit-docs-from-json-with-claude-sonnet-and-notion/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Re-engage missed property viewings with Google Calendar, Gemini, Gmail, and WhatsApp",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/16533-re-engage-missed-property-viewings-with-google-calendar-gemini-gmail-and-whatsapp/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Guard AI marketing email runs with FirstHelm, OpenAI, Gmail and Google Sheets",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/21810-guard-ai-marketing-email-runs-with-firsthelm-openai-gmail-and-google-sheets/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Simulate debates between AI agents using Mistral to optimize answers",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/5682-simulate-debates-between-ai-agents-using-mistral-to-optimize-answers/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Build a WordPress RAG chatbot with OpenAI, Qdrant or MongoDB Atlas",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/13291-build-a-wordpress-rag-chatbot-with-openai-qdrant-or-mongodb-atlas/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "AI-powered company documents Q&A assistant with Google Drive and GPT-4 mini",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/10947-ai-powered-company-documents-qanda-assistant-with-google-drive-and-gpt-4-mini/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Ai-powered email triage & auto-response system with OpenAI agents & Gmail",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/9157-ai-powered-email-triage-and-auto-response-system-with-openai-agents-and-gmail/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Automated email replies with GPT-4o, Outlook, and GoToHuman approval",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/7049-automated-email-replies-with-gpt-4o-outlook-and-gotohuman-approval/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Autonomous AI Customer Support Agent with Multi-KB RAG & Human Escalation",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/19217-autonomous-ai-customer-support-agent-with-multi-kb-rag-and-human-escalation/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Personal AI agent",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/7901-personal-ai-agent/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Run a voice-enabled AI assistant on Telegram with OpenAI, Gmail and Notion",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/17061-run-a-voice-enabled-ai-assistant-on-telegram-with-openai-gmail-and-notion/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Get exchange & sentiment insights with CoinMarketCap AI agent",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/3423-get-exchange-and-sentiment-insights-with-coinmarketcap-ai-agent/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Monitor AI agent runs with Gemini judge, Google Sheets, Slack and Gmail",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/21933-monitor-ai-agent-runs-with-gemini-judge-google-sheets-slack-and-gmail/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Summarize unpaid freee invoices with Gemini, Slack, Google Sheets, and Gmail",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/19177-summarize-unpaid-freee-invoices-with-gemini-slack-google-sheets-and-gmail/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Daily swing trade ideas with GPT-4, Yahoo Finance, Google Sheets & Telegram",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/7884-daily-swing-trade-ideas-with-gpt-4-yahoo-finance-google-sheets-and-telegram/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Automate demand forecasting & inventory ordering with AI, MySQL & optimal supplier selection",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/12158-automate-demand-forecasting-and-inventory-ordering-with-ai-mysql-and-optimal-supplier-selection/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Score and log relevant job listings using Google Gemini, JSearch and Notion",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/15480-score-and-log-relevant-job-listings-using-google-gemini-jsearch-and-notion/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Convert RSS feeds into a podcast with Google Gemini, Kokoro TTS, and FFmpeg",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/6945-convert-rss-feeds-into-a-podcast-with-google-gemini-kokoro-tts-and-ffmpeg/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Handle WhatsApp customer chats with Evolution API, Claude, Notion, and Sheets",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/15491-handle-whatsapp-customer-chats-with-evolution-api-claude-notion-and-sheets/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Send weekly KPI executive summaries from Google Sheets via Gemini, Gmail and Slack",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/19312-send-weekly-kpi-executive-summaries-from-google-sheets-via-gemini-gmail-and-slack/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Organize Gmail inbox with Groq AI, Google Sheets and Google Tasks",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/15224-organize-gmail-inbox-with-groq-ai-google-sheets-and-google-tasks/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Repurpose white papers into LinkedIn PDFs and blog posts with BrowserAct and GPT-4o",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/13376-repurpose-white-papers-into-linkedin-pdfs-and-blog-posts-with-browseract-and-gpt-4o/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Send daily AI vocabulary lessons with GPT-4o-mini, Google Sheets and Gmail",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/16058-send-daily-ai-vocabulary-lessons-with-gpt-4o-mini-google-sheets-and-gmail/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Automate quiz creation from documents with Google Gemini and Jotform",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/9715-automate-quiz-creation-from-documents-with-google-gemini-and-jotform/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "AI call summary to HubSpot + follow-up task",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/8966-ai-call-summary-to-hubspot-follow-up-task/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Create film location database with Google Maps, AI analysis & Google Sheets",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/11087-create-film-location-database-with-google-maps-ai-analysis-and-google-sheets/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Process resumes from Google Drive to ClickUp using GPT-4o and Google Sheets",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/8529-process-resumes-from-google-drive-to-clickup-using-gpt-4o-and-google-sheets/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Run an AI Telegram shopping assistant with AWS Bedrock, Paystack and Google Sheets",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/18987-run-an-ai-telegram-shopping-assistant-with-aws-bedrock-paystack-and-google-sheets/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Host your own AI deep research agent with n8n, Apify and OpenAI o3",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/2878-host-your-own-ai-deep-research-agent-with-n8n-apify-and-openai-o3/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Generate sales leads & personalized outreach emails using Jina AI and OpenAI agents",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/6649-generate-sales-leads-and-personalized-outreach-emails-using-jina-ai-and-openai-agents/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Ai-powered contact management in Airtable with natural language commands",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/5509-ai-powered-contact-management-in-airtable-with-natural-language-commands/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Automated trip expense claim form with OpenAI agent & Google Drive",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/6896-automated-trip-expense-claim-form-with-openai-agent-and-google-drive/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Auto-generate product descriptions with Azure OpenAI for Adobe Commerce/Magento",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/8475-auto-generate-product-descriptions-with-azure-openai-for-adobe-commercemagento/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Score chatbot replies, log reviews, and alert your team with Mistral and Telegram",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/22142-score-chatbot-replies-log-reviews-and-alert-your-team-with-mistral-and-telegram/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "View fantasy football roster details with Sleeper API and Telegram chatbot",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/6655-view-fantasy-football-roster-details-with-sleeper-api-and-telegram-chatbot/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Process RFQ quotes from Gmail PDFs using Claude, PostgreSQL, and Slack",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/18863-process-rfq-quotes-from-gmail-pdfs-using-claude-postgresql-and-slack/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Audit interview feedback & report via Slack with GPT-4o-mini and Google Sheets",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/9139-audit-interview-feedback-and-report-via-slack-with-gpt-4o-mini-and-google-sheets/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Log Gmail invoice emails to data tables with Claude Haiku",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/17297-log-gmail-invoice-emails-to-data-tables-with-claude-haiku/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Automate lead capture with AI personalized WhatsApp messages via Unipile & Google Sheets CRM",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/5907-automate-lead-capture-with-ai-personalized-whatsapp-messages-via-unipile-and-google-sheets-crm/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Generate SEO meta tags with Gemini AI & competitor analysis using Google Sheets",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/9750-generate-seo-meta-tags-with-gemini-ai-and-competitor-analysis-using-google-sheets/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Classify and file inbound documents with GPT-4o-mini and Gmail",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/18351-classify-and-file-inbound-documents-with-gpt-4o-mini-and-gmail/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Generate AI newsletter drafts from Google Sheets to Notion with GPT-5-mini",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/7848-generate-ai-newsletter-drafts-from-google-sheets-to-notion-with-gpt-5-mini/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Generate blog posts and social media content with GPT-4.1 and Pexels images",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/12123-generate-blog-posts-and-social-media-content-with-gpt-41-and-pexels-images/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Manage personal data with multiple GPT-4o AI agents: Gmail, Tasks & Finance on Telegram",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/8063-manage-personal-data-with-multiple-gpt-4o-ai-agents-gmail-tasks-and-finance-on-telegram/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "News search & categorization chatbot with Google News, SerpAPI, and OpenAI",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/7741-news-search-and-categorization-chatbot-with-google-news-serpapi-and-openai/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Analyze weekly Fireflies sales calls with GPT-4o-mini, Google Sheets and Slack",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/15013-analyze-weekly-fireflies-sales-calls-with-gpt-4o-mini-google-sheets-and-slack/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Create a Lookio RAG assistant from a CSV text corpus",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/11877-create-a-lookio-rag-assistant-from-a-csv-text-corpus/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Build a document-upload RAG chatbot with OpenAI, Pinecone and daily analytics",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/14041-build-a-document-upload-rag-chatbot-with-openai-pinecone-and-daily-analytics/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Track and classify expenses with Mindee OCR, GPT-4o, PostgreSQL and Google Drive",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/19130-track-and-classify-expenses-with-mindee-ocr-gpt-4o-postgresql-and-google-drive/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Generating SEO-optimized product descriptions for Shopify and Google Shopping using AI",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/5617-generating-seo-optimized-product-descriptions-for-shopify-and-google-shopping-using-ai/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "AI chatbot call center: Taxi booking worker (production-ready, part 5)",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/4048-ai-chatbot-call-center-taxi-booking-worker-production-ready-part-5/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Comprehensive customer support with OpenAI O3 + GPT-4.1-mini multi-agent team",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/6913-comprehensive-customer-support-with-openai-o3-gpt-41-mini-multi-agent-team/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Build a document-based AI chatbot with Google Drive, Llama 3, and Qdrant RAG",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/4773-build-a-document-based-ai-chatbot-with-google-drive-llama-3-and-qdrant-rag/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Build a website AI chatbot with lead capture using Gemini and Supabase RAG",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/10365-build-a-website-ai-chatbot-with-lead-capture-using-gemini-and-supabase-rag/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Collect buyer-agent showing feedback with Forms, Google Sheets, Gmail, and DeepSeek",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/21970-collect-buyer-agent-showing-feedback-with-forms-google-sheets-gmail-and-deepseek/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Deep research agent - automated research & Notion report builder",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/7160-deep-research-agent-automated-research-and-notion-report-builder/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Scale deal flow with a Pitch Deck AI vision, chatbot and QDrant vector store",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/2464-scale-deal-flow-with-a-pitch-deck-ai-vision-chatbot-and-qdrant-vector-store/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Build a RAG-powered AI assistant with OpenAI, Google Drive & Supabase Vector DB",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/3250-build-a-rag-powered-ai-assistant-with-openai-google-drive-and-supabase-vector-db/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "End of turn detection for smoother AI agent chats with Telegram and Gemini",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/5014-end-of-turn-detection-for-smoother-ai-agent-chats-with-telegram-and-gemini/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Automate real-time SEO keyword research with DataForSEO and Google Sheets",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/7640-automate-real-time-seo-keyword-research-with-dataforseo-and-google-sheets/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "AI-powered lead enrichment with Bright Data MCP and Google Sheets",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/4589-ai-powered-lead-enrichment-with-bright-data-mcp-and-google-sheets/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Automate real-time QuickBooks invoice alerts in Slack",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/7230-automate-real-time-quickbooks-invoice-alerts-in-slack/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "🤖 AI content generation for auto service 🚘 automate your social media📲!",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/4600-ai-content-generation-for-auto-service-automate-your-social-media/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Send daily workflow health digests with the n8n API and Gmail",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/20635-send-daily-workflow-health-digests-with-the-n8n-api-and-gmail/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Automate internal complaint resolution with Jotform, Gemini AI & Google Sheets",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/9592-automate-internal-complaint-resolution-with-jotform-gemini-ai-and-google-sheets/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Automate SEO-Optimized WordPress posts with AI & Google Sheets",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/3085-automate-seo-optimized-wordpress-posts-with-ai-and-google-sheets/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Triage KYB risk with OpenAI, Apify MCP registries, Google Sheets and Slack",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/25529-triage-kyb-risk-with-openai-apify-mcp-registries-google-sheets-and-slack/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Intelligent web & local search with Brave Search API and Google Gemini MCP Server",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/4559-intelligent-web-and-local-search-with-brave-search-api-and-google-gemini-mcp-server/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Download Spotify music to Google Drive with automatic logging in sheets",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/6684-download-spotify-music-to-google-drive-with-automatic-logging-in-sheets/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "WhatsApp AI agent that understand text, image , audio",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/8251-whatsapp-ai-agent-that-understand-text-image-audio/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "AI agent to chat with Snowflake database",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/5435-ai-agent-to-chat-with-snowflake-database/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Ai agent to chat with files in Supabase Storage and Google Drive",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/4086-ai-agent-to-chat-with-files-in-supabase-storage-and-google-drive/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Automate restaurant customer service with WhatsApp and Llama AI chatbot",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/5881-automate-restaurant-customer-service-with-whatsapp-and-llama-ai-chatbot/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Build a RAG agent with n8n, Qdrant & OpenAI",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/11468-build-a-rag-agent-with-n8n-qdrant-and-openai/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Replace your call center with an AI agent using GoHighLevel (GHL), VAPI & Twilio",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/8339-replace-your-call-center-with-an-ai-agent-using-gohighlevel-ghl-vapi-and-twilio/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Real estate lead qualification chatbot with GPT-4o-mini",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/6162-real-estate-lead-qualification-chatbot-with-gpt-4o-mini/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Build a knowledge base chatbot with Jotform, RAG Supabase, Together AI & Gemini",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/9626-build-a-knowledge-base-chatbot-with-jotform-rag-supabase-together-ai-and-gemini/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Route motorsports tech inspection results with OpenAI, Google Sheets, and Slack",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/20922-route-motorsports-tech-inspection-results-with-openai-google-sheets-and-slack/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Analyze Retell AI call transcripts with OpenAI and sync insights to HubSpot",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/14331-analyze-retell-ai-call-transcripts-with-openai-and-sync-insights-to-hubspot/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Sync new subscribers from Google Sheets to MailerLite without duplicates",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/7681-sync-new-subscribers-from-google-sheets-to-mailerlite-without-duplicates/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Sync YouTube channel videos to Google Sheets for content database",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/9824-sync-youtube-channel-videos-to-google-sheets-for-content-database/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Run multi-agent procurement approvals with Anthropic Claude, Slack and Postgres",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/20121-run-multi-agent-procurement-approvals-with-anthropic-claude-slack-and-postgres/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Route and log ops requests with Jev, Google Sheets, Gmail, Telegram and OpenAI",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/19852-route-and-log-ops-requests-with-jev-google-sheets-gmail-telegram-and-openai/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Send SMS appointment reminders and track replies with Google Calendar and SMS Vert Pro MCP",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/20276-send-sms-appointment-reminders-and-track-replies-with-google-calendar-and-sms-vert-pro-mcp/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Automating SAP B1 journal entries using JSON, Google Sheets, and GPT-4o",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/5378-automating-sap-b1-journal-entries-using-json-google-sheets-and-gpt-4o/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Gmail MCP workflow - AI-powered email management",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/5423-gmail-mcp-workflow-ai-powered-email-management/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Manage your WooCommerce store with OpenAI and MCP-powered AI assistant",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/12516-manage-your-woocommerce-store-with-openai-and-mcp-powered-ai-assistant/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Build an OpenAI assistant with Google Drive integration",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/2782-build-an-openai-assistant-with-google-drive-integration/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Create adaptive RAG chat agent with Google Gemini and Qdrant",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/5111-create-adaptive-rag-chat-agent-with-google-gemini-and-qdrant/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Build an AI agent for WhatsApp with WOZTELL and Google Gemini",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/13641-build-an-ai-agent-for-whatsapp-with-woztell-and-google-gemini/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "AI-powered Gmail and Calendar assistant with Gemini chat interface",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/8234-ai-powered-gmail-and-calendar-assistant-with-gemini-chat-interface/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Automated construction project alerts with email notifications and data APIs",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/6963-automated-construction-project-alerts-with-email-notifications-and-data-apis/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Automate timesheet to invoice conversion with OpenAI, Gmail & Google Workspace",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/11327-automate-timesheet-to-invoice-conversion-with-openai-gmail-and-google-workspace/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Automated Upwork messages alerts to Slack with Gmail and Google Gemini AI",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/6600-automated-upwork-messages-alerts-to-slack-with-gmail-and-google-gemini-ai/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Automate website tool analysis with Telegram, Apify, AI & Google Sheets",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/7536-automate-website-tool-analysis-with-telegram-apify-ai-and-google-sheets/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Create a knowledge base chatbot with OpenAI and Notion for website embedding",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/6500-create-a-knowledge-base-chatbot-with-openai-and-notion-for-website-embedding/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Startup funding research automation with Claude, Perplexity AI, and Airtable",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/3107-startup-funding-research-automation-with-claude-perplexity-ai-and-airtable/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "AI Chatbot Agent with a Panel of Experts using InfraNodus GraphRAG Knowledge",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/4402-ai-chatbot-agent-with-a-panel-of-experts-using-infranodus-graphrag-knowledge/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Automate Calendly user onboarding & offboarding with Google Sheets and human approval",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/11050-automate-calendly-user-onboarding-and-offboarding-with-google-sheets-and-human-approval/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Route inbound enquiries to HubSpot deals with duplicate protection",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/19493-route-inbound-enquiries-to-hubspot-deals-with-duplicate-protection/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Classify and route email attachments with easybits, Gmail and Google Drive",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/14978-classify-and-route-email-attachments-with-easybits-gmail-and-google-drive/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Sync Cal.com meeting bookings to Notion with contact management",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/6159-sync-calcom-meeting-bookings-to-notion-with-contact-management/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Automate offer letters & notifications with Google Sheets, Gmail & Slack",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/11916-automate-offer-letters-and-notifications-with-google-sheets-gmail-and-slack/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "AI-generated LinkedIn posts with OpenAI, Google Sheets & email approval workflow",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/4005-ai-generated-linkedin-posts-with-openai-google-sheets-and-email-approval-workflow/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Analyze competitor content performance with Bright Data MCP & GPT-4o",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/5957-analyze-competitor-content-performance-with-bright-data-mcp-and-gpt-4o/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Route vendor invoice approvals with gpt-5.6-terra, Gmail, Google Sheets and Telegram",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/19128-route-vendor-invoice-approvals-with-gpt-56-terra-gmail-google-sheets-and-telegram/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Basic automatic Gmail email labelling with OpenAI and Gmail API",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/2740-basic-automatic-gmail-email-labelling-with-openai-and-gmail-api/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "✨😃Automated workflow backups to Google Drive",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/2983-automated-workflow-backups-to-google-drive/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Automate real-time QuickBooks invoice sync to Google Sheets",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/7229-automate-real-time-quickbooks-invoice-sync-to-google-sheets/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Build a private Llama chatbot with Ollama, Groq, Slack and Google Sheets",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/13811-build-a-private-llama-chatbot-with-ollama-groq-slack-and-google-sheets/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Automated document translation with Straker, Google Drive & Slack",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/4832-automated-document-translation-with-straker-google-drive-and-slack/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Automatically import Square sales summary reports into Google Sheets",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/6456-automatically-import-square-sales-summary-reports-into-google-sheets/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Automate job search & resume matching with LinkedIn, Gemini AI & Google Sheets",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/12014-automate-job-search-and-resume-matching-with-linkedin-gemini-ai-and-google-sheets/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Qualify & route leads across channels with GPT-4o, Slack & CRM integration",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/9739-qualify-and-route-leads-across-channels-with-gpt-4o-slack-and-crm-integration/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Automated website uptime monitor with email alerts & GitHub status page update",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/8624-automated-website-uptime-monitor-with-email-alerts-and-github-status-page-update/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Automate lead processing from landing pages with Zoho CRM, Jira & Slack",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/11650-automate-lead-processing-from-landing-pages-with-zoho-crm-jira-and-slack/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Automate WHMCS support ticket creation with Gemini AI chatbot",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/7960-automate-whmcs-support-ticket-creation-with-gemini-ai-chatbot/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Route lead reply follow-up tasks by intent with Gmail, OpenAI, Pipedrive, and Slack",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/20004-route-lead-reply-follow-up-tasks-by-intent-with-gmail-openai-pipedrive-and-slack/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Automated PDF form processing with web forms and email delivery",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/9404-automated-pdf-form-processing-with-web-forms-and-email-delivery/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Monitor self-hosted n8n uptime and workflow failures with Vivere",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/22556-monitor-self-hosted-n8n-uptime-and-workflow-failures-with-vivere/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Route grounded RAG support tickets with Claude, Pinecone, Zendesk, Slack",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/18974-route-grounded-rag-support-tickets-with-claude-pinecone-zendesk-slack/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Automate PDF purchase orders to sales orders in Adobe Commerce with AI",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/8388-automate-pdf-purchase-orders-to-sales-orders-in-adobe-commerce-with-ai/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Automate social media content distribution with Google Sheets & Slack",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/6613-automate-social-media-content-distribution-with-google-sheets-and-slack/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Automate UGC video creation with Gemini and Google Veo 3 & upload to Instagram via Postiz",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/8115-automate-ugc-video-creation-with-gemini-and-google-veo-3-and-upload-to-instagram-via-postiz/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Monitor backup and sync logs with Google Cloud Storage, GitHub, Gmail, OpenAI, and GLPI",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/12880-monitor-backup-and-sync-logs-with-google-cloud-storage-github-gmail-openai-and-glpi/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Sync GLEIF LEI renewals and consolidation relationships with Apify and Google Sheets",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/19151-sync-gleif-lei-renewals-and-consolidation-relationships-with-apify-and-google-sheets/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Automate lead enrichment & personalized outreach with HubSpot, Phantombuster & GPT",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/7233-automate-lead-enrichment-and-personalized-outreach-with-hubspot-phantombuster-and-gpt/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Automated sprint reports from Jira to stakeholders via Gmail",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/8932-automated-sprint-reports-from-jira-to-stakeholders-via-gmail/",
+      "level": 2,
+      "author": "n8n Community"
+    },
+    {
+      "title": "Automate YouTube Shorts creation from Telegram prompts using Gemini and VEO",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/11617-automate-youtube-shorts-creation-from-telegram-prompts-using-gemini-and-veo/",
+      "level": 2,
+      "author": "n8n Community"
     }
   ]
 }

@@ -1521,13 +1521,6 @@
       "level": 3
     },
     {
-      "title": "Bracket Orders",
-      "type": "Course",
-      "url": "https://www.backtrader.com/docu/order-creation-execution/bracket/bracket/",
-      "author": "Backtrader",
-      "level": 2
-    },
-    {
       "title": "69. Job Search V: Risk-Sensitive Preferences #",
       "type": "Course",
       "url": "https://python.quantecon.org/mccall_risk.html",
@@ -1603,6 +1596,545 @@
       "url": "https://python.quantecon.org/long_run_risk_operator.html",
       "author": "QuantEcon",
       "level": 2
+    },
+    {
+      "title": "8.2 The Seven Sins of Quantitative Investing | Portfolio Optimization",
+      "type": "Docs",
+      "url": "https://portfoliooptimizationbook.com/book/8.2-seven-sins.html",
+      "level": 2,
+      "author": "Daniel P. Palomar, Portfolio Optimization"
+    },
+    {
+      "title": "15 Statistical Analysis of Portfolios | Introduction to Computational Finance and Financial Econometrics with R",
+      "type": "Docs",
+      "url": "https://bookdown.org/compfinezbook/introFinRbook/Statistical-Analysis-of-Portfolios.html",
+      "level": 2,
+      "author": "Eric Zivot, University of Washington"
+    },
+    {
+      "title": "Alt-Risk Portfolios",
+      "type": "Course",
+      "url": "https://portfoliooptimizationbook.com/R-code/R-alt-risk-portfolios.html",
+      "level": 3,
+      "author": "Daniel P. Palomar, HKUST"
+    },
+    {
+      "title": "Robust Portfolios",
+      "type": "Course",
+      "url": "https://portfoliooptimizationbook.com/R-code/R-robust-portfolios.html",
+      "level": 3,
+      "author": "Daniel P. Palomar, HKUST"
+    },
+    {
+      "title": "Index Tracking Portfolios",
+      "type": "Course",
+      "url": "https://portfoliooptimizationbook.com/R-code/R-index-tracking.html",
+      "level": 3,
+      "author": "Daniel P. Palomar, HKUST"
+    },
+    {
+      "title": "Graph Portfolios",
+      "type": "Course",
+      "url": "https://portfoliooptimizationbook.com/R-code/R-graph-portfolios.html",
+      "level": 3,
+      "author": "Daniel P. Palomar, HKUST"
+    },
+    {
+      "title": "3  GARCH volatility forecasting in R – Financial Econometrics with R",
+      "type": "Docs",
+      "url": "https://mlozanoqf.github.io/tutorial_emf/03-garch-volatility.html",
+      "level": 2,
+      "author": "Martin Lozano"
+    },
+    {
+      "title": "Portfolio Basics",
+      "type": "Course",
+      "url": "https://portfoliooptimizationbook.com/R-code/R-portfolio-basics.html",
+      "level": 3,
+      "author": "Daniel P. Palomar, HKUST"
+    },
+    {
+      "title": "4  Asset pricing econometrics – Financial Econometrics with R",
+      "type": "Docs",
+      "url": "https://mlozanoqf.github.io/tutorial_emf/04-asset-pricing-econometrics.html",
+      "level": 2,
+      "author": "Martin Lozano"
+    },
+    {
+      "title": "10 Modeling Daily Returns with the GARCH Model | Introduction to Computational Finance and Financial Econometrics with R",
+      "type": "Docs",
+      "url": "https://bookdown.org/compfinezbook/introFinRbook/GARCH-Model.html",
+      "level": 2,
+      "author": "Eric Zivot, University of Washington"
+    },
+    {
+      "title": "High-Order Portfolios",
+      "type": "Course",
+      "url": "https://portfoliooptimizationbook.com/R-code/R-high-order-portfolios.html",
+      "level": 3,
+      "author": "Daniel P. Palomar, HKUST"
+    },
+    {
+      "title": "14 Portfolio Risk Budgeting | Introduction to Computational Finance and Financial Econometrics with R",
+      "type": "Docs",
+      "url": "https://bookdown.org/compfinezbook/introFinRbook/Risk-Budgeting.html",
+      "level": 2,
+      "author": "Eric Zivot, University of Washington"
+    },
+    {
+      "title": "Backtesting",
+      "type": "Course",
+      "url": "https://portfoliooptimizationbook.com/R-code/R-backtesting.html",
+      "level": 3,
+      "author": "Daniel P. Palomar, HKUST"
+    },
+    {
+      "title": "Assignment 9 — MF 602, Boston University",
+      "type": "Docs",
+      "url": "https://cs-people.bu.edu/azs/mf602/assignments/a9.html",
+      "level": 2,
+      "author": "Boston University, MF 602"
+    },
+    {
+      "title": "Assignment 8 — MF 602, Boston University",
+      "type": "Docs",
+      "url": "https://cs-people.bu.edu/azs/mf602/assignments/a8.html",
+      "level": 2,
+      "author": "Boston University, MF 602"
+    },
+    {
+      "title": "Exercise 10: Learning the SDF and implementable portfolios",
+      "type": "Docs",
+      "url": "https://aef-course.ku.dk/exercises/learning_the_sdf.html",
+      "level": 2,
+      "author": "University of Copenhagen"
+    },
+    {
+      "title": "Constrained Optimization and Backtesting",
+      "type": "Docs",
+      "url": "https://www.tidy-finance.org/chapters/constrained-optimization-and-backtesting.html",
+      "level": 2,
+      "author": "Tidy Finance"
+    },
+    {
+      "title": "Parametric Portfolio Policies",
+      "type": "Docs",
+      "url": "https://www.tidy-finance.org/chapters/parametric-portfolio-policies.html",
+      "level": 2,
+      "author": "Tidy Finance"
+    },
+    {
+      "title": "Modern Portfolio Theory",
+      "type": "Docs",
+      "url": "https://www.tidy-finance.org/chapters/modern-portfolio-theory.html",
+      "level": 2,
+      "author": "Tidy Finance"
+    },
+    {
+      "title": "Foundations of classical (absolute) portfolio optimization",
+      "type": "Course",
+      "url": "https://quantseminar.de/book/chapter1.html",
+      "level": 3,
+      "author": "Thomas Mählmann"
+    },
+    {
+      "title": "Efficient portfolios with two risky assets and a risk-free asset",
+      "type": "Course",
+      "url": "https://bookdown.org/compfinezbook/introcompfinr/Efficient-portfolios-with-two-risky-assets-and-a-risk-free-asset.html",
+      "level": 3,
+      "author": "Eric Zivot"
+    },
+    {
+      "title": "Portfolios and Portfolio Returns",
+      "type": "Course",
+      "url": "https://bookdown.org/compfinezbook/introcompfinr/portfolios-and-portfolio-returns.html",
+      "level": 3,
+      "author": "Eric Zivot"
+    },
+    {
+      "title": "User Guide",
+      "type": "Docs",
+      "url": "https://pyportfolioopt.readthedocs.io/en/latest/UserGuide.html",
+      "level": 3,
+      "author": "PyPortfolioOpt"
+    },
+    {
+      "title": "Return Calculations with Data in R",
+      "type": "Course",
+      "url": "https://bookdown.org/compfinezbook/introcompfinr/ReturnCalculationsR.html",
+      "level": 3,
+      "author": "Eric Zivot"
+    },
+    {
+      "title": "William Sharpe’s SI Model",
+      "type": "Course",
+      "url": "https://bookdown.org/compfinezbook/introcompfinr/william-sharpes-si-model.html",
+      "level": 3,
+      "author": "Eric Zivot"
+    },
+    {
+      "title": "Portfolio Math Using Matrix Algebra",
+      "type": "Course",
+      "url": "https://bookdown.org/compfinezbook/introcompfinr/Portfolio-Math-Using-Matrix-Algebra.html",
+      "level": 3,
+      "author": "Eric Zivot"
+    },
+    {
+      "title": "General Efficient Frontier",
+      "type": "Docs",
+      "url": "https://pyportfolioopt.readthedocs.io/en/latest/GeneralEfficientFrontier.html",
+      "level": 3,
+      "author": "PyPortfolioOpt"
+    },
+    {
+      "title": "Black-Litterman Allocation",
+      "type": "Docs",
+      "url": "https://pyportfolioopt.readthedocs.io/en/latest/BlackLitterman.html",
+      "level": 3,
+      "author": "PyPortfolioOpt"
+    },
+    {
+      "title": "Portfolios of Two Risky Assets",
+      "type": "Course",
+      "url": "https://bookdown.org/compfinezbook/introcompfinr/Portfolios-of-Two-Risky-Assets.html",
+      "level": 3,
+      "author": "Eric Zivot"
+    },
+    {
+      "title": "Portfolios with N Risky Assets",
+      "type": "Course",
+      "url": "https://bookdown.org/compfinezbook/introcompfinr/Portfolios-with-N-risky-assets.html",
+      "level": 3,
+      "author": "Eric Zivot"
+    },
+    {
+      "title": "Computing the Mean-Variance Efficient Frontier",
+      "type": "Course",
+      "url": "https://bookdown.org/compfinezbook/introcompfinr/Computing-the-Mean-Variance.html",
+      "level": 3,
+      "author": "Eric Zivot"
+    },
+    {
+      "title": "Portfolio Theory with Short Sales Constraints in a Simplified Setting",
+      "type": "Course",
+      "url": "https://bookdown.org/compfinezbook/introcompfinr/Portfolio-Theory-with.html",
+      "level": 3,
+      "author": "Eric Zivot"
+    },
+    {
+      "title": "Quadratic Programming Problems",
+      "type": "Course",
+      "url": "https://bookdown.org/compfinezbook/introcompfinr/Quadradic-programming.html",
+      "level": 3,
+      "author": "Eric Zivot"
+    },
+    {
+      "title": "Statistical Analysis of Portfolios: Two Assets",
+      "type": "Course",
+      "url": "https://bookdown.org/compfinezbook/introcompfinr/statistical-analysis-of-portfolios-two-assets.html",
+      "level": 3,
+      "author": "Eric Zivot"
+    },
+    {
+      "title": "Determining Mean-Variance Efficient Portfolios Using Matrix Algebra",
+      "type": "Course",
+      "url": "https://bookdown.org/compfinezbook/introcompfinr/Determining-Mean-Variance-Effici.html",
+      "level": 3,
+      "author": "Eric Zivot"
+    },
+    {
+      "title": "Computing Efficient Portfolios of N risky Assets and a Risk-Free Asset Using Matrix Algebra",
+      "type": "Course",
+      "url": "https://bookdown.org/compfinezbook/introcompfinr/Efficient-portfolios-of.html",
+      "level": 3,
+      "author": "Eric Zivot"
+    },
+    {
+      "title": "Efficient portfolios with a risk-free asset",
+      "type": "Course",
+      "url": "https://bookdown.org/compfinezbook/introcompfinr/Efficient-portfolios-with-a-risk-free-asset.html",
+      "level": 3,
+      "author": "Eric Zivot"
+    },
+    {
+      "title": "Application to Real World Portfolios",
+      "type": "Course",
+      "url": "https://bookdown.org/compfinezbook/introcompfinr/Application-to-Real.html",
+      "level": 3,
+      "author": "Eric Zivot"
+    },
+    {
+      "title": "Portfolio Theory with Short Sales Constraints in a General Setting",
+      "type": "Course",
+      "url": "https://bookdown.org/compfinezbook/introcompfinr/Portfolio-Theory-with-1.html",
+      "level": 3,
+      "author": "Eric Zivot"
+    },
+    {
+      "title": "Understanding Portfolio Volatility Risk Decompositions",
+      "type": "Course",
+      "url": "https://bookdown.org/compfinezbook/introcompfinr/understanding-portfolio-volatility-risk-decompositions.html",
+      "level": 3,
+      "author": "Eric Zivot"
+    },
+    {
+      "title": "Portfolio Analysis Functions in R",
+      "type": "Course",
+      "url": "https://bookdown.org/compfinezbook/introcompfinr/Portfolio-Analysis-Functions.html",
+      "level": 3,
+      "author": "Eric Zivot"
+    },
+    {
+      "title": "Portfolio risk reports",
+      "type": "Course",
+      "url": "https://bookdown.org/compfinezbook/introcompfinr/Portfolio-risk-reports.html",
+      "level": 3,
+      "author": "Eric Zivot"
+    },
+    {
+      "title": "Forecasting Conditional Volatility from ARCH Models",
+      "type": "Course",
+      "url": "https://bookdown.org/compfinezbook/introcompfinr/forecasting-conditional-volatility-from-arch-models.html",
+      "level": 3,
+      "author": "Eric Zivot"
+    },
+    {
+      "title": "Determining the Global Minimum Variance Portfolio Using Matrix Algebra",
+      "type": "Course",
+      "url": "https://bookdown.org/compfinezbook/introcompfinr/Determining-the-Global.html",
+      "level": 3,
+      "author": "Eric Zivot"
+    },
+    {
+      "title": "Computational Problems with Very Large Portfolios",
+      "type": "Course",
+      "url": "https://bookdown.org/compfinezbook/introcompfinr/Computational-Problems-with.html",
+      "level": 3,
+      "author": "Eric Zivot"
+    },
+    {
+      "title": "Application to Vanguard Mutual Funds",
+      "type": "Course",
+      "url": "https://bookdown.org/compfinezbook/introcompfinr/Application-to-Vanguard-Mutual-Funds.html",
+      "level": 3,
+      "author": "Eric Zivot"
+    },
+    {
+      "title": "Risk Budgeting Using Portfolio Variance and Portfolio Standard Deviation",
+      "type": "Course",
+      "url": "https://bookdown.org/compfinezbook/introcompfinr/risk-budgeting-using-portfolio-variance-and-portfolio-standard-deviation.html",
+      "level": 3,
+      "author": "Eric Zivot"
+    },
+    {
+      "title": "Portfolio Resampling",
+      "type": "Course",
+      "url": "https://portfoliooptimizationbook.com/book/14.3-portfolio-resampling.html",
+      "level": 3,
+      "author": "Daniel P. Palomar"
+    },
+    {
+      "title": "The Dangers of Backtesting",
+      "type": "Course",
+      "url": "https://portfoliooptimizationbook.com/book/8.3-dangers-backtesting.html",
+      "level": 3,
+      "author": "Daniel P. Palomar"
+    },
+    {
+      "title": "Backtesting with Historical Market Data",
+      "type": "Course",
+      "url": "https://portfoliooptimizationbook.com/book/8.4-backtesting-market-data.html",
+      "level": 3,
+      "author": "Daniel P. Palomar"
+    },
+    {
+      "title": "Factor-Constrained Portfolio and Attribution",
+      "type": "Docs",
+      "url": "https://skfolio.org/auto_examples/factor_models/plot_factor_constrained_portfolio.html",
+      "level": 3,
+      "author": "skfolio"
+    },
+    {
+      "title": "Drawdown Portfolios",
+      "type": "Course",
+      "url": "https://portfoliooptimizationbook.com/book/10.5-drawdown-portfolios.html",
+      "level": 3,
+      "author": "Daniel P. Palomar"
+    },
+    {
+      "title": "Backtesting with Synthetic Data",
+      "type": "Course",
+      "url": "https://portfoliooptimizationbook.com/book/8.5-backtesting-synthetic-data.html",
+      "level": 3,
+      "author": "Daniel P. Palomar"
+    },
+    {
+      "title": "Downside Risk Portfolios",
+      "type": "Course",
+      "url": "https://portfoliooptimizationbook.com/book/10.3-downside-risk-portfolios.html",
+      "level": 3,
+      "author": "Daniel P. Palomar"
+    },
+    {
+      "title": "Hierarchical Risk Parity - CVaR",
+      "type": "Docs",
+      "url": "https://skfolio.org/auto_examples/clustering/plot_1_hrp_cvar.html",
+      "level": 3,
+      "author": "skfolio"
+    },
+    {
+      "title": "Schur Complementary Allocation",
+      "type": "Docs",
+      "url": "https://skfolio.org/auto_examples/clustering/plot_6_schur.html",
+      "level": 3,
+      "author": "skfolio"
+    },
+    {
+      "title": "Risk Contributions",
+      "type": "Course",
+      "url": "https://portfoliooptimizationbook.com/book/11.3-risk-contributions.html",
+      "level": 3,
+      "author": "Daniel P. Palomar"
+    },
+    {
+      "title": "Uncertainty Set",
+      "type": "Docs",
+      "url": "https://skfolio.org/auto_examples/mean_risk/plot_9_uncertainty_set.html",
+      "level": 3,
+      "author": "skfolio"
+    },
+    {
+      "title": "Stacking Optimization",
+      "type": "Docs",
+      "url": "https://skfolio.org/auto_examples/ensemble/plot_1_stacking.html",
+      "level": 3,
+      "author": "skfolio"
+    },
+    {
+      "title": "Online Evaluation of Portfolio Optimization",
+      "type": "Docs",
+      "url": "https://skfolio.org/auto_examples/online_learning/plot_3_online_portfolio_optimization_evaluation.html",
+      "level": 3,
+      "author": "skfolio"
+    },
+    {
+      "title": "Using Implied Volatility with Metadata Routing",
+      "type": "Docs",
+      "url": "https://skfolio.org/auto_examples/metadata_routing/plot_1_implied_volatility.html",
+      "level": 3,
+      "author": "skfolio"
+    },
+    {
+      "title": "Tracking Error",
+      "type": "Docs",
+      "url": "https://skfolio.org/auto_examples/mean_risk/plot_10_tracking_error.html",
+      "level": 3,
+      "author": "skfolio"
+    },
+    {
+      "title": "Risk Parity - Variance",
+      "type": "Docs",
+      "url": "https://skfolio.org/auto_examples/risk_budgeting/plot_1_risk_parity_variance.html",
+      "level": 3,
+      "author": "skfolio"
+    },
+    {
+      "title": "Risk Budgeting - CVaR",
+      "type": "Docs",
+      "url": "https://skfolio.org/auto_examples/risk_budgeting/plot_2_risk_budgeting_CVaR.html",
+      "level": 3,
+      "author": "skfolio"
+    },
+    {
+      "title": "Risk Parity - Covariance shrinkage",
+      "type": "Docs",
+      "url": "https://skfolio.org/auto_examples/risk_budgeting/plot_3_risk_parity_ledoit_wolf.html",
+      "level": 3,
+      "author": "skfolio"
+    },
+    {
+      "title": "Hierarchical Equal Risk Contribution - CDaR",
+      "type": "Docs",
+      "url": "https://skfolio.org/auto_examples/clustering/plot_2_herc_cdar.html",
+      "level": 3,
+      "author": "skfolio"
+    },
+    {
+      "title": "Nested Clusters Optimization",
+      "type": "Docs",
+      "url": "https://skfolio.org/auto_examples/clustering/plot_4_nco.html",
+      "level": 3,
+      "author": "skfolio"
+    },
+    {
+      "title": "Volatility/Variance Modeling",
+      "type": "Course",
+      "url": "https://portfoliooptimizationbook.com/book/4.4-variance-modeling.html",
+      "level": 3,
+      "author": "Daniel P. Palomar"
+    },
+    {
+      "title": "Mean–Variance Portfolio (MVP)",
+      "type": "Course",
+      "url": "https://portfoliooptimizationbook.com/book/7.1-mean-variance-portfolio.html",
+      "level": 3,
+      "author": "Daniel P. Palomar"
+    },
+    {
+      "title": "Maximum Sharpe Ratio Portfolio",
+      "type": "Course",
+      "url": "https://portfoliooptimizationbook.com/book/7.2-MSRP.html",
+      "level": 3,
+      "author": "Daniel P. Palomar"
+    },
+    {
+      "title": "Efficient Frontier",
+      "type": "Docs",
+      "url": "https://skfolio.org/auto_examples/mean_risk/plot_3_efficient_frontier.html",
+      "level": 3,
+      "author": "skfolio"
+    },
+    {
+      "title": "Portfolio Constraints",
+      "type": "Course",
+      "url": "https://portfoliooptimizationbook.com/book/6.2-portfolio-constraints.html",
+      "level": 3,
+      "author": "Daniel P. Palomar"
+    },
+    {
+      "title": "Risk-Based Portfolios",
+      "type": "Course",
+      "url": "https://portfoliooptimizationbook.com/book/6.5-risk-based-portfolios.html",
+      "level": 3,
+      "author": "Daniel P. Palomar"
+    },
+    {
+      "title": "Maximum Sharpe Ratio",
+      "type": "Docs",
+      "url": "https://skfolio.org/auto_examples/mean_risk/plot_1_maximum_sharpe_ratio.html",
+      "level": 3,
+      "author": "skfolio"
+    },
+    {
+      "title": "A Typical Backtest",
+      "type": "Course",
+      "url": "https://portfoliooptimizationbook.com/book/8.1-typical-backtest.html",
+      "level": 3,
+      "author": "Daniel P. Palomar"
+    },
+    {
+      "title": "Minimum CVaR",
+      "type": "Docs",
+      "url": "https://skfolio.org/auto_examples/mean_risk/plot_2_minimum_CVaR.html",
+      "level": 3,
+      "author": "skfolio"
+    },
+    {
+      "title": "Volatility Forecasting - arch 9.0.0",
+      "type": "Course",
+      "url": "https://bashtage.github.io/arch/univariate/univariate_volatility_forecasting.html",
+      "level": 3,
+      "author": "Kevin Sheppard / arch"
     }
   ]
 }

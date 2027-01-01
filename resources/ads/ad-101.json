@@ -116,12 +116,6 @@
       "level": 1
     },
     {
-      "title": "1.2M Followers in 6 Months… My Content Marketing Strategy REVEALED",
-      "type": "Video",
-      "url": "https://www.youtube.com/watch?v=MD5-HByRxoA",
-      "level": 1
-    },
-    {
       "title": "Content Marketing Strategy in 7 Minutes",
       "type": "Video",
       "url": "https://www.youtube.com/watch?v=8-shSAxeKO0",
@@ -368,12 +362,6 @@
       "level": 1
     },
     {
-      "title": "My Actual Social Media Strategy For 2026",
-      "type": "Video",
-      "url": "https://www.youtube.com/watch?v=dMZ-n2KSlxE",
-      "level": 1
-    },
-    {
       "title": "Strategy: Update Your LinkedIn Profile",
       "type": "Course",
       "url": "https://academy.semrush.com/digital-marketing-job-no-experience-course/2m1fjiz8owwmw",
@@ -593,12 +581,6 @@
       "title": "How to plan a marketing campaign with AI: Step by step",
       "type": "Article",
       "url": "https://blog.hubspot.com/marketing/ai-campaign-planning",
-      "level": 1
-    },
-    {
-      "title": "The Ultimate Beginner’s Guide to Google Ads",
-      "type": "Video",
-      "url": "https://www.youtube.com/watch?v=a-JmhK9nKJk",
       "level": 1
     },
     {
@@ -2814,6 +2796,1721 @@
       "url": "https://support.google.com/google-ads/answer/9232676",
       "author": "Google",
       "level": 3
+    },
+    {
+      "title": "Determine a bid strategy based on your goals - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/2472725",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "About bid adjustments - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/2732132",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "About Smart Bidding - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/7065882",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "About channel prioritization and budget allocation - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/18385152",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Evaluate the performance of your landing pages - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/7543502",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "About omnichannel bidding - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/17164808",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Troubleshoot uncrawlable landing pages in a Dynamic Ad Group - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/9229701",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Your guide to Smart Bidding - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/11095984",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Understanding bidding basics - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/2459326",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "About Maximize conversion value bidding - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/7684216",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "YouTube ABCDs: Video ad best practices - Think with Google US",
+      "type": "Article",
+      "url": "https://business.google.com/us/think/future-of-marketing/youtube-video-ad-creative/",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Link shared budgets to portfolio bid strategies - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/11239164",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "How to find your bid strategy reports - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/7074568",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Set and change an average daily budget for your campaign - Computer - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/2375420",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Upgrade offline conversion import to enhanced conversion for leads - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/14274408",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "About Smart Bidding for store sales - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/10980636",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "About Promotion Mode - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/18111661",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "How budget changes take effect - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/10487143",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "About attribution models - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/6259715",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "About spending limits - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/10486637",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "About Smart Bidding for store visits - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/9462119",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "About Maximize clicks bidding - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/6268626",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "About Target impression share bidding - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/9121108",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "About YouTube's cost-per-view (CPV) bidding - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/2472735",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "About bidding on impressions - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/2630842",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Budgets overview - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/10486536",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Set up Smart Bidding - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/10893605",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "About primary and secondary conversion actions - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/11461796",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "About conversion value rules - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/10518330",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "About conversion adjustments - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/7686447",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Find out how long it takes for your customers to convert - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/6239119",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "About Smart Bidding Exploration - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/15489627",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "About shared budgets - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/10487241",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Demand Gen campaign performance guide - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/16797388",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Use a product feed to show your products in Demand Gen campaigns - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/13721750",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Clicks and Sessions Discrepancy for Google Ads and Google Analytics: Troubleshoot - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/14452452",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "About video enhancements - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/13652431",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "About image assets specifications and ad format guidelines for Demand Gen campaigns - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/17140672",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "About the Hotels tab for Performance Max for travel goals campaigns - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/13190227",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Channel controls in Demand Gen campaigns - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/15973205",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Demand Gen campaign creative: Asset specifications and guidelines - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/13704860",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Creative preferences in Demand Gen campaigns - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/14552284",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "About video assets specifications and ad format guidelines for Demand Gen campaigns - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/17141078",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Troubleshooting performance fluctuations and changes in Demand Gen campaigns - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/14708401",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Use Lookalike segments in Demand Gen campaigns as a Targeting Constraint - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/16902001",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Value based bidding for Demand Gen campaigns - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/15209611",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "About view-through conversion optimized bidding for Demand Gen campaigns - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/16399666",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Demand Gen audiences overview - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/15594567",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "About Demand Gen performance during the learning phase - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/15642526",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "About Target CPC bidding for Demand Gen - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/16262529",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "About Demand Gen campaign metrics and reporting - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/13695597",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "About creative image enhancements - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/16483726",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Demand Gen creative assets refresh guidance - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/17025280",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "About Demand Gen creative assets with product feed specifications and ad format guidelines - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/17140777",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Troubleshoot: Demand Gen campaigns not running or low traffic - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/14713361",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Campaign total budgets for Demand Gen, Search, Standard Shopping, Performance Max, and YouTube ads FAQs - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/15137812",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Google Display Network integration with Demand Gen - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/15890515",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "About the campaign guidance panel for Demand Gen campaigns - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/18989625",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "About Asset studio - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/16456563",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "About performance-based cost adjustment for Demand Gen Target CPA and Target ROAS campaigns (Beta) - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/16581886",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Test your landing page - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/6328603",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "About bulk management tools for video campaigns - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/3344649",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "How to fix Google Ads Video campaigns not running or low traffic - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/10977314",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Product Linking: Link Hotel Center and Google Ads - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/7663773",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Use square and vertical video to engage mobile customers - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/9128498",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Check inventory forecast and book inventory for YouTube CPM Masthead campaigns - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/15612281",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "About watch time data for video campaigns - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/7293870",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "About the ABCDs of effective video ads - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/14783551",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Troubleshooting performance fluctuations and changes in Video campaigns - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/12283965",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "About Target frequency - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/12400225",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Measuring reach and frequency - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/2472714",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "About avg. impr. freq. per user (7 or 30 days) - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/9507337",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Creative guidance on YouTube - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/18061165",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "About YouTube follow-on views - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/16041562",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Tips for promoting your products with YouTube live shopping - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/12375318",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Optimizing Ad Quality and Performance on YouTube - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/18411224",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "See how hotel bids and adjustments performed - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/9244123",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Metrics available in the Report Editor for hotel ads - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/9244124",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Bidding best practices and tips for hotel campaigns - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/9972283",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "About the hotel destination report - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/14230712",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "About Travel Feeds in Search Ads - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/15265488",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "See performance of hotel groups - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/9243946",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "About Travel Feeds in Search Ads Reporting - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/15303602",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Optimization tips for Performance Max campaigns with a Merchant Center feed - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/13776350",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Set up conversion tracking with the Google & YouTube app on Shopify - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/13494537",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Fix audience population issues in App campaigns - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/15399471",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Resolve performance fluctuations and changes in iOS campaigns - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/16412940",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "About enhanced conversions at the account level in Google Ads - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/14664077",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Opt into enhanced conversions at the account level in Google Ads - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/14662970",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "About Video campaign objectives - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/10197127",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "[GA4] Link your Merchant Center account and Google Analytics property - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/13881610",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Set up tracking for a Shopping campaign - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/2549100",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Measure ad interactions on Google-hosted pages - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/9026446",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Optimization tips for Performance Max campaigns for online sales (non-shopping) - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/13775811",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Display your products in 3D and augmented reality - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/13675100",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Account linking for commerce media through Google Ads - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/17033586",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Set up a commerce media campaign - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/17033681",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "About commerce media through Google Ads - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/17035894",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Pickup later with product data - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/14633301",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "About store visit conversions - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/6100636",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Onboarding guide for Shopping ads - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/13975266",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "About Product diagnostics - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/12097493",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Performance Max best practices for lead generation - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/13775965",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "About offline conversion imports - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/2998031",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "About data exclusions - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/10370710",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "What makes up a Shopping ad - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/6275294",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Navigate the Products tab - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/15092136",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "About Product category insights - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/15335872",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "How to Fix: Pending initial data quality review for local inventory ads - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/16917209",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Optimization tips for Performance Max for store goals - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/13775728",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Create a seasonality adjustment - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/9352512",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "About seasonality adjustments - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/10369906",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Advertise your products using Shopping ads (for Shopify users) - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/13421604",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Use custom labels for Shopping ads - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/6275295",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "About dynamic remarketing for retail - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/6099158",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Use negative keywords for a Shopping campaign - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/6275313",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Product Linking: Link YouTube channels or videos and Google Ads accounts - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/3063482",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "How to fix Google Ads Search campaign not running or low traffic - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/9208915",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Troubleshoot performance fluctuations and changes in Search campaigns - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/12266223",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "How to fix a Google Display Ads campaign not running or low traffic - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/7280809",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "About advertising in Google Maps - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/16388390",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Product Linking: Link Google Play and Google Ads accounts - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/6068602",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Set up your SDK and link your Google Ads account to an app analytics provider - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/15929380",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Changes to Display campaign creation - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/10759204",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Show your display ad on YouTube - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/2456100",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Asset best practices for responsive display dynamic remarketing and prospecting - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/10042900",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Troubleshooting performance fluctuations and changes in Display campaigns - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/12294323",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "About audience signals in App campaigns for installs - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/15408197",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Set up conversions from Firebase or App Attribution Partners for App campaigns for engagement - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/9260620",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Improve your conversion rate - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/2404198",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Best practices for App campaigns - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/14104492",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Fix Google Ads app campaign not running or low traffic - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/12171560",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Troubleshoot performance fluctuations and changes in App campaigns - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/12265334",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "About attribution sharing for App campaigns - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/9996103",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Google Analytics 4 benefits and features to drive App campaign performance - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/13812987",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "About Ads-targeted Custom Store Listings - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/16742242",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "About Engaged-view conversions - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/10048752",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "About mobile app conversion tracking - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/6100665",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "About App campaigns - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/6247380",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "About reporting in AI Max for Search campaigns - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/16470459",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "About campaign settings - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/1704395",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "About reporting in AI Max for Shopping campaigns - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/17091676",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Best practices for writing an AI brief prompt - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/18958800",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "About Local Ads - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/3246303",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "About Final URL expansion in Search - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/16230205",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Manage brands within your brand list - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/14453044",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "About campaign objectives in Google Ads - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/7450050",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Choose the right campaign type - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/2567043",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "8 steps to prepare your campaign for success - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/10498850",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "About Display Expansion on Search campaigns - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/7193800",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "About conversion windows - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/3123169",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Manager Accounts (MCC): Set up cross-account conversion tracking - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/3061730",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "About Demand Gen campaigns - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/13695777",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "About Display ads and the Google Display Network - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/2404190",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "About Performance Max campaigns - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/10724817",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "About Video campaigns - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/6340491",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "About automated bidding - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/2979071",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "About conversion measurement - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/1722022",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "About average daily budgets - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/6385083",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Create and manage more than one campaign - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/1722093",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "[GA4] Product linking: Link Google Analytics 4 properties and Google Ads - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/7519537",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Create a Performance Max campaign - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/10724896",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Create a Display campaign that uses your data - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/3210317",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Create a campaign - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/6324971",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "About ad formats available in different campaign types - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/1722124",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Create a responsive display ad - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/7005917",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Create a Video campaign - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/2375497",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Optimize your Video campaign for more conversions - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/9424882",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Optimize your ads and landing pages - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/6238826",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "How Waitrose uses weather data for effective ad campaigns - Think with Google UK",
+      "type": "Docs",
+      "url": "https://business.google.com/uk/think/measurement/waitrose-youtube-weather-ads/",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "How media mix modelling helped Domino’s brand building - Think with Google UK",
+      "type": "Docs",
+      "url": "https://business.google.com/uk/think/search-and-video/dominos-media-mix-modelling-youtube-ads/",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "How Rise transformed brand experience with AI - Think with Google UK",
+      "type": "Docs",
+      "url": "https://business.google.com/uk/think/search-and-video/rise-brand-experience-ai-video-generation/",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Unilever’s reach strategy to drive brand desire - Think with Google",
+      "type": "Docs",
+      "url": "https://business.google.com/en-all/think/search-and-video/unilever-reach-strategy-drives-brand-desire/",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "How Oakley Uses YouTube Select to Boost Sports Marketing - Think with Google India",
+      "type": "Docs",
+      "url": "https://business.google.com/in/think/search-and-video/oakley-youtube-select-sports-marketing-case-study/",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Shake Shack’s winning mobile app strategy - Think with Google US",
+      "type": "Docs",
+      "url": "https://business.google.com/us/think/future-of-marketing/shake-shack-mobile-app-marketing-strategy/",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "YouTube conversion strategy: How 3 brands drove sales - Think with Google UK",
+      "type": "Docs",
+      "url": "https://business.google.com/uk/think/search-and-video/youtube-conversion-strategy-case-studies/",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Why relatable humour is Wolt’s secret sauce for YouTube Shorts",
+      "type": "Docs",
+      "url": "https://business.google.com/en-all/think/search-and-video/wolt-youtube-shorts/",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "PepsiCo’s content creator marketing strategy - Think with Google US",
+      "type": "Docs",
+      "url": "https://business.google.com/us/think/search-and-video/pepsi-content-creator-marketing/",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "MMM case study: Data-driven marketing - Think with Google US",
+      "type": "Docs",
+      "url": "https://business.google.com/us/think/measurement/marketing-mix-modelling-growth-engine/",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Behind Moncler’s AI-generated brand film - Think with Google UK",
+      "type": "Docs",
+      "url": "https://business.google.com/uk/think/ai-excellence/ai-generated-brand-film-moncler/",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "MENA Brands: Unlock creator power in video ads",
+      "type": "Docs",
+      "url": "https://business.google.com/en-all/think/search-and-video/mena-brands-tap-creator-power-for-video-ads/",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Bravestars Games’ LiveOps playbook - Think with Google CA",
+      "type": "Docs",
+      "url": "https://business.google.com/ca-en/think/ai-excellence/bravestars-games-app-marketing-liveops/",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "How Jysk used the ABCDs of YouTube to sell ‘boring’ products",
+      "type": "Docs",
+      "url": "https://business.google.com/en-all/think/search-and-video/jysk-youtube-abcds/",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Rugvista’s creative video for action campaign - Think with",
+      "type": "Docs",
+      "url": "https://business.google.com/en-all/think/search-and-video/rugvista-video-action-campaigns/",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "How KFC’s advertising strategy boosted sales - Think with Google APAC",
+      "type": "Docs",
+      "url": "https://business.google.com/en-all/think/search-and-video/kfc-advertising-strategy-boost-sales/",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "How Coca-Cola used personalized ads to reach millions with 1 video",
+      "type": "Docs",
+      "url": "https://business.google.com/en-all/think/future-of-marketing/coca-cola-personalized-ads-video/",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Marketing to Gen Z with AI & Search - Think with Google",
+      "type": "Docs",
+      "url": "https://business.google.com/en-all/think/search-and-video/rare-beauty-gen-z-marketing-strategy/",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Telekom personalizes its YouTube marketing with Veo",
+      "type": "Docs",
+      "url": "https://business.google.com/en-all/think/search-and-video/telekom-veo-campaign/",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Video ad sequencing campaign creatives - Think with Google India",
+      "type": "Docs",
+      "url": "https://business.google.com/in/think/marketing-strategies/sofacompany-video-ad-sequencing-brand-campaign/",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "5 creative best practices for YouTube ads - Think with Google AU & NZ",
+      "type": "Docs",
+      "url": "https://business.google.com/aunz/think/future-of-marketing/creative-best-practices-youtube-ads/",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Qatar Airways’ AI demo: 2 films, 35,000 feet & a marketing win - Think with Google UK",
+      "type": "Docs",
+      "url": "https://business.google.com/uk/think/ai-excellence/qatar-airways-ai-film-marketing-win/",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "How Creme Egg cracked the AI ad code - Think with Google US",
+      "type": "Docs",
+      "url": "https://business.google.com/us/think/ai-excellence/creme-egg-ai-video/",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Creator collaboration & brand goals in balance - Think with Google AU & NZ",
+      "type": "Docs",
+      "url": "https://business.google.com/aunz/think/search-and-video/creator-collaboration-short-form-video-brand-goals/",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "How B&Q optimised its creative strategy for Performance Max - Think with Google UK",
+      "type": "Docs",
+      "url": "https://business.google.com/uk/think/ai-excellence/creative-strategy-performance-max-b-and-q/",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Visual storytelling drives holiday marketing ROI - Think with Google CA",
+      "type": "Docs",
+      "url": "https://business.google.com/ca-en/think/search-and-video/visual-storytelling-holiday-marketing-roi/",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Volvo’s brand growth with YouTube marketing - Think with Google",
+      "type": "Docs",
+      "url": "https://business.google.com/en-all/think/search-and-video/volvo-youtube-marketing-case-study/",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "What Volkswagen learned challenging stereotypes in Saudi Arabia",
+      "type": "Docs",
+      "url": "https://business.google.com/en-all/think/future-of-marketing/volkswagen-un-stereotype-saudi-arabia/",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Creative strategies to improve car video ads - Think with Google US",
+      "type": "Docs",
+      "url": "https://business.google.com/us/think/future-of-marketing/creative-auto-video-ad-strategies/",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Etihad's Black Friday Takeover: Turning Shoppers into Travellers - Think with Google US",
+      "type": "Docs",
+      "url": "https://business.google.com/us/think/future-of-marketing/etihad-black-friday-travel-success/",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "About Spark Ads",
+      "type": "Docs",
+      "url": "https://ads.tiktok.com/resources/help/article/spark-ads",
+      "level": 2,
+      "author": "TikTok"
+    },
+    {
+      "title": "Bringing impossible ideas to life with AI - Think with Google",
+      "type": "Docs",
+      "url": "https://business.google.com/en-all/think/ai-excellence/ai-in-marketing-impossible-ideas/",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "About Performance Max video automation - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/16048023",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Track Video Performance & Prove ROI on LinkedIn",
+      "type": "Docs",
+      "url": "https://business.linkedin.com/advertise/video-microsite/measure",
+      "level": 2,
+      "author": "LinkedIn"
+    },
+    {
+      "title": "Audiencelab by Geeklab X Nanobit | TikTok for Business Case Study",
+      "type": "Docs",
+      "url": "https://ads.tiktok.com/business/en/inspiration/audiencelab-by-geeklab-x-nanobit-tiktok-success-stories",
+      "level": 2,
+      "author": "TikTok"
+    },
+    {
+      "title": "Konvy | TikTok for Business Case Study",
+      "type": "Docs",
+      "url": "https://ads.tiktok.com/business/en-US/inspiration/konvy-559",
+      "level": 2,
+      "author": "TikTok"
+    },
+    {
+      "title": "About creative enhancements and generative AI tools in Demand Gen - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/15701616",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Lifetime Luxury | TikTok for Business Case Study",
+      "type": "Docs",
+      "url": "https://ads.tiktok.com/business/en-US/inspiration/lifetime-luxury-741",
+      "level": 2,
+      "author": "TikTok"
+    },
+    {
+      "title": "Use as many asset types as possible - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/12073962",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Waldo’s GeoLift",
+      "type": "Docs",
+      "url": "https://ads.tiktok.com/business/en-US/inspiration/waldos-geolift",
+      "level": 2,
+      "author": "TikTok"
+    },
+    {
+      "title": "About the video views objective and focused view optimization",
+      "type": "Docs",
+      "url": "https://ads.tiktok.com/resources/help/article/video-views-objective",
+      "level": 2,
+      "author": "TikTok"
+    },
+    {
+      "title": "About Ad Strength for Demand Gen campaigns - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/13720855",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "How to use View Report in TikTok Ads Manager | TikTok Ads Manager",
+      "type": "Docs",
+      "url": "https://ads.tiktok.com/resources/help/article/how-to-use-view-report-in-tiktok-ads-manager",
+      "level": 2,
+      "author": "TikTok"
+    },
+    {
+      "title": "How 3 app brands scale creatives with AI - Think with Google UK",
+      "type": "Docs",
+      "url": "https://business.google.com/uk/think/ai-excellence/app-marketing-ai-creative-generation/",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "About Ad Strength - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/9142254",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Experimentation and the value of marketing - Think with Google UK",
+      "type": "Docs",
+      "url": "https://business.google.com/uk/think/measurement/marketing-experimentation-incrementality-testing/",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "HDFC ERGO: AI-powered ads for insurance - Think with Google India",
+      "type": "Docs",
+      "url": "https://business.google.com/in/think/ai-excellence/hdfc-ergo-ai-powered-ads-insurance/",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Using AI-powered campaigns to reach customers - Think with Google India",
+      "type": "Docs",
+      "url": "https://business.google.com/in/think/ai-excellence/ai-campaign-testing/",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "YouTube video format case study - Think with Google AU & NZ",
+      "type": "Docs",
+      "url": "https://business.google.com/aunz/think/search-and-video/youtube-video-formats/",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Pikoya | TikTok for Business Case Study",
+      "type": "Docs",
+      "url": "https://ads.tiktok.com/business/en-GB/inspiration/pikoyacreativechallenge",
+      "level": 2,
+      "author": "TikTok"
+    },
+    {
+      "title": "How amana used UGC-style video ads to cut app CPA by 31% - Think with Google",
+      "type": "Docs",
+      "url": "https://business.google.com/en-all/think/search-and-video/how-amana-reduced-cpa-with-ugc-video-ads/",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "The Impossible Ad: Touchland’s sweepstakes - Think with Google AU & NZ",
+      "type": "Docs",
+      "url": "https://business.google.com/aunz/think/ai-excellence/ai-powered-sweepstakes-launch-campaign/",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Central Retail: E-commerce video advertising - Think with Google APAC",
+      "type": "Docs",
+      "url": "https://business.google.com/en-all/think/search-and-video/central-retail-e-commerce-video-advertising/",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "What if your shortest ads could make the biggest impact? - Think with Google US",
+      "type": "Docs",
+      "url": "https://business.google.com/us/think/search-and-video/shorts-winning-formula-arla-foods/",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Lysol’s creative development with gen AI - Think with Google UK",
+      "type": "Docs",
+      "url": "https://business.google.com/uk/think/ai-excellence/lysol-generative-ai-creative-development-case-study/",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "The Salvation Army’s AI retail campaign - Think with Google",
+      "type": "Docs",
+      "url": "https://business.google.com/en-all/think/ai-excellence/salvation-army-ai-retail-campaign/",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "YouTube marketing success playbook - Think with Google CA",
+      "type": "Docs",
+      "url": "https://business.google.com/ca-en/think/search-and-video/youtube-marketing-success-playbook/",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Best practices for video ads | LinkedIn Ad Tips",
+      "type": "Docs",
+      "url": "https://business.linkedin.com/advertise/ads/sponsored-content/video-ads/tips",
+      "level": 2,
+      "author": "LinkedIn"
+    },
+    {
+      "title": "Best practices for creating effective responsive search ads - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/6167122",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "A/B Testing Definition & Strategies for Your Ads | LinkedIn Ads",
+      "type": "Docs",
+      "url": "https://business.linkedin.com/advertise/resources/marketing-terms/ab-testing",
+      "level": 2,
+      "author": "LinkedIn"
+    },
+    {
+      "title": "Best practices for optimizing brand awareness and ad recall with TikTok's Brand Basics",
+      "type": "Docs",
+      "url": "https://ads.tiktok.com/resources/help/article/best-practices-for-optimizing-brand-awareness-and-ad-recall-with-tiktoks",
+      "level": 2,
+      "author": "TikTok"
+    },
+    {
+      "title": "Improve performance of Video action campaigns with low conversion history - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/12262960",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "The Impossible Ad: Dept’s AI video ad campaign - Think with Google UK",
+      "type": "Docs",
+      "url": "https://business.google.com/uk/think/ai-excellence/dept-ai-video-ad-campaign/",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "About Recommended Creatives",
+      "type": "Docs",
+      "url": "https://ads.tiktok.com/resources/help/article/about-recommended-creatives-in-tiktok-ads-manager",
+      "level": 2,
+      "author": "TikTok"
+    },
+    {
+      "title": "ChicV: Video ads for retail marketing - Think with Google APAC",
+      "type": "Docs",
+      "url": "https://business.google.com/en-all/think/search-and-video/chicv-video-ads-retail-marketing/",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Creative Best Practices for TikTok Ads | TikTok For Business Blog",
+      "type": "Article",
+      "url": "https://ads.tiktok.com/business/en-US/blog/creative-best-practices-top-performing-ads",
+      "level": 2,
+      "author": "TikTok"
+    },
+    {
+      "title": "Creative advertising guide | TikTok for Business",
+      "type": "Article",
+      "url": "https://ads.tiktok.com/business/en-US/guides/what-is-ad-creative-guide",
+      "level": 2,
+      "author": "TikTok"
+    },
+    {
+      "title": "Best Practices for Sponsored Content | LinkedIn Ad Tips",
+      "type": "Article",
+      "url": "https://business.linkedin.com/marketing-solutions/best-practices/ad-tips/sponsored-content-tips",
+      "level": 2,
+      "author": "LinkedIn"
+    },
+    {
+      "title": "Getting Started With TikTok Ads Manager: How To Advertise on TikTok | TikTok For Business Blog",
+      "type": "Article",
+      "url": "https://ads.tiktok.com/business/en-US/blog/how-to-get-started-with-tiktok-ads-manager-your-step-by-step-guide",
+      "level": 2,
+      "author": "TikTok"
+    },
+    {
+      "title": "Best Practices for Text Ads | LinkedIn Ad Tips",
+      "type": "Article",
+      "url": "https://business.linkedin.com/advertise/ads/text-ads/best-practices",
+      "level": 2,
+      "author": "LinkedIn"
+    },
+    {
+      "title": "How to Test, Learn, and Scale Your Performance Campaigns | TikTok For Business Blog",
+      "type": "Article",
+      "url": "https://ads.tiktok.com/business/en/blog/test-learn-performance-marketing",
+      "level": 2,
+      "author": "TikTok"
+    },
+    {
+      "title": "About Performance Max optimization experiments: A/B testing assets (Beta) - Google Ads Help",
+      "type": "Article",
+      "url": "https://support.google.com/google-ads/answer/16807329",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Performance Fundamentals: 4 Simple Steps To Drive Growth On TikTok | TikTok For Business Blog",
+      "type": "Article",
+      "url": "https://ads.tiktok.com/business/en-US/blog/tiktok-fundamentals-unlock-full-potential-tiktok-advertising",
+      "level": 2,
+      "author": "TikTok"
+    },
+    {
+      "title": "Creative Performance Best Practices - Google Ads Help",
+      "type": "Article",
+      "url": "https://support.google.com/google-ads/answer/14287035",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Start experimenting: The 4 keys to powerful marketing insights",
+      "type": "Article",
+      "url": "https://business.google.com/en-all/think/measurement/experiments-playbook/",
+      "level": 2,
+      "author": "Google"
+    },
+    {
+      "title": "Building a test and learn culture - Think with Google US",
+      "type": "Article",
+      "url": "https://business.google.com/us/think/measurement/test-learn-experiment-culture/",
+      "level": 2,
+      "author": "Google"
     }
   ]
 }

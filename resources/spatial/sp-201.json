@@ -2397,6 +2397,916 @@
       "url": "https://learnopengl.com/PBR/IBL/Specular-IBL",
       "author": "Joey de Vries",
       "level": 2
+    },
+    {
+      "title": "LearnOpenGL - Gamma Correction",
+      "type": "Course",
+      "url": "https://learnopengl.com/Advanced-Lighting/Gamma-Correction",
+      "level": 2,
+      "author": "Joey de Vries"
+    },
+    {
+      "title": "Fog! - Super Simple with Cycles and Blender 2.9",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ZNu8XL6yZ5c",
+      "level": 2,
+      "author": "One Wheel Studio"
+    },
+    {
+      "title": "Procedural Scratched Metal Shader (Blender Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=qMCuDjXjsZ0",
+      "level": 2,
+      "author": "Ryan King Art"
+    },
+    {
+      "title": "Procedural Dark Scratched Metal Material (Blender Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ewq69iNRdmQ",
+      "level": 2,
+      "author": "Ryan King Art"
+    },
+    {
+      "title": "How to Make a Procedural Marble Texture in Blender",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=EtodgoGZnoE",
+      "level": 2,
+      "author": "BlendMaster"
+    },
+    {
+      "title": "Principled BSDF Shader | Blender 4.1 Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4l86JpmqdbM",
+      "level": 2,
+      "author": "MK Graphics"
+    },
+    {
+      "title": "Learn How to Create a Procedural Concrete Material in Blender",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=yq_VyjqISns",
+      "level": 2,
+      "author": "Left Brain CG Art"
+    },
+    {
+      "title": "How to make Transparent Glass Material in Blender using Principled BSDF Shader Node",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8QhVv3Olvsw",
+      "level": 2,
+      "author": "blenderian"
+    },
+    {
+      "title": "Blender Transparent Glass Material using Principled BSDF Node",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mSplN3TleXk",
+      "level": 2,
+      "author": "blenderian"
+    },
+    {
+      "title": "Tutorial: Creating a Fireball in Blender",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zyIJQHlFQs0",
+      "level": 2,
+      "author": "Polyfjord"
+    },
+    {
+      "title": "Blender | Procedural OCEAN with FOAM",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=kLtYAoCABKM",
+      "level": 2,
+      "author": "Jonas Noell"
+    },
+    {
+      "title": "Blender 3D: Noob to Pro/Realistic Eyes In Blender - Wikibooks, open books for an open world",
+      "type": "Course",
+      "url": "https://en.wikibooks.org/wiki/Blender_3D:_Noob_to_Pro/Realistic_Eyes_In_Blender",
+      "level": 2,
+      "author": "Wikibooks contributors"
+    },
+    {
+      "title": "Blender 3D: Noob to Pro/Quickie Render - Wikibooks, open books for an open world",
+      "type": "Course",
+      "url": "https://en.wikibooks.org/wiki/Blender_3D:_Noob_to_Pro/Quickie_Render",
+      "level": 2,
+      "author": "Wikibooks contributors"
+    },
+    {
+      "title": "Blender 3D: Noob to Pro/Understanding the Camera - Wikibooks, open books for an open world",
+      "type": "Course",
+      "url": "https://en.wikibooks.org/wiki/Blender_3D:_Noob_to_Pro/Understanding_the_Camera",
+      "level": 2,
+      "author": "Wikibooks contributors"
+    },
+    {
+      "title": "Blender 3D: Noob to Pro/Quickie Material - Wikibooks, open books for an open world",
+      "type": "Course",
+      "url": "https://en.wikibooks.org/wiki/Blender_3D:_Noob_to_Pro/Quickie_Material",
+      "level": 2,
+      "author": "Wikibooks contributors"
+    },
+    {
+      "title": "Blender 3D: Noob to Pro/Lighting Suzanne: Introductory one lamp lighting - Wikibooks, open books for an open world",
+      "type": "Course",
+      "url": "https://en.wikibooks.org/wiki/Blender_3D:_Noob_to_Pro/Lighting_Suzanne:_Introductory_one_lamp_lighting",
+      "level": 2,
+      "author": "Wikibooks contributors"
+    },
+    {
+      "title": "Blender 3D: Noob to Pro/Ray Tracing - Wikibooks, open books for an open world",
+      "type": "Course",
+      "url": "https://en.wikibooks.org/wiki/Blender_3D:_Noob_to_Pro/Ray_Tracing",
+      "level": 2,
+      "author": "Wikibooks contributors"
+    },
+    {
+      "title": "Blender 3D: Noob to Pro/Using a texture to make a material partially transparent - Wikibooks, open books for an open world",
+      "type": "Course",
+      "url": "https://en.wikibooks.org/wiki/Blender_3D:_Noob_to_Pro/Using_a_texture_to_make_a_material_partially_transparent",
+      "level": 2,
+      "author": "Wikibooks contributors"
+    },
+    {
+      "title": "Blender 3D: Noob to Pro/Creating Basic Seawater - Wikibooks, open books for an open world",
+      "type": "Course",
+      "url": "https://en.wikibooks.org/wiki/Blender_3D:_Noob_to_Pro/Creating_Basic_Seawater",
+      "level": 2,
+      "author": "Wikibooks contributors"
+    },
+    {
+      "title": "Blender 3D: Noob to Pro/Basic Carpet Texture - Wikibooks, open books for an open world",
+      "type": "Course",
+      "url": "https://en.wikibooks.org/wiki/Blender_3D:_Noob_to_Pro/Basic_Carpet_Texture",
+      "level": 2,
+      "author": "Wikibooks contributors"
+    },
+    {
+      "title": "Blender 3D: Noob to Pro/Bump Mapping - Wikibooks, open books for an open world",
+      "type": "Course",
+      "url": "https://en.wikibooks.org/wiki/Blender_3D:_Noob_to_Pro/Bump_Mapping",
+      "level": 2,
+      "author": "Wikibooks contributors"
+    },
+    {
+      "title": "Blender 3D: Noob to Pro/Image Textures - Wikibooks, open books for an open world",
+      "type": "Course",
+      "url": "https://en.wikibooks.org/wiki/Blender_3D:_Noob_to_Pro/Image_Textures",
+      "level": 2,
+      "author": "Wikibooks contributors"
+    },
+    {
+      "title": "Blender 3D: Noob to Pro/Procedural Textures - Wikibooks, open books for an open world",
+      "type": "Course",
+      "url": "https://en.wikibooks.org/wiki/Blender_3D:_Noob_to_Pro/Procedural_Textures",
+      "level": 2,
+      "author": "Wikibooks contributors"
+    },
+    {
+      "title": "Blender 3D: Noob to Pro/Quickie Texture - Wikibooks, open books for an open world",
+      "type": "Course",
+      "url": "https://en.wikibooks.org/wiki/Blender_3D:_Noob_to_Pro/Quickie_Texture",
+      "level": 2,
+      "author": "Wikibooks contributors"
+    },
+    {
+      "title": "Blender 3D: Noob to Pro/Light a Silver Goblet - Wikibooks, open books for an open world",
+      "type": "Course",
+      "url": "https://en.wikibooks.org/wiki/Blender_3D:_Noob_to_Pro/Light_a_Silver_Goblet",
+      "level": 2,
+      "author": "Wikibooks contributors"
+    },
+    {
+      "title": "Blender 3D: Noob to Pro/Understanding Blender Lights - Wikibooks, open books for an open world",
+      "type": "Course",
+      "url": "https://en.wikibooks.org/wiki/Blender_3D:_Noob_to_Pro/Understanding_Blender_Lights",
+      "level": 2,
+      "author": "Wikibooks contributors"
+    },
+    {
+      "title": "Blender 3D: Noob to Pro/Basic Lighting Rigs - Wikibooks, open books for an open world",
+      "type": "Course",
+      "url": "https://en.wikibooks.org/wiki/Blender_3D:_Noob_to_Pro/Basic_Lighting_Rigs",
+      "level": 2,
+      "author": "Wikibooks contributors"
+    },
+    {
+      "title": "Blender 3D: Noob to Pro/Multiple Materials Per Object - Wikibooks, open books for an open world",
+      "type": "Course",
+      "url": "https://en.wikibooks.org/wiki/Blender_3D:_Noob_to_Pro/Multiple_Materials_Per_Object",
+      "level": 2,
+      "author": "Wikibooks contributors"
+    },
+    {
+      "title": "Blender 3D: Noob to Pro/Material Nodes - Wikibooks, open books for an open world",
+      "type": "Course",
+      "url": "https://en.wikibooks.org/wiki/Blender_3D:_Noob_to_Pro/Material_Nodes",
+      "level": 2,
+      "author": "Wikibooks contributors"
+    },
+    {
+      "title": "Blender 3D: Noob to Pro/A Glass Material in Cycles - Wikibooks, open books for an open world",
+      "type": "Course",
+      "url": "https://en.wikibooks.org/wiki/Blender_3D:_Noob_to_Pro/Advanced_Tutorials/Cycles_Glass",
+      "level": 2,
+      "author": "Wikibooks contributors"
+    },
+    {
+      "title": "Blender 3D: Noob to Pro/Dealing with Fireflies in Cycles - Wikibooks, open books for an open world",
+      "type": "Course",
+      "url": "https://en.wikibooks.org/wiki/Blender_3D:_Noob_to_Pro/Advanced_Tutorials/Cycles_Fireflies",
+      "level": 2,
+      "author": "Wikibooks contributors"
+    },
+    {
+      "title": "Blender 3D: Noob to Pro/Procedural Eyeball in Cycles - Wikibooks, open books for an open world",
+      "type": "Course",
+      "url": "https://en.wikibooks.org/wiki/Blender_3D:_Noob_to_Pro/Advanced_Tutorials/Procedural_Eyeball_in_Cycles",
+      "level": 2,
+      "author": "Wikibooks contributors"
+    },
+    {
+      "title": "Blender 3D: Noob to Pro/Advanced Tutorials/Introduction to Cycles - Wikibooks, open books for an open world",
+      "type": "Course",
+      "url": "https://en.wikibooks.org/wiki/Blender_3D:_Noob_to_Pro/Advanced_Tutorials/Introduction_to_Cycles",
+      "level": 2,
+      "author": "Wikibooks contributors"
+    },
+    {
+      "title": "Blender 3D: Noob to Pro/Compositing - Wikibooks, open books for an open world",
+      "type": "Course",
+      "url": "https://en.wikibooks.org/wiki/Blender_3D:_Noob_to_Pro/Compositing",
+      "level": 2,
+      "author": "Wikibooks contributors"
+    },
+    {
+      "title": "Blender Setup Rotate And Adjust HDRI (Easy Guide)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9GuAychgExw",
+      "level": 2,
+      "author": "Tedd's Tutorials"
+    },
+    {
+      "title": "LearnOpenGL - Deferred Shading",
+      "type": "Course",
+      "url": "https://learnopengl.com/Advanced-Lighting/Deferred-Shading",
+      "level": 3,
+      "author": "Joey de Vries"
+    },
+    {
+      "title": "Studio Lighting in Blender 4.3 | The 3 Point Lighting Setup",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=BAKmKffqqTs",
+      "level": 2,
+      "author": "Imperfect Render"
+    },
+    {
+      "title": "[2.8] Blender EEVEE Tutorial: Volumetric Lighting, Fog Effect",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=daCTRzzmpyk",
+      "level": 2,
+      "author": "Olav3D Tutorials"
+    },
+    {
+      "title": "How I Make God Rays in Blender Cycles [Tutorial]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=K8N8qr5pnIo",
+      "level": 2,
+      "author": "Jen Abbott Creates"
+    },
+    {
+      "title": "How to get Realistic Caustics in Blender 3D",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=nF3xvlAC8Lg",
+      "level": 2,
+      "author": "Kaizen"
+    },
+    {
+      "title": "Blender Caustics Hack | Full Workflow Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=rCduITo-5b4",
+      "level": 2,
+      "author": "djtutorials"
+    },
+    {
+      "title": "Tutorial I Rendering Caustics in Blender with appleseed and Blenderseed",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=G-uV4NPlggo",
+      "level": 2,
+      "author": "BlenderDiplom"
+    },
+    {
+      "title": "Blender 3D: CAUSTICS trick you'll want to try ASAP.",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=82VGY0-2UKw",
+      "level": 2,
+      "author": "KennyPhases"
+    },
+    {
+      "title": "Reducing Caustic Noise in Blender Cycles",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4-yCJlcXjOg",
+      "level": 2,
+      "author": "CG Cookie – Learn Blender"
+    },
+    {
+      "title": "Procedural Wood Material - Blender Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=jDEijCwz6to",
+      "level": 2,
+      "author": "Lachlan Sarv"
+    },
+    {
+      "title": "Radiometry",
+      "type": "Course",
+      "url": "https://www.pbr-book.org/4ed/Radiometry,_Spectra,_and_Color/Radiometry.html",
+      "level": 3,
+      "author": "Pharr, Jakob and Humphreys"
+    },
+    {
+      "title": "LearnOpenGL - SSAO",
+      "type": "Course",
+      "url": "https://learnopengl.com/Advanced-Lighting/SSAO",
+      "level": 3,
+      "author": "Joey de Vries"
+    },
+    {
+      "title": "Representing Spectral Distributions",
+      "type": "Course",
+      "url": "https://www.pbr-book.org/4ed/Radiometry,_Spectra,_and_Color/Representing_Spectral_Distributions.html",
+      "level": 3,
+      "author": "Pharr, Jakob and Humphreys"
+    },
+    {
+      "title": "LearnOpenGL - Theory",
+      "type": "Course",
+      "url": "https://learnopengl.com/PBR/Theory",
+      "level": 3,
+      "author": "Joey de Vries"
+    },
+    {
+      "title": "BSDF Representation",
+      "type": "Course",
+      "url": "https://www.pbr-book.org/4ed/Reflection_Models/BSDF_Representation.html",
+      "level": 3,
+      "author": "Pharr, Jakob and Humphreys"
+    },
+    {
+      "title": "Specular Reflection and Transmission",
+      "type": "Course",
+      "url": "https://www.pbr-book.org/4ed/Reflection_Models/Specular_Reflection_and_Transmission.html",
+      "level": 3,
+      "author": "Pharr, Jakob and Humphreys"
+    },
+    {
+      "title": "LearnOpenGL - Colors",
+      "type": "Course",
+      "url": "https://learnopengl.com/Lighting/Colors",
+      "level": 3,
+      "author": "Joey de Vries"
+    },
+    {
+      "title": "Dielectric BSDF",
+      "type": "Course",
+      "url": "https://www.pbr-book.org/4ed/Reflection_Models/Dielectric_BSDF.html",
+      "level": 3,
+      "author": "Pharr, Jakob and Humphreys"
+    },
+    {
+      "title": "LearnOpenGL - Materials",
+      "type": "Course",
+      "url": "https://learnopengl.com/Lighting/Materials",
+      "level": 3,
+      "author": "Joey de Vries"
+    },
+    {
+      "title": "Roughness Using Microfacet Theory",
+      "type": "Course",
+      "url": "https://www.pbr-book.org/4ed/Reflection_Models/Roughness_Using_Microfacet_Theory.html",
+      "level": 3,
+      "author": "Pharr, Jakob and Humphreys"
+    },
+    {
+      "title": "LearnOpenGL - Advanced Lighting",
+      "type": "Course",
+      "url": "https://learnopengl.com/Advanced-Lighting/Advanced-Lighting",
+      "level": 3,
+      "author": "Joey de Vries"
+    },
+    {
+      "title": "Rough Dielectric BSDF",
+      "type": "Course",
+      "url": "https://www.pbr-book.org/4ed/Reflection_Models/Rough_Dielectric_BSDF.html",
+      "level": 3,
+      "author": "Pharr, Jakob and Humphreys"
+    },
+    {
+      "title": "Measured BSDFs",
+      "type": "Course",
+      "url": "https://www.pbr-book.org/4ed/Reflection_Models/Measured_BSDFs.html",
+      "level": 3,
+      "author": "Pharr, Jakob and Humphreys"
+    },
+    {
+      "title": "Scattering from Hair",
+      "type": "Course",
+      "url": "https://www.pbr-book.org/4ed/Reflection_Models/Scattering_from_Hair.html",
+      "level": 3,
+      "author": "Pharr, Jakob and Humphreys"
+    },
+    {
+      "title": "Texture Sampling and Antialiasing",
+      "type": "Course",
+      "url": "https://www.pbr-book.org/4ed/Textures_and_Materials/Texture_Sampling_and_Antialiasing.html",
+      "level": 3,
+      "author": "Pharr, Jakob and Humphreys"
+    },
+    {
+      "title": "Surface Reflection",
+      "type": "Course",
+      "url": "https://www.pbr-book.org/4ed/Radiometry,_Spectra,_and_Color/Surface_Reflection.html",
+      "level": 3,
+      "author": "Pharr, Jakob and Humphreys"
+    },
+    {
+      "title": "Light Emission",
+      "type": "Course",
+      "url": "https://www.pbr-book.org/4ed/Radiometry,_Spectra,_and_Color/Light_Emission.html",
+      "level": 3,
+      "author": "Pharr, Jakob and Humphreys"
+    },
+    {
+      "title": "Working with Radiometric Integrals",
+      "type": "Course",
+      "url": "https://www.pbr-book.org/4ed/Radiometry,_Spectra,_and_Color/Working_with_Radiometric_Integrals.html",
+      "level": 3,
+      "author": "Pharr, Jakob and Humphreys"
+    },
+    {
+      "title": "Conductor BRDF",
+      "type": "Course",
+      "url": "https://www.pbr-book.org/4ed/Reflection_Models/Conductor_BRDF.html",
+      "level": 3,
+      "author": "Pharr, Jakob and Humphreys"
+    },
+    {
+      "title": "Diffuse Reflection",
+      "type": "Course",
+      "url": "https://www.pbr-book.org/4ed/Reflection_Models/Diffuse_Reflection.html",
+      "level": 3,
+      "author": "Pharr, Jakob and Humphreys"
+    },
+    {
+      "title": "A Simple Path Tracer",
+      "type": "Course",
+      "url": "https://www.pbr-book.org/4ed/Light_Transport_I_Surface_Reflection/A_Simple_Path_Tracer.html",
+      "level": 3,
+      "author": "Pharr, Jakob and Humphreys"
+    },
+    {
+      "title": "Texture Coordinate Generation",
+      "type": "Course",
+      "url": "https://www.pbr-book.org/4ed/Textures_and_Materials/Texture_Coordinate_Generation.html",
+      "level": 3,
+      "author": "Pharr, Jakob and Humphreys"
+    },
+    {
+      "title": "Image Texture",
+      "type": "Course",
+      "url": "https://www.pbr-book.org/4ed/Textures_and_Materials/Image_Texture.html",
+      "level": 3,
+      "author": "Pharr, Jakob and Humphreys"
+    },
+    {
+      "title": "Material Interface and Implementations",
+      "type": "Course",
+      "url": "https://www.pbr-book.org/4ed/Textures_and_Materials/Material_Interface_and_Implementations.html",
+      "level": 3,
+      "author": "Pharr, Jakob and Humphreys"
+    },
+    {
+      "title": "Volume Scattering Processes",
+      "type": "Course",
+      "url": "https://www.pbr-book.org/4ed/Volume_Scattering/Volume_Scattering_Processes.html",
+      "level": 3,
+      "author": "Pharr, Jakob and Humphreys"
+    },
+    {
+      "title": "Transmittance",
+      "type": "Course",
+      "url": "https://www.pbr-book.org/4ed/Volume_Scattering/Transmittance.html",
+      "level": 3,
+      "author": "Pharr, Jakob and Humphreys"
+    },
+    {
+      "title": "Light Interface",
+      "type": "Course",
+      "url": "https://www.pbr-book.org/4ed/Light_Sources/Light_Interface.html",
+      "level": 3,
+      "author": "Pharr, Jakob and Humphreys"
+    },
+    {
+      "title": "Point Lights",
+      "type": "Course",
+      "url": "https://www.pbr-book.org/4ed/Light_Sources/Point_Lights.html",
+      "level": 3,
+      "author": "Pharr, Jakob and Humphreys"
+    },
+    {
+      "title": "Infinite Area Lights",
+      "type": "Course",
+      "url": "https://www.pbr-book.org/4ed/Light_Sources/Infinite_Area_Lights.html",
+      "level": 3,
+      "author": "Pharr, Jakob and Humphreys"
+    },
+    {
+      "title": "Light Sampling",
+      "type": "Course",
+      "url": "https://www.pbr-book.org/4ed/Light_Sources/Light_Sampling.html",
+      "level": 3,
+      "author": "Pharr, Jakob and Humphreys"
+    },
+    {
+      "title": "The Light Transport Equation",
+      "type": "Course",
+      "url": "https://www.pbr-book.org/4ed/Light_Transport_I_Surface_Reflection/The_Light_Transport_Equation.html",
+      "level": 3,
+      "author": "Pharr, Jakob and Humphreys"
+    },
+    {
+      "title": "Path Tracing",
+      "type": "Course",
+      "url": "https://www.pbr-book.org/4ed/Light_Transport_I_Surface_Reflection/Path_Tracing.html",
+      "level": 3,
+      "author": "Pharr, Jakob and Humphreys"
+    },
+    {
+      "title": "A Better Path Tracer",
+      "type": "Course",
+      "url": "https://www.pbr-book.org/4ed/Light_Transport_I_Surface_Reflection/A_Better_Path_Tracer.html",
+      "level": 3,
+      "author": "Pharr, Jakob and Humphreys"
+    },
+    {
+      "title": "The Equation of Transfer",
+      "type": "Course",
+      "url": "https://www.pbr-book.org/4ed/Light_Transport_II_Volume_Rendering/The_Equation_of_Transfer.html",
+      "level": 3,
+      "author": "Pharr, Jakob and Humphreys"
+    },
+    {
+      "title": "Volume Scattering Integrators",
+      "type": "Course",
+      "url": "https://www.pbr-book.org/4ed/Light_Transport_II_Volume_Rendering/Volume_Scattering_Integrators.html",
+      "level": 3,
+      "author": "Pharr, Jakob and Humphreys"
+    },
+    {
+      "title": "Scattering from Layered Materials",
+      "type": "Course",
+      "url": "https://www.pbr-book.org/4ed/Light_Transport_II_Volume_Rendering/Scattering_from_Layered_Materials.html",
+      "level": 3,
+      "author": "Pharr, Jakob and Humphreys"
+    },
+    {
+      "title": "Texture Interface and Basic Textures",
+      "type": "Course",
+      "url": "https://www.pbr-book.org/4ed/Textures_and_Materials/Texture_Interface_and_Basic_Textures.html",
+      "level": 3,
+      "author": "Pharr, Jakob and Humphreys"
+    },
+    {
+      "title": "Phase Functions",
+      "type": "Course",
+      "url": "https://www.pbr-book.org/4ed/Volume_Scattering/Phase_Functions.html",
+      "level": 3,
+      "author": "Pharr, Jakob and Humphreys"
+    },
+    {
+      "title": "Area Lights",
+      "type": "Course",
+      "url": "https://www.pbr-book.org/4ed/Light_Sources/Area_Lights.html",
+      "level": 3,
+      "author": "Pharr, Jakob and Humphreys"
+    },
+    {
+      "title": "Distant Lights",
+      "type": "Course",
+      "url": "https://www.pbr-book.org/4ed/Light_Sources/Distant_Lights.html",
+      "level": 3,
+      "author": "Pharr, Jakob and Humphreys"
+    },
+    {
+      "title": "Blender Tutorial - Texture Baking in Cycles",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=oENIlFHRktk",
+      "level": 2,
+      "author": "Sardi Pax"
+    },
+    {
+      "title": "How to Make Procedural Snow in Blender ❄️ (Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=UzJnsqIRbDw",
+      "level": 2,
+      "author": "Ryan King Art"
+    },
+    {
+      "title": "Procedural Fire Shader – Blender Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=nUFtZIH9pM4",
+      "level": 2,
+      "author": "Photini By Design"
+    },
+    {
+      "title": "Procedural Marble Material (Blender Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=wTzk9T06gdw",
+      "level": 2,
+      "author": "Ryan King Art"
+    },
+    {
+      "title": "Master a 3D product shot in Blender in 15 minutes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=kp1oeXLEOSw",
+      "level": 2,
+      "author": "Bring Your Own Laptop"
+    },
+    {
+      "title": "Easy Interior Lighting in Blender (Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=cPDdjTh0EYM",
+      "level": 2,
+      "author": "Architecture Topics"
+    },
+    {
+      "title": "Procedural Rust Material in Blender - Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=lYseMQDkPAI",
+      "level": 2,
+      "author": "the spark of art"
+    },
+    {
+      "title": "Procedural Generic Leather Material (Blender Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=In9V4-ih16o",
+      "level": 2,
+      "author": "Ryan King Art"
+    },
+    {
+      "title": "How to Combine Render Passes in Blender 3d : Full VFX Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=bO10-D3ThcQ",
+      "level": 2,
+      "author": "LightArchitect"
+    },
+    {
+      "title": "Fake Caustics Glass (Blender Beginners Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ki3_4havLuk",
+      "level": 2,
+      "author": "A.T Design Studio"
+    },
+    {
+      "title": "Procedural Concrete Material (Blender Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Dha2icaIQdU",
+      "level": 2,
+      "author": "Ryan King Art"
+    },
+    {
+      "title": "Procedural Stone Material (Blender Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=YKRK82JeBo8",
+      "level": 2,
+      "author": "Ryan King Art"
+    },
+    {
+      "title": "Procedural Ceramic Materials (Blender Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=QKu1bIHaLfs",
+      "level": 2,
+      "author": "Ryan King Art"
+    },
+    {
+      "title": "Tutorial: Photorealistic Rendering using HDRI (Blender 2.80 & Cycles)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=rHyA4yr6zQg",
+      "level": 2,
+      "author": "Pixel Adventures"
+    },
+    {
+      "title": "How to Visualize Products Like a Pro in Blender (Full Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7oc-aB-d29Y",
+      "level": 2,
+      "author": "Behind CG"
+    },
+    {
+      "title": "Thomas Dinges - Smart sampling - Tips for Cycles rendering",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ENy9TAskxt8",
+      "level": 2,
+      "author": "Blender"
+    },
+    {
+      "title": "Cycles Baking Tutorial | The Big Problem With Procedural Texturing",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ut-KYKbnj8A",
+      "level": 2,
+      "author": "CG Masters"
+    },
+    {
+      "title": "How To Make A Procedural Rock Shader In Blender (2022)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=SV-aOH7D8fo",
+      "level": 2,
+      "author": "CG Cookie – Learn Blender"
+    },
+    {
+      "title": "How to make a procedural leather material in Blender [2.9]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=W8K69PWvw2w",
+      "level": 2,
+      "author": "Jen Abbott Creates"
+    },
+    {
+      "title": "Procedural Glass Material (Blender Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4bBCZwkp8ww",
+      "level": 2,
+      "author": "Ryan King Art"
+    },
+    {
+      "title": "Let's Create a Procedural Rust Material (Blender Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zgOKUYDy41Y",
+      "level": 2,
+      "author": "Nino"
+    },
+    {
+      "title": "Procedural Bricks with Blender 2.9 - Blender Shader Node Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=XW-DrBQ-u1o",
+      "level": 2,
+      "author": "Erindale"
+    },
+    {
+      "title": "Incredible Easy Blender Product Lighting Technique (step-by-step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-7OrNq4JUSE",
+      "level": 2,
+      "author": "LearnPlasticity (by Nikita Kapustin)"
+    },
+    {
+      "title": "Procedural Icy Snow Material ❄️ (Blender Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=GTfPLzVvM9I",
+      "level": 2,
+      "author": "Ryan King Art"
+    },
+    {
+      "title": "Slime Material Tutorial - Blender Sub Surface Scattering in 5 mins",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=RpqH3gb219s",
+      "level": 2,
+      "author": "Moby Motion"
+    },
+    {
+      "title": "Render friendly animated OCEAN TEXTURE in Blender (Intermediate Nodes Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=JncBOfc0Omw",
+      "level": 2,
+      "author": "Sina Sinaie"
+    },
+    {
+      "title": "Procedural Animated Fire & Smoke 🔥 (Blender Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9M0Puwo3kB4",
+      "level": 2,
+      "author": "Ryan King Art"
+    },
+    {
+      "title": "Lighting a Simple Interior Room in Blender (Beginner Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=QVNIIQ4kW_I",
+      "level": 2,
+      "author": "Thilakanathan Studios"
+    },
+    {
+      "title": "Compositing Cycles Render Passes in Blender",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Gq5YWSpvME8",
+      "level": 2,
+      "author": "CG Cookie – Learn Blender"
+    },
+    {
+      "title": "Blender for beginners: getting started with light groups",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=AR-umIBnMWY",
+      "level": 2,
+      "author": "bytedozer"
+    },
+    {
+      "title": "Procedural Concrete Material | Blender 4.0.2 Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=l3G2KOvXYiU",
+      "level": 2,
+      "author": "Jen Abbott Creates"
+    },
+    {
+      "title": "Introduction to Compositing in Blender 2.8",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=bF7RV1My41s",
+      "level": 2,
+      "author": "FlippedNormals"
+    },
+    {
+      "title": "How to Light a Premium Headphones Product Shot in Blender",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=nA_BuqiSV94",
+      "level": 2,
+      "author": "Behind CG"
+    },
+    {
+      "title": "Render Realistic Glass 3x Faster in Blender",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=AsZo8vmaVvo",
+      "level": 2,
+      "author": "Poly Playground"
+    },
+    {
+      "title": "Blender Professional Photo Studio Light Setup for Glass Objects - Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Gk1do6FYFOE",
+      "level": 2,
+      "author": "BlenderDude"
+    },
+    {
+      "title": "Blender Tutorial - 3 Point Lighting",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=OQ1IE-CMik8",
+      "level": 2,
+      "author": "Carol Sung"
+    },
+    {
+      "title": "How to Make Procedural Wood in Blender (Three Materials)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Uk4WsD4F9D8",
+      "level": 2,
+      "author": "Ryan King Art"
+    },
+    {
+      "title": "How to DENOISE Your Images in Blender 2.80 - Beginner Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=YtyPA-KqGU4",
+      "level": 2,
+      "author": "Surfaced Studio"
+    },
+    {
+      "title": "Volumetric Lighting Is Amazing: Blender Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=JE8NjtmXkPY",
+      "level": 2,
+      "author": "PIXXO 3D"
+    },
+    {
+      "title": "How to use light linking and shadow linking in Cycles | Blender 4.0 Tutorial #lighting",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4Hii--jbu90",
+      "level": 2,
+      "author": "Jen Abbott Creates"
+    },
+    {
+      "title": "Realistic Skin In Blender - Texturing and Shader Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ktsyL2Kp5bQ",
+      "level": 2,
+      "author": "YanSculpts"
+    },
+    {
+      "title": "How to Create Photorealistic Exterior Lighting in Blender",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=YZdos4Jb6IM",
+      "level": 2,
+      "author": "coral lab"
+    },
+    {
+      "title": "Blender 2.9 Caustics | Cycles, Radeon ProRender and Luxcore",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fxVwr4q0qvM",
+      "level": 2,
+      "author": "djtutorials"
+    },
+    {
+      "title": "Procedural Metal Materials (Blender Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=U_jjy8zmXMY",
+      "level": 2,
+      "author": "Ryan King Art"
+    },
+    {
+      "title": "Procedural Wavy Marble Material (Blender Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=x85I0BTNvAY",
+      "level": 2,
+      "author": "Ryan King Art"
     }
   ]
 }

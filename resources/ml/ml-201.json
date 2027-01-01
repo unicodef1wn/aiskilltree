@@ -2195,12 +2195,6 @@
       "level": 1
     },
     {
-      "title": "HuggingFace NLP Course",
-      "type": "Course",
-      "url": "https://huggingface.co/learn/nlp-course/chapter1/1",
-      "level": 1
-    },
-    {
       "title": "A Gentle Introduction to Machine Learning",
       "type": "Video",
       "url": "https://youtube.com/watch?v=Gv9_4yMHFhI",
@@ -2645,12 +2639,6 @@
       "level": 1
     },
     {
-      "title": "Machine Learning | Kaggle",
-      "type": "Course",
-      "url": "https://kaggle.com/learn/machine-learning",
-      "level": 1
-    },
-    {
       "title": "Kaggle Learn",
       "type": "Course",
       "url": "https://kaggle.com/learn/overview",
@@ -2927,12 +2915,6 @@
       "level": 1
     },
     {
-      "title": "Introduction to PyTorch on YouTube",
-      "type": "Docs",
-      "url": "https://docs.pytorch.org/tutorials/beginner/introyt/index",
-      "level": 1
-    },
-    {
       "title": "Introduction to PyTorch",
       "type": "Docs",
       "url": "https://docs.pytorch.org/tutorials/beginner/introyt/introyt1_tutorial",
@@ -3050,12 +3032,6 @@
       "title": "Parametrizations Tutorial",
       "type": "Docs",
       "url": "https://docs.pytorch.org/tutorials/intermediate/parametrizations",
-      "level": 1
-    },
-    {
-      "title": "Deep Learning by Kaggle",
-      "type": "Course",
-      "url": "https://kaggle.com/learn/deep-learning",
       "level": 1
     },
     {
@@ -13492,6 +13468,13 @@
       "url": "https://developers.google.com/machine-learning/crash-course/linear-regression",
       "author": "Google",
       "level": 1
+    },
+    {
+      "title": "Image classification with ConvMixer",
+      "type": "Course",
+      "url": "https://keras.io/examples/vision/convmixer/",
+      "level": 2,
+      "author": "Keras"
     }
   ]
 }
